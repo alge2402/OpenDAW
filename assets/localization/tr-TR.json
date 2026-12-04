@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "tr-TR",
+  "nativeName": "Türkçe",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Dosya"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Düzenle"
+    },
+    {
+      "key": "menu.view",
+      "text": "Görünüm"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Parçalar"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klipler"
+    },
+    {
+      "key": "menu.options",
+      "text": "Seçenekler"
+    },
+    {
+      "key": "menu.help",
+      "text": "Yardım"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Modu"
+    },
+    {
+      "key": "language.title",
+      "text": "Dil"
+    },
+    {
+      "key": "language.settings",
+      "text": "Ayarlar / Dil…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Dil hemen uygulanır ve bu kullanıcı için kaydedilir."
+    },
+    {
+      "key": "language.saved",
+      "text": "Dil kaydedildi."
+    },
+    {
+      "key": "language.error",
+      "text": "Dil etkin; tercih kaydedilemedi."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} / {total} mesajları"
+    },
+    {
+      "key": "common.open",
+      "text": "Aç…"
+    },
+    {
+      "key": "common.save",
+      "text": "Kaydet"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Farklı Kaydet…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "İptal"
+    },
+    {
+      "key": "common.close",
+      "text": "Kapat"
+    },
+    {
+      "key": "common.apply",
+      "text": "Uygula"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Yenile"
+    },
+    {
+      "key": "common.undo",
+      "text": "Geri al"
+    },
+    {
+      "key": "common.redo",
+      "text": "Yinele"
+    },
+    {
+      "key": "common.delete",
+      "text": "Sil"
+    },
+    {
+      "key": "common.add",
+      "text": "Ekle"
+    },
+    {
+      "key": "common.remove",
+      "text": "Kaldır"
+    },
+    {
+      "key": "common.copy",
+      "text": "Kopyala"
+    },
+    {
+      "key": "common.paste",
+      "text": "Yapıştır"
+    },
+    {
+      "key": "common.rename",
+      "text": "Yeniden Adlandır"
+    },
+    {
+      "key": "common.name",
+      "text": "Ad"
+    },
+    {
+      "key": "common.title",
+      "text": "Başlık"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Açık"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Kapalı"
+    },
+    {
+      "key": "common.none",
+      "text": "(yok)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Otomatik"
+    },
+    {
+      "key": "common.start",
+      "text": "Başlat"
+    },
+    {
+      "key": "common.stop",
+      "text": "Durdur"
+    },
+    {
+      "key": "common.reset",
+      "text": "Sıfırla"
+    },
+    {
+      "key": "common.settings",
+      "text": "Ayarlar"
+    },
+    {
+      "key": "common.preview",
+      "text": "Önizleme"
+    },
+    {
+      "key": "common.load",
+      "text": "Yükle"
+    },
+    {
+      "key": "common.import",
+      "text": "İçe Aktarma"
+    },
+    {
+      "key": "common.export",
+      "text": "Dışa Aktarma"
+    },
+    {
+      "key": "file.new",
+      "text": "Yeni Şarkı Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Aç… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Ctrl+S'i kaydet"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "MIDI Dosyasını İçe Aktar…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "SMF Tipini Dışa Aktar 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "SMF Tip 1'i Dışa Aktar…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Şarkı Bilgisi…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Sesi Dışa Aktar…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Ctrl+Z'i geri al"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Ctrl+Y'i yeniden yap"
+    },
+    {
+      "key": "view.follow",
+      "text": "Oynatma imlecini izle"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Oynatma Kafasını Takip Et (duraklatıldı – devam ettir)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Takip et: sağ kenar boşluğu"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Gösteri Mikseri"
+    },
+    {
+      "key": "view.compact",
+      "text": "Kompakt Mikser"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Genişletilmiş Mikser"
+    },
+    {
+      "key": "view.automation",
+      "text": "Parça Otomasyonunu Düzenle…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Çalışma Alanı"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klasik"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Düzenleyici Oynatmayı Etkinleştir"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Oturum Kliplerini Durdur"
+    },
+    {
+      "key": "view.master",
+      "text": "Aranjörde Ana Parça"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Mikser Görünür"
+    },
+    {
+      "key": "view.piano",
+      "text": "Piyano Rulosunu Aç"
+    },
+    {
+      "key": "view.back",
+      "text": "Çalışma Alanına Geç"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Ses Parçası Oluştur"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "MIDI Parçası Oluştur"
+    },
+    {
+      "key": "track.rename",
+      "text": "Parça Adını Düzenle"
+    },
+    {
+      "key": "track.delete",
+      "text": "Parçayı Sil"
+    },
+    {
+      "key": "clip.add",
+      "text": "MIDI Klip Oluştur"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Klip Kopyala"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Klip Kopyala Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Klibi Sil"
+    },
+    {
+      "key": "clip.left",
+      "text": "Bir Vuruş Sola Kaydır"
+    },
+    {
+      "key": "clip.right",
+      "text": "Bir Vuruş Sağa Hareket Et"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Bir Vuruşu Kısalt"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Bir Vuruşu Uzat"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Desen Örneğini Bağımsız Hale Getir"
+    },
+    {
+      "key": "clip.link",
+      "text": "Kalıp Bağlantısı"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Tüm Notları Seç"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Tüm Notları Seç Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Notları Kopyala Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Notları Yapıştır Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Notları Sil Sil"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Notları Niceleme Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Notaları Bir Yarım Ton Yukarıya Aktar"
+    },
+    {
+      "key": "piano.down",
+      "text": "Notaları Bir Yarım Ton Aşağı Transpoze Etme"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI Şarkı Bilgisi…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Şarkı İşaretleri…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Ses Dosyasını İçe Aktar…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Sesi Kaydet (planlanan)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Enstrümanlar / Ses Yazı Tipleri…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Ana Ekleme Efektlerini Düzenle"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 Tarayıcı / Tarama / Araçlar…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Ses Cihazları…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP ve Küme Hazırlığı…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Sistem Tanılaması…"
+    },
+    {
+      "key": "help.about",
+      "text": "OpenDAW Hakkında…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Düzenle…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(yuva yok)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Ekler (Meta Veriler)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Gönderimler: planlandı"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Sesi 0 dB'ye Ayarla"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Düzenleyicide Otomasyon"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Ekleme Meta Verilerini Düzenle"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Klibi Sıfırla / Tepe Tutma"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Parça Rengi"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Öğrenme: Ses Düzeyi"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI Öğrenme: Kaydırma"
+    },
+    {
+      "key": "audio.output",
+      "text": "Ses Çıkışı"
+    },
+    {
+      "key": "audio.input",
+      "text": "Ses Girişi"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Çıkış Kanalları"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Giriş Kanalları"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Örnekleme Hızı (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Tampon (Örnekler)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Motoru Başlat"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Motoru Durdur"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Kapalı (Giriş Yok)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Klavye / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Donanım MIDI Yok"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI bağlantı noktası açılamadı. DAW bağlantı noktası yerine müzik bağlantı noktasını seçin."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Durduruldu"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akor: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Eşlik Çalma"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Senkronizasyon Başlatmaya Hazır"
+    },
+    {
+      "key": "style.editor",
+      "text": "Stil Düzenleyici…"
+    },
+    {
+      "key": "style.root",
+      "text": "Kök"
+    },
+    {
+      "key": "style.third",
+      "text": "Üçüncü"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Beşinci"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Yedinci"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktav"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Kromatik"
+    },
+    {
+      "key": "style.bar",
+      "text": "Çubuk"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Kendi Parçası"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Desen Kopyalandı"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Desen Düzenlendi"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Önizleme Başladı"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Proje değişti: Düzenleyiciyi kapatıp yeniden açın."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Ses motoru/grafiği bekleniyor. Ses ayarlarını kontrol edin; Durdurma iptal eder."
+    },
+    {
+      "key": "export.title",
+      "text": "Ses Dışa Aktarma – Ana Karışım / Kökler"
+    },
+    {
+      "key": "export.song",
+      "text": "Şarkının Tamamı"
+    },
+    {
+      "key": "export.between",
+      "text": "GİRİŞ ve ÇIKIŞ arasında"
+    },
+    {
+      "key": "export.range",
+      "text": "Dışa Aktarma Aralığı"
+    },
+    {
+      "key": "export.scope",
+      "text": "Dışa Aktarma Kapsamı"
+    },
+    {
+      "key": "export.master",
+      "text": "Ana Karışım"
+    },
+    {
+      "key": "export.stems",
+      "text": "Ayrı Parçalar (Gövdeler)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Ek Efekt Kuyruk (Saniye)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC Sıkıştırması"
+    },
+    {
+      "key": "export.format",
+      "text": "Ses Formatı"
+    },
+    {
+      "key": "export.channels",
+      "text": "Dışa Aktarma Kanalları"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (Kodlayıcı Eksik)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Tüm Parçalar"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Seçilen Parçalar"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Kök Parça Seçimi"
+    },
+    {
+      "key": "export.processing",
+      "text": "Kök İşleme"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Dosya uzantısı dışa aktarma biçimiyle eşleşmiyor."
+    },
+    {
+      "key": "export.exists",
+      "text": "Hedef mevcut. Yeni bir dosya veya klasör adı seçin."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Dışa Aktarma Hazırlanıyor…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Şarkı Adı Yok"
+    },
+    {
+      "key": "export.select_first",
+      "text": "İlk önce en az bir gövde izi seçin."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Sanatçı"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Albüm"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Tür"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Yıl"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Yorum"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Besteci"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Telif Hakkı"
+    },
+    {
+      "key": "transport.play",
+      "text": "Oynat"
+    },
+    {
+      "key": "transport.record",
+      "text": "Kayıt"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Önceki İşaretçi"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Sonraki İşaretçi"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "İşaretçi Ekle"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Geçersiz GİRİŞ/ÇIKIŞ: Çubuk:Vuruş:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Ses Düzeyi"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Tava"
+    },
+    {
+      "key": "automation.read",
+      "text": "Okuma"
+    },
+    {
+      "key": "automation.write",
+      "text": "Yaz"
+    },
+    {
+      "key": "automation.off",
+      "text": "Kapalı"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Baypas"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Boş"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Yukarı Taşı"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Aşağı Taşı"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Düzenleyiciyi Aç"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Tarama"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Ara"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Enstrüman"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Satıcı"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Durum"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Yol"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Hata"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Taramayı İptal Et"
+    },
+    {
+      "key": "common.new",
+      "text": "Yeni"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Çoğalt"
+    },
+    {
+      "key": "common.all",
+      "text": "Hepsi"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Kopyala"
+    },
+    {
+      "key": "common.description",
+      "text": "Açıklama"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategori"
+    },
+    {
+      "key": "common.author",
+      "text": "Yazar"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Bölge Etkin"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Bölge"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Bölgeyi Kaldır"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Bölmeyi Öğren"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Etkinleştirme Bölgesi"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "MIDI'yi yenile"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "En Düşük Nota (dahil)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "En Yüksek Nota (dahil)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Yarım tonlar"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Minimum Hız"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Maksimum Hız"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Sabit Hız"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Giriş 0=Tümü"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Çıkış 0=Eşleşme Girişi"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Bölünmüş MIDI Notası"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Hız Eğrisi"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Doğrusal"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Yumuşak"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Sert"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Sabit"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Bölge Adı"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Alet Bölgeleri (dörde kadar)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Son Akoru Tut"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Serbest Bırakıldığında Durdur"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Giriş ile Başla"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Etkinleştirildiğinde Senkronizasyon Başlatma"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Yükleme Stili"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Stil Dosyası…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Yeni Eşlik Parçaları"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Tarz Temposu"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Kayıt Performansı"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Kaydı Durdur"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "MIDI Kliplere Bağlılık"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Alımı İptal Et"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Stili Düzenle…"
+    },
+    {
+      "key": "style.name",
+      "text": "Stil Adı"
+    },
+    {
+      "key": "style.section",
+      "text": "Bölüm"
+    },
+    {
+      "key": "style.part",
+      "text": "Eşlik Bölümü"
+    },
+    {
+      "key": "style.bars",
+      "text": "Çubuklar"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI Kanalı"
+    },
+    {
+      "key": "style.register",
+      "text": "Kayıt ol"
+    },
+    {
+      "key": "style.low",
+      "text": "En Düşük Not"
+    },
+    {
+      "key": "style.high",
+      "text": "En Yüksek Not"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Hedef Hacim"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Hedef Kaydırma"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Hedef Alet"
+    },
+    {
+      "key": "style.transition",
+      "text": "Geçiş"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Sonraki Bölüm"
+    },
+    {
+      "key": "style.grid",
+      "text": "Izgara"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Test Akoru"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Not Hızı"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktav Kaydı"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Kromatik 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Izgarayı Değiştir"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmonik Rol"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Parça Etkinleştirildi"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Kromatik Notalara Açıkça İzin Ver"
+    },
+    {
+      "key": "style.listen",
+      "text": "Seçmeler"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Stil Temposunu Uygula"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Otomatik (Ana / Son)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Bölümü Tekrarla"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Klavye > Stil Düzenleyici"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Stil Formatı"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Çubuk"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Meta Veriyi Düzenle…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Kapak Seç…"
+    },
+    {
+      "key": "export.start",
+      "text": "Sesi Dışa Aktar…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Dışa Aktarmayı İptal Et"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Gerçek Zamana Yakın İşleme (Eklenti Uyumluluğu)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Projeyi Sessize Alma/Yalnız Uygula"
+    },
+    {
+      "key": "export.dry",
+      "text": "Kuru: Alet/Klip, Parça Yok veya Master İşleme"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Parça Ekleri, Mikser ve Otomasyon; Master Yok (Varsayılan)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Kök Başına Parça ve Ana İşleme"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Albüm Sanatçısı"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Tarih / Yıl"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Parça Numarası"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Disk Numarası"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Kapak Seç…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Kapağı Çıkarın"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "İşaretçi Listesi"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Seçim = Bölge"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Enstrüman Ön Ayarlarım"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Tümünü Tamamen Yeniden Tara"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Yalnızca Favoriler"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Enstrüman Olarak"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Eklenti Etkin"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Tarama Varsayılanı + Kayıtlı Klasörler"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Klasör…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Tarama Yolu"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Yeniden Tarama Girişi"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Favori"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Yükle / Ata"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Düzenleyiciyi Aç"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Durumu Kaydetme"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Şarkı Bilgileri"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Sesi Dışa Aktar"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Ses Cihazları"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Sistem Tanılaması"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Yeniden Adlandır"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Parçayı Sil"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Kopyala"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Klibi Sil"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Ses Girişi"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Parça Adı"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "MIDI'yi Kur"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanal"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Izgaraya yapıştır"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Miktar."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klips + Çubuk"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Denetleyici Şeritleri"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piyano Rulosu – MIDI Nota Düzenleyici"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Yapıştır"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Sil"
+    },
+    {
+      "key": "style.double",
+      "text": "Çift Desen"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Niceleme"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Tambur Eşlemesini Ayarla"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Davul Şeridini Göster"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "MIDI Klibi İçe Aktar"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Kaynak Notu (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Tambur VSTi'de Hedef Notu, -1 = Kapalı"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Oynat"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Kayıt"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Metre"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Eklenti Otomasyonu"
+    },
+    {
+      "key": "automation.values",
+      "text": "Değerleri Ayarla"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Tüm Türler"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Aletler"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Efektler"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Bu Kanalda Eklenti Yok"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Parametre Seç"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Eklentiyi Bul: Ad / Satıcı / Kategori"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Özel VST3 Klasörü veya Tek .vst3 Dosyası"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "İmzayı Kontrol Et"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Önbelleği Kullan"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Atlandı"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Eklentiyi Doğrula"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Kayıt Defterini Kaydet"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Taramanın Tamamlandığını Onayla"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Tamamlandı"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "İptal edildi"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Hazır"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Hazırlama Talebi"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 İzole Ön Kontrol"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Başlatma Sıraya Alındı"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Eklenti Oluşturma ve Başlatma"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Ses Grafiğine Ekle"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Tamamlandı: Ses Grafiği Yayınlandı"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Başlatma Penceresi (Senkronize)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Pencere Hazır"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Pencere Başlatma Başarısız"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Pencere Başlatma İptal Edildi"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Akor Aralığı Düşük"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Akor Aralığı Yüksek"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI Kanalı (0=Tümü)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Eşlik Ses Düzeyi"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Şarkı Temposu"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Enstrümanlar / SoundFont'lar"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW Stil Düzenleyicisi"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "OpenDAW Şarkısını Kaydet"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "OpenDAW Şarkısını Aç"
+    },
+    {
+      "key": "export.headings",
+      "text": "Aralık / Dışa Aktarma Kapsamı"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Yuva Adı"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Tanımlayıcı (Meta Veri)"
+    },
+    {
+      "key": "error.none",
+      "text": "Tamam"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempo 20 ila 400 BPM arasında olmalıdır."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Grup başına en fazla 64 komut."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Sonuç arabelleği çok küçük."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Ad: 1–128 UTF-8 bayt, kontrol karakteri yok."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Ölçer: pay 1–32; payda 1, 2, 4, 8, 16 veya 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Bilinmeyen parça türü."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Parça bulunamadı."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Klip bulunamadı."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI klipleri bir MIDI parçası gerektirir."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Geçersiz müzik konumu."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Klip uzunluğu pozitif olmalı ve zaman çizelgesine uymalıdır."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Proje boyutu sınırı aşıldı."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Başka nesne kimliği yok."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Geri alınacak bir şey yok."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Yinelenecek bir şey yok."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Geçersiz sayfa: 1–128 giriş; ofset geçerli olmalıdır."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Şarkı değişti. Yenileyin ve yeniden deneyin."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Proje dosyası okunamadı veya yazılamadı."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Hatalı biçimlendirilmiş veya tutarsız OpenDAW projesi."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Desteklenmeyen proje formatı sürümü."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Yetersiz bellek; komut uygulanmadı."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Komut beklenmedik bir şekilde başarısız oldu."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Ses düzeyi: 0–2, kaydırma: -1–1, sessiz/yalnız: 0 veya 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Geçersiz otomasyon parametresi, zamanı veya değeri."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Bu onay işaretinde zaten bir otomasyon noktası mevcut."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Otomasyon noktası bulunamadı."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Efekt meta veri yuvası bulunamadı."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Geçersiz not: perdeyi, zamanı, uzunluğu, hızı ve kanalı kontrol edin."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Bu klipte not bulunamadı."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Bir not kimliği toplu işte birden fazla kez ortaya çıkıyor."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kuantizasyon ızgarası geçerli aralığın dışında."
+    },
+    {
+      "key": "error.busy",
+      "text": "Ses iş kuyruğu dolu."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Sesin içe aktarılması bir ses parçası gerektirir."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Ses dosyasının kodu çözülemedi."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Ses cihazı hizmeti kullanılamıyor."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Geçersiz MIDI olayı."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI olayı bulunamadı."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Toplu halde MIDI olay kimliğini çoğaltın."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Geçersiz tempo veya ölçü haritası."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Bozuk MIDI dosyası."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Desteklenmeyen MIDI dosyası çeşidi."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Hedef PPQ bir notayı sıfır uzunluğa yuvarlar."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Desen bulunamadı."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Grup bulunamadı."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Ses yuvası bulunamadı."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Desen örneği bulunamadı."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Desen/ses hâlâ referansta. Önce referansları kaldırın."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Geçersiz model konfigürasyonu veya ses ataması."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Atomik grupta yinelenen adım."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont referansı bulunamadı."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont kullanımda. Sinüs geri dönüşüyle ​​açıkça boşaltın."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Geçersiz alet veya ön ayar."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Sahne bulunamadı."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Geçersiz sahne, parça ataması veya nicemleme."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Başlatma reddedildi: kuyruk dolu veya revizyon eski."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Geçersiz VST3 açıklaması veya ataması."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Eklenti yuvası bulunamadı."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Yalnızca mono/stereo ana veri yolları desteklenir."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Eklenti parametresi, kararlı bir kimlik ve 0 ile 1 arasında bir değer gerektirir."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Eklenti eksik, hazır değil veya ana bilgisayar kullanılamıyor."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Eklenti durumu çok büyük veya bozuk."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Geçersiz veya desteklenmeyen SF2/SF3 dosyası. Mevcut enstrüman korunur."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont, 2 GiB eksi 1 baytı aşıyor. Birkaç küçük banka kullanın."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Geçersiz ön ayar kimliği."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Enstrüman ön ayarı bulunamadı."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "İşlem iptal edildi."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 sınıf kimliği eşleşmiyor."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Örnekleyici ön ayarı bozuk veya geçersiz."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Bilinmeyen hata."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Stil Kitaplığına Göz Atın"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "MIDI Klibi Yok"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akor"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Araçlar"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Ses ve MIDI Analizörü…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Ses ve MIDI Analizörü / Ölçümler ve Müzikal Bulgular"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Sesi Analiz Et"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "MIDI'yi analiz et"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Her İkisini de Analiz Et"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Ses Dosyası…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON Raporu…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Ana Karışımı Ekle"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Kök Başına Ana Efektler"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofonik Perde Tahmini"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Nota Aralığını Ayarla"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Şarkının Tamamı: Parçalar + Ana"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Yalnızca Ana Karışım"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Harici Ses Dosyası"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Anahtarı Otomatik Olarak Tahmin Et"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Küçük"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Binbaşı"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Nicelenmiş Zamanlama"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "İnsan Zamanlaması"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Serbest Zamanlama"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Zamanlama Toleransı (İşaretler)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI Düşük / Yüksek"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Tüm Kategoriler"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Seviye"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frekanslar"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Uyum"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Cihaz Sorunları"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "İpuçları"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Seviye Geçmişi"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Ses Yüksekliği Geçmişi"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Frekans Spektrumu"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereo Dengesi"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Parça Seçimi: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Hazır. Analiz aralığını ve seçeneklerini seçin."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "güvenilir bir şekilde ölçülemez"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analiz notaları, enstrümanları, otomasyonu veya miks parametrelerini değiştirmez. Müzikal bulgular belirsiz önerilerdir."
+    },
+    {
+      "key": "fx.add",
+      "text": "FX Ekle"
+    },
+    {
+      "key": "fx.replace",
+      "text": "FX'i Değiştir"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Uygula"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Yeniden Yükle"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Kompakt / Genişletilmiş"
+    },
+    {
+      "key": "common.active",
+      "text": "Etkin"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Silme Noktası"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analiz Et"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "BPM analiz ediliyor…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "BPM'yi manuel olarak düzeltin"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM manuel olarak ayarlandı"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "BPM'yi yarıya indir"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Çift BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempo/perde modu"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Hız + adım"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Perdeyi koru"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempo yöneticisi"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Senkronizasyon"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Vuruş aşaması hizalanıyor…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Burada"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Önemli ipuçları"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Sıcak işaret {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Döngü"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Döngü uzunluğu (atım)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Çıkış"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Niceleme"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Renk"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Hızlı işareti yeniden adlandır"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Tahmin: {bpm} BPM · Kalite {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Belirsiz: {bpm} BPM · Kalite {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Güvenilir BPM yok: manuel olarak analiz edin veya girin."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed tempoyu ve perdeyi değiştirir. Perdeyi mümkün olduğunca sabit tutarken (%75-150) perde değişim temposunu koruyun."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ ayarları kaydedilemedi. DJ klasörüne yazma erişimini kontrol edin."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/yarım/çift adaylar: {values} BPM. Kalite periyodikliği ölçer ve müzikal açıdan doğru tempoyu garanti etmez."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Perdeyi koru: tempo %75–150, çıkış 8–192 kHz. BPM ve deck değerlerini kontrol edin."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Bu deck, seçilen tempo ana biriminin BPM'sini ve vuruş aşamasını takip eder. Doğru bir sabit beatgrid gereklidir."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Beatgrid'i 10 ms önceye taşı"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Beatgrid'i 10 ms sonra taşı"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Geçerli deck konumunu ilk vuruş olarak ayarla"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "İlk vuruş: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Geçerli konuma bir hızlı geçiş ayarlamak için tıklayın. İşaret menüsü için sağ tıklayın."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "İşareti oynatmak için tıklayın. Ayarlamak, silmek, yeniden adlandırmak veya renklendirmek için sağ tıklayın."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "İşareti buraya ayarlayın"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Döngü başlangıcını geçerli deck konumunda ayarla"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Döngü sonunu ayarla ve döngüyü etkinleştir"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Bu eylem mevcut deste değerleriyle kullanılamaz."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Disk bölümü durumu değişti. İşlemi tekrar açın."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Deste {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Parçayı yükle…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Deck {deck}'e ses yükleyin"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Bir WAV, FLAC veya MP3 dosyası yükleyin"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Parça yüklenmedi"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Duraklat"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Kazanç"
+    },
+    {
+      "key": "dj.low",
+      "text": "Düşük"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Orta"
+    },
+    {
+      "key": "dj.high",
+      "text": "Yüksek"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Öldür"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Zaman penceresi"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Dalga biçimine genel bakış"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Kaydırma dalga biçimi"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Arka planda dalga biçimi hesaplanıyor…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Dalga formu henüz mevcut değil"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Parça hazırlanıyor…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Ses dosyası yüklenemedi veya kodu çözülemedi."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Arabellek kapasitesinin altında çalışma algılandı — ses performansını kontrol edin."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Çapraz geçiş A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Ana ses düzeyi"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Çapraz geçiş eğrisi"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Doğrusal"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Eşit güç"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} çıkışları (DJ ana + ön dinleme)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Ses hazırlanıyor…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "DAW'a dön"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "İki bağımsız deck. DAW oynatma kafası değişmeden kalır. Aramak için bir dalga formuna tıklayın."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "DJ moduna girmeden önce DAW kaydını durdurun."
+    },
+    {
+      "key": "dj.library",
+      "text": "Müzik kitaplığı"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Klasör ekle…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Deck A'ya yükleyin"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Deck B'ye yükleyin"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Süre"
+    },
+    {
+      "key": "dj.key",
+      "text": "Anahtar (etiket *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Taranıyor · {count} parçaları"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} parçaları · * doğrulanmamış etiket"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} parçaları · tamamlanmamış dizin"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filtre"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Gecikme"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Yankı"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Deste efektleri"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Efekt zincirini değiştirmek için her iki desteyi duraklatın."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Efekt kullanılamıyor — atamayı ve gecikmeyi kontrol edin."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Efektler hazırlanıyor…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Gecikme telafisi: {frames} örnekleri · efekt başına 64'e kadar kontrol"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Çıkışlar / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Ana çıkışlar"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Kulaklık çıkışları"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Kullanılamıyor"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Tüm MIDI kanalları"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 devre dışı bırakır"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Ters yön"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Mevcut farklı stereo çiftlerini seçin."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Ses cihazını başlatın: Ayarlar → Ses."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Bağımsız işaret en az dört aktif çıkışa ihtiyaç duyar."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Ana çift kullanılamıyor: ilk çift kullanılıyor."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Ana ve işaret ayrı çıkışlar kullanır."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Kulaklıklar"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Ön Dinleme"
+    },
+    {
+      "key": "dj.cue",
+      "text": "İşaret"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "GİRİŞ"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "ÇIKIŞ"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ oturumu"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Mix'i kaydet…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "İhracat karışımı…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Kayıt: {seconds} s · {frames} örnekleri yazıldı"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Dosya işlemi: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ dosyası işlemi başarısız oldu. Yolu, izinleri ve duraklatılmış desteleri kontrol edin."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Kaydedilmemiş DJ ayarları atılsın ve seçilen oturum yüklensin mi?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Kaydetmek veya yüklemek için her iki deck'i de duraklatın."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Kesim"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Yüksek geçiş (0 = alçak geçiş)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Islak karışım"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Gecikme süresi"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Geri Bildirim"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Oda büyüklüğü"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Sönümleme"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Ses…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Kayıt bir hatayla sona erdi. WAV'ı ve ses cihazını kontrol edin."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ oturumunda kaydedilmemiş ayarlar var. Atılıp kapatılsın mı?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "At ve kapat"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Bölmeyi yeniden boyutlandır (ok tuşları)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ düzeni"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Performans"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Kitaplık"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Karıştır"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Kırpma"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Boşluk payı"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Çalma listeleri"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Yıl"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Derecelendirme"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Yorum"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Dosya yolu"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Analiz durumu"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analiz filtresi"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Tüm parçalar"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analiz edildi"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Belirsiz / beklemede"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Yeni çalma listesi"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Çoğalt"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Otomatik Karıştırma"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Hazırlık"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Geçmiş"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Parça koleksiyonu"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Ekle…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Yukarı taşı"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Aşağı taşı"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – kopyala"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Düzenleme uygulanamıyor"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Otomatik karıştırmayı başlat"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Otomatik karıştırmayı durdur"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Devam Et"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Sonrakini atla"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Devralın"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Geçiş profili"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Geçiş uzunluğu"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Basit soldurma"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Vuruş eşleme"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Çıkış → giriş"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Döngü geçişi"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Enerji geçişi"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} atımları"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Saniye"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Maç temposu"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Enerjiyi eşleştir"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Bağımsız miks önizlemesi kullanılamıyor"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Otomatik karıştırma kapalı"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Oynatılıyor"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Sonraki parça önceden yükleniyor"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Geçiş hazır"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Geçiş"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Otomatik karıştırma duraklatıldı"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Çalma listesi tamamlandı"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Otomatik karıştırmaya dikkat edilmesi gerekiyor"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Şimdi: {current} / Sonraki: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "{point} s / {seconds} s / güvenle {confidence}% / {progress}% oranında karıştırın"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Güvenli standart soldurma"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Manuel kontrollerin önceliği var"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Deste manuel olarak işgal edildi"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Birinci aktif filtre elemanının kesilmesi; FX'e filtre ekleme"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Geri 4 vuruş"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "İleri 4 vuruş"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Sonrakini oynat"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Güvenilir ses analizi kullanılamıyor"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Belirsiz beatgrid"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Tempo farkı çok büyük"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Kısa parça veya karışım noktasına zaten ulaşıldı"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Senkronizasyon, döngü veya uzatma güvenli bir şekilde hazırlanmadı"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Parça sona erdi"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM farkı {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Otomatik karıştırma boşluğu"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Aranjör"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Mikser"
+    },
+    {
+      "key": "view.combined",
+      "text": "Aranjör + Mikser"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Kanal genişliği"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Görünüm etkin; tercih kaydedilemedi."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Seçmeler"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Seçme eylemleri…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Seçme hızı"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Satır yüksekliğini not edin; Alt + fare tekerleği"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Oluşturulduğunda"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Hareket halindeyken"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Seçimde"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Audition kullanılamıyor: sesi ve enstrümanı kontrol edin."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Audition: Önce sürekliliği yayınlayın."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Audition: bu nota zaten çalınıyor."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Audition: Parçanın sesi sessize alınarak/yalnız olarak kapatıldı."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont Düzenleyicisi"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont Düzenleyici…"
+    },
+    {
+      "key": "sf.export",
+      "text": "SF2'yi Dışa Aktar…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "SF2'yi inceleyin…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Düzenlemeye dön"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Önizlemeyi hazırla"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI'den SoundFont'a önizleme"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Aletler ve bölgeler"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Ön Ayarlar"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 denetimi"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Enstrüman"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Örnek"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Ön Ayar"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Banka (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI programı (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Kök tuşu (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Akort (yarım tonlar)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "İnce ayar (sent)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Kazanç (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Örnek başlangıç"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Örnek sonu"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Döngü başlangıcı"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Döngü sonu"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Gecikme (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Saldırı (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Tutma (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Çürüme (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Sürekli zayıflama (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Sürüm (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Döngü modu"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Sürekli"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Anahtar çıkana kadar"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Ek SF2 oluşturucuları (sayı=değer; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "Yerel birimlerdeki SF2 parametreleri, ör. filtre 8=12000; rezonans 9=40. Geçersiz veya mükerrer girişler reddedilir."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Geçersiz oluşturucu: sayı=değer; kullanın."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Örnekleri içe aktar…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Mevcut örnek yok"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM gömülü; orijinal değişmeden kalır."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Ctrl tuşuna basarak birden fazla enstrüman seçin ve uygulayın. MIDI programları sıfır tabanlıdır. Bank 128, GM perküsyon bankasıdır. Her ön ayarın benzersiz bir banka/program çiftine ihtiyacı vardır."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl tuşunu basılı tutarak tıklayın: bu ön ayar için birden fazla enstrüman seçin."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "SoundFont düzenleme projesinde kaydedilmemiş değişiklikler var."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Değişiklikleri at"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Bu arada editör değişti. Lütfen tekrar deneyin."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 denetimi: salt okunur"
+    },
+    {
+      "key": "sf.working",
+      "text": "SoundFont Hazırlanıyor…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont önizlemesi hazır"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont düzenleme projesi"
+    },
+    {
+      "key": "sf.error",
+      "text": "Bildirim"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "SoundFont düzenleme projesi kaydedilmedi. SoundFont düzenleyicisine geri dönmek ve kaydetmek için iptal edin veya kapatırken değişiklikleri iptal edin."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "At ve kapat"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Bu çıktı dosyası mevcut. Açıkça değiştirilsin mi?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Kullanılmayan örnekleri kaldır"
+    },
+    {
+      "key": "parts.add",
+      "text": "Parça ekle"
+    },
+    {
+      "key": "parts.up",
+      "text": "Yukarı taşı"
+    },
+    {
+      "key": "parts.down",
+      "text": "Aşağı taşı"
+    },
+    {
+      "key": "parts.name",
+      "text": "Eşlik parçası adı"
+    },
+    {
+      "key": "parts.role",
+      "text": "Armoni ve aktarma rolü"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Davul / perküsyon"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bas"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Akor eşliği"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Ped / uzatma"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Cümle / arpej"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melodik eşlik"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Parça değişikliği uygulandı."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Örnek zirve / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Kazançtan sonra, EQ ve FX, fader'lardan önce. RMS: 300 ms. Zirve tutma: 1,5 sn. Kırmızı: aşırı yük. Tutmayı ve kırpmayı sıfırlamak için tıklayın."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Çalma listesini aç…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Çalma listesini kaydet"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Çalma listesini farklı kaydet…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Çalma listesini kuyruk olarak kullan"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Çalma listesini başlat"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Seçilen çalma listesinin tamamını yeni bir Otomatik Karıştırma kuyruğuna kopyalar. Çalma listesi korunur."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Çalma listesinin tamamını kuyruğa kopyalar ve Otomatik Karıştırmayı başlatır. En az iki başlık, aktif bir ses cihazı ve kullanılabilir desteler gerektirir."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Otomatik Karıştırma sırasını başlatır. Bir çalma listesini kopyalamak için öncelikle “Çalma listesini kuyruk olarak kullan” seçeneğini kullanın."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Otomatik karıştırma başlatılamıyor: sıra boş. Bir çalma listesini kopyalayın veya başlık ekleyin."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Otomatik karıştırma başlatılamıyor: hiçbir ses çıkış cihazı etkin değil. Ses motorunu başlatın."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Otomatik karıştırma başlatılamıyor: önce DJ modunu etkinleştirin."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Otomatik karıştırma henüz başlatılamıyor: deste efektleri hazırlanıyor. Kısa bir süre bekleyin ve tekrar deneyin."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Otomatik karıştırma zaten çalışıyor. Yeni bir çalıştırmaya başlamadan önce durun."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Otomatik karıştırma kapanıyor. Şimdi yeni bir çalıştırma başlatılamaz."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Bir deste hâlâ yükleniyor. Hazırlık bitene kadar bekleyin."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Gerekli bir dosya klasörü onaylanmadı. Erişim izinlerini kontrol edin."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Bir başlık yüklenemedi. Yolunu, kullanılabilirliğini ve ses formatını kontrol edin."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Sıra değişti. Automix'i durdurun ve istediğiniz sırayla yeniden başlatın."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Ses iletimi durdu. Kaynağı ve ses cihazını kontrol edin ve yeniden başlatın."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Önce bir çalma listesi seçin."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Oynatma Listesi Otomatik Karışımı'nın en az iki başlığa ihtiyacı var. Daha fazla başlık ekleyin."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Sırasını değiştirmeden önce çalışan veya duraklatılmış Otomatik Karışımı durdurun."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Çalma listesinin tamamı sırayla sıraya kopyalandı."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Çalma listesi kopyalandı; Otomatik karıştırmanın başlatılması istendi."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Çalma listesi dosyası kaydedildi."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Çalma listesi dosyası açıldı. Desteler ve oynatma sizin kontrolünüz altında kalır."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Çalma listesinde dosya yolu yok"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Çalma listesi dosyası işleniyor…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Çalma listesi dosyası okunamıyor. Yolu ve erişimi kontrol edin."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Çalma listesi dosyası geçersiz veya hasarlı. Geçerli çalma listesi korunur."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Bu oynatma listesi dosyası sürümü desteklenmiyor."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Çıkış mevcut. Değiştirme işlemini açıkça onaylayın veya başka bir ad seçin."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Kaydedilen dosya OpenDAW dışında değişti. Farklı Kaydet'i başka bir adla kullanın."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "Dosya isteği sırasında DJ verileri değişti. Seçimi kontrol edip tekrar deneyin."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Öncelikle bu oynatma listesi için Farklı Kaydet'i kullanın."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Çalma listesi veya başlık sınırına ulaşıldı. Bir çalma listesi en fazla 64 başlık içerebilir."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Çıkış klasörü veya yolu kullanılamıyor. Mevcut bir yazılabilir klasörü seçin."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Çıkışa bir ses kaynağı olarak başvurulur ve üzerine yazılmaz."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Çalma listesi dosyası isteği iptal edildi."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "İstek tamamlanamadı. Dosya yolunu ve mevcut DJ durumunu kontrol edin."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Sıra: {count} başlıkları"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Otomatik karıştırma duraklatıldı: ses çıkışı artık kullanılamıyor. Cihazı kontrol edin ve yeniden başlatın."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Geçerli kaynak kesildi. Otomatik karıştırma, ara belleğe alınan sonraki başlığa doğru geçiş yapıyor."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Geçiş hazırlanamadı veya başlatılamadı. Desteleri ve başlık sınırlarını kontrol edin, ardından Automix'i yeniden başlatın."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Bu ana bilgisayar"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Başka bir ana bilgisayar ekle | Ana Bilgisayar LAN IP'si | bağımsız olarak doğrulandı SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Bağlı ana bilgisayarlar / ölçülen ağ durumu"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "Ana Bilgisayar LAN IP'si"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 parmak izi kullanıcı tarafından bağımsız olarak onaylandı"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Diğer ana bilgisayarın genel JSON eşleştirme kartı"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "SHA-256'yı kopyala"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Eşleştirme JSON'unu kopyala"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Yapıştır"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "JSON'u yapıştır"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Eşleştirme dosyasını aç…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Sertifikayı doğrulayın"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Ana bilgisayara güven…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "SHA-256'yı bağımsız, güvenilir bir kanal aracılığıyla karşılaştırdım."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "Aynı aktarımdaki JSON ve SHA-256 bağımsız kanıt değildir. SHA-256'yı doğrudan diğer ana bilgisayarda veya ayrı bir güvenilir kanal aracılığıyla karşılaştırın. İthalat güven vermez."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Sertifika doğrulandı. Bağımsız SHA-256 karşılaştırmasını onaylayın ve ardından ana bilgisayara güvenin."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Eşleştirme verileri 12.288 UTF-8 bayt sınırını aşıyor."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Geçersiz JSON. Genel bir UTF-8 eşleştirme kartı seçin."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Desteklenmeyen eşleştirme biçimi sürümü."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Yanlış ana bilgisayar rolü. Bir ana, çalışan verilerini gerektirir; bir çalışanın ana verilere ihtiyacı vardır."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Yalnızca genel eşleştirme alanlarına ve genel sertifikaya izin verilir. Özel anahtarları veya bilinmeyen alanları içe aktarmayın."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Sertifika, düğüm kimliği veya SHA-256 geçersiz veya uyumsuz. Genel eşleştirme kartını diğer ana bilgisayara tekrar kopyalayın."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "İlk önce bağımsız SHA-256 karşılaştırmasını açıkça doğrulayın."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Bağımsız olarak doğrulanan SHA-256, sertifikayla eşleşmiyor."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Özel ana bilgisayar LAN IPv4 adresini tam olarak girin."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Bu düğüm kimliği başka bir ana bilgisayar olarak eklenemez."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Ana bilgisayar zaten eşleştirilmiş, yinelenen IP adresi veya ana bilgisayar sınırına ulaşıldı."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Ana makine güvenini yerel olarak doğrulayın"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Güven"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "İptal"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Eşleştirme verileri, rol veya izinler değişti. Doğrulayın ve tekrar onaylayın."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Ana bilgisayar, yerel onaydan sonra kaydedildi. Bağlantıyı ayrı olarak etkinleştirin."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Geçerli genel ana makine sertifikası hazır değil veya geçersiz."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 kopyalandı."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Genel eşleştirme JSON kopyalandı."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256, kırpmadan sonra tam olarak 64 onaltılık karakter içermelidir."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 yapıştırıldı. Bağımsız karşılaştırma hala gereklidir."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Önizleme: {name} | Düğüm Kimliği: {id} | Rol: {role} | İşletim Sistemi: {os}\nJSON'dan hesaplanan sertifika parmak izi:\n{hash}\nDoğrulanmamış adres önerisi: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Genel yerel .json dosyası okumak üzere açılamadı."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Pano boş veya kullanılamıyor. Tekrar deneyin veya bir eşleştirme dosyası kullanın."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Eşleştirme"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Ana bilgisayarlar ve işler"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Seçilen IP'yi izin verilenler listesine ekle…"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Yerel olarak tam eş IP'ye izin ver"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Yalnızca bu doğrudan erişilebilen özel IP'yi /32 olarak ekleyin. Bu, hiçbir güvenlik duvarı kuralını değiştirmez ve ana bilgisayarı etkinleştirmez."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Bu IP'ye izin ver"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Doğrudan erişilebilen bir özel LAN IP'si ve izin verilenler listesindeki oda gereklidir."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Yapılandırma değiştirildi veya güncelleme bekleniyor. Mevcut durumu gözden geçirin ve yeniden deneyin."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Değişiklik doğrulanıyor ve atomik olarak uygulanıyor."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Ana bilgisayar kaydedildi; IP'ye henüz izin verilmiyor. Ana bilgisayarlar ve işler altında tam IP'ye yerel olarak izin verin."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Eşdüzenlemeler diğer TLS oturumlarını korur. Genel ağ düzenlemeleri oturumları yeniden başlatabilir."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP, izin verilenler listesi veya doğrudan LAN yolu tarafından engellendi"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Bağlı, uyumlu bir çalışan seçin."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Eşleştirme dosyasını kaydet…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Genel eşleştirme dosyası kaydedildi: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Eşleştirme dosyası güvenli bir şekilde kaydedilemedi. Yazılabilir bir klasör ve bir .json dosyası seçin; mevcut dosyalar üzerine yazma onayı gerektirir."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Eşleştirme dosyası değiştirilsin mi?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "“{name}” dosyası zaten mevcut. Mevcut genel eşleştirme kartıyla değiştirilsin mi?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Değiştir"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Onaylanan ana bilgisayar rolü veya genel eşleştirme kartı değişti. Kaydetme iletişim kutusunu tekrar açın."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Küme"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Küme ana makine yolu"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Çalışanı seçin"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Otomatik olarak seç"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Yerel olarak çalıştır"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "İşçi"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Bağlandı"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Çevrimdışı"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Çalışan kullanılamıyor. Kaydedilen ödev korunur. Başka bir çalışan seçin veya açıkça yerel olarak çalıştırın."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Çevrimdışı kaynak dosya analizi"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Kaynak dosyayı yerel olarak analiz edin"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Kaydedilen projeyi çevrimdışı oluştur…"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "İş durumu"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Ana bilgisayarları ve işleri aç"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Çevrimdışı görevler için küme ana bilgisayarını seçin…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Ana bilgisayar ataması yok – yerel"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Henüz çevrimdışı iş yok. Tüm işleri incelemek için sağ tıklayın."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Hata"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Kapat"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Çevrimdışı işler yalnızca yerel yönetici tarafından veya bağımsız modda gönderilebilir."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Ana makine parçası artık geçerli projeye ait değil."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 işi reddedildi. Çalışanı, rolü, kaynakları veya kuyruğu kontrol edin."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 sonucu doğrulandı. Analiz kaynak dosyanın tamamını kapsar; klip ve orijinal değişmeden kalır."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Geçmiş sonuç: klip gönderildikten sonra değiştirildi veya kaldırıldı. Otomatik başvuru yok."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Sıraya alındı"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Hazırlanıyor"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Aktarılıyor"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Çalışıyor"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Tamamlandı"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Başarısız"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "İptal edildi"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "İşçi kayıp"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Yetenekler bekleniyor"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Kimliği Doğrulandı"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Senkronizasyon hazır"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Hesaplama uyumsuz"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Küme ana parçası"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Çalışan ana yolu"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Ana bilgisayar alt karışımı"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Bağlantı için ana makine ana yolunu öner"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Sunulan bir ana bilgisayar ana parçasını bağlayın…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Ana parametreleri kullan; önceki durumu yerel olarak korur."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Yeni bir çalışan ana yolu oluştur"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Parametrelerin bağlantısını kaldır (verileri sakla)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Otomasyon şeridini aç"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Alt parçaları daralt"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Parça rengi"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Paylaşılan seviye: 0 dB = 1; Kazanç işçi alt karışımında uygulanır."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Birim ve otomasyon senkronize edildi"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Senkronizasyon"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Senkronizasyon çakışması – yerel taslak korundu"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Çalışanın bağlantısı kesildi – veriler tutuldu"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Parametre bağlantısı etkin değil"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Çalışan kullanılamıyor veya bu bağlantıyı desteklemiyor"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Bağlı eş, gerekli Canlı/Görüntüleme özelliğini desteklemiyor."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Bu parça bağlama henüz onaylanmadı. Mevcut bir bağlama senkronize ediliyor; işçiye yeni bir bağlamanın kabul edilmesi gerekir."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Ana ve çalışan farklı ses motoru revizyonları kullanıyor. Her iki bilgisayarda da aynı sürüm yapısını başlatın."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Bağlama geçerli ancak çalışanın ses işlemesi başlatılamadı. Çalışan eklentilerini ve ses kaynaklarını kontrol edin, ardından Canlı Yayını yeniden başlatın."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Bağlantı değişti – tekrar seçin"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Yerel kontrol hareketi etkin – senkronizasyon bekleniyor"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Geçersiz parametre bağlantısı reddedildi"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Kaydedilen ana makine kimliği eşleşmiyor"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Bu ana bilgisayar rolü için kullanılamıyor"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Eşzamanlı ana bilgisayar bağlantı sınırına ulaşıldı"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Çakışma korunamıyor – üzerine yazma engellendi"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Sürüm sınırına ulaşıldı – yeni bir bağlantı oluşturun"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Canlı mod henüz kullanılamıyor"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "İşleme modu / çevrimdışı"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Oluşturma güncel değil"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Birleşik MIDI/ses parçası"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Çift tıklama: nokta · Sürükle: zaman/değer · Shift tuşunu basılı tutarak sürükleyin: aralık · Ctrl/Cmd+C/X/V: kopyala/kes/yapıştır"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Kapalı"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Canlı"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Oluşturma"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Küme oynatma"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – çift tıklama piyano rulosunu açar"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Ses"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Oluşturma güncel değil"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "{progress}% oluşturuluyor"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Canlı arabellek {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Küme oynatma henüz bu bağlantı için kullanılamıyor."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "İşleme başarısız oldu – mevcut ses korundu."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Sertifikadan Uzak Ana Bilgisayar-LAN-IP / SHA-256 (bağımsız kanıt değil)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "Sertifikadan hesaplanan SHA-256 parmak izi"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Dışa aktarmadan önce mevcut IPv4 adresiyle birlikte kullanılabilir bir fiziksel LAN arayüzünü seçin."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Yerel fiziksel LAN arayüzü aracılığıyla bu eş IP'ye doğrudan yol mevcut değildir. Eş IP'yi ve yerel ağı kontrol edin."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Mevcut bir Eş IP/CIDR girişi geçersiz. İçe aktarmadan önce düzeltin; mevcut girişler korunur."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Eş IP/CIDR listesi dolu. Gerekli /32 öneri eklenemiyor; mevcut girişler korunur."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP - izinler bu uygulama oturumuna uygulanır"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Silmeye/atmaya/üzerine yazmaya izin ver"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Klasör ekle..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projeler kayıtlı araçlarını/eklentilerini yükleyebilir. Yeni dosya hedefleri seçilen klasörün içinde olmalıdır. Kabuk komutu yok."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Kaydedilmemiş projelerin silinmesi ve mevcut dosyaların üzerine yazılması dahil, yıkıcı MCP eylemlerine yönelik izin."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Harici proje ve MIDI dosya erişimi için bir klasörü yetkilendirin"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Yerel Unix soketi yalnızca bu kullanıcıyı dinler."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Yerel adlandırılmış kanal bu Windows kullanıcısını dinler."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI istemcisi MCP sunucusunu başlatır; kalıcı bir süreç monitörü yok.\nClients = yakın zamanda aktif olan yerel sunucu örnekleri, talep edilen canlı bağlantı değil.\nPermission değişiklikleri, yazma kirasını ve eski istek dönemlerini iptal eder."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Geri Bildirim"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Seçilen ana bilgisayardaki örnekler | Parametreler, otomasyon ve durum ön ayarları"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Durum ön ayar adı"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Hedef ana bilgisayarda yerel eklenti penceresini açar. Uzak görüntüler/girişler burada açık izin gerektirir. Desteklenmeyen oluşturucular için parametre kontrollerini kullanın."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Sunucu/şarkı revizyonu eski. Geri bildirimi yenileyin."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Parametre kontrolleri kullanılabilir durumda kalır"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Uzaktan revizyon değiştirildi. Taslak burada muhafaza ediliyor; Yeniden yükleme açıkça onu atar."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "İçe aktarma sırasında ana bilgisayar değişti. Taslak korunur; Yeniden yükleme onu atar."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Çevrimdışı - salt okunur"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Ana makine/onay bekleniyor"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Ana bilgisayarda küme projesini aç"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Açık küme şarkısı"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Küme şarkısını kapat"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Kaydedilmemiş değişiklikler var. Aşağıdaki proje katılımcılarının tümü birlikte geçiş yapar:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Değişiklikleri atla ve devam et"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Tüm katılımcılar için silme işlemini onaylayın"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Onaylı otomatik"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Kaydedilen atamalar şarkıya aittir. Yeni kaplinler bir seçim gerektirir; güven ayrı kalır."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Atamayı seç"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Atamayı onayla"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Seçim sırasında şarkı değişti. Kaplini tekrar seçin."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Güvenilir ana bilgisayarlar için otomatik"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Yeni eklentilerin onaylanmasıyla otomatik"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Uzak pencereyi otomatik olarak aç"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - Ana bilgisayarı seç"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Yetkili küme ana bilgisayarı yok"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "İşlemin sonlandırılması onaylanmadı"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "İptal talep edildi - fesih onaylanıyor"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Tarama ve eklenti yükleme bağımsız işlemlerdir."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Bu parçanın altında otomasyonu göster/gizle"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Seçilen ana öğenin otomatik bağlamalar oluşturmasına izin ver"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Tüm otomatik bağlama izinlerini iptal et"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Otomatik bağlamaya izin verilmedi: çalışan üzerinde yerel olarak izin ver"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Salt okunur"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Her yazmayı onaylayın"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "İstemci oturumu başına eylem gruplarını yetkilendir"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Raylar / taşıma"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klipler"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Mikser / otomasyon"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Araçlar / eklentiler"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Küme"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projeler / dosyalar"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Seçilen oturum için işaretli grupları yetkilendir"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Seçilen eyleme bir kez izin ver (60 saniye)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Seçilen eylemi reddet"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP bağlantısı: salt okunur"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP bağlantısı: DAW yetkilendirmesi gerekli"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Ana bilgisayarı değiştir"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Çevrimdışı: kaydedilen bağlama korundu"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Ana bilgisayar seçildi: bağlama bekleniyor"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Ana bilgisayar seçildi: çalışan veri yolu yok"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Yerel olarak yetkilendirilen yeni otomatik bağlamalar"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Ana otomasyon"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Bağlanma bekleniyor: çalışan üzerinde manuel olarak kabul et"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Yazma gruplarına izin verildi"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Yazma grubuna izin verilmedi"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW modu:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Ana makine, küme erişimi için yetkilendirilmedi"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Çakışan bağlama: çalışanın incelenmesi"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "MCP aracılığıyla tam kontrole izin ver"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Başlangıçta otomatik olarak bağlan"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Daha önce yetkilendirilen küme bağlamalarını otomatik olarak geri yükle"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "İzinleri kaydet"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Kaydedilmiş ve mevcut izinleri iptal et"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Kalıcı izinler, bu işletim sistemi kullanıcısının doğrulanmış programları için geçerlidir. Değiştirilen program dosyaları yeni bir hibe gerektirir. Ana bilgisayar izinleri TLS kimliğine bağlıdır."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Eşleştirilmiş ana veya işçiyi seçin"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Tam kontrolü etkinleştirin ve önce izin gruplarını seçin."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "İzinler kalıcı olarak kaydedildi."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Kaydedilmedi: doğrulanmış bir yazılabilir istemci veya eşleştirilmiş ana bilgisayar seçin."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Geçerli ve kayıtlı izinler iptal edildi. Küme denetiminin bağlantısı kesildi; otomatik bağlantı devre dışı bırakıldı."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Mevcut izinler iptal edildi; kalıcı kaydetme başarısız oldu. Yeniden başlatmadan önce yeniden deneyin."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Program kimliği doğrulandı"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Yalnızca oturum izni"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Kaydedildi: {clients} istemcileri, {peers} ana bilgisayarları"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Bağlandı"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Bağlantı Kesildi"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS kimliğinin kimliği doğrulandı"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Kimlik doğrulaması yapılmadı"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – oturum izinleri ve kayıtlı izinler"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Yeniden başlatma sırasında kayıtlı izinleri geri yükle"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Yalnızca bu uygulama oturumu; henüz kalıcı hibe kaydedilmedi"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Senkronize"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Kümeye bağlı"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Henüz küme bağlama yok"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Sahibi onaylandı: ağ geçidi {version}, izin grupları {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Bir işçi bağlaması için beş müzik grubunun tümüne izin verin. Dosya izinleri ayrı kalır."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Aletleri ve SoundFont'ları düzenleme"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Seçilen istemci veya ana bilgisayar için açıkça kaydedin. Kataloglanmış enstrümanlara ve değiştirme dahil ön ayarlara izin verir. Dosya sistemi yolları, kurulumları ve silme işlemleri ayrı korumayı korur."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Bu görünümde parça yok. Bir ses veya MIDI parçası ekleyin."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Bu çalışanın onaylanmış proje durumunda hiçbir izi yok. Ana sayfa ana düzenlemeyi gösterir; küme ana bilgisayar izi ayrı bir bağlamadır."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Çalışan durumu yükleniyor veya onaylanmadı. Yukarıdaki bağlantı ve izin durumunu kontrol edin."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Çalışan görünümü: bu ana bilgisayarın onaylanmış proje durumu. Ev: yerel ana düzenleme. Küme ana bilgisayar izi: ana makinede onaylanmış bir bağlanmanın projeksiyonu."
+    },
+    {
+      "key": "language.search",
+      "text": "Dilleri ada veya yerel ayara göre arayın"
+    },
+    {
+      "key": "language.none",
+      "text": "Eşleşen dil yok"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} yüklü diller"
+    },
+    {
+      "key": "language.local",
+      "text": "Görüntüleme dili, uzak görünümler de dahil olmak üzere bu kurulumda yereldir."
+    },
+    {
+      "key": "about.title",
+      "text": "OpenDAW Hakkında"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Dağıtılmış Dijital Ses İş İstasyonu"
+    },
+    {
+      "key": "about.version",
+      "text": "Ürün sürümü"
+    },
+    {
+      "key": "about.build",
+      "text": "Geliştirme yapısı"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Bu yapı tarafından sağlanmıyor"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platformu"
+    },
+    {
+      "key": "about.languages",
+      "text": "Mevcut diller"
+    },
+    {
+      "key": "about.features",
+      "text": "Oluşturun, düzenleyin ve bağlanın"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Aranjör ve piyano rulosu ile ses ve MIDI prodüksiyonu"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mikser, kanal otomasyonu ve ana otomasyon"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 aletleri ve efektleri; SF2/SF3 Ses Yazı Tipleri"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Windows, Linux ve macOS ana bilgisayarları arasında dağıtılmış işleme"
+    },
+    {
+      "key": "about.remote",
+      "text": "Açık hedef ana bilgisayar izinlerine sahip çift yönlü uzaktan kumanda"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP arayüzü, metronom, aktarım ve ortalanmış oynatma kafası takibi"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Lisanslar ve onaylar"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 veya ticari şartlar. Bileşen lisansları projenin tamamını yeniden lisanslamaz. Birlikte verilen lisans dosyalarına bakın."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Tam bildirimler pakete dahildir."
+    },
+    {
+      "key": "about.copy",
+      "text": "Sürümü ve tanılamayı kopyala"
+    },
+    {
+      "key": "about.copied",
+      "text": "Sürüm ve tanılamalar kopyalandı."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Tanılamalar yalnızca yapı, platform ve dil bilgilerini içerir."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronom"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Tıklama: hedef ana bilgisayar"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Tıklama: sessize alındı"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Bu hedef ana bilgisayarın ses çıkışında tıklamayı oynatın. Ağ tıklaması veya dışa aktarma yok. Diğer ana bilgisayarları ayrı ayrı sessize alın."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "İzleme açık"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "İzleme kapalı"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "İzlemeyi sürdür"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Oynatma kafasını ortalayın. Bunu manuel gezinme duraklamaları takip eder; buradan devam edin."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Proje temposu"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Oynatma kafasında tempo haritası etkin; temel tempo kilitlendi. MIDI şarkı bilgilerine bakın."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Proje temel temposu; aktif tempo haritası yok"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Zaman işareti payı"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Zaman işareti paydası"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Döngü"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Döngüyü etkinleştirme veya devre dışı bırakma"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = konum"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "ÇIKIŞ = konum"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "GİRİŞ/ÇIKIŞ ve 960 PPQ ile Bar:Beat:Tick'i kullanın."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Saniye"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Çubuk: Vuruş: Tik"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Saat görüntüleme formatı"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Oynatılıyor"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Durduruldu"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Ses motoru kapalı"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Senkronize"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Komut bekleniyor"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Çevrimdışı"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Çatışma"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Yeniden senkronizasyon"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Yeniden Yükle"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Düzenleme"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Aletler"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Bu uzaktan görünüm salt okunurdur."
+    },
+    {
+      "key": "menu.language",
+      "text": "Dil"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Tüm dilleri ara…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Gruplar"
+    },
+    {
+      "key": "view.session",
+      "text": "Oturum / sahneler"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Alt karışım grubu oluştur"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI/ses sinyali tanılama"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Çevrimdışı kopya. MIDI verileri ve enstrüman atamaları değişmez."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Salt okunur|Müzik düzenleme|Prodüksiyon|Özel"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Onaylı klasörlerde yeni dosyalar oluştur"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Mevcut proje dosyalarının üzerine yaz"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Seçili istemcinin yetkisini iptal et"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI girişi|Enstrüman yüklü|Geçerli önayar|MIDI işlendi|Enstrüman sesi|Mikser sesi|Master sesi|Ses aygıtı"
+    },
+    {
+      "key": "help.manual",
+      "text": "Kullanıcı Kılavuzu"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Kullanıcı kılavuzu bulunamadı.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Kılavuz varsayılan görüntüleyiciyle açılamadı.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Almanca kılavuz bulunamadı. İngilizce sürüm açıldı.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP oturumu boşta kalma süresi (dk.)"
+    }
+  ]
+}

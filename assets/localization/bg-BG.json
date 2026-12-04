@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "bg-BG",
+  "nativeName": "Български",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Файл"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Редактиране"
+    },
+    {
+      "key": "menu.view",
+      "text": "Изглед"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Следи"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Щипки"
+    },
+    {
+      "key": "menu.options",
+      "text": "Опции"
+    },
+    {
+      "key": "menu.help",
+      "text": "Помощ"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Режим"
+    },
+    {
+      "key": "language.title",
+      "text": "Език"
+    },
+    {
+      "key": "language.settings",
+      "text": "Настройки/Език…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Езикът се прилага незабавно и се запазва за този потребител."
+    },
+    {
+      "key": "language.saved",
+      "text": "Езикът е запазен."
+    },
+    {
+      "key": "language.error",
+      "text": "Езикът е активен; предпочитанието не можа да бъде запазено."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} от {total} съобщения"
+    },
+    {
+      "key": "common.open",
+      "text": "Отворете..."
+    },
+    {
+      "key": "common.save",
+      "text": "Запазване"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Запазване като…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Отказ"
+    },
+    {
+      "key": "common.close",
+      "text": "Затвори"
+    },
+    {
+      "key": "common.apply",
+      "text": "Нанесете"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Опресняване"
+    },
+    {
+      "key": "common.undo",
+      "text": "Отмяна"
+    },
+    {
+      "key": "common.redo",
+      "text": "Повторете"
+    },
+    {
+      "key": "common.delete",
+      "text": "Изтриване"
+    },
+    {
+      "key": "common.add",
+      "text": "Добавяне"
+    },
+    {
+      "key": "common.remove",
+      "text": "Премахване"
+    },
+    {
+      "key": "common.copy",
+      "text": "Копие"
+    },
+    {
+      "key": "common.paste",
+      "text": "Паста"
+    },
+    {
+      "key": "common.rename",
+      "text": "Преименуване"
+    },
+    {
+      "key": "common.name",
+      "text": "Име"
+    },
+    {
+      "key": "common.title",
+      "text": "Заглавие"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Включено"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Изключено"
+    },
+    {
+      "key": "common.none",
+      "text": "(няма)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Автоматично"
+    },
+    {
+      "key": "common.start",
+      "text": "Старт"
+    },
+    {
+      "key": "common.stop",
+      "text": "Стоп"
+    },
+    {
+      "key": "common.reset",
+      "text": "Нулиране"
+    },
+    {
+      "key": "common.settings",
+      "text": "Настройки"
+    },
+    {
+      "key": "common.preview",
+      "text": "Визуализация"
+    },
+    {
+      "key": "common.load",
+      "text": "Заредете"
+    },
+    {
+      "key": "common.import",
+      "text": "Внос"
+    },
+    {
+      "key": "common.export",
+      "text": "Експорт"
+    },
+    {
+      "key": "file.new",
+      "text": "Нова песен Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Отворете... Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Запазване на Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Импортиране на MIDI файл..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Експортиране на SMF тип 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Експортиране на SMF тип 1..."
+    },
+    {
+      "key": "file.metadata",
+      "text": "Информация за песента..."
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Експортиране на аудио..."
+    },
+    {
+      "key": "edit.undo",
+      "text": "Отмяна на Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Повторете Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Следване на курсора за възпроизвеждане"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Следвайте Playhead (на пауза – възобновяване)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Следвайте: дясно поле"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Покажи миксер"
+    },
+    {
+      "key": "view.compact",
+      "text": "Компактен миксер"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Разширен миксер"
+    },
+    {
+      "key": "view.automation",
+      "text": "Редактиране на Track Automation…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Работно пространство"
+    },
+    {
+      "key": "view.classic",
+      "text": "Класически"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Активиране на възпроизвеждане на аранжира"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Спиране на сесийни клипове"
+    },
+    {
+      "key": "view.master",
+      "text": "Главна песен в аранжор"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Видим миксер"
+    },
+    {
+      "key": "view.piano",
+      "text": "Отвори редактора на ноти"
+    },
+    {
+      "key": "view.back",
+      "text": "Превключване към работно пространство"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Създаване на аудиозапис"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Създаване на MIDI песен"
+    },
+    {
+      "key": "track.rename",
+      "text": "Редактиране на име на песен"
+    },
+    {
+      "key": "track.delete",
+      "text": "Изтриване на песен"
+    },
+    {
+      "key": "clip.add",
+      "text": "Създаване на MIDI клип"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Копиране на клип"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Копиране на клип Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Изтриване на клип"
+    },
+    {
+      "key": "clip.left",
+      "text": "Преместване наляво с един удар"
+    },
+    {
+      "key": "clip.right",
+      "text": "Преместване надясно с един удар"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Съкратете един ритъм"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Удължете един ритъм"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Направете модела независим"
+    },
+    {
+      "key": "clip.link",
+      "text": "Връзка към шаблон"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Изберете всички бележки"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Изберете всички бележки Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Копиране на бележки Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Поставяне на бележки Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Изтриване на бележки Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Quantize Notes Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Транспониране на ноти нагоре с един полутон"
+    },
+    {
+      "key": "piano.down",
+      "text": "Транспониране на ноти с един полутон надолу"
+    },
+    {
+      "key": "midi.information",
+      "text": "Информация за MIDI песен…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Маркери за песни…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Импортиране на аудио файл..."
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Запис на аудио (планиран)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Инструменти / Звукови шрифтове…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Редактиране на главни вмъкнати ефекти"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 Браузър / Сканиране / Инструменти…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Аудио устройства…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP и подготовка на клъстери…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Системна диагностика…"
+    },
+    {
+      "key": "help.about",
+      "text": "Относно OpenDAW..."
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Редактиране..."
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(без слотове)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Вмъквания (метаданни)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Изпращане: планирано"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Задайте силата на звука на 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Автоматизация в аранжор"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Редактиране на вмъкване на метаданни"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Нулиране на клип/задържане на пик"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Цвят на пистата"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: Сила на звука"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "Научаване на MIDI: Пан"
+    },
+    {
+      "key": "audio.output",
+      "text": "Аудио изход"
+    },
+    {
+      "key": "audio.input",
+      "text": "Аудио вход"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Изходни канали"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Входни канали"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Честота на дискретизация (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Буфер (проби)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Стартирайте двигателя"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Спрете двигателя"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Изкл. (Няма вход)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Клавиатура / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Няма хардуерен MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI портът не можа да бъде отворен. Изберете музикалния порт вместо DAW порта."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Спряно"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Акорд: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Свирене на акомпанимент"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Стартът на синхронизирането е готов"
+    },
+    {
+      "key": "style.editor",
+      "text": "Редактор на стилове…"
+    },
+    {
+      "key": "style.root",
+      "text": "Корен"
+    },
+    {
+      "key": "style.third",
+      "text": "Трето"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Пето"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Седмо"
+    },
+    {
+      "key": "style.octave",
+      "text": "Октава"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Хроматичен"
+    },
+    {
+      "key": "style.bar",
+      "text": "Бар"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Собствена част"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Моделът е копиран"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Моделът е редактиран"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Визуализацията започна"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Проектът е променен: затворете и отворете отново редактора."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Изчакване на аудио двигателя/графика. Проверете аудио настройките; Стоп отменя."
+    },
+    {
+      "key": "export.title",
+      "text": "Експортиране на аудио – Главен микс / Стъбла"
+    },
+    {
+      "key": "export.song",
+      "text": "Цялата песен"
+    },
+    {
+      "key": "export.between",
+      "text": "Между IN и OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Експортна гама"
+    },
+    {
+      "key": "export.scope",
+      "text": "Обхват на експортиране"
+    },
+    {
+      "key": "export.master",
+      "text": "Главен микс"
+    },
+    {
+      "key": "export.stems",
+      "text": "Отделни песни (стъбла)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Опашка с допълнителен ефект (секунди)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC компресия"
+    },
+    {
+      "key": "export.format",
+      "text": "Аудио формат"
+    },
+    {
+      "key": "export.channels",
+      "text": "Канали за експортиране"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (липсващ енкодер)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Всички песни"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Избрани песни"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Избор на следа на стеблото"
+    },
+    {
+      "key": "export.processing",
+      "text": "Обработка на стъблото"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Разширението на файла не съответства на формата за експортиране."
+    },
+    {
+      "key": "export.exists",
+      "text": "Дестинацията съществува. Изберете ново име на файл или папка."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Подготвя се експортиране..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "Няма заглавие на песента"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Първо изберете поне една следа на стеблото."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Художник"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Албум"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Жанр"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Година"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Коментар"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Композитор"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Авторски права"
+    },
+    {
+      "key": "transport.play",
+      "text": "Възпроизвеждане"
+    },
+    {
+      "key": "transport.record",
+      "text": "Запис"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Предишен маркер"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Следващ маркер"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Добавяне на маркер"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Невалиден IN/OUT: такт: такт: тик"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Обем"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Пан"
+    },
+    {
+      "key": "automation.read",
+      "text": "Прочетете"
+    },
+    {
+      "key": "automation.write",
+      "text": "Пиши"
+    },
+    {
+      "key": "automation.off",
+      "text": "Изкл"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Байпас"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Празно"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Преместване нагоре"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Преместване надолу"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Отворете редактора"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Сканиране"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Търсене"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Инструмент"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Доставчик"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Състояние"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Пътека"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Грешка"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Отказ от сканиране"
+    },
+    {
+      "key": "common.new",
+      "text": "Ново"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Дубликат"
+    },
+    {
+      "key": "common.all",
+      "text": "Всички"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Копие"
+    },
+    {
+      "key": "common.description",
+      "text": "Описание"
+    },
+    {
+      "key": "common.category",
+      "text": "Категория"
+    },
+    {
+      "key": "common.author",
+      "text": "Автор"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Зоната е активирана"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Зона"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Премахване на зона"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Научете сплит"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Зона за ръце"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Опресняване на MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Най-ниска нота (включително)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Най-висока нота (включително)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Полутонове"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Минимална скорост"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Максимална скорост"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Фиксирана скорост"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Вход 0=Всички"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Изход 0=Съвпадение на входа"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Разделена MIDI бележка"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Крива на скоростта"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Линеен"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Мек"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Трудно"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Коригирано"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Име на зона"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Инструментални зони (до четири)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Задръжте последния акорд"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Спиране при освобождаване"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Започнете с Intro"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Старт на синхронизирането при активиране"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Стил на зареждане"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Файл със стил..."
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Нови песни за акомпанимент"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Стил Темпо"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Рекордна производителност"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Спрете записа"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Ангажирайте се с MIDI клипове"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Изхвърлете Вземете"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Редактиране на стил..."
+    },
+    {
+      "key": "style.name",
+      "text": "Име на стил"
+    },
+    {
+      "key": "style.section",
+      "text": "Раздел"
+    },
+    {
+      "key": "style.part",
+      "text": "Партия за акомпанимент"
+    },
+    {
+      "key": "style.bars",
+      "text": "Барове"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI канал"
+    },
+    {
+      "key": "style.register",
+      "text": "Регистрирайте се"
+    },
+    {
+      "key": "style.low",
+      "text": "Най-ниска нота"
+    },
+    {
+      "key": "style.high",
+      "text": "Най-висока нота"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Целеви обем"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Целево панорамиране"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Целеви инструмент"
+    },
+    {
+      "key": "style.transition",
+      "text": "Преход"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Следващ раздел"
+    },
+    {
+      "key": "style.grid",
+      "text": "Решетка"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Тестови акорди"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Скорост на бележката"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Октавен регистър"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Хроматичен 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Промяна на мрежата"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Хармонична роля"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Частта е активирана"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Изрично разрешаване на хроматични нотки"
+    },
+    {
+      "key": "style.listen",
+      "text": "Прослушване"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Прилагане на темпото на стила"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Автоматично (основен / край)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Повторете раздела"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Клавиатура > Редактор на стилове"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Стилен формат"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Бар"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Редактиране на метаданни..."
+    },
+    {
+      "key": "export.cover",
+      "text": "Изберете корица..."
+    },
+    {
+      "key": "export.start",
+      "text": "Експортиране на аудио..."
+    },
+    {
+      "key": "export.cancel",
+      "text": "Отказ от експортиране"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Изобразяване в почти реално време (съвместимост на приставки)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Прилагане на Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Сухо: инструмент/клип, без запис или основна обработка"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Релсови вложки, миксер и автоматизация; Няма главен (по подразбиране)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Проследяване и основна обработка на стебло"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Изпълнител на албум"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Дата / Година"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Номер на песен"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Номер на диска"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Изберете корица…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Отстранете капака"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Списък с маркери"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Избор = Регион"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Моите предварително зададени инструменти"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Напълно повторно сканиране на всички"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Само любими"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Като инструмент"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Приставката е активирана"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Сканиране по подразбиране + Запазени папки"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Папка…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Път на сканиране"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Повторно сканиране на запис"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Любим"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Зареждане / Присвояване"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Отворете редактора"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Запазване на състоянието"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Информация за песен"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Експортиране на аудио"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Аудио устройства"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Системна диагностика"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Преименуване"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Изтриване на песен"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Копие"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Изтриване на клип"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Аудио вход"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Име на запис"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Подготви MIDI за запис"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Канал"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Щракване"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Колич."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Щипка + лента"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Контролни ленти"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll – Редактор на MIDI ноти"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Паста"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Изтриване"
+    },
+    {
+      "key": "style.double",
+      "text": "Двойна шарка"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Квантувай"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Задаване на Drum Mapping"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Покажи Drum Lane"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Импортиране на MIDI клип"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Бележка към източника (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Целева бележка в Drum VSTi, -1 = Изкл"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Възпроизвеждане"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Запис"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Метър"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Автоматизация на плъгини"
+    },
+    {
+      "key": "automation.values",
+      "text": "Задайте стойности"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Всички видове"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Инструменти"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Ефекти"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Няма плъгин на този канал"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Изберете параметър"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Намиране на приставка: Име / Доставчик / Категория"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Персонализирана VST3 папка или единичен .vst3 файл"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Проверка на подписа"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Използвайте кеша"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Пропуснато"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Проверка на приставката"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Запазване на системния регистър"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Потвърдете завършването на сканирането"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Завършено"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Отменено"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Готов"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Подгответе заявка"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Изолиран предполет"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Инициализация на опашка"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Създаване и инициализиране на приставка"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Добавяне към аудио графика"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Завършено: Публикувана аудиографика"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Инициализиране на прозорец (синхронно)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Готов прозорец"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Неуспешна инициализация на прозореца"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Инициализацията на прозореца е отменена"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Нисък обхват на акорда"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Висок обхват на акорда"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI канал (0=всички)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Сила на звука на акомпанимента"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Темпо на песента"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Инструменти / Звукови шрифтове"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW стилов редактор"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Запазете OpenDAW песен"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Отворете OpenDAW песен"
+    },
+    {
+      "key": "export.headings",
+      "text": "Диапазон/обхват на експортиране"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Име на слота"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Идентификатор (метаданни)"
+    },
+    {
+      "key": "error.none",
+      "text": "Добре"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Темпото трябва да бъде между 20 и 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Най-много 64 команди на партида."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Буферът за резултати е твърде малък."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Име: 1–128 UTF-8 байта, без контролни знаци."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Метър: числител 1–32; знаменател 1, 2, 4, 8, 16 или 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Неизвестен тип песен."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Записът не е намерен."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Клипът не е намерен."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI клиповете изискват MIDI запис."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Невалидна музикална позиция."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Дължината на клипа трябва да е положителна и да отговаря на времевата линия."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Ограничението за размер на проекта е надвишено."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Няма повече налични идентификатори на обекти."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Няма нищо за отмяна."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Няма нищо за преработване."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Невалидна страница: 1–128 записа; офсетът трябва да е валиден."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Песента е променена. Опреснете и опитайте отново."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Не можа да прочете или запише файла на проекта."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Деформиран или непоследователен OpenDAW проект."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Неподдържана версия на формат на проекта."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Недостатъчна памет; командата не е приложена."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Неуспешна команда неочаквано."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Сила на звука: 0–2, панорама: -1–1, заглушаване/соло: 0 или 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Невалиден параметър за автоматизация, време или стойност."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Точка за автоматизация вече съществува на тази отметка."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Точка за автоматизация не е намерена."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Слотът за метаданни на ефекта не е намерен."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Невалидна бележка: проверете височината, времето, дължината, скоростта и канала."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Бележката не е намерена в този клип."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Идентификатор на бележка се среща повече от веднъж в партидата."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Решетка за квантуване извън валидния диапазон."
+    },
+    {
+      "key": "error.busy",
+      "text": "Опашката за аудио задачи е пълна."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Импортирането на аудио изисква аудио запис."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Аудио файлът не можа да бъде декодиран."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Недостъпна услуга за аудио устройство."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Невалидно MIDI събитие."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI събитие не е намерено."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Дублиран идентификатор на MIDI събитие в партида."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Невалидна карта на темпото или измервателния уред."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Повреден MIDI файл."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Неподдържан MIDI файлов вариант."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Целевият PPQ би закръглил нота до нулева дължина."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Моделът не е намерен."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Групата не е намерена."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Слот за звук не е намерен."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Екземплярът на шаблона не е намерен."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Модел/звук все още се споменава. Първо премахнете препратките."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Невалидна конфигурация на шаблон или присвояване на звук."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Дублирана стъпка в атомна партида."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "Препратката към SoundFont не е намерена."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont се използва. Изрично разтоварване с резервен синус."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Невалиден инструмент или предварителна настройка."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Сцената не е намерена."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Невалидна сцена, присвояване на песен или квантуване."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Стартирането е отхвърлено: опашката е пълна или ревизията е остаряла."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Невалидно VST3 описание или присвояване."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Слотът за добавки не е намерен."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Поддържат се само моно/стерео главни шини."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Параметърът на приставката изисква стабилен идентификатор и стойност от 0 до 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Приставката липсва, не е готова или хостът е недостъпен."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Състоянието на приставката е твърде голямо или повредено."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Невалиден или неподдържан SF2/SF3 файл. Съществуващият инструмент се запазва."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont надвишава 2 GiB минус 1 байт. Използвайте няколко по-малки банки."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Невалиден предварително зададен ID."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Предварителната настройка на инструмента не е намерена."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Операцията е анулирана."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 клас ID не съвпада."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Предварителната настройка на семплера е повредена или невалидна."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Неизвестна грешка."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Преглед на библиотеката със стилове"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Няма MIDI клип"
+    },
+    {
+      "key": "style.chord",
+      "text": "Акорд"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Инструменти"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Аудио и MIDI анализатор…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Аудио и MIDI анализатор / Измервания и музикални открития"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Анализ на звука"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Анализирайте MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Анализирайте и двете"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Аудио файл…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON отчет..."
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Включете Master Mix"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Главни ефекти на стебло"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Оценка на монофонична височина"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Задаване на нотен диапазон"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Цялата песен: Тракове + Master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Само Master Mix"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Външен аудио файл"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Ключ за оценка автоматично"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Малък"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Основен"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Квантувано време"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Човешко време"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Свободно време"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Допустимо отклонение във времето (отметки)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI ниско / високо"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Всички категории"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Ниво"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Честоти"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Хармония"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Проблеми с инструмента"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Съвети"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "История на нивата"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "История на силата на звука"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Честотен спектър"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Стерео баланс"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Избор на песен: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Готов. Изберете обхвата на анализа и опциите."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "не може надеждно да се измери"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Анализът не променя нотите, инструментите, автоматизацията или параметрите на микса. Музикалните открития са несигурни предложения."
+    },
+    {
+      "key": "fx.add",
+      "text": "Добавете FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Заменете FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Нанесете"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Презареждане"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Компактен / Разширен"
+    },
+    {
+      "key": "common.active",
+      "text": "Активирано"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Изтриване на точка"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Анализирайте"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Анализира се BPM..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Коригирайте BPM ръчно"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM, зададен ръчно"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Намалете BPM наполовина"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Двоен BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Темпо"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Режим темпо/височина"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Скорост + стъпка"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Запазете терена"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Темпо майстор"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Синхр"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Подравняване на фазата на ритъма..."
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Тук"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Горещи сигнали"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Бърза точка {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Примка"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Дължина на цикъла (удари)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Изход"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Квантувай"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Цвят"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Преименуване на гореща метка"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Прогноза: {bpm} BPM · Качество {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Несигурно: {bpm} BPM · Качество {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Няма надежден BPM: анализирайте или въведете ръчно."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed променя темпото и височината. Запазете темпото на промяна на тона, като поддържате тона възможно най-стабилен (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ настройките не можаха да бъдат запазени. Проверете достъпа за запис в папката DJ."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Кандидати за темпо/половин/дабъл: {values} BPM. Качеството измерва периодичността и не гарантира музикално правилното темпо."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Запазване на височината: темпо 75–150%, изход 8–192 kHz. Проверете BPM и стойностите на дека."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Това тесте следва BPM и фазата на ритъма на избраното темпо мастер. Изисква се правилна постоянна бийтгрид."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Преместете beatgrid 10 ms по-рано"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Преместете beatgrid 10 ms по-късно"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Задайте текущата позиция на тестето като първи такт"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Първи такт: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Щракнете, за да зададете бърза реплика в текущата позиция. Щракнете с десния бутон за менюто с реплики."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Щракнете, за да пуснете репликата. Щракнете с десния бутон, за да го зададете, изтриете, преименувате или оцветите."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Задайте реплика тук"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Задайте начало на цикъла в текущата позиция на колодата"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Задайте край на цикъла и активирайте цикъла"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Това действие не е налично с текущите стойности на колодата."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Състоянието на тестето се промени. Отворете действието отново."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Дек {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Зареждане на песен..."
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Заредете аудио в Дек {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Заредете WAV, FLAC или MP3 файл"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Няма заредена песен"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Пауза"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Усилване"
+    },
+    {
+      "key": "dj.low",
+      "text": "Ниско"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Средна"
+    },
+    {
+      "key": "dj.high",
+      "text": "Висока"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Убий"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Времеви прозорец"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Преглед на формата на вълната"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Превъртаща се форма на вълната"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Изчисляване на формата на вълната във фонов режим..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Формата на сигнала все още не е налична"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Подготвя се песен..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Аудио файлът не можа да бъде зареден или декодиран."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Открито е недостиг на буфер — проверете аудио производителността."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Кросфейдър A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Главен обем"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfader крива"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Линеен"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Еднаква мощност"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} изходи (DJ master + предварително слушане)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Подготвя се аудио..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Връщане към DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Две независими палуби. Главата за възпроизвеждане на DAW остава непроменена. Щракнете върху форма на вълната, за да търсите."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Спрете DAW записа, преди да влезете в DJ режим."
+    },
+    {
+      "key": "dj.library",
+      "text": "Музикална библиотека"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Добавяне на папка..."
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Заредете в тесте A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Заредете в тесте B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Продължителност"
+    },
+    {
+      "key": "dj.key",
+      "text": "Ключ (етикет *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Сканиране · {count} следи"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} следи · * непотвърден етикет"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} следи · непълен индекс"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Филтър"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Забавяне"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Реверберация"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Ефекти на тесте"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Поставете на пауза двете тестета, за да промените веригата на ефектите."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Ефектът не е наличен — проверете присвояването и закъснението."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Подготвят се ефекти..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Компенсация на латентност: {frames} проби · до 64 контроли на ефект"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Изходи / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Главни изходи"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Изходи за слушалки"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Не е наличен"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Всички MIDI канали"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 деактивира"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Обратна посока"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Изберете отделни налични стерео двойки."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Стартирайте аудио устройството: Настройки → Аудио."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Независимият сигнал се нуждае от поне четири активни изхода."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Главната двойка не е налична: използва се първата двойка."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master и cue използват отделни изходи."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Слушалки"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Предварително слушане"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Реплика"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "ИЗВЪН"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ сесия"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Запис на микс..."
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Експортиране на микс..."
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Запис: {seconds} s · Написани проби {frames}"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Операция с файл: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "Операцията с DJ файл е неуспешна. Проверете пътя, разрешенията и поставените на пауза тестета."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Отхвърляне на незапазените DJ настройки и зареждане на избраната сесия?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Поставете на пауза и двете тестета, за да запазите или заредите."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Прекъсване"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Високочестотен (0 = нискочестотен)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Мокра смес"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Време на забавяне"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Обратна връзка"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Размер на стаята"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Демпфиране"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Аудио…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Записът приключи с грешка. Проверете WAV и аудио устройството."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ сесията има незапазени настройки. Отхвърляне и затваряне?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Изхвърлете и затворете"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Прозорец за преоразмеряване (клавиши със стрелки)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ оформление"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Изпълнение"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Библиотека"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Смесете"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Изрязване"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Стойка за глава"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Плейлисти"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Година"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Оценка"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Коментар"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Път на файла"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Състояние на анализ"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Филтър за анализ"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Всички песни"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Анализиран"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Несигурно/предстоящо"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Нов плейлист"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Дубликат"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Автоматично смесване"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Подготовка"
+    },
+    {
+      "key": "dj4.history",
+      "text": "История"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Колекция от песни"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Добавяне към..."
+    },
+    {
+      "key": "dj4.up",
+      "text": "Преместване нагоре"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Преместете се надолу"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – копие"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Не може да се приложи редакция"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Стартирайте автоматичното смесване"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Спрете автоматичното смесване"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Резюме"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Пропускане на следващия"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Поеми"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Преходен профил"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Преходна дължина"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Обикновено избледняване"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Изравняване на ударите"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Край → въведение"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Преход на цикъл"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Преход на енергия"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} удари"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Секунди"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Темпо на мача"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Енергия на мача"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Не е наличен преглед на независим микс"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Автоматичното смесване е изключено"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Играя"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Следващата песен се зарежда предварително"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Преходът е готов"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Преход"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Автоматичното смесване е на пауза"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Плейлистът е завършен"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix се нуждае от внимание"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Сега: {current} / Следващ: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Смесете при {point} s / {seconds} s / увереност {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Безопасно стандартно избледняване"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Ръчните контроли имат приоритет"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Палубата е заета ръчно"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Прекъсване на първата активна филтърна вложка; добавете филтър във FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Назад 4 удара"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "4 удара напред"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Играй следващия"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Не е наличен надежден аудио анализ"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Несигурна битова мрежа"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Разликата в темпото е твърде голяма"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Къса песен или микс точка вече е достигната"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Синхронизиране, зацикляне или разтягане не са подготвени безопасно"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Песента приключи"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM разлика {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Автоматично смесване на височината"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Аранжор"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Миксер"
+    },
+    {
+      "key": "view.combined",
+      "text": "Аранжор + Миксер"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Ширина на канала"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Преглед активен; предпочитанието не можа да бъде запазено."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Прослушване"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Действия по прослушване..."
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Скорост на прослушване"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Отбележете височината на реда; Alt + колело на мишката"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "При създаването"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "При движение"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "При избор"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Прослушването не е налично: проверете аудиото и инструмента."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Прослушване: първо освободете поддържането."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Прослушване: тази нота вече се изпълнява."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Прослушване: песента е заглушена чрез заглушаване/соло."
+    },
+    {
+      "key": "sf.editor",
+      "text": "Редактор на SoundFont"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "Редактор на SoundFont…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Експортиране на SF2..."
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Проверете SF2..."
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Връщане към редактиране"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Подгответе преглед"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "Визуализация на MIDI към SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Инструменти и зони"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Предварителни настройки"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "Проверка на SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Инструмент"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Мостра"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Предварителна настройка"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Банка (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI програма (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Основен ключ (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Настройка (полутонове)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Фина настройка (центове)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Усилване (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Примерно начало"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Край на пробата"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Начало на цикъла"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Край на цикъла"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Закъснение (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Атака (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Задържане (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Разпад (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Сустейн затихване (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Освобождаване (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Цикличен режим"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Непрекъснато"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "До освобождаване на ключа"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Допълнителни SF2 генератори (брой=стойност; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2 параметри в нативни единици, напр. филтър 8=12000; резонанс 9=40. Невалидни или дублирани записи се отхвърлят."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Невалиден генератор: използвайте номер=стойност;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Импортиране на мостри..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Няма налична проба"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM вграден; оригиналът остава непроменен."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Изберете няколко инструмента с Ctrl-щрак и приложете. MIDI програмите са базирани на нула. Банка 128 е перкусионната банка на GM. Всяка предварително зададена настройка се нуждае от уникална двойка банка/програма."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-щрак: изберете няколко инструмента за тази предварителна настройка."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "Проектът за редактиране на SoundFont има незапазени промени."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Отхвърляне на промените"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Редакторът се промени междувременно. Моля, опитайте отново."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "Проверка на SF2: само за четене"
+    },
+    {
+      "key": "sf.working",
+      "text": "SoundFont се подготвя..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "Готов преглед на SoundFont"
+    },
+    {
+      "key": "sf.editing",
+      "text": "Проект за редактиране на SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "Забележка"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "Проектът за редактиране на SoundFont не е запазен. Отказ, за ​​да се върнете и запазите в редактора на SoundFont, или отхвърлете промените му при затваряне."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Изхвърлете и затворете"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Този изходен файл съществува. Да се ​​замени изрично?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Премахнете неизползваните проби"
+    },
+    {
+      "key": "parts.add",
+      "text": "Добавете част"
+    },
+    {
+      "key": "parts.up",
+      "text": "Преместване нагоре"
+    },
+    {
+      "key": "parts.down",
+      "text": "Преместете се надолу"
+    },
+    {
+      "key": "parts.name",
+      "text": "Име на частта на акомпанимента"
+    },
+    {
+      "key": "parts.role",
+      "text": "Роля на хармония и транспозиция"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Барабани / перкусии"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Бас"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Акорден съпровод"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Подложка / сустейн"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Фраза / арпеджио"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Мелодичен съпровод"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Приложена е промяна на частта."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Пик на проба / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "След усилване, EQ и FX, преди фейдъри. RMS: 300 ms. Задържане на пика: 1,5 s. Червено: претоварване. Щракнете, за да нулирате задържането и клипа."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Отваряне на плейлиста..."
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Запазване на плейлиста"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Запазване на плейлиста като..."
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Използвайте плейлиста като опашка"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Стартиране на плейлист"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Копира целия избран плейлист, за да го постави в нова опашка за автоматично смесване. Плейлистът е запазен."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Копира целия плейлист в опашката и стартира Automix. Изисква поне две заглавия, активно аудио устройство и налични декове."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Стартира опашката за автоматично смесване. Първо използвайте „Използване на списък за изпълнение като опашка“, за да копирате списък за изпълнение."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Автоматичното смесване не може да стартира: опашката е празна. Копирайте плейлист или добавете заглавия."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Автоматичното смесване не може да стартира: няма активно устройство за аудио изход. Стартирайте аудио двигателя."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Автоматичното смесване не може да започне: първо активирайте DJ режима."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Автоматичното смесване все още не може да започне: подготвят се ефекти на тесте. Изчакайте за кратко и опитайте отново."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix вече работи. Спрете, преди да започнете нов цикъл."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix се затваря. Ново изпълнение не може да започне сега."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Тесте все още се зарежда. Изчакайте, докато подготовката приключи."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Необходимата файлова папка не е одобрена. Проверете разрешенията за достъп."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Заглавие не можа да бъде заредено. Проверете неговия път, наличност и аудио формат."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Опашката е променена. Спрете Automix и рестартирайте с желания ред."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Доставката на звука е спряла. Проверете източника и аудио устройството, след което рестартирайте."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Първо изберете плейлист."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Автоматичното смесване на плейлист се нуждае от поне две заглавия. Добавете още заглавия."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Спрете работещия или поставен на пауза Automix, преди да смените неговата опашка."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Целият плейлист беше копиран в опашката по ред."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Плейлистът е копиран; Заявено е стартиране на автоматичното смесване."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Файлът с плейлист е запазен."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Файлът с плейлист е отворен. Палубите и възпроизвеждането остават под ваш контрол."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Плейлистът няма път към файла"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Файлът с плейлиста се обработва..."
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Не може да се прочете файл със списък за изпълнение. Проверете пътя и достъпа."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Файлът с плейлиста е невалиден или повреден. Текущият плейлист се запазва."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Тази версия на файл с плейлист не се поддържа."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Резултатът съществува. Потвърдете изрично замяната или изберете друго име."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Записаният файл е променен извън OpenDAW. Използвайте Запиши като с друго име."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ данните са променени по време на заявката за файл. Проверете избора и опитайте отново."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Първо използвайте Запазване като за този плейлист."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Достигнат е лимитът за плейлист или заглавие. Плейлистът може да съдържа до 64 заглавия."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Изходната папка или пътят не са достъпни. Изберете съществуваща папка с възможност за запис."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Изходът се посочва като аудио източник и няма да бъде презаписан."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Заявката за файл с плейлист е анулирана."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Заявката не можа да завърши. Проверете пътя на файла и текущото състояние на DJ."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Опашка: {count} заглавия"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Автоматичното смесване е на пауза: аудио изходът вече не е наличен. Проверете устройството и рестартирайте."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Източникът на ток е прекъснат. Автоматичното смесване избледнява към буферираното следващо заглавие."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Преходът не можа да бъде подготвен или стартиран. Проверете колодите и границите на заглавията, след което рестартирайте Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Този хост"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Добавяне на друг хост | Хост LAN IP | независимо потвърден SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Свързани хостове/измерено мрежово състояние"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "IP на LAN хост"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "Пръстов отпечатък SHA-256, независимо потвърден от потребителя"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Публична JSON карта за сдвояване на другия хост"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Копиране на SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Копиране на JSON за сдвояване"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Паста"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Поставете JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Отворете файла за сдвояване..."
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Проверете сертификата"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Доверен хост..."
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Сравних SHA-256 чрез независим, доверен канал."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON и SHA-256 от един и същ трансфер не са независимо доказателство. Сравнете SHA-256 директно на другия хост или чрез отделен доверен канал. Вносът не дава доверие."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Сертификатът е проверен. Потвърдете независимото сравнение SHA-256, след което се доверете на хоста."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Данните за сдвояване надвишават ограничението от 12 288 UTF-8 байта."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Невалиден JSON. Изберете публична UTF-8 карта за сдвояване."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Неподдържана версия на формат за сдвояване."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Грешна роля на хост. Главният изисква данни на работника; работник изисква основни данни."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Разрешени са само публични полета за сдвояване и публичен сертификат. Не импортирайте частни ключове или неизвестни полета."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Сертификат, ИД на възел или SHA-256 е невалиден или несъответстващ. Копирайте отново публичната карта за сдвояване на другия хост."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Първо изрично потвърдете независимото сравнение SHA-256."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Независимо потвърдено, че SHA-256 не съответства на сертификата."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Въведете точния IPv4 адрес на частен хост LAN."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Този идентификатор на възел не може да бъде добавен като друг хост."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Хостът вече е сдвоен, дублиран IP адрес или ограничението за хост е достигнато."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Потвърдете локално доверие на хоста"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Доверие"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Отказ"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Данните за сдвояване, ролята или разрешенията са променени. Проверете и потвърдете отново."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Хостът е запазен след локално потвърждение. Активирайте връзката отделно."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Текущият публичен хост сертификат не е готов или е невалиден."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 копиран."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "JSON за публично сдвояване е копирано."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 трябва да съдържа точно 64 шестнадесетични знака след изрязване."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 залепен. Все още е необходимо независимо сравнение."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Визуализация: {name} | ID на възел: {id} | Роля: {role} | ОС: {os}\n Пръстов отпечатък на сертификат, изчислен от JSON: \n{hash}\n Непотвърдено предложение за адрес: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Не можа да се отвори публичен локален .json файл за четене."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Клипбордът е празен или недостъпен. Опитайте отново или използвайте файл за сдвояване."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Сдвояване"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Хостове и работни места"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Добавяне на избран IP към списък с разрешени..."
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Разрешаване на точен IP адрес на партньорска мрежа локално"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Добавете само този директно достъпен частен IP като /32. Това не променя правилото на защитната стена и не активира хоста."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Разрешаване на този IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Необходими са пряко достъпен частен LAN IP и място в списъка с разрешени."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Конфигурацията е променена или предстои актуализация. Прегледайте текущото състояние и опитайте отново."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Валидиране и атомно прилагане на промяната."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Хостът е запазен; IP все още не е разрешен. Разрешете точния IP локално под Хостове и задачи."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Партньорските редакции запазват други TLS сесии. Редакциите в глобалната мрежа могат да рестартират сесиите."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP блокиран от разрешен списък или директен LAN маршрут"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Изберете свързан, съвместим работник."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Запазване на файла за сдвояване..."
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Запазен публичен файл за сдвояване: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Файлът за сдвояване не можа да бъде запазен безопасно. Изберете папка с възможност за запис и .json файл; съществуващите файлове изискват потвърждение за презаписване."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Замяна на файла за сдвояване?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Файлът “{name}” вече съществува. Да се ​​замени ли с текущата публична карта за сдвояване?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Замяна"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Потвърдената роля на хост или публичната карта за сдвояване е променена. Отворете отново диалоговия прозорец за запазване."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Клъстер"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Хост трасе на клъстер"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Изберете работник"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Изберете автоматично"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Стартирайте локално"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Работник"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Свързан"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Офлайн"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Работник недостъпен. Запазеното задание се запазва. Изберете друг работник или изрично стартирайте локално."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Офлайн анализ на изходния файл"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Локално анализиране на изходния файл"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Рендиране на запазен проект офлайн..."
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Статус на работа"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Отворени хостове и задания"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Изберете клъстерен хост за офлайн задачи..."
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Няма присвояване на хост – локално"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Все още няма офлайн задачи. Щракнете с десния бутон, за да проверите всички задачи."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Грешка"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Затвори"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Офлайн задания могат да се изпращат само от локалния главен или в самостоятелен режим."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Хост песента вече не принадлежи към текущия проект."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 задача е отхвърлена. Проверете работник, роля, ресурси или опашка."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "Резултат C2 валидиран. Анализът обхваща целия изходен файл; клипът и оригиналът остават непроменени."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Исторически резултат: клипът е променен или премахнат след изпращането. Няма автоматично приложение."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "На опашка"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Подготвя се"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Прехвърляне"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Работи"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Завършено"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Неуспешно"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Отменено"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Изгубен работник"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Предстоящи възможности"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Удостоверено"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Синхронизирането е готово"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Изчислението е несъвместимо"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Главна песен на клъстера"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Работна основна песен"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Хост субмикс"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Предлагане на главния запис на хоста за свързване"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Свързване на предложен хост мастер песен..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Използване на главни параметри; запазване на предишното състояние локално."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Създаване на нова работна основна писта"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Параметри за прекратяване на връзката (запазване на данни)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Отворена лента за автоматизация"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Свиване на дъщерни следи"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Цвят на пистата"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Споделено ниво: 0 dB = 1; усилването се прилага при работния субмикс."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Силата на звука и автоматизацията са синхронизирани"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Синхронизира се"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Конфликт при синхронизиране – запазена локална чернова"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Работникът е прекъснат – данните са запазени"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Връзката на параметъра е неактивна"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Работникът не е наличен или не поддържа тази връзка"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Свързаният партньор не поддържа необходимата способност Live/Render."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Това обвързване на песен все още не е потвърдено. Съществуващо обвързване се синхронизира; трябва да се приеме ново обвързване на работника."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Майстор и работник използват различни ревизии на аудио двигателя. Стартирайте една и съща версия на компилацията и на двата компютъра."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Свързването е валидно, но обработката на работния звук не може да започне. Проверете работните добавки и аудио източниците, след което стартирайте Live отново."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Връзката е променена – изберете отново"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Жестът за локално управление е активен – изчаква се синхронизиране"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Отхвърлена връзка с невалиден параметър"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Запазената самоличност на хост не съвпада"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Недостъпно за тази роля на хост"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Лимитът за едновременна връзка с хост е достигнат"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Не може да се запази конфликт – презаписването е блокирано"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Лимитът на версията е достигнат – създайте нова връзка"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Режимът на живо все още не е наличен"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Режим на изобразяване / офлайн"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Изобразяването е остаряло"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Комбиниран MIDI/аудио запис"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Двукратно щракване: точка · Плъзгане: време/стойност · Shift-плъзгане: диапазон · Ctrl/Cmd+C/X/V: копиране/изрязване/поставяне"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Изкл"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "На живо"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Рендиране"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Клъстерно възпроизвеждане"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – двукратно щракване отваря пиано рол"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Аудио"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Изобразяването е остаряло"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Изобразяване {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Буфер на живо {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Клъстерното възпроизвеждане все още не е налично за тази връзка."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Неуспешна обработка – съществуващото аудио се запазва."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Отдалечен хост-LAN-IP / SHA-256 от сертификат (не независимо доказателство)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "Пръстов отпечатък SHA-256, изчислен от сертификат"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Изберете наличен физически LAN интерфейс с неговия текущи IPv4 адрес преди експортиране."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Не съществува директен маршрут до този IP адрес чрез локален физически LAN интерфейс. Проверете IP адреса на партньора и локалната мрежа."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Съществуващ Peer-IP/CIDR запис е невалиден. Коригирайте го преди импортиране; съществуващите записи се запазват."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Списъкът Peer-IP/CIDR е пълен. Необходимото /32 предложение не може да бъде добавено; съществуващите записи се запазват."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP - разрешенията се прилагат за тази сесия на приложението"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Разрешаване на изтриване/отхвърляне/пренаписване"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Добавяне на папка..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Проектите могат да зареждат своите запазени инструменти/плъгини. Дестинациите за нови файлове трябва да са в избраната папка. Без команди на обвивката."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Разрешение за разрушителни MCP действия, включително отхвърляне на незапазени проекти и презаписване на съществуващи файлове."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Упълномощаване на папка за достъп до външен проект и MIDI файл"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Локалният Unix сокет слуша само този потребител."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Локалният наименуван канал слуша този потребител на Windows."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI клиентът стартира MCP сървъра; няма постоянен монитор на процеса. \nClients = наскоро активни екземпляри на локален сървър, а не заявена жива връзка. \n Промените в разрешенията отменят лизинга за запис и старите епохи на заявки."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Обратна връзка"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Екземпляри на избрания хост | Параметри, автоматизация и предварително зададени състояния"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Име на предварително зададено състояние"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Отваря собствения прозорец на приставката на целевия хост. Отдалечените изображения/въвеждане изискват изрично разрешение там. Използвайте контроли на параметри за неподдържани програми за изобразяване."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Ревизията на хост/песен е остаряла. Опресняване на отзивите."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Контролите на параметрите остават налични"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Променена отдалечена версия. Черновата се запазва тук; Презареждането изрично го отхвърля."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Хостът е променен по време на импортиране. Черновата се запазва; Презареждането го изхвърля."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Офлайн - само за четене"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Изчакване на хост/одобрение"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Отворен клъстерен проект на главния"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Песен на отворен клъстер"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Затворете клъстерната песен"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Има незапазени промени. Всички следните участници в проекта се превключват заедно:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Отхвърлете промените и продължете"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Потвърдете отхвърлянето за всички участници"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Автоматично с потвърждение"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Запазените задания принадлежат към песента. Новите съединители изискват избор; доверието остава отделно."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Изберете задание"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Потвърждаване на заданието"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Песента се промени по време на избора. Изберете съединителя отново."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Автоматично за доверени хостове"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Автоматично с потвърждение за нови добавки"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Автоматично отваряне на отдалечен прозорец"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - Изберете хост"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Няма налични оторизирани хостове на клъстер"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Прекратяването на процеса не е потвърдено"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Поискано анулиране - потвърждаване на прекратяването"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Сканирането и зареждането на добавки са независими операции."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Показване/скриване на автоматизацията под тази песен"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Позволете на избрания мастер да създава автоматични обвързвания"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Отмяна на всички разрешения за автоматично обвързване"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Автоматичното обвързване не е разрешено: разрешете локално на работник"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Само за четене"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Потвърждаване на всяко записване"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Упълномощаване на групи за действие на клиентска сесия"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Писти / транспорт"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / клипове"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Миксер / автоматика"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Инструменти / добавки"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Клъстер"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Проекти / файлове"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Упълномощаване на маркирани групи за избрана сесия"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Разрешаване на избраното действие веднъж (60 секунди)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Отхвърляне на избраното действие"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP връзка: само за четене"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP връзка: изисква се разрешение за DAW"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Смяна на домакина"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Офлайн: запазеното обвързване е запазено"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Избран хост: предстои обвързване"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Избран хост: няма работна шина"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Нови автоматични обвързвания, разрешени локално"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Главна автоматизация"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Предстоящо обвързване: приемете ръчно на работник"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Упълномощени групи за писане"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Няма разрешени групи за запис"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW режим:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Хостът не е оторизиран за достъп до клъстер"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Конфликтно обвързване: преглед на работника"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Позволява пълен контрол чрез MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Автоматично свързване при стартиране"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Автоматично възстановяване на предварително разрешени обвързвания на клъстери"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Разрешения за запазване"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Отмяна на запазени и текущи разрешения"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Постоянните разрешения се прилагат за проверени програми на този потребител на операционна система. Променените програмни файлове изискват ново разрешение. Разрешенията за хост са обвързани с TLS самоличността."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Изберете сдвоен майстор или работник"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Активирайте пълен контрол и първо изберете групи разрешения."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Разрешенията се запазват постоянно."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Не е запазено: изберете проверен клиент с възможност за запис или сдвоен хост."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Текущите и запазените разрешения са отменени. Контролът на клъстера е прекъснат; автоматичната връзка е деактивирана."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Текущите разрешения са отменени; постоянното запазване е неуспешно. Опитайте отново преди рестартиране."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Идентичността на програмата е потвърдена"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Само разрешение за сесия"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Запазени: {clients} клиенти, {peers} хостове"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Свързан"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Прекъснато свързване"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS самоличността е удостоверена"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Не е удостоверено"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – предоставяне на сесии и запазени разрешения"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Възстановяване на запазени грантове при рестартиране"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Само тази сесия на приложението; все още няма запазени постоянни грантове"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Синхронизирано"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Клъстер обвързан"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Все още няма обвързване на клъстер"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Собственикът е потвърден: шлюз {version}, групи разрешения {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Предоставяне на всички пет музикални групи за работно обвързване. Разрешенията за файлове остават отделни."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Редактиране на инструменти и звукови шрифтове"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Запазете изрично за избрания клиент или хост. Позволява каталогизирани инструменти и предварително зададени настройки, включително замяна. Пътищата на файловата система, инсталациите и изтриванията запазват отделна защита."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Този изглед не съдържа песни. Добавете аудио или MIDI запис."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Този работник няма записи в потвърденото състояние на проекта. Home показва основната подредба; клъстерна хост песен е отделно обвързване."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Работното състояние се зарежда или не е потвърдено. Проверете връзката и състоянието на разрешението по-горе."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Работен изглед: потвърдено състояние на проекта на този хост. Начало: местна майсторска аранжировка. Хост трасе на клъстер: проекция на потвърдено свързване в главния."
+    },
+    {
+      "key": "language.search",
+      "text": "Търсете езици по име или локал"
+    },
+    {
+      "key": "language.none",
+      "text": "Няма съответстващ език"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} инсталирани езици"
+    },
+    {
+      "key": "language.local",
+      "text": "Езикът на дисплея е локален за тази инсталация, включително отдалечени изгледи."
+    },
+    {
+      "key": "about.title",
+      "text": "Относно OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Разпределена цифрова аудио работна станция"
+    },
+    {
+      "key": "about.version",
+      "text": "Версия на продукта"
+    },
+    {
+      "key": "about.build",
+      "text": "Сграда за разработка"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Не се предоставя от тази компилация"
+    },
+    {
+      "key": "about.platform",
+      "text": "Платформа"
+    },
+    {
+      "key": "about.languages",
+      "text": "Налични езици"
+    },
+    {
+      "key": "about.features",
+      "text": "Създавайте, подреждайте и свързвайте"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Аудио и MIDI продукция с аранжор и пиано рол"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Миксер, автоматика на писта и автоматизация на мастера"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 инструменти и ефекти; SF2/SF3 звукови шрифтове"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Разпределена обработка в хостове на Windows, Linux и macOS"
+    },
+    {
+      "key": "about.remote",
+      "text": "Двупосочно дистанционно управление с изрични разрешения за цел-хост"
+    },
+    {
+      "key": "about.transport",
+      "text": "Следват MCP интерфейс, метроном, транспорт и центрирана глава за възпроизвеждане"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Лицензи и признания"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 или търговски условия. Лицензите за компоненти не прелицензират целия проект. Вижте пакетните лицензни файлове."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Пълните известия са включени в пакета."
+    },
+    {
+      "key": "about.copy",
+      "text": "Копиране на версия и диагностика"
+    },
+    {
+      "key": "about.copied",
+      "text": "Версията и диагностиката са копирани."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Диагностиката съдържа само информация за компилация, платформа и език."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Метроном"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Щракнете: целеви хост"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Щракване: заглушено"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Възпроизвеждане на щракването на аудио изхода на този целеви хост. Без мрежово кликване или експортиране. Заглушаване на други хостове отделно."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Следването е включено"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Следването е изключено"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Продължи следването"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Центрирайте възпроизвеждащата глава. Следват паузи за ръчна навигация; възобновете тук."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "ТЕМПО"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Темпо на проекта"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Темпо карта активна в главата за възпроизвеждане; основното темпо е заключено. Вижте MIDI информация за песента."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Основно темпо на проекта; няма активна карта на темпото"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Номератор на тактовия размер"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Знаменател на тактовия размер"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Примка"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Активиране или деактивиране на цикъл"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = позиция"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "ИЗХОД = позиция"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT и търсене използват Bar:Beat:Tick, с 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Секунди"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Такт: Такт: Тик"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Формат на показване на времето"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Играя"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Спряно"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Аудио двигателят е затворен"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Синхронизирано"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Чакаща команда"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Офлайн"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Конфликт"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Повторно синхронизиране"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Презареждане"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Аранжировка"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Инструменти"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Този отдалечен изглед е само за четене."
+    },
+    {
+      "key": "menu.language",
+      "text": "Език"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Търсене на всички езици..."
+    },
+    {
+      "key": "view.groups",
+      "text": "Групи"
+    },
+    {
+      "key": "view.session",
+      "text": "Сесия / сцени"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Създаване на субмикс група"
+    },
+    {
+      "key": "signal.menu",
+      "text": "Диагностика на MIDI/аудиосигнала"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Офлайн копие. MIDI данните и назначенията на инструментите не се променят."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Само четене|Музикално редактиране|Продукция|По избор"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Създаване на нови файлове в одобрени папки"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Презаписване на съществуващи проектни файлове"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Отмяна на избрания клиент"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI вход|Инструментът е зареден|Валиден пресет|MIDI е обработен|Звук от инструмента|Звук от миксера|Мастър звук|Аудиоустройство"
+    },
+    {
+      "key": "help.manual",
+      "text": "Ръководство за потребителя"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Ръководството за потребителя не е намерено.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Ръководството не можа да се отвори със системната програма.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Немското ръководство липсва. Отворено е английското.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Неактивност на MCP сесията (мин.)"
+    }
+  ]
+}

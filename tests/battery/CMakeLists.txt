@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.24)
+project(OpenDAWBatteryProbe VERSION 0.8.0 LANGUAGES C CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(JUCE_SOURCE_DIR "" CACHE PATH "Pristine pinned JUCE, extracted inside OpenDAW")
+add_subdirectory("${JUCE_SOURCE_DIR}" juce)
+juce_add_gui_app(OpenDAWBatteryProbe COMPANY_NAME OpenDAW PRODUCT_NAME OpenDAWBatteryProbe)
+target_sources(OpenDAWBatteryProbe PRIVATE MinimalHost.cpp)
+target_link_libraries(OpenDAWBatteryProbe PRIVATE juce::juce_audio_processors juce::juce_recommended_config_flags)
+target_compile_definitions(OpenDAWBatteryProbe PRIVATE JUCE_PLUGINHOST_VST3=1 JUCE_VST3_CAN_REPLACE_VST2=0
+    JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 $<$<CONFIG:Debug>:JUCE_LOG_ASSERTIONS=1>)
+if(MSVC)
+    target_compile_options(OpenDAWBatteryProbe PRIVATE /utf-8)
+endif()

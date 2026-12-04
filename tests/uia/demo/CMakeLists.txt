@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.24)
+project(OpenDAWUpstreamAccessibilityRepro VERSION 1.0.0 LANGUAGES C CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(JUCE_SOURCE_DIR "" CACHE PATH "Unmodified JUCE source to test")
+if(NOT EXISTS "${JUCE_SOURCE_DIR}/examples/GUI/AccessibilityDemo.h")
+    message(FATAL_ERROR "Set JUCE_SOURCE_DIR to the JUCE checkout to test")
+endif()
+add_subdirectory("${JUCE_SOURCE_DIR}" juce)
+# JUCE's original demo and its original PIP-generated application entry point.
+juce_add_pip("${JUCE_SOURCE_DIR}/examples/GUI/AccessibilityDemo.h" demo_target)
+target_compile_definitions(${demo_target} PRIVATE $<$<CONFIG:Debug>:JUCE_LOG_ASSERTIONS=1>)
+target_link_libraries(${demo_target} PRIVATE juce::juce_recommended_config_flags)

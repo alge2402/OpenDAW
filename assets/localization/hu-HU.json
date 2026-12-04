@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "hu-HU",
+  "nativeName": "Magyar",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Fájl"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Szerk"
+    },
+    {
+      "key": "menu.view",
+      "text": "Megtekintés"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Pályák"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klipek"
+    },
+    {
+      "key": "menu.options",
+      "text": "Opciók"
+    },
+    {
+      "key": "menu.help",
+      "text": "Segítség"
+    },
+    {
+      "key": "menu.mode",
+      "text": "mód"
+    },
+    {
+      "key": "language.title",
+      "text": "Nyelv"
+    },
+    {
+      "key": "language.settings",
+      "text": "Beállítások / Nyelv…"
+    },
+    {
+      "key": "language.hint",
+      "text": "A nyelv azonnal érvényesül és mentésre kerül ehhez a felhasználóhoz."
+    },
+    {
+      "key": "language.saved",
+      "text": "Nyelv mentve."
+    },
+    {
+      "key": "language.error",
+      "text": "Nyelv aktív; a preferenciát nem sikerült elmenteni."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} az {total} üzenetekből"
+    },
+    {
+      "key": "common.open",
+      "text": "Nyitva…"
+    },
+    {
+      "key": "common.save",
+      "text": "Mentés"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Mentés másként…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Mégse"
+    },
+    {
+      "key": "common.close",
+      "text": "Bezárás"
+    },
+    {
+      "key": "common.apply",
+      "text": "Jelentkezzen"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Frissítés"
+    },
+    {
+      "key": "common.undo",
+      "text": "Visszavonás"
+    },
+    {
+      "key": "common.redo",
+      "text": "Újra"
+    },
+    {
+      "key": "common.delete",
+      "text": "Törlés"
+    },
+    {
+      "key": "common.add",
+      "text": "Hozzáadás"
+    },
+    {
+      "key": "common.remove",
+      "text": "Távolítsa el"
+    },
+    {
+      "key": "common.copy",
+      "text": "Másolás"
+    },
+    {
+      "key": "common.paste",
+      "text": "Paszta"
+    },
+    {
+      "key": "common.rename",
+      "text": "Átnevezés"
+    },
+    {
+      "key": "common.name",
+      "text": "Név"
+    },
+    {
+      "key": "common.title",
+      "text": "Cím"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Be"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Ki"
+    },
+    {
+      "key": "common.none",
+      "text": "(nincs)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automatikus"
+    },
+    {
+      "key": "common.start",
+      "text": "Kezdés"
+    },
+    {
+      "key": "common.stop",
+      "text": "Leállítás"
+    },
+    {
+      "key": "common.reset",
+      "text": "Visszaállítás"
+    },
+    {
+      "key": "common.settings",
+      "text": "Beállítások"
+    },
+    {
+      "key": "common.preview",
+      "text": "Előnézet"
+    },
+    {
+      "key": "common.load",
+      "text": "Terh"
+    },
+    {
+      "key": "common.import",
+      "text": "Import"
+    },
+    {
+      "key": "common.export",
+      "text": "Exportálás"
+    },
+    {
+      "key": "file.new",
+      "text": "Új dal Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Nyissa meg… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Mentse az Ctrl+S-et"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "MIDI fájl importálása…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "SMF 0. típus exportálása…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "1. típusú SMF exportálása…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Dal információ…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Hang exportálása…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Ctrl+Z visszavonása"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Ismételje meg az Ctrl+Y-et"
+    },
+    {
+      "key": "view.follow",
+      "text": "Lejátszókurzor követése"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "A Playhead követése (szünet – folytatás)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Kövesse: jobb margó"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Keverő megjelenítése"
+    },
+    {
+      "key": "view.compact",
+      "text": "Kompakt keverő"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Kiterjesztett keverő"
+    },
+    {
+      "key": "view.automation",
+      "text": "Nyomvonalautomatizálás szerkesztése…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Munkaterület"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klasszikus"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Az Arranger Playback aktiválása"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Munkamenetklippek leállítása"
+    },
+    {
+      "key": "view.master",
+      "text": "Mesterpálya az Arrangerben"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Keverő látható"
+    },
+    {
+      "key": "view.piano",
+      "text": "Nyitott zongoratekercs"
+    },
+    {
+      "key": "view.back",
+      "text": "Váltás munkaterületre"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Hangsáv létrehozása"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "MIDI sáv létrehozása"
+    },
+    {
+      "key": "track.rename",
+      "text": "Műsorszám nevének szerkesztése"
+    },
+    {
+      "key": "track.delete",
+      "text": "Szám törlése"
+    },
+    {
+      "key": "clip.add",
+      "text": "MIDI klip létrehozása"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Klip másolása"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Klip másolása Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Klip törlése"
+    },
+    {
+      "key": "clip.left",
+      "text": "Mozgás balra egy ütemben"
+    },
+    {
+      "key": "clip.right",
+      "text": "Mozgás jobbra egy ütemben"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Egy ütem rövidítése"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Egy ütem meghosszabbítása"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Tegye függetlenné a mintapéldányt"
+    },
+    {
+      "key": "clip.link",
+      "text": "Link a mintához"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Válassza az Összes megjegyzést"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Válassza az Összes megjegyzés Ctrl+A lehetőséget"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Megjegyzések másolása Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Paste Notes Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Megjegyzések törlése Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Jegyzetek kvantálása Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Hangjegyek áthelyezése egy félhanggal feljebb"
+    },
+    {
+      "key": "piano.down",
+      "text": "A hangjegyek áthelyezése egy félhanggal lejjebb"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI dal információ…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Daljelzők…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Hangfájl importálása…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Hangfelvétel (tervezett)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Hangszerek / SoundFonts…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Fő beszúrási effektusok szerkesztése"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 böngésző / szkennelés / műszerek…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Audioeszközök…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP és fürt előkészítése…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Rendszerdiagnosztika…"
+    },
+    {
+      "key": "help.about",
+      "text": "Az OpenDAW-ról…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Szerkesztés…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(nincs rés)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Beszúrások (metaadatok)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Küldések: tervezett"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Állítsa a hangerőt 0 dB-re"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automatizálás az Arrangerben"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Szerkessze be a metaadatokat"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Túlvezérlés- és csúcstartás törlése"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Nyomszín"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: Hangerő"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI-tanulás: panoráma"
+    },
+    {
+      "key": "audio.output",
+      "text": "Audiokimenet"
+    },
+    {
+      "key": "audio.input",
+      "text": "Audio bemenet"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Kimeneti csatornák"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Bemeneti csatornák"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Mintavételi frekvencia (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Puffer (minták)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Indítsa el a motort"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Állítsa le a motort"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Ki (nincs bemenet)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Billentyűzet / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Nincs hardver MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "A MIDI port nem nyitható meg. Válassza ki a zenei portot a DAW port helyett."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Leállt"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akkord: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Kíséretjáték"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Szinkronindítás kész"
+    },
+    {
+      "key": "style.editor",
+      "text": "Stílusszerkesztő…"
+    },
+    {
+      "key": "style.root",
+      "text": "Gyökér"
+    },
+    {
+      "key": "style.third",
+      "text": "Harmadik"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Ötödik"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Hetedik"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktáv"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Kromatikus"
+    },
+    {
+      "key": "style.bar",
+      "text": "Bár"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Saját rész"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Minta másolva"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Minta szerkesztve"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Előnézet elindult"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "A projekt megváltozott: zárja be, majd nyissa meg újra a szerkesztőt."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Várakozás az audiomotorra/grafikonra. Ellenőrizze a hangbeállításokat; A törlés leállítása."
+    },
+    {
+      "key": "export.title",
+      "text": "Audio Export – Master Mix / Stemek"
+    },
+    {
+      "key": "export.song",
+      "text": "Teljes dal"
+    },
+    {
+      "key": "export.between",
+      "text": "IN és OUT között"
+    },
+    {
+      "key": "export.range",
+      "text": "Exportálási tartomány"
+    },
+    {
+      "key": "export.scope",
+      "text": "Export hatókör"
+    },
+    {
+      "key": "export.master",
+      "text": "Főkeverés"
+    },
+    {
+      "key": "export.stems",
+      "text": "Külön sávok (szárak)"
+    },
+    {
+      "key": "export.tail",
+      "text": "További hatásfarok (másodperc)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC tömörítés"
+    },
+    {
+      "key": "export.format",
+      "text": "Audio formátum"
+    },
+    {
+      "key": "export.channels",
+      "text": "Csatornák exportálása"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (a kódoló hiányzik)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Minden szám"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Kiválasztott számok"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Stem pálya kiválasztása"
+    },
+    {
+      "key": "export.processing",
+      "text": "Sávonkénti feldolgozás"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "A fájl kiterjesztése nem egyezik az exportálási formátummal."
+    },
+    {
+      "key": "export.exists",
+      "text": "A cél létezik. Válasszon új fájl- vagy mappanevet."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Exportálás előkészítése…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Nincs dal címe"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Először válasszon ki legalább egy szársávot."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Művész"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Műfaj"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Év"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Megjegyzés"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Zeneszerző"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Szerzői jog"
+    },
+    {
+      "key": "transport.play",
+      "text": "Lejátszás"
+    },
+    {
+      "key": "transport.record",
+      "text": "Felvétel"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Előző marker"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Következő marker"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Marker hozzáadása"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Érvénytelen IN/OUT: Bar:Beat:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Kötet"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Olvassa el"
+    },
+    {
+      "key": "automation.write",
+      "text": "Írjon"
+    },
+    {
+      "key": "automation.off",
+      "text": "Ki"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Bypass"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Üres"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Mozgás felfelé"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Mozgás lefelé"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Nyissa meg a Szerkesztőt"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Keresés"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Keresés"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Műszer"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Eladó"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Állapot"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Elérési út"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Hiba"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Szkennelés megszakítása"
+    },
+    {
+      "key": "common.new",
+      "text": "Új"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Másolat készítése"
+    },
+    {
+      "key": "common.all",
+      "text": "Mind"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Másolás"
+    },
+    {
+      "key": "common.description",
+      "text": "Leírás"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategória"
+    },
+    {
+      "key": "common.author",
+      "text": "Szerző"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zóna engedélyezve"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Zóna"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Zóna eltávolítása"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Ismerje meg Splitet"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Karzóna"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "MIDI frissítése"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Legalacsonyabb megjegyzés (beleértve)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Legmagasabb megjegyzés (beleértve)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Félhangok"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Minimális sebesség"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Maximális sebesség"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Rögzített sebesség"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Bemenet 0=Mind"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Kimenet 0 = Egyező bemenet"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Split MIDI Megjegyzés"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Sebességgörbe"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Lineáris"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Lágy"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Kemény"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Javítva"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Zóna neve"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Műszer zónák (legfeljebb négy)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Tartsa az utolsó akkordot"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Leállítás kiadáskor"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Kezdje az Intro-val"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Szinkronizálás indítása, ha engedélyezve van"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Betöltési stílus"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Stílusfájl…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Új kísérő számok"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Stílustempó"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Rekord teljesítmény"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Felvétel leállítása"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Elköteleződik a MIDI klipek mellett"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Vegyük el"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Stílus szerkesztése…"
+    },
+    {
+      "key": "style.name",
+      "text": "Stílusnév"
+    },
+    {
+      "key": "style.section",
+      "text": "szakasz"
+    },
+    {
+      "key": "style.part",
+      "text": "Kísérő rész"
+    },
+    {
+      "key": "style.bars",
+      "text": "Ütemek"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI csatorna"
+    },
+    {
+      "key": "style.register",
+      "text": "Regisztrálás"
+    },
+    {
+      "key": "style.low",
+      "text": "Legalacsonyabb megjegyzés"
+    },
+    {
+      "key": "style.high",
+      "text": "Legmagasabb megjegyzés"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Céltérfogat"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Célpanoráma"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Céleszköz"
+    },
+    {
+      "key": "style.transition",
+      "text": "Átmenet"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Következő szakasz"
+    },
+    {
+      "key": "style.grid",
+      "text": "Rács"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Tesztakkord"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Megjegyzés Sebesség"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktávregiszter"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Kromatikus 0-11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Rács módosítása"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmonikus szerep"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Rész engedélyezve"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Kifejezetten engedélyezi a kromatikus jegyzeteket"
+    },
+    {
+      "key": "style.listen",
+      "text": "Meghallgatás"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Stílustempó alkalmazása"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automatikus (fő / vég)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Ismételje meg a részt"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Billentyűzet > Stílusszerkesztő"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Stílusformátum"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Bár"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Metaadatok szerkesztése…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Borító kiválasztása…"
+    },
+    {
+      "key": "export.start",
+      "text": "Hang exportálása…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Exportálás megszakítása"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Közel valós idejű renderelés (plugin-kompatibilitás)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Project Mute/Solo alkalmazása"
+    },
+    {
+      "key": "export.dry",
+      "text": "Száraz: műszer/klip, nincs sáv vagy fő feldolgozás"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Sínbetétek, keverők és automatizálás; Nincs mester (alapértelmezett)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Nyom- és főfeldolgozás száronként"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Album előadója"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Dátum/év"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Számszám"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Lemezszám"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Válassza ki a borítót…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Távolítsa el a fedelet"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Jelölők listája"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Kiválasztás = Régió"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Saját hangszer előbeállítások"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Az összes teljes újraolvasása"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Csak kedvencek"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Műszerként"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Beépülő modul engedélyezve"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Alapértelmezett szkennelés + Mentett mappák"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Mappa…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Keresési útvonal"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Bejegyzés újraolvasása"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Kedvenc"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Betöltés/Hozzárendelés"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Nyissa meg a Szerkesztőt"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Állapot mentése"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Dal információ"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Hang exportálása"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Audioeszközök"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Rendszerdiagnosztika"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Átnevezés"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Szám törlése"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Másolás"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Klip törlése"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Audio bemenet"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Műsorszám neve"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Kar MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Csatorna"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Rácshoz igazítás"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Kvant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klip + ütem"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Vezérlősávok"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll – MIDI hangjegyszerkesztő"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Paszta"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Törlés"
+    },
+    {
+      "key": "style.double",
+      "text": "Kettős minta"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kvantálás"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Dobleképezés beállítása"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Dobsáv megjelenítése"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "MIDI klip importálása"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Forrásjegyzet (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Cél megjegyzés a dobban VSTi, -1 = Ki"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Lejátszás"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Felvétel"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Mérő"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Bővítményautomatizálás"
+    },
+    {
+      "key": "automation.values",
+      "text": "Állítsa be az értékeket"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Minden típus"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Műszerek"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Hatások"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Nincs beépülő modul ezen a csatornán"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Válassza a Paramétert"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Plugin keresése: Név / szállító / kategória"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Egyéni VST3 mappa vagy egyetlen .vst3 fájl"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Aláírás ellenőrzése"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Gyorsítótár használata"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Kihagyva"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Beépülő modul érvényesítése"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Registry mentése"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Erősítse meg a szkennelés befejezését"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Befejezve"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Törölve"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Kész"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Kérelem készítése"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Elkülönített előzetes ellenőrzés"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Inicializálási sor"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Plugin létrehozása és inicializálása"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Hozzáadás az audiografikonhoz"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Elkészült: Audiografikon közzététele"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Ablak inicializálása (szinkron)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Ablak kész"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Az ablak inicializálása sikertelen"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Ablak inicializálása megszakítva"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Akkordtartomány alacsony"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Akkordtartomány Magas"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI csatorna (0=mind)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Kísérő kötet"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Daltempó"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Hangszerek / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW stílusszerkesztő"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "OpenDAW dal mentése"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "OpenDAW dal megnyitása"
+    },
+    {
+      "key": "export.headings",
+      "text": "Tartomány/export hatókör"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Hely neve"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Azonosító (metaadatok)"
+    },
+    {
+      "key": "error.none",
+      "text": "OK"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "A tempónak 20 és 400 BPM között kell lennie."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Legfeljebb 64 parancs kötegenként."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Az eredménypuffer túl kicsi."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Név: 1–128 UTF-8 bájt, vezérlőkarakterek nélkül."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Mérő: számláló 1–32; nevező 1, 2, 4, 8, 16 vagy 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Ismeretlen sávtípus."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "A sáv nem található."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "A klip nem található."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "A MIDI klipekhez MIDI sáv szükséges."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Érvénytelen zenei pozíció."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "A klip hosszának pozitívnak kell lennie, és illeszkednie kell az idővonalhoz."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "A projekt méretkorlátja túllépve."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Nincs több objektumazonosító."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Nincs mit visszavonni."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Nincs mit újra csinálni."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Érvénytelen oldal: 1–128 bejegyzés; az ellentételezésnek érvényesnek kell lennie."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "A dal megváltozott. Frissítsen és próbálja újra."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Nem sikerült olvasni vagy írni a projektfájlt."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Rosszul formázott vagy inkonzisztens OpenDAW-projekt."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Nem támogatott projektformátumú verzió."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "elégtelen memória; parancs nem került alkalmazásra."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "A parancs váratlanul meghiúsult."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Hangerő: 0–2, pan: -1–1, némítás/szóló: 0 vagy 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Érvénytelen automatizálási paraméter, idő vagy érték."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Ennél a pipanál már létezik automatizálási pont."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Automatizálási pont nem található."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Az effektus metaadat-helye nem található."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Érvénytelen megjegyzés: ellenőrizze a hangmagasságot, az időt, a hosszt, a sebességet és a csatornát."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Megjegyzés nem található ebben a klipben."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Egy megjegyzésazonosító többször is előfordul a kötegben."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kvantáló rács az érvényes tartományon kívül."
+    },
+    {
+      "key": "error.busy",
+      "text": "Az audiofeladatsor megtelt."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "A hangimportáláshoz hangsávra van szükség."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Az audiofájlt nem sikerült dekódolni."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Az audioeszköz-szolgáltatás nem érhető el."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Érvénytelen MIDI esemény."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI esemény nem található."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "MIDI eseményazonosító megkettőzése kötegben."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Érvénytelen tempó- vagy mérőtérkép."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Sérült MIDI-fájl."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Nem támogatott MIDI-fájlváltozat."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "A cél PPQ egy hangot nullára kerekít."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "A minta nem található."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Csoport nem található."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Hangnyílás nem található."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Mintapéldány nem található."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "A mintára/hangra továbbra is hivatkoznak. Először távolítsa el a hivatkozásokat."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Érvénytelen mintakonfiguráció vagy hang-hozzárendelés."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Lépés megkettőzése atomi kötegben."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont hivatkozás nem található."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "A SoundFont használatban van. Kifejezetten kiürítés szinusz-visszaállással."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Érvénytelen műszer vagy előbeállítás."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Jelenet nem található."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Érvénytelen jelenet, műsorszám hozzárendelés vagy kvantálás."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Indítás elutasítva: a sor megtelt vagy a változat elavult."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Érvénytelen VST3 leírás vagy hozzárendelés."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "A bővítőhely nem található."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Csak a mono/sztereó főbuszok támogatottak."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "A beépülő modul paraméteréhez stabil azonosítóra és 0 és 1 közötti értékre van szükség."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "A beépülő modul hiányzik, nincs készen, vagy a gazdagép nem érhető el."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "A beépülő modul állapota túl nagy vagy sérült."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Érvénytelen vagy nem támogatott SF2/SF3 fájl. A meglévő eszköz megmarad."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "A SoundFont mérete meghaladja a 2 GiB mínusz 1 bájtot. Használjon több kisebb bankot."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Érvénytelen előre beállított azonosító."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Az eszköz előre beállított beállítása nem található."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "A művelet megszakítva."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "A VST3 osztályazonosító nem egyezik."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "A mintavevő előzetes beállítása sérült vagy érvénytelen."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Ismeretlen hiba."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Stíluskönyvtár böngészése"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Nincs MIDI klip"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akkord"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Eszközök"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Audio- és MIDI-elemző…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Audio- és MIDI-elemző / Mérések és zenei eredmények"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Hang elemzése"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "MIDI elemzése"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Mindkettő elemzése"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Hangfájl…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON jelentés…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Tartalmazza a Master Mixet"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Főeffektek külön sávonként"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofon hangmagasság becslés"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Megjegyzés tartomány beállítása"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Teljes dal: Tracks + Master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Csak Master Mix"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Külső hangfájl"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Becslési kulcs automatikusan"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Kisebb"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "őrnagy"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Kvantizált időzítés"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Emberi időzítés"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Szabad időzítés"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Időzítési tolerancia (kullancsok)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI alacsony / magas"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Minden kategória"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Szint"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frekvenciák"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmónia"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Műszer problémák"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Tippek"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Szinttörténet"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Hangosságelőzmények"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Frekvencia spektrum"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Sztereó egyensúly"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Műsorszám kiválasztása: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Kész. Válassza ki az elemzési tartományt és opciókat."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "nem mérhető megbízhatóan"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Az elemzés nem változtatja meg a hangjegyeket, a hangszereket, az automatizálási vagy keverési paramétereket. A zenei eredmények bizonytalan javaslatok."
+    },
+    {
+      "key": "fx.add",
+      "text": "FX hozzáadása"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Cserélje ki az FX-et"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Jelentkezzen"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Újratöltés"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Kompakt / bővített"
+    },
+    {
+      "key": "common.active",
+      "text": "Engedélyezve"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Pont törlése"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Elemzés"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "BPM elemzése…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "A BPM manuális korrigálása"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM manuális beállítása"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Fél BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Dupla BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempó/hangmagasság mód"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Sebesség + hangmagasság"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Tartsa meg a szurkot"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempómester"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Szinkron"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Ütésfázis igazítása…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Itt"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Forró jelek"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Hot cue {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Hurok"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Hurok hossza (ütés)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Kilépés"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Kvantálás"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Szín"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "A hot cue átnevezése"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Becsült: {bpm} BPM · Minőség {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Bizonytalan: {bpm} BPM · Minőség {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Nincs megbízható BPM: elemezze vagy adja meg manuálisan."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "A Varispeed megváltoztatja a tempót és a hangmagasságot. Tartsa meg a hangmagasság-váltási tempót, miközben a hangmagasságot a lehető legstabilabbnak tartja (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "A DJ beállításokat nem sikerült elmenteni. Ellenőrizze a DJ mappához való írási hozzáférést."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempó/fél/kettős jelöltek: {values} BPM. A minőség a periodicitást méri, és nem garantálja a zeneileg megfelelő tempót."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Megőrzött hangmagasság: tempó 75–150%, kimenet 8–192 kHz. Ellenőrizze a BPM és a fedélzeti értékeket."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Ez a pakli követi a kiválasztott tempómester BPM- és ütemfázisát. Megfelelő konstans beatgrid szükséges."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "A beatgrid áthelyezése 10 ms-mal korábban"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "A beatgrid áthelyezése 10 ms-mal későbbre"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Az aktuális fedélzeti pozíció beállítása első ütemként"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Első ütem: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Kattintson ide, hogy beállítsa a hot cue-t az aktuális pozícióban. Kattintson a jobb gombbal a cue menü megjelenítéséhez."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Kattintson a cue lejátszásához. Kattintson a jobb gombbal a beállításhoz, törléshez, átnevezéshez vagy színezéshez."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Itt állíthatja be a jelet"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Állítsa be a hurokindítást az aktuális fedélzeti pozícióban"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Állítsa be a hurok végét és engedélyezze a hurkot"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Ez a művelet nem érhető el az aktuális pakli értékekkel."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "A fedélzet állapota megváltozott. Nyissa meg újra a műveletet."
+    },
+    {
+      "key": "dj.deck",
+      "text": "{deck} fedélzet"
+    },
+    {
+      "key": "dj.load",
+      "text": "Nyomvonal betöltése…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Töltse be a hangot az {deck} deckbe"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Töltsön be egy WAV, FLAC vagy MP3 fájlt"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Nincs sáv betöltve"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Szünet"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Gain"
+    },
+    {
+      "key": "dj.low",
+      "text": "Alacsony"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Középtartomány"
+    },
+    {
+      "key": "dj.high",
+      "text": "Magas"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Öld meg"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Időablak"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Hullámforma áttekintése"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Görgető hullámforma"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Hullámforma számítása a háttérben…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "A hullámforma még nem elérhető"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Szám előkészítése…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Az audiofájlt nem sikerült betölteni vagy dekódolni."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Puffer alulfutás észlelve – ellenőrizze a hangteljesítményt."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Főkötet"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfader görbe"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Lineáris"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Egyenlő teljesítmény"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} kimenetek (DJ master + előhallgatás)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Hang előkészítése…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Vissza a DAW-hoz"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Két független fedélzet. A DAW lejátszófej változatlan marad. Kattintson egy hullámformára a kereséshez."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Állítsa le a DAW felvételt, mielőtt DJ módba lép."
+    },
+    {
+      "key": "dj.library",
+      "text": "Zenei könyvtár"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Mappa hozzáadása…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Betöltés az A fedélzetre"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Betöltés a B fedélzetre"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Időtartam"
+    },
+    {
+      "key": "dj.key",
+      "text": "Kulcs (tag *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Keresés · {count} sávok"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} sávok · * ellenőrizetlen címke"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} sávok · hiányos index"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Szűrő"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Késleltetés"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Reverb"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Fedélzeti effektusok"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Az effektlánc megváltoztatásához mindkét paklit szüneteltesse."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Az effektus nem érhető el – ellenőrizze a hozzárendelést és a késleltetést."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Effektusok előkészítése…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Késés kompenzáció: {frames} minták · Akár 64 vezérlő effektenként"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Kimenetek / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Master kimenetek"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Fejhallgató kimenetek"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Nem elérhető"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Minden MIDI csatorna"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 letilt"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Fordított irány"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Válasszon külön elérhető sztereó párokat."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Indítsa el az audioeszközt: Beállítások → Hang."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "A független cue-hoz legalább négy aktív kimenetre van szükség."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "A mesterpár nem elérhető: az első pár használata."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "A mester és a cue külön kimenetet használ."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Fejhallgató"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Előzetes meghallgatás"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Előhallgatási pont"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ ülés"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Rekord mix…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Mix exportálása…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Felvétel: {seconds} s · {frames} minták írva"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Fájlművelet: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "A DJ-fájl művelete meghiúsult. Ellenőrizze az elérési utat, az engedélyeket és a szüneteltetett fedélzeteket."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Elveti a nem mentett DJ beállításokat, és betölti a kiválasztott munkamenetet?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Mindkét paklit szüneteltesse a mentéshez vagy a betöltéshez."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Vágási frekvencia"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Felüláteresztő (0 = aluláteresztő)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Nedves keverék"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Késleltetési idő"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Visszajelzés"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Szoba mérete"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Csillapítás"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Hang…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "A felvétel hibával fejeződött be. Ellenőrizze a WAV- és audioeszközt."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "A DJ munkamenet nem mentett beállításokkal rendelkezik. Eldobni és bezárni?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Dobja el és zárja be"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "A panel átméretezése (nyílbillentyűk)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ elrendezés"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Teljesítmény"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Könyvtár"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Keverjük össze"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Kivágás"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Belmagasság"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Lejátszási listák"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Év"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Értékelés"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Megjegyzés"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Fájl elérési útja"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Az elemzés állapota"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analízis szűrő"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Minden szám"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Elemezve"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Bizonytalan / függőben"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Új lejátszási lista"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Másolat készítése"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Előállítás"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Előzmények"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Pályagyűjtés"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Hozzáadás…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Lépés felfelé"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Mozgás lefelé"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – másolás"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "A szerkesztés nem alkalmazható"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Indítsa el az automatikus keverést"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Állítsa le az automatikus keverést"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Folytatás"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Ugrás a következőre"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Vegye át"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Átmeneti profil"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Átmeneti hossz"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Egyszerű fade"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → intro"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Hurok átmenet"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Energiaátmenet"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "Az {count} üt"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Másodperc"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Mérkőzéstempó"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Energiaszint illesztése"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "A független keverék előnézete nem érhető el"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automatikus keverés kikapcsolva"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Lejátszás"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Következő szám előtöltése"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Átmenet kész"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Átmenet"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Az automatikus keverés szünetel"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "A lejátszási lista kész"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Az Automix figyelmet igényel"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Most: {current} / Következő: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Keverés: {point} s / {seconds} s / konfidencia {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Biztonságos szabványos fade"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "A kézi vezérlések elsőbbséget élveznek"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "A fedélzet kézzel elfoglalva"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Az első aktív szűrőbetét levágása; szűrő hozzáadása FX-ben"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Vissza 4 ütem"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Előre 4 ütem"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Következő lejátszás"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Nem áll rendelkezésre megbízható hangelemzés"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Bizonytalan ütemrács"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Túl nagy a tempókülönbség"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "A short track vagy mix pont már elérve"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "A szinkronizálás, hurok vagy nyújtás nincs biztonságosan előkészítve"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "A pálya véget ért"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM különbség {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Automix belmagasság"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Rendező"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Keverő"
+    },
+    {
+      "key": "view.combined",
+      "text": "Rendező + Keverő"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Csatorna szélessége"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Aktív nézet; a preferenciát nem sikerült menteni."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Meghallgatás"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Meghallgatási akciók…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Meghallgatási sebesség"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Megjegyzés sormagasság; Alt + egérgörgő"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "A létrehozásról"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Mozgásról"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Kiválasztáskor"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Meghallgatás nem érhető el: ellenőrizze a hangot és a hangszert."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Meghallgatás: először engedje el a fenntartást."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Meghallgatás: ez a hang már szól."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Meghallgatás: a szám némításra/szólóra némítva."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont szerkesztő"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont-szerkesztő…"
+    },
+    {
+      "key": "sf.export",
+      "text": "SF2 exportálása…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Vizsgálja meg az SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Vissza a szerkesztéshez"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Készítse elő az előnézetet"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI to SoundFont előnézet"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Műszerek és zónák"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Előbeállítások"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 ellenőrzés"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Műszer"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Minta"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Előre beállított"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Bank (0-128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI program (0-127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Gyökérkulcs (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Hangolás (félhangok)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Finomhangolás (cent)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Erősítés (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Minta indítása"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Minta vége"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Hurok indítása"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Hurok vége"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Késleltetés (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Támadás (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Tartás (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Csökkenés (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Fenntartott csillapítás (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Kiadás (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Hurok mód"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Folyamatos"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "A kulcs elengedéséig"
+    },
+    {
+      "key": "sf.generators",
+      "text": "További SF2 generátorok (szám=érték; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2 paraméterek natív egységekben, pl. szűrő 8=12000; rezonancia 9=40. Az érvénytelen vagy ismétlődő bejegyzéseket a rendszer elutasítja."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Érvénytelen generátor: use number=value;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Minták importálása…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Nincs elérhető minta"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM beágyazott; eredeti változatlan marad."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Válasszon ki több műszert a Ctrl-kattintással és alkalmazza. A MIDI programok nulla alapúak. A 128-as bank a GM ütős bankja. Minden előbeállításhoz egyedi bank/program párra van szükség."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-kattintás: több műszer kiválasztása ehhez az előre beállított beállításhoz."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "A SoundFont szerkesztési projekt nem mentett módosításokat tartalmaz."
+    },
+    {
+      "key": "sf.discard",
+      "text": "A változtatások elvetése"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "A szerkesztő időközben megváltozott. Kérjük, próbálja újra."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 ellenőrzés: csak olvasható"
+    },
+    {
+      "key": "sf.working",
+      "text": "SoundFont előkészítése…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont előnézet készen áll"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont szerkesztési projekt"
+    },
+    {
+      "key": "sf.error",
+      "text": "Megjegyzés"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "A SoundFont szerkesztési projekt mentése nem sikerült. Mégse a visszatéréshez és a SoundFont szerkesztőbe való mentéséhez, vagy a bezáráskor elveti a módosításokat."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Dobja el és zárja be"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Ez a kimeneti fájl létezik. Kifejezetten lecseréli?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Távolítsa el a fel nem használt mintákat"
+    },
+    {
+      "key": "parts.add",
+      "text": "Alkatrész hozzáadása"
+    },
+    {
+      "key": "parts.up",
+      "text": "Lépés felfelé"
+    },
+    {
+      "key": "parts.down",
+      "text": "Mozgás lefelé"
+    },
+    {
+      "key": "parts.name",
+      "text": "A kísérő rész neve"
+    },
+    {
+      "key": "parts.role",
+      "text": "Harmónia és átültetés szerepe"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Dobok / ütőhangszerek"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Basszus"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Akkordkíséret"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Pad / Sustain"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Kifejezés / arpeggio"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Dallamkíséret"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Alkatrész-módosítás alkalmazva."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Mintacsúcs / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Erősítés után, EQ és FX, faderek előtt. RMS: 300 ms. Csúcstartás: 1,5 s. Piros: túlterhelés. Kattintson a tartás és a rögzítés visszaállításához."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Lejátszási lista megnyitása…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Lejátszási lista mentése"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Lejátszási lista mentése másként…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Lejátszási lista használata várólistaként"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Lejátszási lista indítása"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "A teljes kiválasztott lejátszási listát egy új Automix sorba másolja. A lejátszási lista megmarad."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "A teljes lejátszási listát a várólistába másolja, és elindítja az Automixet. Legalább két címre, egy aktív audioeszközre és elérhető deckekre van szükség."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Elindítja az Automix sort. Először használja a „Lejátszási lista használata várólistaként” lehetőséget a lejátszási lista másolásához."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Az Automix nem indulhat el: a sor üres. Lejátszási lista másolása vagy címek hozzáadása."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Az Automix nem indul el: nincs aktív audiokimeneti eszköz. Indítsa el az audiomotort."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Az Automix nem indul el: először engedélyezze a DJ módot."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Az Automix még nem indulhat el: a pakli effektusok készülnek. Várjon röviden, és próbálja újra."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Az Automix már fut. Álljon meg, mielőtt új futást kezdene."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Az Automix bezár. Új futás most nem indulhat el."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Egy fedélzet még mindig betöltés alatt áll. Várja meg, amíg az előkészítés befejeződik."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "A szükséges fájlmappa nincs jóváhagyva. Ellenőrizze a hozzáférési jogosultságokat."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Egy címet nem sikerült betölteni. Ellenőrizze annak elérési útját, elérhetőségét és hangformátumát."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "A sor megváltozott. Állítsa le az Automixet, és indítsa újra a kívánt sorrendben."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "A hangtovábbítás elakadt. Ellenőrizze a forrást és az audioeszközt, majd indítsa újra."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Először válasszon ki egy lejátszási listát."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "A Playlist Automixnek legalább két címre van szüksége. További címek hozzáadása."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Állítsa le a futó vagy szüneteltetett Automixet, mielőtt lecserélné a várólista."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "A teljes lejátszási lista sorrendben a várólista lett bemásolva."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Lejátszási lista másolva; Automix indítás kérve."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Lejátszási lista fájl mentve."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Lejátszási lista fájl megnyitva. A deckek és a lejátszás az Ön irányítása alatt marad."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "A lejátszási listának nincs fájl elérési útja"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Lejátszási lista fájl feldolgozása…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "A lejátszási lista fájl nem olvasható. Ellenőrizze az utat és a hozzáférést."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "A lejátszási lista fájl érvénytelen vagy sérült. Az aktuális lejátszási lista megmarad."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Ez a lejátszási listafájl verziója nem támogatott."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "A kimenet létezik. Erősítse meg kifejezetten a cserét, vagy válasszon másik nevet."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "A mentett fájl az OpenDAW-on kívül módosult. Használja a Mentés másként lehetőséget egy másik névvel."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "A fájlkérés során megváltoztak a DJ adatok. Ellenőrizze a kijelölést, és próbálja újra."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Ehhez a lejátszási listához először használja a Mentés másként lehetőséget."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Elérte a lejátszási lista vagy a cím korlátját. Egy lejátszási lista legfeljebb 64 címet tartalmazhat."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "A kimeneti mappa vagy elérési út nem érhető el. Válasszon ki egy meglévő írható mappát."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "A kimenet hangforrásként hivatkozik, és nem írja felül."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Lejátszási lista fájl kérése törölve."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "A kérést nem sikerült befejezni. Ellenőrizze a fájl elérési útját és az aktuális DJ állapotot."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Sor: {count} címek"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Az automatikus keverés szünetel: a hangkimenet már nem elérhető. Ellenőrizze az eszközt és indítsa újra."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Az áramforrás megszakadt. Az Automix a pufferelt következő címre halványul."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Az átmenetet nem lehetett előkészíteni vagy elindítani. Ellenőrizze a paklit és a címhatárokat, majd indítsa újra az Automixet."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Ez a házigazda"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Másik gazdagép hozzáadása | Host LAN IP | függetlenül megerősített SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Csatlakozott gazdagépek / mért hálózati állapot"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "Gazdagép LAN-IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "Az SHA-256 ujjlenyomatot a felhasználó függetlenül megerősítette"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "A másik gazdagép nyilvános JSON-párosítási kártyája"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Másolja az SHA-256-ot"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Párosítási JSON másolása"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Paszta"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "JSON beillesztése"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Párosítási fájl megnyitása…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Tanúsítvány ellenőrzése"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Megbízható házigazda…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Az SHA-256-ot egy független, megbízható csatornán keresztül hasonlítottam össze."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "Ugyanabból az átvitelből származó JSON és SHA-256 nem független bizonyíték. Hasonlítsa össze az SHA-256-ot közvetlenül a másik gazdagépen vagy egy külön megbízható csatornán keresztül. Az importálás nem ad bizalmat."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Tanúsítvány ellenőrizve. Erősítse meg a független SHA-256 összehasonlítást, majd bízzon a gazdagépben."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "A párosítási adatok túllépik a 12 288 UTF-8 bájtos korlátot."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Érvénytelen JSON. Válasszon ki egy nyilvános UTF-8 párosítási kártyát."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Nem támogatott párosítási formátumú verzió."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Rossz gazdaszerep. A mesternek munkásadatokra van szüksége; egy dolgozónak törzsadatokra van szüksége."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Csak nyilvános párosítási mezők és nyilvános tanúsítvány megengedett. Ne importáljon privát kulcsokat vagy ismeretlen mezőket."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "A tanúsítvány, a csomópontazonosító vagy az SHA-256 érvénytelen vagy nem egyezik. Másolja újra a nyilvános párosítási kártyát a másik gazdagépen."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Először kifejezetten erősítse meg a független SHA-256 összehasonlítást."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Függetlenül megerősített SHA-256 nem egyezik a tanúsítvánnyal."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Adja meg a pontos privát hoszt LAN IPv4 címét."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Ez a csomópontazonosító nem adható hozzá másik gazdagépként."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "A gazdagép már párosítva, a duplikált IP-cím vagy a gazdagép korlátja elérve."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Erősítse meg a gazdagép megbízhatóságát helyileg"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Bizalom"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Mégse"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "A párosítási adatok, szerepkör vagy engedélyek megváltoztak. Ellenőrizze és erősítse meg újra."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Helyi megerősítés után mentve a gazdagép. Engedélyezze a kapcsolatot külön."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "A jelenlegi nyilvános gazdagép-tanúsítvány nem kész vagy érvénytelen."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 másolva."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Nyilvános párosítási JSON másolva."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "Az SHA-256-nak pontosan 64 hexadecimális karaktert kell tartalmaznia a kivágás után."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 beillesztve. Független összehasonlításra továbbra is szükség van."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Előnézet: {name} | Csomópont azonosító: {id} | Szerep: {role} | OS: {os}\n Tanúsítvány ujjlenyomata a JSON-ból számítva: \n{hash}\nNem ellenőrzött címjavaslat: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Nem sikerült megnyitni egy nyilvános helyi .json fájlt olvasásra."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "A vágólap üres vagy nem érhető el. Próbálja újra, vagy használjon párosítási fájlt."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Párosítás"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Házigazdák és munkák"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "A kiválasztott IP hozzáadása az engedélyezési listához…"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Pontos társ IP engedélyezése helyileg"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Csak ezt a közvetlenül elérhető privát IP-t adja hozzá a /32-hez. Ez nem változtat a tűzfalszabályon, és nem engedélyezi a gazdagépet."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Engedélyezze ezt az IP-t"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Közvetlenül elérhető privát LAN IP-címre és az engedélyezési listán szereplő helyiségre van szükség."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "A konfiguráció megváltozott vagy frissítés függőben. Tekintse át az aktuális állapotot, és próbálkozzon újra."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "A változtatás érvényesítése és atomi alkalmazása."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Gazda mentve; Az IP még nem engedélyezett. Engedélyezze a pontos IP-címet helyileg a Gazdagépek és feladatok alatt."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "A peer szerkesztések megőrzik a többi TLS-munkamenetet. A globális hálózati szerkesztések újraindíthatják a munkameneteket."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "Az IP-címet engedélyezőlista vagy közvetlen LAN-útvonal blokkolja"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Válasszon ki egy csatlakoztatott, kompatibilis dolgozót."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Párosítási fájl mentése…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Nyilvános párosítási fájl mentve: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Nem sikerült biztonságosan menteni a párosítási fájlt. Válasszon egy írható mappát és egy .json fájlt; a meglévő fájlok felülírási megerősítést igényelnek."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Lecseréli a párosítási fájlt?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Az „{name}” fájl már létezik. Lecseréli a jelenlegi nyilvános párosítási kártyára?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Cserélje ki"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "A megerősített gazdagép szerepkör vagy nyilvános párosítási kártya megváltozott. Nyissa meg újra a mentési párbeszédpanelt."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Klaszter"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Fürtgazdagép sávja"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Munkavállaló kiválasztása"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Automatikus kiválasztás"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Futtassa helyben"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Dolgozó"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Csatlakoztatva"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Munkatárs nem elérhető. A mentett hozzárendelés megmarad. Válasszon másik dolgozót, vagy futtassa kifejezetten helyileg."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Offline forrásfájl elemzés"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "A forrásfájl helyi elemzése"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "A mentett projekt offline megjelenítése…"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Munka állapota"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Nyitott gazdagépek és munkák"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Válassza ki a fürt gazdagépét az offline feladatokhoz…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Nincs gazdagép hozzárendelés – helyi"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Még nincsenek offline munkák. Kattintson a jobb gombbal az összes feladat ellenőrzéséhez."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Hiba"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Bezárás"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Az offline munkákat csak a helyi mester küldheti be, vagy önálló módban."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "A gazdagép sáv már nem tartozik az aktuális projekthez."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 feladat elutasítva. Ellenőrizze a dolgozót, a szerepkört, az erőforrásokat vagy a sort."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 eredmény érvényesítve. Az elemzés a teljes forrásfájlt lefedi; klip és az eredeti változatlan marad."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Korábbi eredmény: a klip megváltozott vagy eltávolítva a benyújtás óta. Nincs automatikus alkalmazás."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Sorban"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Előkészítés"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Átadás"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Futás"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Befejezve"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Sikertelen"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Törölve"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "A munkás elveszett"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Képességek függőben"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Hitelesítve"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "A szinkronizálás készen áll"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "A számítás inkompatibilis"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Fürt fősávja"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Munkásmester pálya"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Gazda szubmix"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "A gazdagép fő sávjának felajánlása az összekapcsoláshoz"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Felkínált gazdagép mestersáv összekapcsolása…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Master paraméterek használata; helyben megtartja a korábbi állapotot."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Hozzon létre egy új dolgozó fő sávot"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Paraméterek összekapcsolásának megszüntetése (adatok megőrzése)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Nyitott automatizálási sáv"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Gyerek számok összecsukása"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Pályaszín"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Megosztott szint: 0 dB = 1; nyereséget alkalmazunk a dolgozói szubmixnél."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "A hangerő és az automatizálás szinkronizálva"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Szinkronizálás"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Szinkronizálási ütközés – a helyi piszkozat megmarad"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "A dolgozó megszakadt – az adatok megmaradtak"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Paraméterhivatkozás inaktív"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "A dolgozó nem érhető el, vagy nem támogatja ezt a hivatkozást"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "A csatlakoztatott társ nem támogatja a szükséges Live/Render képességet."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Ez a számkötés még nincs megerősítve. Egy meglévő összerendelés szinkronizálása folyamatban van; új kötést kell elfogadni a dolgozón."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "A mester és a dolgozó különböző hangmotor-változatokat használ. Indítsa el ugyanazt a kiadási buildet mindkét számítógépen."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Az összerendelés érvényes, de a dolgozói hangfeldolgozás nem indulhatott el. Ellenőrizze a dolgozó beépülő moduljait és hangforrásait, majd indítsa újra a Live-ot."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Link megváltozott – válassza ki újra"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Helyi vezérlési gesztus aktív – a szinkronizálás vár"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Érvénytelen paraméterhivatkozás elutasítva"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "A mentett gazdagép-azonosító nem egyezik"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Nem érhető el ehhez a gazdagép szerepkörhöz"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Elérte a párhuzamos gazdagép hivatkozási korlátját"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Az ütközést nem lehet megtartani – a felülírás blokkolva"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Elérte a verziókorlátot – hozzon létre egy új hivatkozást"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Az élő mód még nem érhető el"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Renderelési mód / offline"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "A renderelés elavult"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Kombinált MIDI/audio sáv"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Dupla kattintás: pont · Húzás: idő/érték · Shift-húzás: tartomány · Ctrl/Cmd+C/X/V: másolás/kivágás/beillesztés"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Ki"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Élőben"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Render"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Klaszter lejátszás"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – dupla kattintással megnyílik a zongoratekercs"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Hang"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "A renderelés elavult"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "{progress}% renderelés"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Élő puffer {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "A fürt lejátszás még nem érhető el ehhez a kapcsolathoz."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "A feldolgozás sikertelen – a meglévő hang megmarad."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Remote Host-LAN-IP / SHA-256 tanúsítványból (nem független bizonyíték)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "SHA-256 ujjlenyomat a tanúsítványból számítva"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Exportálás előtt válasszon egy elérhető fizikai LAN-interfészt az aktuális IPv4-címével."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Ehhez a peer IP-hez nem létezik közvetlen útvonal helyi fizikai LAN interfészen keresztül. Ellenőrizze a peer IP-t és a helyi hálózatot."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Egy meglévő Peer-IP/CIDR bejegyzés érvénytelen. Javítsa ki az importálás előtt; a meglévő bejegyzések megmaradnak."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "A Peer-IP/CIDR lista megtelt. A szükséges /32 javaslat nem adható hozzá; a meglévő bejegyzések megmaradnak."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP – engedélyek vonatkoznak erre az alkalmazás-munkamenetre"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Törlés/elvetés/felülírás engedélyezése"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Mappa hozzáadása..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "A projektek betölthetik mentett műszereiket/bővítményeiket. Az új fájlcélhelyeknek a kiválasztott mappában kell lenniük. Nincsenek shell parancsok."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Engedély a pusztító MCP műveletekhez, beleértve a nem mentett projektek elvetését és a meglévő fájlok felülírását."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Mappa engedélyezése külső projekt- és MIDI-fájlok eléréséhez"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "A helyi Unix socket csak erre a felhasználóra figyel."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "A helyi nevű cső erre a Windows felhasználóra figyel."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "Az AI-kliens elindítja az MCP-kiszolgálót; nincs állandó folyamatfigyelő.\nClients = nemrégiben aktív helyi szerverpéldányok, nem igényelt élő kapcsolat.\nAz engedélyek módosítása visszavonja az írási bérletet és a régi kérések időszakait."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Visszajelzés"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Példányok a kiválasztott gazdagépen | Paraméterek, automatizálás és állapotbeállítások"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Állapot előre beállított név"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Megnyitja a natív beépülő modul ablakát a célgépen. A távoli képek/bevitel kifejezett engedélyt igényel. Használjon paramétervezérlőket a nem támogatott megjelenítőkhöz."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "A gazdagép/dal átdolgozása elavult. Visszajelzés frissítése."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| A paramétervezérlés továbbra is elérhető"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Távoli változat megváltozott. A tervezet itt megmarad; Az újratöltés kifejezetten elveti."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "A gazdagép megváltozott az importálás során. A tervezet megmarad; Újratöltés eldobja."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Offline – csak olvasható"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Várakozás a gazdagépre/jóváhagyásra"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Fürtprojekt megnyitása a mesteren"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Cluster dal megnyitása"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Cluster dal bezárása"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Vannak nem mentett módosítások. A következő projekt résztvevői együtt váltanak:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "A változtatások elvetése és folytatás"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Erősítse meg az eldobást minden résztvevőnél"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automatikus megerősítéssel"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "A mentett hozzárendelések a dalhoz tartoznak. Az új tengelykapcsolókhoz ki kell választani; a bizalom külön marad."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Válassza ki a hozzárendelést"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Erősítse meg a hozzárendelést"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "A dal megváltozott a kiválasztás során. Válassza ki újra a tengelykapcsolót."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automatikus megbízható gazdagépekhez"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automatikus az új beépülő modulok megerősítésével"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Távoli ablak automatikus megnyitása"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER – Gazda kiválasztása"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Nem állnak rendelkezésre engedélyezett fürt gazdagépek"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "A folyamat leállítása nincs megerősítve"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Törlés kérve – a felmondás megerősítése"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "A szkennelés és a beépülő modulok betöltése független műveletek."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Automatizálás megjelenítése/elrejtése a sáv alatt"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "A kiválasztott mester automatikus összerendelések létrehozásának engedélyezése"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Az összes automatikus kötési engedély visszavonása"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Az automatikus kötés nem engedélyezett: helyileg engedélyezze a dolgozón"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Csak olvasható"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Minden írás megerősítése"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Műveletcsoportok engedélyezése ügyfél-munkamenetenként"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Vágányok / szállítás"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klipek"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Keverő / automatizálás"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Műszerek / bővítmények"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Klaszter"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projektek/fájlok"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Ellenőrzött csoportok engedélyezése a kiválasztott munkamenethez"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "A kiválasztott művelet egyszeri engedélyezése (60 másodperc)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "A kiválasztott művelet elutasítása"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP kapcsolat: csak olvasható"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP kapcsolat: DAW jogosultság szükséges"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Gazdaváltás"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Offline: a mentett kötés megmarad"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Gazda kiválasztva: kötés függőben"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Gazda kiválasztva: nincs dolgozó busz"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Helyileg engedélyezett új automatikus kötések"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Fő automatizálás"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Kötés függőben: kézi elfogadás a dolgozón"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Csoportok írása engedélyezett"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Nincs engedélyezett írási csoport"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW mód:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "A gazdagép nem jogosult a fürthöz való hozzáféréshez"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Ellentmondó kötelező érvényű: felülvizsgálat a dolgozóról"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Teljes vezérlés engedélyezése MCP-n keresztül"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Automatikus csatlakozás indításkor"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "A korábban engedélyezett fürt-összerendelések automatikus visszaállítása"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Engedélyek mentése"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Mentett és aktuális engedélyek visszavonása"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "A tartós engedélyek az operációs rendszer felhasználójának ellenőrzött programjaira vonatkoznak. A megváltozott programfájlok új támogatást igényelnek. A gazdagép-engedélyek a TLS-identitáshoz vannak kötve."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Válassza ki a párosított mestert vagy dolgozót"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Engedélyezze a teljes vezérlést, és először válassza ki az engedélycsoportokat."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Az engedélyek folyamatosan mentve."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Nincs mentve: válasszon egy ellenőrzött írható klienst vagy párosított gazdagépet."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "A jelenlegi és mentett engedélyek visszavonva. A fürtvezérlés leválasztva; automatikus kapcsolat letiltva."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "A jelenlegi engedélyek visszavonva; a tartós mentés nem sikerült. Próbálja újra az újraindítás előtt."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "A program azonossága ellenőrizve"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Csak munkamenet-támogatás"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Mentve: {clients} kliensek, {peers} gazdagépek"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Csatlakoztatva"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Megszakadt"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "A TLS-azonosság hitelesítve"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Nincs hitelesítve"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – munkamenet-engedélyek és mentett engedélyek"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Mentett támogatások visszaállítása újraindításkor"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Csak ez az alkalmazás-munkamenet; még nincs mentett tartós támogatás"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Szinkronizált"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Klaszter kötött"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Még nincs fürtkötés"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "A tulajdonos megerősítette: {version} átjáró, {groups} engedélycsoportok"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Adja meg mind az öt zenei csoportnak munkáskötést. A fájlengedélyek külön maradnak."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Hangszerek és SoundFonts szerkesztése"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Explicit mentés a kiválasztott klienshez vagy gazdagéphez. Lehetővé teszi a katalógusba sorolt ​​hangszereket és előbeállításokat, beleértve a cserét is. A fájlrendszer elérési útjai, telepítései és törlései külön védelmet élveznek."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Ez a nézet nem tartalmaz számokat. Adjon hozzá egy hang- vagy MIDI-sávot."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Ennek a dolgozónak nincsenek nyomai a megerősített projektállapotban. A Home a mester elrendezést mutatja; a fürt gazdagép sávja külön kötés."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "A dolgozó állapota betöltődik vagy nincs megerősítve. Ellenőrizze a kapcsolat és az engedély állapotát fent."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Munkavállalói nézet: a gazdagép megerősített projektállapota. Otthon: helyi mesterrendezés. Fürtgazda pálya: egy megerősített összerendelés vetítése a mesterben."
+    },
+    {
+      "key": "language.search",
+      "text": "Nyelvek keresése név vagy területi beállítás alapján"
+    },
+    {
+      "key": "language.none",
+      "text": "Nincs megfelelő nyelv"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} telepített nyelvek"
+    },
+    {
+      "key": "language.local",
+      "text": "A megjelenítési nyelv a telepítés helyi nyelve, beleértve a távoli nézeteket is."
+    },
+    {
+      "key": "about.title",
+      "text": "Az OpenDAW-ról"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Elosztott digitális audio munkaállomás"
+    },
+    {
+      "key": "about.version",
+      "text": "Termék verzió"
+    },
+    {
+      "key": "about.build",
+      "text": "Fejlesztési felépítés"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Ez a build nem biztosítja"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platform"
+    },
+    {
+      "key": "about.languages",
+      "text": "Elérhető nyelvek"
+    },
+    {
+      "key": "about.features",
+      "text": "Létrehozása, elrendezése és csatlakoztatása"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Audio és MIDI produkció hangszerelővel és zongoratekerccsel"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Keverő, pályaautomatizálás és mesterautomatizálás"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 hangszerek és effektek; SF2/SF3 SoundFonts"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Elosztott feldolgozás Windows, Linux és macOS gazdagépek között"
+    },
+    {
+      "key": "about.remote",
+      "text": "Kétirányú távirányító explicit cél-host engedélyekkel"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP interfész, metronóm, szállítás és középre állított lejátszófej következik"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Engedélyek és elismerések"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 vagy kereskedelmi feltételek. A komponenslicencek nem engedélyezik újra a teljes projektet. Tekintse meg a mellékelt licencfájlokat."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). A teljes tájékoztatók a csomagban találhatók."
+    },
+    {
+      "key": "about.copy",
+      "text": "Verzió és diagnosztika másolása"
+    },
+    {
+      "key": "about.copied",
+      "text": "A verzió és a diagnosztika átmásolva."
+    },
+    {
+      "key": "about.privacy",
+      "text": "A diagnosztika csak a build-re, a platformra és a nyelvre vonatkozó információkat tartalmaz."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronóm"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Kattintson: célgazda"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Kattintás: elnémítva"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Játssza le a kattintást a célállomás hangkimenetén. Nincs hálózati kattintás vagy exportálás. A többi gazdagép külön némítása."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Követés bekapcsolva"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Követés kikapcsolva"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Követés folytatása"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Központosítsa a lejátszófejet. Kézi navigációs szünetek következnek; folytatás itt."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Projekt tempója"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "A lejátszófejnél aktív tempótérkép; az alaptempó le van zárva. Lásd a MIDI dal információit."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Projekt alaptempó; nincs aktív tempótérkép"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Időjel-számláló"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Időaláírás nevező"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Hurok"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Hurok engedélyezése vagy letiltása"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = pozíció"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = pozíció"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "BE/KI, és keresse a Bar:Beat:Tick használatát 960 PPQ-val."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Másodperc"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Ütem:Ütés:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Időkijelzési formátum"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Lejátszás"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Leállt"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Az audiomotor zárva"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Szinkronizált"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Parancs függőben"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Konfliktus"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Újraszinkronizálás"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Újratöltés"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Elrendezés"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Műszerek"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Ez a távoli nézet csak olvasható."
+    },
+    {
+      "key": "menu.language",
+      "text": "Nyelv"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Keresés az összes nyelven…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Csoportok"
+    },
+    {
+      "key": "view.session",
+      "text": "Munkamenet / jelenetek"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Submix csoport létrehozása"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI-/hangjel-diagnosztika"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Offline másolat. A MIDI-adatok és hangszer-hozzárendelések változatlanok."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Csak olvasás|Zeneszerkesztés|Produkció|Egyéni"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Új fájlok létrehozása az engedélyezett mappákban"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Meglévő projektfájlok felülírása"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Kijelölt kliens visszavonása"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI-bemenet|Hangszer betöltve|Érvényes preset|MIDI feldolgozva|Hangszerhang|Keverőhang|Masterhang|Hangeszköz"
+    },
+    {
+      "key": "help.manual",
+      "text": "Felhasználói kézikönyv"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "A felhasználói kézikönyv nem található.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "A kézikönyv nem nyitható meg az alapértelmezett alkalmazással.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "A német kézikönyv hiányzik. Az angol változat nyílt meg.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP-munkamenet inaktivitási ideje (perc)"
+    }
+  ]
+}

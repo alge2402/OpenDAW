@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "cs-CZ",
+  "nativeName": "Čeština",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Soubor"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Upravit"
+    },
+    {
+      "key": "menu.view",
+      "text": "Pohled"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Skladby"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klipy"
+    },
+    {
+      "key": "menu.options",
+      "text": "Možnosti"
+    },
+    {
+      "key": "menu.help",
+      "text": "Nápověda"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Režim"
+    },
+    {
+      "key": "language.title",
+      "text": "Jazyk"
+    },
+    {
+      "key": "language.settings",
+      "text": "Nastavení / Jazyk…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Jazyk se použije okamžitě a uloží se pro tohoto uživatele."
+    },
+    {
+      "key": "language.saved",
+      "text": "Jazyk uložen."
+    },
+    {
+      "key": "language.error",
+      "text": "Jazyk aktivní; předvolbu nebylo možné uložit."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} ze zpráv {total}"
+    },
+    {
+      "key": "common.open",
+      "text": "Otevřít…"
+    },
+    {
+      "key": "common.save",
+      "text": "Uložit"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Uložit jako…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Zrušit"
+    },
+    {
+      "key": "common.close",
+      "text": "Zavřít"
+    },
+    {
+      "key": "common.apply",
+      "text": "Použít"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Obnovit"
+    },
+    {
+      "key": "common.undo",
+      "text": "Zpět"
+    },
+    {
+      "key": "common.redo",
+      "text": "Znovu"
+    },
+    {
+      "key": "common.delete",
+      "text": "Smazat"
+    },
+    {
+      "key": "common.add",
+      "text": "Přidat"
+    },
+    {
+      "key": "common.remove",
+      "text": "Odebrat"
+    },
+    {
+      "key": "common.copy",
+      "text": "Kopie"
+    },
+    {
+      "key": "common.paste",
+      "text": "Pasta"
+    },
+    {
+      "key": "common.rename",
+      "text": "Přejmenovat"
+    },
+    {
+      "key": "common.name",
+      "text": "Název"
+    },
+    {
+      "key": "common.title",
+      "text": "Název"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Zapnuto"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Vypnuto"
+    },
+    {
+      "key": "common.none",
+      "text": "(žádný)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automaticky"
+    },
+    {
+      "key": "common.start",
+      "text": "Start"
+    },
+    {
+      "key": "common.stop",
+      "text": "Zastavit"
+    },
+    {
+      "key": "common.reset",
+      "text": "Resetovat"
+    },
+    {
+      "key": "common.settings",
+      "text": "Nastavení"
+    },
+    {
+      "key": "common.preview",
+      "text": "Náhled"
+    },
+    {
+      "key": "common.load",
+      "text": "Zatížení"
+    },
+    {
+      "key": "common.import",
+      "text": "Import"
+    },
+    {
+      "key": "common.export",
+      "text": "Export"
+    },
+    {
+      "key": "file.new",
+      "text": "Nová píseň Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Otevřít… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Uložte Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Importovat soubor MIDI…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Exportovat SMF typ 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Exportovat SMF typ 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Informace o skladbě…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Exportovat zvuk…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Vrátit zpět Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Znovu Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Sledovat přehrávací kurzor"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Sledovat přehrávací hlavu (pozastaveno – pokračovat)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Následujte: pravý okraj"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Zobrazit mixér"
+    },
+    {
+      "key": "view.compact",
+      "text": "Kompaktní mixér"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Expandovaný mixér"
+    },
+    {
+      "key": "view.automation",
+      "text": "Upravit automatizaci trasy…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Pracovní prostor"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klasika"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Aktivujte přehrávání aranžéra"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Zastavit klipy relace"
+    },
+    {
+      "key": "view.master",
+      "text": "Hlavní stopa v Arrangeru"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Viditelný mixér"
+    },
+    {
+      "key": "view.piano",
+      "text": "Otevřít klavírní editor"
+    },
+    {
+      "key": "view.back",
+      "text": "Přepnout do pracovního prostoru"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Vytvořit zvukovou stopu"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Vytvořte MIDI stopu"
+    },
+    {
+      "key": "track.rename",
+      "text": "Upravit název stopy"
+    },
+    {
+      "key": "track.delete",
+      "text": "Smazat stopu"
+    },
+    {
+      "key": "clip.add",
+      "text": "Vytvořte MIDI klip"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Kopírovat klip"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Kopírovat klip Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Smazat klip"
+    },
+    {
+      "key": "clip.left",
+      "text": "Pohyb doleva o jednu dobu"
+    },
+    {
+      "key": "clip.right",
+      "text": "Pohyb doprava o jednu dobu"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Zkraťte jednu dobu"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Prodlužte jednu dobu"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Učiní instanci vzoru nezávislou"
+    },
+    {
+      "key": "clip.link",
+      "text": "Odkaz na vzor"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Vyberte všechny poznámky"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Vybrat všechny poznámky Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Kopírovat poznámky Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Vložit poznámky Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Smazat poznámky Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Kvantitativní poznámky Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Transponujte noty o jeden půltón nahoru"
+    },
+    {
+      "key": "piano.down",
+      "text": "Transponujte noty o jeden půltón dolů"
+    },
+    {
+      "key": "midi.information",
+      "text": "Informace o MIDI skladbě…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Značky písní…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Importovat zvukový soubor…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Nahrát zvuk (plánováno)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Nástroje / SoundFonts…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Upravit hlavní vložené efekty"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "Prohlížeč VST3 / Skenování / Nástroje…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Zvuková zařízení…"
+    },
+    {
+      "key": "options.ai",
+      "text": "Příprava AI / MCP a klastrů…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Diagnostika systému…"
+    },
+    {
+      "key": "help.about",
+      "text": "O OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Upravit…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(žádné sloty)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Vložky (Metadata)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Sends: plánované"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Nastavte hlasitost na 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automatizace v Arrangeru"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Upravit vložit metadata"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Resetovat klip / Peak Hold"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Barva stopy"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: Hlasitost"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "Učení MIDI: panorama"
+    },
+    {
+      "key": "audio.output",
+      "text": "Zvukový výstup"
+    },
+    {
+      "key": "audio.input",
+      "text": "Zvukový vstup"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Výstupní kanály"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Vstupní kanály"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Vzorkovací frekvence (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Pufr (vzorky)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Spusťte motor"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Zastavit motor"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Vypnuto (bez vstupu)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Klávesnice / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Žádné hardwarové MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI port nelze otevřít. Místo DAW portu vyberte hudební port."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Zastaveno"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akord: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Hraní doprovodu"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Spuštění synchronizace připraveno"
+    },
+    {
+      "key": "style.editor",
+      "text": "Editor stylů…"
+    },
+    {
+      "key": "style.root",
+      "text": "Kořen"
+    },
+    {
+      "key": "style.third",
+      "text": "Za třetí"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Za páté"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Sedmý"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktáva"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Chromatická"
+    },
+    {
+      "key": "style.bar",
+      "text": "Takt"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Vlastní díl"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Vzor zkopírován"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Vzor upraven"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Náhled spuštěn"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Projekt změněn: zavřete a znovu otevřete editor."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Čekání na zvukový engine/graf. Zkontrolujte nastavení zvuku; Stop se ruší."
+    },
+    {
+      "key": "export.title",
+      "text": "Export zvuku – hlavní mix / samostatné stopy"
+    },
+    {
+      "key": "export.song",
+      "text": "Celá píseň"
+    },
+    {
+      "key": "export.between",
+      "text": "Mezi IN a OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Rozsah exportu"
+    },
+    {
+      "key": "export.scope",
+      "text": "Rozsah exportu"
+    },
+    {
+      "key": "export.master",
+      "text": "Hlavní mix"
+    },
+    {
+      "key": "export.stems",
+      "text": "Samostatné stopy (stopky)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Ocas dalšího efektu (sekundy)"
+    },
+    {
+      "key": "export.flac",
+      "text": "Komprese FLAC"
+    },
+    {
+      "key": "export.format",
+      "text": "Formát zvuku"
+    },
+    {
+      "key": "export.channels",
+      "text": "Exportní kanály"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (chybí kodér)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Všechny skladby"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Vybrané stopy"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Výběr stopky"
+    },
+    {
+      "key": "export.processing",
+      "text": "Zpracování stonku"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Přípona souboru neodpovídá formátu exportu."
+    },
+    {
+      "key": "export.exists",
+      "text": "Cíl existuje. Vyberte nový název souboru nebo složky."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Příprava exportu…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Bez názvu skladby"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Nejprve vyberte alespoň jednu stopu kmene."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Umělec"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Žánr"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Rok"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Komentář"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Skladatel"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Autorská práva"
+    },
+    {
+      "key": "transport.play",
+      "text": "Přehrát"
+    },
+    {
+      "key": "transport.record",
+      "text": "Nahrávat"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Předchozí značka"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Další značka"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Přidat značku"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Neplatné IN/OUT: Bar:Beat:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Objem"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Přečteno"
+    },
+    {
+      "key": "automation.write",
+      "text": "Napište"
+    },
+    {
+      "key": "automation.off",
+      "text": "Vypnuto"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Obtok"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Prázdný"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Přejít nahoru"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Přesunout dolů"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Otevřete Editor"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Skenování"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Hledat"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Přístroj"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Prodejce"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Stav"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Cesta"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Chyba"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Zrušit skenování"
+    },
+    {
+      "key": "common.new",
+      "text": "Nové"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Duplikát"
+    },
+    {
+      "key": "common.all",
+      "text": "Vše"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Kopie"
+    },
+    {
+      "key": "common.description",
+      "text": "Popis"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategorie"
+    },
+    {
+      "key": "common.author",
+      "text": "Autor"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zóna povolena"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ zóna"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Odebrat zónu"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Naučte se rozdělení"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Zóna paže"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Obnovit MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Nejnižší poznámka (včetně)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Nejvyšší nota (včetně)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Půltóny"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Minimální rychlost"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Maximální rychlost"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Pevná rychlost"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Vstup 0 = vše"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Výstup 0 = Vstup pro shodu"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Split MIDI Poznámka"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Křivka rychlosti"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Lineární"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Měkký"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Těžký"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Opraveno"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Název zóny"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Přístrojové zóny (až čtyři)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Držte poslední akord"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Zastavit při uvolnění"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Začněte úvodem"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Spuštění synchronizace, když je povoleno"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Styl zatížení"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Soubor stylu…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Nové doprovodné skladby"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Tempo stylu"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Rekordní výkon"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Zastavit záznam"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Zavázat se k MIDI klipům"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Vyřadit a vzít"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Upravit styl…"
+    },
+    {
+      "key": "style.name",
+      "text": "Název stylu"
+    },
+    {
+      "key": "style.section",
+      "text": "Sekce"
+    },
+    {
+      "key": "style.part",
+      "text": "Část doprovodu"
+    },
+    {
+      "key": "style.bars",
+      "text": "Tyče"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI kanál"
+    },
+    {
+      "key": "style.register",
+      "text": "Zaregistrujte se"
+    },
+    {
+      "key": "style.low",
+      "text": "Nejnižší poznámka"
+    },
+    {
+      "key": "style.high",
+      "text": "Nejvyšší poznámka"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Cílový objem"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Cílová pánev"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Cílový přístroj"
+    },
+    {
+      "key": "style.transition",
+      "text": "Přechod"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Další sekce"
+    },
+    {
+      "key": "style.grid",
+      "text": "Mřížka"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Testovací akord"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Poznámka Rychlost"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktávový registr"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Chromatická 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Změnit mřížku"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmonická role"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Část povolena"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Explicitně povolit chromatické poznámky"
+    },
+    {
+      "key": "style.listen",
+      "text": "Konkurz"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Použít tempo stylu"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automaticky (hlavní / konec)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Opakujte sekci"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Klávesnice > Editor stylů"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Formát stylu"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Bar"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Upravit metadata…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Vyberte obálku…"
+    },
+    {
+      "key": "export.start",
+      "text": "Exportovat zvuk…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Zrušit export"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Vykreslování téměř v reálném čase (kompatibilita s pluginy)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Použijte Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Suché: Nástroj/Klip, Bez stopy nebo Master Processing"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Vložky kolejí, směšovač a automatizace; Žádný hlavní (výchozí)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Zpracování stopy a masteru na kmen"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Umělec alba"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Datum / rok"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Číslo stopy"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Číslo disku"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Vyberte obálku…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Sejměte kryt"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Seznam markerů"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Selekce = oblast"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Předvolby mého nástroje"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Plně znovu naskenovat vše"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Pouze oblíbené"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Jako nástroj"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Plugin povolen"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Výchozí skenování + uložené složky"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Složka…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Cesta skenování"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Znovu naskenovat záznam"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Oblíbené"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Načíst / Přiřadit"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Otevřete Editor"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Uložit stav"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Informace o skladbě"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Export zvuku"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Zvuková zařízení"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Diagnostika systému"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Přejmenovat"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Smazat stopu"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Kopie"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Smazat klip"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Zvukový vstup"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Název stopy"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Aktivujte MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanál"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Přichytávání"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Kvant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klip + pruh"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Řídicí pruhy"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll – editor MIDI not"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Pasta"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Smazat"
+    },
+    {
+      "key": "style.double",
+      "text": "Dvojitý vzor"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kvantit"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Nastavte mapování bubnu"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Zobrazit Drum Lane"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Import MIDI klipu"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Zdrojová poznámka (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Cílová poznámka v Drum VSTi, -1 = Vypnuto"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Přehrát"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Nahrávat"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Metr"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Automatizace pluginu"
+    },
+    {
+      "key": "automation.values",
+      "text": "Nastavené hodnoty"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Všechny typy"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Přístroje"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Účinky"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Na tomto kanálu není žádný plugin"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Vyberte parametr"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Najít plugin: Název / Prodejce / Kategorie"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Vlastní složka VST3 nebo jeden soubor .vst3"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Zkontrolujte podpis"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Použijte mezipaměť"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Přeskočeno"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Ověřit plugin"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Uložit registr"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Potvrďte dokončení skenování"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Dokončeno"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Zrušeno"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Připraveno"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Připravit požadavek"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 izolované předletové"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Inicializace ve frontě"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Vytvořte a inicializujte plugin"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Přidat do zvukového grafu"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Dokončeno: Zvukový graf zveřejněn"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Inicializovat okno (synchronní)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Okno připraveno"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Inicializace okna se nezdařila"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Inicializace okna zrušena"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Nízký rozsah akordů"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Vysoký rozsah akordů"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI kanál (0=vše)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Doprovodný objem"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Tempo písně"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Nástroje / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "Editor stylu OpenDAW"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Uložit skladbu OpenDAW"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Otevřete skladbu OpenDAW"
+    },
+    {
+      "key": "export.headings",
+      "text": "Rozsah / Rozsah exportu"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Název slotu"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identifikátor (Metadata)"
+    },
+    {
+      "key": "error.none",
+      "text": "Dobře"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempo musí být mezi 20 a 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Maximálně 64 příkazů na dávku."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Vyrovnávací paměť výsledků je příliš malá."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Název: 1–128 UTF-8 bajtů, žádné řídicí znaky."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Měřič: čitatel 1–32; jmenovatel 1, 2, 4, 8, 16 nebo 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Neznámý typ stopy."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Stopa nenalezena."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Klip nenalezen."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI klipy vyžadují MIDI stopu."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Neplatná hudební pozice."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Délka klipu musí být kladná a musí odpovídat časové ose."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Překročen limit velikosti projektu."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Nejsou k dispozici žádná další ID objektů."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Není co vrátit."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Není co předělávat."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Neplatná stránka: 1–128 záznamů; offset musí být platný."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Skladba změněna. Obnovte a zkuste to znovu."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Nelze číst nebo zapisovat soubor projektu."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Poškozený nebo nekonzistentní projekt OpenDAW."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Nepodporovaná verze formátu projektu."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Nedostatečná paměť; příkaz nebyl použit."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Příkaz neočekávaně selhal."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Hlasitost: 0–2, pan: -1–1, ztlumení/sólo: 0 nebo 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Neplatný parametr automatizace, čas nebo hodnota."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "V tomto zaškrtnutí již existuje bod automatizace."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Bod automatizace nenalezen."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Slot metadat efektu nebyl nalezen."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Neplatná poznámka: zkontrolujte výšku, čas, délku, rychlost a kanál."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Poznámka nebyla v tomto klipu nalezena."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "ID poznámky se v dávce vyskytuje více než jednou."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kvantizační mřížka mimo platný rozsah."
+    },
+    {
+      "key": "error.busy",
+      "text": "Fronta zvukových úloh je plná."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Import zvuku vyžaduje zvukovou stopu."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Zvukový soubor nelze dekódovat."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Služba zvukového zařízení není k dispozici."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Neplatná událost MIDI."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI událost nenalezena."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Duplicitní ID MIDI události v dávce."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Neplatná mapa tempa nebo metrů."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Poškozený soubor MIDI."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Nepodporovaná varianta souboru MIDI."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Cílový PPQ zaokrouhlí notu na nulovou délku."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Vzor nenalezen."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Skupina nenalezena."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Zvukový slot nebyl nalezen."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Instance vzoru nenalezena."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Vzor/zvuk je stále odkazován. Nejprve odstraňte reference."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Neplatná konfigurace vzoru nebo přiřazení zvuku."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Duplicitní krok v atomové dávce."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "Odkaz na SoundFont nebyl nalezen."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont se používá. Explicitně uvolnit se sinusovým nouzovým režimem."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Neplatný nástroj nebo předvolba."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Scéna nenalezena."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Neplatná scéna, přiřazení stopy nebo kvantizace."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Spuštění odmítnuto: fronta plná nebo zastaralá revize."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Neplatný popis nebo přiřazení VST3."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Slot pro plugin nenalezen."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Podporovány jsou pouze mono/stereo hlavní sběrnice."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Parametr pluginu vyžaduje stabilní ID a hodnotu od 0 do 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Plugin chybí, není připraven nebo je hostitel nedostupný."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Stav pluginu je příliš velký nebo poškozený."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Neplatný nebo nepodporovaný soubor SF2/SF3. Stávající nástroj je zachován."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont přesahuje 2 GiB mínus 1 bajt. Použijte několik menších bank."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Neplatné přednastavené ID."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Předvolba přístroje nenalezena."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Operace zrušena."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "ID třídy VST3 se neshoduje."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Předvolba vzorkovače je poškozená nebo neplatná."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Neznámá chyba."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Procházet knihovnu stylů"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Žádný MIDI klip"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akord"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Nástroje"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Analyzátor zvuku a MIDI…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Audio & MIDI Analyzer / Měření a hudební nálezy"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analyzujte zvuk"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analyzujte MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analyzujte oba"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Zvukový soubor…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "Zpráva JSON…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Zahrnout Master Mix"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Hlavní efekty na kmen"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofonní odhad výšky tónu"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Nastavit rozsah poznámek"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Celá skladba: Skladby + Master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Pouze hlavní směs"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Externí zvukový soubor"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Automaticky odhadnout klíč"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Menší"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Major"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Kvantované časování"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Časování člověka"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Volné načasování"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Tolerance časování (ticky)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI dolní / horní mez"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Všechny kategorie"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Úroveň"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frekvence"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmonie"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Problémy s přístroji"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Rady"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Historie úrovní"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Historie hlasitosti"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Frekvenční spektrum"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereo vyvážení"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Výběr stopy: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Připraveno. Vyberte rozsah a možnosti analýzy."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "není spolehlivě měřitelný"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analýza nemění noty, nástroje, automatizaci nebo parametry mixu. Hudební nálezy jsou nejisté návrhy."
+    },
+    {
+      "key": "fx.add",
+      "text": "Přidejte FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Nahradit FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Použít"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Znovu načíst"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Kompaktní / Rozšířené"
+    },
+    {
+      "key": "common.active",
+      "text": "Povoleno"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Vymazat bod"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analyzujte"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Analýza BPM…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Opravte BPM ručně"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM nastaven ručně"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Snížit BPM na polovinu"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Dvojitý BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Režim tempa/výšky"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Rychlost + výška tónu"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Zachovat pitch"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Řídicí tempo"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Synchronizace"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Zarovnání fáze rytmu…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Zde"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Horké narážky"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Horké tágo {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Smyčka"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Délka smyčky (doby)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Konec"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Kvantit"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Barva"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Přejmenovat horké tágo"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Odhad: {bpm} BPM · Kvalita {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Nejisté: {bpm} BPM · Kvalita {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Žádný spolehlivý BPM: analyzujte nebo zadejte ručně."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed mění tempo a výšku. Zachovat tempo změn výšky a zároveň udržet výšku co nejstabilnější (75–150 %)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ nastavení nelze uložit. Zkontrolujte přístup k zápisu do složky DJ."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/polovina/dvojití kandidáti: {values} BPM. Kvalita měří periodicitu a nezaručuje hudebně správné tempo."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Zachovat výšku tónu: tempo 75–150 %, výstup 8–192 kHz. Zkontrolujte hodnoty BPM a decku."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Tento deck sleduje BPM a fázi rytmu zvoleného tempo mastera. Je vyžadována správná konstantní mřížka."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Posuňte mřížku o 10 ms dříve"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Přesuňte mřížku o 10 ms později"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Nastavit aktuální pozici decku jako první dobu"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "První doba: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Kliknutím nastavíte horké cue na aktuální pozici. Klepněte pravým tlačítkem myši na nabídku cue."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Kliknutím přehrajete tágo. Kliknutím pravým tlačítkem jej nastavíte, odstraníte, přejmenujete nebo vybarvíte."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Zde nastavte tágo"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Nastavit začátek smyčky na aktuální pozici decku"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Nastavit konec smyčky a povolit smyčku"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Tato akce není dostupná s aktuálními hodnotami balíčku."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Stav paluby se změnil. Otevřete akci znovu."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Paluba {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Načíst stopu…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Načtěte zvuk do decku {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Načtěte soubor WAV, FLAC nebo MP3"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Žádná stopa načtena"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Pauza"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Zisk"
+    },
+    {
+      "key": "dj.low",
+      "text": "Nízká"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Střed"
+    },
+    {
+      "key": "dj.high",
+      "text": "Vysoká"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Zabít"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Časové okno"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Přehled průběhu"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Posouvání průběhu"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Výpočet průběhu na pozadí…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Průběh vlny zatím není k dispozici"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Příprava stopy…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Zvukový soubor nelze načíst nebo dekódovat."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Bylo zjištěno podtečení vyrovnávací paměti – zkontrolujte výkon zvuku."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Hlavní hlasitost"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Křivka crossfaderu"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Lineární"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Stejný výkon"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "Výstupy {count} (DJ master + prelist)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Příprava zvuku…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Návrat do DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Dvě nezávislé paluby. Přehrávací hlava DAW zůstane nezměněna. Klikněte na křivku, kterou chcete vyhledat."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Zastavte nahrávání DAW před vstupem do režimu DJ."
+    },
+    {
+      "key": "dj.library",
+      "text": "Hudební knihovna"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Přidat složku…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Vložte do paluby A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Vložte do paluby B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Doba trvání"
+    },
+    {
+      "key": "dj.key",
+      "text": "Klíč (tag *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Skenování · {count} skladeb"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "Skladby {count} · * neověřená značka"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "Skladby {count} · neúplný index"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filtr"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Zpoždění"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Reverb"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Efekty paluby"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Pozastavte oba balíčky, abyste změnili řetězec efektů."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Efekt nedostupný – zkontrolujte přiřazení a latenci."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Příprava efektů…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Kompenzace latence: {frames} vzorky · až 64 ovládacích prvků na efekt"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Výstupy / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Hlavní výstupy"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Sluchátkové výstupy"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Nedostupné"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Všechny MIDI kanály"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 se deaktivuje"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Opačný směr"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Vyberte různé dostupné stereo páry."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Spusťte zvukové zařízení: Nastavení → Zvuk."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Nezávislé cue potřebuje alespoň čtyři aktivní výstupy."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Hlavní pár není k dispozici: používá se první pár."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master a cue používají samostatné výstupy."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Sluchátka"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Předposlouchejte"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Narážka"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "Relace DJ"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Rekordní mix…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Exportovat mix…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Záznam: {seconds} s · {frames} zapsané vzorky"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Operace se souborem: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "Operace souboru DJ se nezdařila. Zkontrolujte cestu, oprávnění a pozastavené balíčky."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Zahodit neuložená nastavení DJ a načíst vybranou relaci?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Pozastavte oba balíčky pro uložení nebo načtení."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Hranice"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Horní propust (0 = dolní propust)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Vlhká směs"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Doba zpoždění"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Zpětná vazba"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Velikost místnosti"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Tlumení"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Zvuk…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Záznam skončil s chybou. Zkontrolujte WAV a audio zařízení."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ session má neuložená nastavení. Zahodit a zavřít?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Zahoďte a zavřete"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Změnit velikost panelu (klávesy se šipkami)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "Rozložení DJ"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Výkon"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Knihovna"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Smíchejte"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Výstřižek"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Světlá výška"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Playlisty"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Rok"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Hodnocení"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Komentář"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Cesta k souboru"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Stav analýzy"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analytický filtr"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Všechny skladby"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analyzováno"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Nejistý/nevyřízený"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Nový seznam skladeb"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Duplikát"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Příprava"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Historie"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Sbírka stop"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Přidat do…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Přejít nahoru"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Posuňte se dolů"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – kopie"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Nelze použít úpravy"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Spusťte automatické míchání"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Zastavit automatické míchání"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Pokračovat"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Přeskočit na další"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Převzít"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Profil přechodu"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Délka přechodu"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Jednoduché vyblednutí"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → intro"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Smyčkový přechod"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Energetický přechod"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} tepů"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Sekundy"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Tempo zápasu"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Energie shody"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Náhled nezávislého mixu není k dispozici"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automatické míchání vypnuto"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Hraje se"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Předběžné načítání další stopy"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Přechod připraven"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Přechod"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automix pozastaveno"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Seznam skladeb dokončen"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix vyžaduje pozornost"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Nyní: {current} / Další: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Míchejte při {point} s / {seconds} s / spolehlivost {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Bezpečné standardní vyblednutí"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Ruční ovládání má přednost"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Paluba obsazena ručně"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Odříznutí první aktivní filtrační vložky; přidat filtr v FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Zpět o 4 údery"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Vpřed o 4 doby"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Přehrát další"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Spolehlivá analýza zvuku není k dispozici"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Nejistá mřížka rytmu"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Rozdíl tempa je příliš velký"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Krátká stopa nebo bod mixu již dosažen"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Synchronizace, smyčka nebo protažení nejsou bezpečně připraveny"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Stopa skončila"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "Rozdíl BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Světlá výška Automixu"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Aranžér"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Mixér"
+    },
+    {
+      "key": "view.combined",
+      "text": "Aranžér + mixér"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Šířka kanálu"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Zobrazení aktivní; předvolbu nebylo možné uložit."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Konkurz"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Konkurzní akce…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Rychlost poslechu"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Všimněte si výšky řádku; Alt + kolečko myši"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "O stvoření"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Při pohybu"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Při výběru"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Konkurz není k dispozici: zkontrolujte zvuk a nástroj."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Audition: nejprve uvolněte sustain."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Audition: tato nota již hraje."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Audition: stopa ztlumena ztlumením/sólem."
+    },
+    {
+      "key": "sf.editor",
+      "text": "Editor SoundFont"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "Editor SoundFont…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Exportovat SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Zkontrolujte SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Návrat k úpravám"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Připravte náhled"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "Náhled MIDI na SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Přístroje a zóny"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Předvolby"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "Kontrola SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Přístroj"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Vzorek"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Přednastaveno"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Banka (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI program (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Kořenový klíč (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Ladění (půltóny)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Jemné doladění (centy)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Zisk (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Začátek vzorku"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Konec vzorku"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Spuštění smyčky"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Konec smyčky"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Zpoždění (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Útok (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Výdrž (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Pokles (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Sustain útlum (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Vydání (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Režim smyčky"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Kontinuální"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Do uvolnění klíče"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Další generátory SF2 (číslo=hodnota; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "Parametry SF2 v nativních jednotkách, např. filtr 8=12000; rezonance 9=40. Neplatné nebo duplicitní položky jsou odmítnuty."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Neplatný generátor: použijte číslo=hodnota;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Importovat vzorky…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Žádný dostupný vzorek"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM zabudovaný; originál zůstává nezměněn."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Vyberte více nástrojů kliknutím se stisknutou klávesou Ctrl a použijte. MIDI programy jsou založeny na nule. Bank 128 je GM perkusní banka. Každá předvolba potřebuje jedinečný pár banka/program."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-click: výběr více nástrojů pro tuto předvolbu."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "Projekt úprav SoundFont obsahuje neuložené změny."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Zahoďte změny"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Mezitím se změnil editor. Zkuste to prosím znovu."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "Kontrola SF2: pouze pro čtení"
+    },
+    {
+      "key": "sf.working",
+      "text": "Příprava SoundFont…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "Náhled SoundFont připraven"
+    },
+    {
+      "key": "sf.editing",
+      "text": "Projekt úprav SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "Upozornění"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "Projekt úprav SoundFont není uložen. Storno, chcete-li se vrátit a uložit v editoru SoundFont, nebo zrušit jeho změny při zavírání."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Zahoďte a zavřete"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Tento výstupní soubor existuje. Nahradit to explicitně?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Odstraňte nepoužité vzorky"
+    },
+    {
+      "key": "parts.add",
+      "text": "Přidat část"
+    },
+    {
+      "key": "parts.up",
+      "text": "Přejít nahoru"
+    },
+    {
+      "key": "parts.down",
+      "text": "Posuňte se dolů"
+    },
+    {
+      "key": "parts.name",
+      "text": "Název části doprovodu"
+    },
+    {
+      "key": "parts.role",
+      "text": "Harmonie a transpoziční role"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Bicí / perkuse"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bas"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Doprovod akordů"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Plocha / výdrž"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Fráze / arpeggio"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melodický doprovod"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Byla použita změna součásti."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Špička vzorku / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Po zesílení, EQ a FX, před fadery. RMS: 300 ms. Maximální výdrž: 1,5 s. Červená: přetížení. Kliknutím resetujte držení a klip."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Otevřít seznam skladeb…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Uložit seznam skladeb"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Uložit seznam skladeb jako…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Použít seznam stop jako frontu"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Spustit seznam skladeb"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Zkopíruje celý vybraný seznam stop do nové fronty Automix. Playlist je zachován."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Zkopíruje celý seznam stop do fronty a spustí Automix. Vyžaduje alespoň dva tituly, aktivní zvukové zařízení a dostupné balíčky."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Spustí frontu Automix. Nejprve použijte „Použít seznam stop jako frontu“ ke zkopírování seznamu stop."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix nelze spustit: fronta je prázdná. Zkopírujte seznam skladeb nebo přidejte názvy."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix nelze spustit: není aktivní žádné výstupní audio zařízení. Spusťte zvukový modul."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix nelze spustit: nejprve povolte režim DJ."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix ještě nelze spustit: deckové efekty se připravují. Krátce počkejte a zkuste to znovu."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix již běží. Před zahájením nového běhu zastavte."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix se zavírá. Nyní nelze spustit nový běh."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Balíček se stále načítá. Počkejte, až příprava skončí."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Požadovaná složka souborů není schválena. Zkontrolujte přístupová oprávnění."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Titul nelze načíst. Zkontrolujte jeho cestu, dostupnost a formát zvuku."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Fronta se změnila. Zastavte Automix a restartujte s požadovaným pořadím."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Doručování zvuku se zastavilo. Zkontrolujte zdroj a zvukové zařízení a poté restartujte."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Nejprve vyberte seznam skladeb."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Playlist Automix potřebuje alespoň dva tituly. Přidejte další tituly."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Zastavte běžící nebo pozastavený Automix před nahrazením jeho fronty."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Celý seznam skladeb byl zkopírován do fronty v pořadí."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Playlist zkopírován; Požadováno spuštění automatického mixování."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Soubor seznamu skladeb byl uložen."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Soubor playlistu otevřen. Decky a přehrávání zůstávají pod vaší kontrolou."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Playlist nemá cestu k souboru"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Zpracovávání souboru seznamu stop…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Nelze přečíst soubor seznamu skladeb. Zkontrolujte cestu a přístup."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Soubor playlistu je neplatný nebo poškozený. Aktuální seznam skladeb je zachován."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Tato verze souboru seznamu stop není podporována."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Výstup existuje. Výslovně potvrďte výměnu nebo zvolte jiný název."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Uložený soubor se změnil mimo OpenDAW. Použijte Uložit jako s jiným názvem."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ data se změnila během požadavku na soubor. Zkontrolujte výběr a zkuste to znovu."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Pro tento seznam skladeb nejprve použijte Uložit jako."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Byl dosažen limit seznamu skladeb nebo titulů. Playlist může obsahovat až 64 titulů."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Výstupní složka nebo cesta není k dispozici. Vyberte existující složku, do které lze zapisovat."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Výstup je uváděn jako zdroj zvuku a nebude přepsán."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Žádost o soubor seznamu skladeb byla zrušena."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Požadavek nelze dokončit. Zkontrolujte cestu k souboru a aktuální stav DJ."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Fronta: {count} titulů"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix pozastaveno: audio výstup již není k dispozici. Zkontrolujte zařízení a restartujte."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Zdroj proudu byl přerušen. Automix přechází na další titul ve vyrovnávací paměti."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Přechod nemohl být připraven nebo spuštěn. Zkontrolujte balíčky a hranice titulů a restartujte Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Tento hostitel"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Přidat dalšího hostitele | IP hostitelské LAN | nezávisle potvrzeno SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Připojení hostitelé / změřený stav sítě"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "IP hostitelské LAN"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 otisk prstu nezávisle potvrzený uživatelem"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Veřejná párovací karta JSON druhého hostitele"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Zkopírujte SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Zkopírujte párovací JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Pasta"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Vložte JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Otevřít soubor pro párování…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Ověřte certifikát"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Důvěřujte hostiteli…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Porovnal jsem SHA-256 prostřednictvím nezávislého důvěryhodného kanálu."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON a SHA-256 ze stejného přenosu nejsou nezávislým důkazem. Porovnejte SHA-256 přímo na jiném hostiteli nebo prostřednictvím samostatného důvěryhodného kanálu. Import neposkytuje důvěru."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Certifikát ověřen. Potvrďte nezávislé srovnání SHA-256 a poté důvěřujte hostiteli."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Data párování překračují limit 12 288 UTF-8 bajtů."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Neplatný JSON. Vyberte veřejnou párovací kartu UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Nepodporovaná verze formátu párování."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Nesprávná role hostitele. Master vyžaduje pracovní data; pracovník vyžaduje kmenová data."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Povolena jsou pouze veřejná párovací pole a veřejný certifikát. Neimportujte soukromé klíče ani neznámá pole."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Certifikát, ID uzlu nebo SHA-256 jsou neplatné nebo se neshodují. Znovu zkopírujte veřejnou párovací kartu na druhém hostiteli."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Nejprve explicitně potvrďte nezávislé srovnání SHA-256."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Nezávisle potvrzený SHA-256 neodpovídá certifikátu."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Zadejte přesnou IPv4 adresu soukromého hostitele LAN."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Toto ID uzlu nelze přidat jako jiného hostitele."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Hostitel je již spárován, byla dosažena duplicitní IP adresa nebo byl dosažen limit hostitele."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Lokálně potvrďte důvěryhodnost hostitele"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Důvěra"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Zrušit"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Změněna data párování, role nebo oprávnění. Ověřte a znovu potvrďte."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Po místním potvrzení byl hostitel uložen. Povolte připojení samostatně."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Aktuální veřejný certifikát hostitele není připraven nebo je neplatný."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 zkopírován."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Veřejné párování JSON zkopírováno."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 musí po oříznutí obsahovat přesně 64 hexadecimálních znaků."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 vloženo. Nezávislé srovnání je stále vyžadováno."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Náhled: {name} | ID uzlu: {id} | Role: {role} | OS: {os}\nOtisk certifikátu vypočtený z JSON:\n{hash}\nNeověřený návrh adresy: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Nelze otevřít veřejný místní soubor .json pro čtení."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Schránka je prázdná nebo nedostupná. Zkuste to znovu nebo použijte párovací soubor."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Párování"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Hostitelé a pracovní místa"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Přidat vybranou IP do seznamu povolených…"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Lokálně povolit přesnou IP peer"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Přidejte pouze tuto přímo dosažitelnou soukromou IP jako /32. Toto nemění žádné pravidlo brány firewall a nepovolí hostitele."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Povolit tuto IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Je vyžadována přímo dostupná privátní IP LAN a místnost v seznamu povolených."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Konfigurace změněna nebo čeká na aktualizaci. Zkontrolujte aktuální stav a zkuste to znovu."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Ověření a atomární aplikace změny."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Hostitel uložen; IP zatím není povoleno. V části Hostitelé a úlohy povolte místně přesnou IP."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Peer editace zachovávají ostatní relace TLS. Úpravy globální sítě mohou relace restartovat."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP blokována seznamem povolených nebo přímou cestou LAN"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Vyberte připojeného kompatibilního pracovníka."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Uložit soubor pro párování…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Uložený soubor veřejného párování: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Nelze bezpečně uložit soubor pro párování. Vyberte zapisovatelnou složku a soubor .json; existující soubory vyžadují potvrzení přepsání."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Nahradit párovací soubor?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Soubor „{name}“ již existuje. Nahradit ji aktuální veřejnou párovací kartou?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Vyměňte"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Potvrzená role hostitele nebo veřejná párovací karta se změnila. Znovu otevřete dialogové okno pro uložení."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Shluk"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Hostitelská stopa clusteru"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Vyberte pracovníka"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Vybrat automaticky"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Spustit lokálně"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Dělník"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Připojeno"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Pracovník nedostupný. Uložené zadání je zachováno. Vyberte jiného pracovníka nebo explicitně spusťte lokálně."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Offline analýza zdrojového souboru"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Lokálně analyzovat zdrojový soubor"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Vykreslit uložený projekt offline…"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Stav zakázky"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Otevřete hostitele a úlohy"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Vyberte hostitele clusteru pro úlohy offline…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Žádné přiřazení hostitele – místní"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Zatím žádné offline úlohy. Klepnutím pravým tlačítkem myši prohlédnete všechny úlohy."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Chyba"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Zavřít"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Offline úlohy lze odeslat pouze místním hlavním serverem nebo v samostatném režimu."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Hostitelská stopa již nepatří do aktuálního projektu."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "Úloha C2 zamítnuta. Zkontrolujte pracovníka, roli, zdroje nebo frontu."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "Výsledek C2 validován. Analýza pokrývá celý zdrojový soubor; klip a originál zůstávají nezměněny."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Historický výsledek: klip se od odeslání změnil nebo byl odstraněn. Žádná automatická aplikace."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Ve frontě"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Příprava"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Přenos"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Běh"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Dokončeno"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Selhalo"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Zrušeno"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Pracovník ztracen"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Nevyřízené schopnosti"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Ověřeno"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Synchronizace připravena"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Výpočet není kompatibilní"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Hlavní stopa clusteru"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Hlavní stopa pracovníka"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Hostitelský submix"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Nabídněte hostitelskou hlavní stopu pro propojení"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Propojit nabízenou hostitelskou hlavní stopu…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Použít hlavní parametry; lokálně zachovat předchozí stav."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Vytvořte novou pracovní hlavní stopu"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Odpojit parametry (uchovat data)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Otevřený pruh automatizace"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Sbalit dětské stopy"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Barva stopy"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Sdílená úroveň: 0 dB = 1; zisk je aplikován na worker submix."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Hlasitost a automatizace synchronizovány"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Synchronizace"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Konflikt synchronizace – místní koncept zachován"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Pracovník odpojen – data zachována"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Odkaz na parametr je neaktivní"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Pracovník není dostupný nebo nepodporuje tento odkaz"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Připojený peer nepodporuje požadovanou schopnost Live/Render."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Tato vazba stopy ještě není potvrzena. Probíhá synchronizace existující vazby; na pracovníka musí být přijata nová vazba."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Master a worker používají různé revize zvukového enginu. Spusťte stejné sestavení vydání na obou počítačích."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Vazba je platná, ale zpracování zvuku pracovníka nelze spustit. Zkontrolujte pracovní pluginy a zdroje zvuku a poté znovu spusťte Živě."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Odkaz změněn – vyberte znovu"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Lokální ovládací gesto aktivní – synchronizace čeká"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Neplatný odkaz na parametr byl zamítnut"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Uložená identita hostitele se neshoduje"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Pro tuto roli hostitele není k dispozici"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Bylo dosaženo limitu souběžných hostitelských odkazů"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Nelze zachovat konflikt – přepsání blokováno"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Dosažen limit verze – vytvořte nový odkaz"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Živý režim zatím není k dispozici"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Režim vykreslení / offline"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Vykreslení je zastaralé"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Kombinovaná MIDI/audio stopa"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Dvojité kliknutí: bod · Přetažení: čas/hodnota · Přetažení s Shift: rozsah · Ctrl/Cmd+C/X/V: kopírování/vyjmutí/vložení"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Vypnuto"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Živě"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Render"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Přehrávání clusteru"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – dvojité kliknutí otevře piano roll"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Zvuk"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Vykreslení je zastaralé"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Vykreslování {progress} %"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Živá vyrovnávací paměť {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Clusterové přehrávání pro toto připojení zatím není dostupné."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Zpracování se nezdařilo – stávající zvuk je zachován."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Vzdálený hostitel-LAN-IP / SHA-256 z certifikátu (není nezávislý důkaz)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "Otisk prstu SHA-256 vypočítaný z certifikátu"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Před exportem vyberte dostupné fyzické rozhraní LAN s aktuální adresou IPv4."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Neexistuje žádná přímá cesta k této peer IP přes místní fyzické LAN rozhraní. Zkontrolujte IP peer a místní síť."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Stávající záznam Peer-IP/CIDR je neplatný. Před importem jej opravte; stávající záznamy jsou zachovány."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Seznam Peer-IP/CIDR je plný. Požadovaný návrh /32 nelze přidat; stávající záznamy jsou zachovány."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP – oprávnění se vztahují na tuto relaci aplikace"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Povolit smazání / zahození / přepsání"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Přidat složku..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projekty mohou načíst své uložené nástroje/pluginy. Nové umístění souborů musí být ve vybrané složce. Žádné příkazy shellu."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Povolení pro destruktivní akce MCP, včetně zahození neuložených projektů a přepsání existujících souborů."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Autorizujte složku pro přístup k externímu projektu a souboru MIDI"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Místní soket Unix naslouchá pouze tomuto uživateli."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Místní pojmenovaný kanál naslouchá tomuto uživateli Windows."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI klient spustí MCP server; neexistuje žádný stálý monitor procesů.\nClients = nedávno aktivní instance místního serveru, ne nárokované živé připojení.\nZměny oprávnění odvolávají pronájem zápisu a staré epochy požadavků."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Zpětná vazba"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Instance na vybraném hostiteli | Parametry, automatizace a přednastavení stavu"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Uveďte název předvolby"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Otevře okno nativního pluginu na cílovém hostiteli. Vzdálené obrázky/vstup tam vyžadují výslovné povolení. Použijte ovládací prvky parametrů pro nepodporované renderery."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Revize hostitele/skladby je zastaralá. Obnovit zpětnou vazbu."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Ovládání parametrů zůstává k dispozici"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Vzdálená revize změněna. Návrh je zde zachován; Reload to výslovně zahodí."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Během importu se změnil hostitel. Návrh je zachován; Znovu načíst jej zahodí."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Offline – pouze pro čtení"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Čekání na hostitele / schválení"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Otevřete projekt clusteru na hlavním serveru"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Otevřená skladba"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Zavřít skladbu klastru"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Existují neuložené změny. Všichni následující účastníci projektu se přepínají společně:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Zahoďte změny a pokračujte"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Potvrďte vyřazení pro všechny účastníky"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automaticky s potvrzením"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Uložené úkoly patří ke skladbě. Nové spojky vyžadují výběr; důvěra zůstává oddělená."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Vyberte přiřazení"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Potvrďte přiřazení"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Skladba se během výběru změnila. Znovu vyberte spojku."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automaticky pro důvěryhodné hostitele"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automaticky s potvrzením pro nové pluginy"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Automaticky otevřít vzdálené okno"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - Vyberte hostitele"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Nejsou k dispozici žádní autorizovaní hostitelé klastru"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Ukončení procesu nepotvrzeno"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Požadováno zrušení - potvrzení ukončení"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Skenování a načítání pluginu jsou nezávislé operace."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Zobrazit/skrýt automatizaci pod touto stopou"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Povolit vybranému masteru vytvářet automatické vazby"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Zrušte všechna oprávnění k automatické vazbě"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Automatická vazba není autorizována: povolit lokálně na pracovníkovi"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Pouze pro čtení"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Potvrďte každý zápis"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Autorizovat skupiny akcí na relaci klienta"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Tratě / doprava"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klipy"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Mixér / automatizace"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Nástroje / pluginy"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Shluk"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projekty / soubory"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Autorizovat kontrolované skupiny pro vybranou relaci"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Povolit vybranou akci jednou (60 sekund)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Odmítnout vybranou akci"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "Připojení MCP: pouze pro čtení"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "Připojení MCP: Vyžaduje se autorizace DAW"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Změnit hostitele"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Offline: uložená vazba zachována"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Vybraný hostitel: čeká se na vazbu"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Vybrán hostitel: žádná sběrnice pracovníků"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Nové automatické vazby autorizované místně"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Hlavní automatizace"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Čeká se na vazbu: přijmout ručně na pracovníka"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Zápis skupin povolen"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Nejsou povoleny žádné skupiny pro zápis"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "Režim DAW:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Hostitel není autorizován pro přístup ke clusteru"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Konfliktní vazba: kontrola pracovníka"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Povolit plnou kontrolu prostřednictvím MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Připojit automaticky při spuštění"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Automaticky obnovit dříve autorizované vazby klastru"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Uložit oprávnění"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Zrušit uložená a aktuální oprávnění"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Trvalá povolení se vztahují na ověřené programy tohoto uživatele operačního systému. Změněné soubory programu vyžadují nový grant. Oprávnění hostitele jsou vázána na identitu TLS."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Vyberte spárovaný master nebo worker"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Nejprve povolte plnou kontrolu a vyberte skupiny oprávnění."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Oprávnění trvale uložena."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Neuloženo: vyberte ověřeného zapisovatelného klienta nebo spárovaného hostitele."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Aktuální a uložená oprávnění zrušena. Cluster control odpojen; automatické připojení zakázáno."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Aktuální oprávnění zrušena; trvalé ukládání se nezdařilo. Zkuste to znovu před restartováním."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Identita programu ověřena"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Pouze udělení relace"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Uloženo: klienti {clients}, hostitelé {peers}"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Připojeno"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Odpojeno"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "Identita TLS ověřena"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Neověřeno"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – přidělení relace a uložená oprávnění"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Obnovit uložená povolení při restartu"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Pouze tato relace aplikace; dosud nebyly uloženy žádné trvalé granty"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Synchronizováno"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Vázaný na klastr"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Dosud žádná vazba klastru"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Potvrzeno vlastníkem: brána {version}, skupiny oprávnění {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Poskytněte všem pěti hudebním skupinám pracovní vazbu. Oprávnění k souboru zůstávají oddělená."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Upravit nástroje a SoundFonts"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Uložit explicitně pro vybraného klienta nebo hostitele. Umožňuje katalogizované nástroje a předvolby včetně výměny. Cesty k souborovému systému, instalace a odstranění si zachovávají samostatnou ochranu."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Tento pohled neobsahuje žádné stopy. Přidejte zvukovou nebo MIDI stopu."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Tento pracovník nemá žádné stopy ve stavu potvrzeného projektu. Home ukazuje hlavní uspořádání; stopa hostitele klastru je samostatná vazba."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Stav pracovníka se načítá nebo není potvrzen. Zkontrolujte připojení a stav oprávnění výše."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Pracovní pohled: potvrzený stav projektu tohoto hostitele. Domov: místní mistrovské uspořádání. Stopa hostitele clusteru: projekce potvrzené vazby v masteru."
+    },
+    {
+      "key": "language.search",
+      "text": "Vyhledávání jazyků podle názvu nebo národního prostředí"
+    },
+    {
+      "key": "language.none",
+      "text": "Žádný odpovídající jazyk"
+    },
+    {
+      "key": "language.count",
+      "text": "Nainstalované jazyky {count}"
+    },
+    {
+      "key": "language.local",
+      "text": "Jazyk zobrazení je pro tuto instalaci místní, včetně vzdálených pohledů."
+    },
+    {
+      "key": "about.title",
+      "text": "O OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Distribuovaná digitální audio pracovní stanice"
+    },
+    {
+      "key": "about.version",
+      "text": "Verze produktu"
+    },
+    {
+      "key": "about.build",
+      "text": "Vývojová sestava"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Nedodává se s touto sestavou"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platforma"
+    },
+    {
+      "key": "about.languages",
+      "text": "Dostupné jazyky"
+    },
+    {
+      "key": "about.features",
+      "text": "Vytvořte, uspořádejte a spojte"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Audio a MIDI produkce s aranžérem a piano roll"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mixer, automatizace dráhy a automatizace master"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 nástroje a efekty; SF2/SF3 SoundFonts"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Distribuované zpracování mezi hostiteli Windows, Linux a macOS"
+    },
+    {
+      "key": "about.remote",
+      "text": "Obousměrné dálkové ovládání s explicitními oprávněními cíl-hostitel"
+    },
+    {
+      "key": "about.transport",
+      "text": "Následují rozhraní MCP, metronom, transport a centrovaná přehrávací hlava"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Licence a potvrzení"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 nebo obchodní podmínky. Licence komponent nerelicencují celý projekt. Podívejte se na přibalené licenční soubory."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Úplná oznámení jsou přiložena k balíčku."
+    },
+    {
+      "key": "about.copy",
+      "text": "Kopírovat verzi a diagnostiku"
+    },
+    {
+      "key": "about.copied",
+      "text": "Verze a diagnostika zkopírovány."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Diagnostika obsahuje pouze informace o sestavení, platformě a jazyku."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronom"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Klikněte: cílový hostitel"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Cvaknutí: ztlumeno"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Přehrát kliknutí na audio výstupu tohoto cílového hostitele. Žádné síťové kliknutí ani export. Ostatní hostitele ztlumte samostatně."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Sledování zapnuto"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Sledování vypnuto"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Obnovit sledování"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Vycentrujte přehrávací hlavu. Následují ruční navigační pauzy; pokračovat zde."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Tempo projektu"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Tempo mapa aktivní na přehrávací hlavě; základní tempo je uzamčeno. Viz informace o skladbě MIDI."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Základní tempo projektu; žádná aktivní mapa tempa"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Čitatel taktu"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Jmenovatel taktu"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Smyčka"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Povolit nebo zakázat smyčku"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = poloha"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = poloha"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT a hledání použijte Bar:Beat:Tick, s 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Sekundy"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Takt:Doba:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Formát zobrazení času"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Hraje se"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Zastaveno"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Audio engine uzavřen"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Synchronizováno"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Příkaz čeká na vyřízení"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Konflikt"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Resynchronizace"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Znovu načíst"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Uspořádání"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Přístroje"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Tento vzdálený pohled je pouze pro čtení."
+    },
+    {
+      "key": "menu.language",
+      "text": "Jazyk"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Hledat ve všech jazycích…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Skupiny"
+    },
+    {
+      "key": "view.session",
+      "text": "Relace / scény"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Vytvořit skupinu submixů"
+    },
+    {
+      "key": "signal.menu",
+      "text": "Diagnostika signálu MIDI/audio"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Offline kopie. MIDI data a přiřazení nástrojů zůstávají beze změny."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Pouze čtení|Úprava hudby|Produkce|Vlastní"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Vytvářet nové soubory ve schválených složkách"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Přepisovat existující soubory projektu"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Odvolat vybraného klienta"
+    },
+    {
+      "key": "signal.stages",
+      "text": "Vstup MIDI|Nástroj načten|Platný preset|MIDI zpracováno|Zvuk nástroje|Zvuk mixéru|Zvuk masteru|Zvukové zařízení"
+    },
+    {
+      "key": "help.manual",
+      "text": "Uživatelská příručka"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Uživatelská příručka nebyla nalezena.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Příručku se nepodařilo otevřít ve výchozím prohlížeči.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Německá příručka chybí. Otevřela se anglická verze.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Nečinnost relace MCP (min)"
+    }
+  ]
+}

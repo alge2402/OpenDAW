@@ -1,0 +1,3 @@
+add_library(opendaw_midi STATIC MidiFile.cpp MidiMetadata.cpp)
+target_include_directories(opendaw_midi PUBLIC include)
+target_link_libraries(opendaw_midi PUBLIC opendaw_model PRIVATE opendaw_instruments)

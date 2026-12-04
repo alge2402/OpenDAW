@@ -1,0 +1,471 @@
+# locale|key|reviewed correction. Existing eight locales are never modified here.
+fi-FI|menu.edit|Muokkaa
+fi-FI|view.mixer|Näytä mikseri
+fi-FI|plugins.master_fx|Muokkaa pääkanavan inserttiefektejä
+fi-FI|mixer.reset_peak|Nollaa leikkautumis- ja huippupito
+fi-FI|mixer.learn_volume|MIDI-oppiminen: äänenvoimakkuus
+fi-FI|mixer.learn_pan|MIDI-oppiminen: panorointi
+fi-FI|style.bar|Tahti
+fi-FI|style.root|Perussävel
+fi-FI|style.third|Terssi
+fi-FI|style.fifth|Kvintti
+fi-FI|style.seventh|Septimi
+fi-FI|export.master|Päämiksaus
+fi-FI|plugins.scan|Skannaa
+fi-FI|keyboard.split_note|Jakokohdan MIDI-nuotti
+fi-FI|style.target_pan|Kohdepanorointi
+fi-FI|piano.snap|Kohdistus ruudukkoon
+fi-FI|automation.plugin|Liitännäisautomaatio
+fi-FI|error.invalidQuantization|Kvantisointiruudukko on sallitun alueen ulkopuolella.
+fi-FI|error.midiQuantizationFailure|Kohde-PPQ pyöristäisi nuotin pituuden nollaan.
+fi-FI|error.invalidPattern|Virheellinen kuvion määritys tai äänen kohdistus.
+fi-FI|error.launchRejected|Käynnistys hylättiin: jono on täynnä tai versio vanhentunut.
+fi-FI|error.unsupportedPluginBus|Vain mono- ja stereopääväylät ovat tuettuja.
+fi-FI|error.pluginUnavailable|Liitännäinen puuttuu, ei ole valmis tai isäntäkone ei ole käytettävissä.
+fi-FI|error.unknown|Tuntematon virhe.
+fi-FI|style.no_midi|Ei MIDI-leikettä
+fi-FI|style.chord|Sointu
+fi-FI|menu.tools|Työkalut
+fi-FI|analyzer.title|Ääni- ja MIDI-analysoija / mittaukset ja musiikilliset havainnot
+fi-FI|analyzer.audio|Analysoi ääni
+fi-FI|analyzer.midi|Analysoi MIDI
+fi-FI|analyzer.combined|Analysoi molemmat
+fi-FI|analyzer.external_button|Äänitiedosto…
+fi-FI|analyzer.report_button|JSON-raportti…
+fi-FI|analyzer.register|Aseta nuottialue
+fi-FI|analyzer.human|Ihmisen tuottama ajoitus
+fi-FI|analyzer.free|Vapaa ajoitus
+fi-FI|analyzer.midi_range|MIDI-alaraja / yläraja
+fi-FI|analyzer.harmony|Harmonia
+fi-FI|analyzer.loudness_plot|Äänekkyyshistoria
+fi-FI|analyzer.stereo|Stereotasapaino
+fi-FI|dj.analyze|Analysoi
+fi-FI|dj.half_bpm|Puolita BPM
+fi-FI|dj.double_bpm|Kaksinkertaista BPM
+fi-FI|dj.varispeed|Nopeus ja sävelkorkeus
+fi-FI|dj.tempo_master|Tempon päälähde
+fi-FI|dj.sync|Synkronoi
+fi-FI|dj.grid_here|Tähän
+fi-FI|dj.hot_cues|Pikamerkit
+fi-FI|dj.hot_cue|Pikamerkki {slot}
+fi-FI|dj.colour|Väri
+fi-FI|dj.rename_cue|Nimeä pikamerkki uudelleen
+fi-FI|dj.first_beat_here|Aseta dekin nykyinen sijainti ensimmäiseksi iskuksi
+fi-FI|dj.cue_set_here|Aseta merkki tähän
+fi-FI|dj.loop_in_hint|Aseta silmukan alku dekin nykyiseen sijaintiin
+fi-FI|dj.invalid_parameter|Tämä toiminto ei ole käytettävissä dekin nykyisillä arvoilla.
+fi-FI|dj.deck|Dekki {deck}
+fi-FI|dj.load|Lataa kappale…
+fi-FI|dj.no_track|Kappaletta ei ole ladattu
+fi-FI|dj.pause|Tauko
+fi-FI|dj.mid|Keskiäänet
+fi-FI|dj.waveform_loading|Aaltomuotoa lasketaan taustalla…
+fi-FI|dj.load_failed|Äänitiedostoa ei voitu ladata tai purkaa.
+fi-FI|dj.crossfader|Ristiliukusäädin A ↔ B
+fi-FI|dj.cue|Kuuntelumerkki
+fi-FI|dj.key|Sävellaji (tunniste *)
+fi-FI|dj4.automix|Automaattimiksaus
+fi-FI|dj4.beatmatch|Iskujen kohdistus
+fi-FI|dj4.outro_intro|Lopetus → aloitus
+fi-FI|sf.editor|SoundFont-editori
+fi-FI|sf.editor_menu|SoundFont-editori…
+fi-FI|sf.env_sustain|Ylläpidon vaimennus (dB)
+fi-FI|dj5.queue_busy|Pysäytä käynnissä oleva tai tauotettu automaattimiksaus ennen jonon vaihtamista.
+fi-FI|dj5.queued|Koko soittolista kopioitiin jonoon järjestyksessä.
+fi-FI|dj5.playlist_saved|Soittolistatiedosto tallennettiin.
+fi-FI|dj5.playlist_opened|Soittolistatiedosto avattiin. Dekit ja toisto pysyvät hallinnassasi.
+fi-FI|dj5.playlist_version|Tätä soittolistatiedoston versiota ei tueta.
+fi-FI|dj5.playlist_no_path|Käytä ensin tämän soittolistan Tallenna nimellä -toimintoa.
+fi-FI|dj5.playlist_path|Tulostuskansio tai polku ei ole käytettävissä. Valitse olemassa oleva kirjoitettava kansio.
+fi-FI|dj5.playlist_source|Tulosteeseen viitataan äänilähteenä, joten sitä ei korvata.
+fi-FI|cluster.pairing.connected|Yhdistetyt isäntäkoneet / mitattu verkkotila
+fi-FI|cluster.pairing.independentHash|Käyttäjän riippumattomasti vahvistama SHA-256-sormenjälki
+fi-FI|cluster.pairing.jsonHint|Toisen isäntäkoneen julkinen JSON-parituskortti
+fi-FI|cluster.pairing.copyJson|Kopioi parituksen JSON
+fi-FI|cluster.pairing.open|Avaa paritustiedosto …
+fi-FI|cluster.pairing.verify|Varmista varmenne
+fi-FI|cluster.pairing.independent|Vertasin SHA-256-arvoa riippumattoman ja luotettavan kanavan kautta.
+fi-FI|cluster.pairing.hashMismatch|Riippumattomasti vahvistettu SHA-256 ei vastaa varmennetta.
+fi-FI|cluster.pairing.invalidAddress|Anna isäntäkoneen tarkka yksityinen LAN-IPv4-osoite.
+fi-FI|cluster.pairing.trustTitle|Vahvista luottamus isäntäkoneeseen paikallisesti
+fi-FI|cluster.pairing.trusted|Isäntäkone tallennettiin paikallisen vahvistuksen jälkeen. Ota yhteys käyttöön erikseen.
+fi-FI|cluster.pairing.notReady|Isäntäkoneen nykyinen julkinen varmenne ei ole valmis tai on virheellinen.
+fi-FI|cluster.pairing.jsonCopied|Julkinen parituksen JSON kopioitiin.
+fi-FI|cluster.pairing.fileError|Julkista paikallista .json-tiedostoa ei voitu avata luettavaksi.
+fi-FI|cluster.pairing.clipboardError|Leikepöytä on tyhjä tai ei ole käytettävissä. Yritä uudelleen tai käytä paritustiedostoa.
+fi-FI|cluster.multi.allow|Lisää valittu IP sallittujen luetteloon …
+fi-FI|cluster.multi.allowTitle|Salli tarkka vertaiskoneen IP paikallisesti
+fi-FI|cluster.multi.allowMessage|Lisää vain tämä suoraan tavoitettava yksityinen IP muodossa /32. Tämä ei muuta palomuurisääntöjä eikä ota isäntäkonetta käyttöön.
+fi-FI|cluster.multi.selectPeer|Valitse yhdistetty ja yhteensopiva työkone.
+fi-FI|cluster.arranger.host|Klusterin isäntäkoneen raita
+fi-FI|cluster.arranger.offline|Ei verkossa
+fi-FI|cluster.arranger.analysis|Lähdetiedoston analyysi ilman verkkoyhteyttä
+fi-FI|cluster.arranger.render|Renderöi tallennettu projekti ilman verkkoyhteyttä …
+fi-FI|cluster.arranger.noHost|Ei isäntäkohdistusta – paikallinen
+fi-FI|cluster.arranger.validated|C2-tulos vahvistettiin. Analyysi kattaa koko lähdetiedoston; leike ja alkuperäinen säilyvät muuttumattomina.
+fi-FI|cluster.arranger.capabilitiesPending|Ominaisuuksia odotetaan
+fi-FI|cluster.arranger.incompatible|Laskenta ei ole yhteensopiva
+fi-FI|cluster.sync.hostSubmix|Isäntäkoneen alimiksaus
+fi-FI|cluster.sync.conflict|Synkronointiristiriita – paikallinen luonnos säilytettiin
+fi-FI|cluster.sync.unavailable|Työkone ei ole käytettävissä tai ei tue tätä linkkiä
+fi-FI|cluster.sync.missingCapability|Yhdistetty vertaiskone ei tue vaadittua Live/Render-ominaisuutta.
+fi-FI|cluster.sync.audioStartFailed|Sidonta on kelvollinen, mutta työkoneen äänenkäsittelyä ei voitu käynnistää. Tarkista liitännäiset ja äänilähteet ja käynnistä Live uudelleen.
+fi-FI|cluster.sync.busy|Paikallinen säätöliike on käynnissä – synkronointi odottaa
+fi-FI|cluster.sync.conflictStorage|Ristiriitaa ei voida säilyttää – korvaaminen estettiin
+fi-FI|cluster.sync.versionLimit|Versioraja saavutettiin – luo uusi linkki
+fi-FI|cluster.sync.rangeHint|Kaksoisnapsautus: piste · Vedä: aika/arvo · Shift-vedä: alue · Ctrl/Cmd+C/X/V: kopioi/leikkaa/liitä
+fi-FI|cluster.playback.live|Reaaliaikainen
+fi-FI|cluster.playback.render|Renderöinti
+fi-FI|cluster.playback.unavailable|Klusteritoisto ei ole vielä käytettävissä tässä yhteydessä.
+fi-FI|cluster.playback.failed|Käsittely epäonnistui – nykyinen ääni säilytetään.
+fi-FI|cluster.pairing.remoteFields|Etäisäntäkoneen LAN-IP / varmenteen SHA-256 (ei riippumaton todiste)
+fi-FI|cluster.pairing.computedHash|Varmenteesta laskettu SHA-256-sormenjälki
+fi-FI|cluster.pairing.selectInterface|Valitse käytettävissä oleva fyysinen LAN-liitäntä nykyisellä IPv4-osoitteellaan ennen vientiä.
+fi-FI|mcp.session_heading|AI / MCP – oikeudet koskevat tätä sovellusistuntoa
+fi-FI|mcp.destructive|Salli poistaminen / hylkääminen / korvaaminen
+fi-FI|mcp.destructive_hint|Oikeus tuhoaviin MCP-toimintoihin, kuten tallentamattomien projektien hylkäämiseen ja tiedostojen korvaamiseen.
+fi-FI|mcp.choose_directory|Valtuuta kansio ulkoiseen projekti- ja MIDI-tiedostojen käyttöön
+fi-FI|remote.editor_hint|Avaa liitännäisen alkuperäisen ikkunan kohdekoneella. Etäkuvat ja syöte vaativat siellä erillisen luvan. Käytä parametriohjaimia, jos piirtäjää ei tueta.
+fi-FI|transport.bbt|Tahti:Isku:Tick
+fi-FI|transport.offline|Ei verkossa
+ar-SA|error.unknown|خطأ غير معروف.
+ar-SA|style.no_midi|لا يوجد مقطع MIDI
+ar-SA|style.chord|وتر موسيقي
+ar-SA|menu.tools|أدوات
+ar-SA|analyzer.audio|تحليل الصوت
+ar-SA|analyzer.midi|تحليل MIDI
+ar-SA|analyzer.combined|تحليل كليهما
+ar-SA|analyzer.external_button|ملف صوتي…
+ar-SA|analyzer.register|تعيين نطاق النغمات
+ar-SA|analyzer.free|توقيت حر
+ar-SA|analyzer.all_categories|جميع الفئات
+ar-SA|analyzer.level|مستوى الإشارة
+ar-SA|analyzer.frequencies|الترددات
+ar-SA|analyzer.harmony|التآلف الموسيقي
+ar-SA|analyzer.hints|تلميحات
+ar-SA|fx.add|إضافة مؤثر
+ar-SA|dj.double_bpm|مضاعفة BPM
+ar-SA|dj.cue_set_here|تعيين نقطة الاستماع هنا
+ar-SA|dj.deck|مشغّل {deck}
+ar-SA|dj.no_track|لم يتم تحميل مقطوعة
+ar-SA|dj.high|الترددات العالية
+ar-SA|dj.kill|كتم تام
+ar-SA|dj.crossfader|خافت المزج المتقاطع A ↔ B
+ar-SA|dj.return_daw|العودة إلى DAW
+ar-SA|dj.routing|المخارج / MIDI
+ar-SA|dj.cue|نقطة استماع
+ar-SA|dj.session|جلسة DJ
+ar-SA|dj.record_mix|تسجيل المزيج…
+ar-SA|dj.export_mix|تصدير المزيج…
+ar-SA|dj.fx_param_cutoff|تردد القطع
+ar-SA|dj.fx_param_time|زمن التأخير
+ar-SA|dj.fx_param_feedback|التغذية الراجعة
+ar-SA|dj.fx_param_room|حجم الغرفة
+ar-SA|dj.fx_param_damping|التخميد
+ar-SA|dj.audio_settings|الصوت…
+ar-SA|dj4.performance|الأداء
+ar-SA|dj4.analysis|حالة التحليل
+ar-SA|dj4.all|جميع المقطوعات
+ar-SA|dj4.analyzed|تم التحليل
+ar-SA|dj4.automix|مزج تلقائي
+ar-SA|dj4.history|السجل
+ar-SA|dj4.skip|تخطي إلى التالية
+ar-SA|dj4.takeover|تولّي التحكم
+ar-SA|dj4.seconds|الثواني
+ar-SA|dj4.stopped|المزج التلقائي متوقف
+ar-SA|dj4.running|جارٍ التشغيل
+ar-SA|dj4.transitioning|جارٍ الانتقال
+ar-SA|dj4.jump_back|الرجوع 4 نبضات
+ar-SA|dj4.jump_forward|التقدّم 4 نبضات
+ar-SA|dj4.track_ended|انتهت المقطوعة
+ar-SA|remote.feedback|الملاحظات
+ar-SA|transport.seconds|الثواني
+ar-SA|transport.playing|جارٍ التشغيل
+ar-SA|transport.bbt|المازورة:النبضة:Tick
+he-IL|view.mixer|הצג מיקסר
+he-IL|piano.up|העלה תווים בחצי טון
+he-IL|piano.quantize_short|כימות
+he-IL|style.drum_lane|הצג נתיב תופים
+he-IL|dj.crossfader|קרוספיידר A ↔ B
+he-IL|dj4.beatmatch|התאמת פעימות
+he-IL|transport.bbt|תיבה:פעימה:Tick
+ru-RU|cluster.pairing.remoteFields|LAN-IP удалённого хоста / SHA-256 из сертификата (не независимое подтверждение)
+ru-RU|cluster.pairing.computedHash|Отпечаток SHA-256, вычисленный из сертификата
+ru-RU|mcp.session_heading|ИИ / MCP — разрешения действуют для этого сеанса приложения
+ru-RU|mcp.destructive|Разрешить удаление / отмену изменений / перезапись
+ru-RU|mcp.destructive_hint|Разрешение на разрушительные действия MCP, включая отмену несохранённых проектов и перезапись существующих файлов.
+ru-RU|mcp.choose_directory|Разрешить папку для внешнего доступа к файлам проектов и MIDI
+uk-UA|view.piano|Відкрити редактор фортепіанних нот
+uk-UA|clip.lengthen|Подовжити на одну долю
+uk-UA|plugins.browser|Огляд VST3 / сканування / інструменти…
+uk-UA|export.no_title|Немає назви пісні
+uk-UA|automation.read|Читання
+uk-UA|fx.empty|Порожньо
+uk-UA|fx.move_down|Перемістити вниз
+uk-UA|plugins.scan|Сканувати
+uk-UA|plugins.search|Пошук
+uk-UA|plugins.vendor|Виробник
+uk-UA|plugins.path|Шлях
+uk-UA|plugins.scan_cancel|Скасувати сканування
+uk-UA|common.category|Категорія
+uk-UA|keyboard.add_zone|+ Зона
+uk-UA|keyboard.record_zone|Підготувати зону до запису
+uk-UA|keyboard.velocity_curve|Крива сили натискання
+uk-UA|arranger.arm|Підготувати MIDI до запису
+uk-UA|analyzer.midi_range|Нижня / верхня межа MIDI
+uk-UA|dj4.beatmatch|Синхронізація долей
+bg-BG|view.piano|Отвори редактора на ноти
+bg-BG|style.target_pan|Целево панорамиране
+bg-BG|arranger.arm|Подготви MIDI за запис
+bg-BG|dj.hot_cue|Бърза точка {slot}
+bg-BG|dj.crossfader|Кросфейдър A ↔ B
+bg-BG|dj4.beatmatch|Изравняване на ударите
+bg-BG|dj4.outro_intro|Край → въведение
+bg-BG|sf.editor_menu|Редактор на SoundFont…
+cs-CZ|view.piano|Otevřít klavírní editor
+cs-CZ|mixer.learn_pan|Učení MIDI: panorama
+cs-CZ|style.bar|Takt
+cs-CZ|export.title|Export zvuku – hlavní mix / samostatné stopy
+cs-CZ|export.master|Hlavní mix
+cs-CZ|metadata.copyright|Autorská práva
+cs-CZ|piano.snap|Přichytávání
+cs-CZ|piano.title|Piano Roll – editor MIDI not
+cs-CZ|automation.plugin|Automatizace pluginu
+cs-CZ|style.chord|Akord
+cs-CZ|analyzer.menu|Analyzátor zvuku a MIDI…
+cs-CZ|analyzer.midi_range|MIDI dolní / horní mez
+cs-CZ|dj.tempo_master|Řídicí tempo
+cs-CZ|dj.session|Relace DJ
+cs-CZ|dj.export_mix|Exportovat mix…
+cs-CZ|dj4.layout|Rozložení DJ
+cs-CZ|sf.editor|Editor SoundFont
+cs-CZ|sf.editor_menu|Editor SoundFont…
+cs-CZ|sf.export|Exportovat SF2…
+cs-CZ|sf.env_hold|Výdrž (ms)
+cs-CZ|parts.pad|Plocha / výdrž
+cs-CZ|cluster.sync.workerTrack|Hlavní stopa pracovníka
+cs-CZ|cluster.song.close|Zavřít skladbu klastru
+cs-CZ|transport.bbt|Takt:Doba:Tick
+da-DK|mixer.learn_pan|MIDI-indlæring: panorering
+da-DK|audio.rate|Samplefrekvens (Hz)
+da-DK|keyboard.mode|Tangenter / DAW
+da-DK|style.bar|Takt
+da-DK|export.master|Hovedmix
+da-DK|metadata.copyright|Ophavsret
+da-DK|keyboard.split_note|MIDI-splitnode
+da-DK|style.register|Toneleje
+da-DK|style.listen|Prøvelytning
+da-DK|style.editor_heading|Tangenter > Stileditor
+da-DK|piano.snap|Fastgør til gitter
+da-DK|piano.add_bar|Klip + takt
+da-DK|piano.title|Pianorulle – MIDI-nodeeditor
+da-DK|window.style|OpenDAW-stileditor
+da-DK|analyzer.human|Menneskelig timing
+da-DK|dj4.layout|DJ-layout
+da-DK|dj4.start|Start automatisk mix
+da-DK|dj4.stop|Stop automatisk mix
+da-DK|piano.audition|Prøvelytning
+da-DK|sf.editor|SoundFont-editor
+da-DK|sf.env_hold|Holdetid (ms)
+da-DK|parts.pad|Klangflade / fastholdelse
+da-DK|cluster.pairing.address|Værts LAN-IP
+da-DK|hotfix.automation.master|Masterautomatisering
+da-DK|transport.bbt|Takt:Slag:Tick
+el-GR|plugins.browser|Περιήγηση VST3 / Σάρωση / Όργανα…
+el-GR|mixer.learn_volume|Εκμάθηση MIDI: ένταση
+el-GR|audio.stop_engine|Διακοπή μηχανής ήχου
+el-GR|export.master|Κύρια μίξη
+el-GR|keyboard.learn_split|Εκμάθηση σημείου διαχωρισμού
+el-GR|piano.snap|Προσκόλληση στο πλέγμα
+el-GR|dj.hot_cue|Γρήγορο σημείο {slot}
+el-GR|dj.crossfader|Σταυρωτό ποτενσιόμετρο A ↔ B
+el-GR|dj.fx_param_highpass|Υψιπερατό (0 = χαμηλοπερατό)
+el-GR|dj4.beatmatch|Συγχρονισμός χτύπων
+el-GR|dj4.beats|{count} χτύποι
+el-GR|view.combined|Ενορχηστρωτής + Μίκτης
+el-GR|sf.editor|Επεξεργαστής SoundFont
+el-GR|sf.editor_menu|Επεξεργαστής SoundFont…
+et-EE|view.mixer|Näita mikserit
+et-EE|mixer.reset_peak|Lähtesta lõikamise ja tipu hoidmine
+et-EE|mixer.learn_pan|MIDI-õpe: panoraam
+et-EE|plugins.scan|Skanni
+et-EE|keyboard.learn_split|Õpi jaotuspunkt
+et-EE|piano.snap|Ruudustikule kinnitamine
+et-EE|automation.plugin|Pistikprogrammi automatiseerimine
+et-EE|analyzer.harmony|Harmoonia
+et-EE|dj.double_bpm|Kahekordista BPM
+et-EE|dj.mid|Kesksagedused
+et-EE|dj.cue|Eelkuulamispunkt
+et-EE|dj.record_mix|Salvesta miks…
+et-EE|sf.editor|SoundFonti redaktor
+et-EE|sf.editor_menu|SoundFonti redaktor…
+et-EE|sf.env_sustain|Hoide nõrgenemine (dB)
+et-EE|cluster.sync.hostSubmix|Hosti alammiks
+et-EE|about.subtitle|Hajutatud digitaalne helitööjaam
+hr-HR|view.piano|Otvori klavirski uređivač
+hr-HR|style.bar|Takt
+hr-HR|keyboard.split_note|MIDI nota razdjelnice
+hr-HR|style.target_pan|Ciljna panorama
+hr-HR|arranger.arm|Pripremi MIDI za snimanje
+hr-HR|piano.snap|Prianjanje na mrežu
+hr-HR|sf.editor|Uređivač SoundFonta
+hr-HR|sf.editor_menu|Uređivač SoundFonta…
+hr-HR|parts.pad|Podloga / održavanje
+hu-HU|common.add|Hozzáadás
+hu-HU|view.mixer|Keverő megjelenítése
+hu-HU|view.session_stop|Munkamenetklippek leállítása
+hu-HU|mixer.reset_peak|Túlvezérlés- és csúcstartás törlése
+hu-HU|mixer.learn_pan|MIDI-tanulás: panoráma
+hu-HU|keyboard.sync_ready|Szinkronindítás kész
+hu-HU|export.master|Főkeverés
+hu-HU|export.processing|Sávonkénti feldolgozás
+hu-HU|plugins.scan|Keresés
+hu-HU|common.duplicate|Másolat készítése
+hu-HU|style.bars|Ütemek
+hu-HU|style.target_pan|Célpanoráma
+hu-HU|transport.marker_list|Jelölők listája
+hu-HU|plugins.scan_path|Keresési útvonal
+hu-HU|piano.snap|Rácshoz igazítás
+hu-HU|piano.add_bar|Klip + ütem
+hu-HU|automation.plugin|Bővítményautomatizálás
+hu-HU|plugins.preflight|2/5 Elkülönített előzetes ellenőrzés
+hu-HU|fx.name_hint|Hely neve
+hu-HU|style.library_search|Stíluskönyvtár böngészése
+hu-HU|analyzer.master_fx|Főeffektek külön sávonként
+hu-HU|analyzer.loudness_plot|Hangosságelőzmények
+hu-HU|dj.mid|Középtartomány
+hu-HU|dj.cue|Előhallgatási pont
+hu-HU|dj.fx_param_cutoff|Vágási frekvencia
+hu-HU|dj4.duplicate|Másolat készítése
+hu-HU|dj4.seconds|Másodperc
+hu-HU|dj4.match_energy|Energiaszint illesztése
+hu-HU|sf.editor_menu|SoundFont-szerkesztő…
+hu-HU|cluster.pairing.address|Gazdagép LAN-IP
+hu-HU|cluster.arranger.host|Fürtgazdagép sávja
+hu-HU|cluster.sync.masterTrack|Fürt fősávja
+hu-HU|transport.seconds|Másodperc
+hu-HU|transport.bbt|Ütem:Ütés:Tick
+is-IS|mixer.learn_pan|MIDI-nám: víðómun
+is-IS|style.bar|Taktur
+is-IS|export.master|Aðalblöndun
+is-IS|style.grid|Hnitanet
+is-IS|style.octave_register|Áttundarsvið
+is-IS|arranger.arm|Virkja MIDI-upptöku
+is-IS|style.quantize|Tímajafna
+is-IS|analyzer.midi_range|Neðri / efri MIDI-mörk
+is-IS|dj.quantize|Tímajafna
+is-IS|parts.pad|Hljómflötur / viðhald
+is-IS|cluster.pairing.address|LAN-IP hýsils
+is-IS|cluster.sync.masterTrack|Aðalrás klasa
+lt-LT|mixer.reset_peak|Atkurti perkrovos ir piko laikymą
+lt-LT|piano.snap|Pritraukti prie tinklelio
+lt-LT|parts.pad|Fonas / išlaikymas
+lv-LV|view.piano|Atvērt klavieru redaktoru
+lv-LV|mixer.reset_peak|Atiestatīt pārslodzes un maksimuma aizturi
+lv-LV|transport.invalid_region|Nederīgs IN/OUT: Takts:Sitiena daļa:Tick
+lv-LV|arranger.arm|Sagatavot MIDI ierakstam
+lv-LV|piano.snap|Piesaistīt režģim
+lv-LV|dj.double_bpm|Dubultot BPM
+lv-LV|dj.cue|Priekšnoklausīšanās punkts
+lv-LV|cluster.pairing.address|Resursdatora LAN-IP
+lv-LV|about.subtitle|Sadalīta digitālā audio darbstacija
+lv-LV|transport.bbt|Takts:Sitiena daļa:Tick
+nb-NO|style.bar|Takt
+nb-NO|export.master|Hovedmiks
+nb-NO|export.track_selection|Sporvalg for separate lydspor
+nb-NO|style.listen|Prøvelytting
+nb-NO|arranger.arm|Klargjør MIDI-opptak
+nb-NO|piano.snap|Fest til rutenett
+nb-NO|piano.title|Pianorull – MIDI-noteredigering
+nb-NO|window.style|OpenDAW-stilredigering
+nb-NO|analyzer.human|Menneskelig timing
+nb-NO|analyzer.loudness_plot|Lydstyrkehistorikk
+nb-NO|dj4.match_tempo|Tilpass tempo
+nb-NO|piano.audition|Prøvelytting
+nb-NO|sf.editor|SoundFont-redigering
+nb-NO|sf.env_hold|Holdetid (ms)
+nb-NO|parts.pad|Klangflate / hold
+nb-NO|cluster.pairing.trustAction|Stol på
+nb-NO|cluster.playback.buffer|Direktebuffer {milliseconds} ms
+nb-NO|transport.bbt|Takt:Slag:Tick
+ro-RO|view.mixer|Afișează mixerul
+ro-RO|mixer.learn_volume|Învățare MIDI: volum
+ro-RO|mixer.learn_pan|Învățare MIDI: panoramare
+ro-RO|style.bar|Măsură
+ro-RO|export.title|Export audio – mix principal / piste separate
+ro-RO|export.master|Mix principal
+ro-RO|transport.invalid_region|IN/OUT nevalid: Măsură:Bătaie:Tick
+ro-RO|keyboard.style_tempo|Tempoul stilului
+ro-RO|style.target_pan|Panoramare țintă
+ro-RO|style.test_chord|Acord de test
+ro-RO|window.export|OpenDAW – Export audio
+ro-RO|arranger.arm|Pregătește înregistrarea MIDI
+ro-RO|piano.snap|Aliniere la grilă
+ro-RO|piano.add_bar|Clip + măsură
+ro-RO|style.drum_lane|Afișează banda de tobe
+ro-RO|style.import_clip|Importă clip MIDI
+ro-RO|automation.values|Stabilește valorile
+ro-RO|analyzer.extra_master|Include mixul principal
+ro-RO|analyzer.master_fx|Efecte principale pentru fiecare pistă separată
+ro-RO|analyzer.midi_range|Limită MIDI inferioară / superioară
+ro-RO|dj.tempo_master|Sursă principală de tempo
+ro-RO|dj.deck|Platan {deck}
+ro-RO|dj.mid|Medii
+ro-RO|dj.fx_param_feedback|Reacție
+ro-RO|dj4.automix_headroom|Rezervă de nivel pentru mixare automată
+ro-RO|parts.pad|Fond sonor / susținere
+ro-RO|cluster.sync.masterTrack|Pistă principală a clusterului
+ro-RO|transport.bbt|Măsură:Bătaie:Tick
+ro-RO|remote.feedback|Stare returnată
+sk-SK|mixer.learn_pan|Učenie MIDI: panoráma
+sk-SK|style.bar|Takt
+sk-SK|export.title|Export zvuku – hlavný mix / samostatné stopy
+sk-SK|keyboard.hold|Podržať posledný akord
+sk-SK|style.test_chord|Skúšobný akord
+sk-SK|piano.snap|Prichytávanie k mriežke
+sk-SK|piano.title|Piano Roll – editor MIDI nôt
+sk-SK|style.drum_lane|Zobraziť pruh bicích
+sk-SK|automation.plugin|Automatizácia doplnku
+sk-SK|style.chord|Akord
+sk-SK|analyzer.midi_range|Dolná / horná hranica MIDI
+sk-SK|dj.tempo_master|Riadiace tempo
+sk-SK|dj.sync|Synchronizovať
+sk-SK|dj.session|Relácia DJ
+sk-SK|dj4.layout|Rozloženie DJ
+sk-SK|sf.editor|Editor SoundFont
+sk-SK|sf.editor_menu|Editor SoundFont…
+sk-SK|sf.export|Exportovať SF2…
+sk-SK|sf.env_hold|Výdrž (ms)
+sk-SK|parts.pad|Plocha / výdrž
+sk-SK|transport.bbt|Takt:Doba:Tick
+sl-SI|view.piano|Odpri urejevalnik not
+sl-SI|plugins.browser|Brskalnik VST3 / pregledovanje / glasbila…
+sl-SI|style.bar|Takt
+sl-SI|arranger.arm|Pripravi snemanje MIDI
+sl-SI|piano.snap|Pripenjanje na mrežo
+sl-SI|sf.editor_menu|Urejevalnik SoundFont…
+sl-SI|dj5.playlist_external_change|Shranjena datoteka se je spremenila zunaj OpenDAW. Uporabite Shrani kot z drugim imenom.
+sl-SI|dj5.operation_failed|Zahteve ni bilo mogoče dokončati. Preverite pot datoteke in trenutno stanje DJ.
+sl-SI|dj5.queue_count|Čakalna vrsta: {count} skladb
+sv-SE|style.bar|Takt
+sv-SE|export.master|Huvudmix
+sv-SE|keyboard.split_note|MIDI-delningston
+sv-SE|style.listen|Provlyssning
+sv-SE|piano.snap|Fäst mot rutnät
+sv-SE|piano.add_bar|Klipp + takt
+sv-SE|piano.title|Pianorulle – MIDI-notredigerare
+sv-SE|style.drum_map|Ställ in trummappning
+sv-SE|window.style|OpenDAW-stilredigerare
+sv-SE|analyzer.human|Mänsklig timing
+sv-SE|analyzer.loudness_plot|Ljudstyrkehistorik
+sv-SE|dj.fx_param_cutoff|Brytfrekvens
+sv-SE|piano.audition|Provlyssning
+sv-SE|sf.editor|SoundFont-redigerare
+sv-SE|sf.env_attack|Anslagstid (ms)
+sv-SE|parts.pad|Klangmatta / hållning
+sv-SE|cluster.pairing.trust|Lita på värd …
+sv-SE|hotfix.automation.master|Masterautomatisering
+sv-SE|about.subtitle|Distribuerad digital ljudarbetsstation
+sv-SE|transport.bbt|Takt:Slag:Tick
+tr-TR|piano.snap|Izgaraya yapıştır
+tr-TR|dj4.beatmatch|Vuruş eşleme

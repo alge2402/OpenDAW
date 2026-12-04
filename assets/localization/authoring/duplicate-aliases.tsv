@@ -1,0 +1,3 @@
+# locale|destination key|already translated key with identical English meaning
+de-DE|arranger.rename|common.rename
+de-DE|automation.off|cluster.playback.off

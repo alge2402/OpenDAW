@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "ar-SA",
+  "nativeName": "العربية",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "ملف"
+    },
+    {
+      "key": "menu.edit",
+      "text": "تحرير"
+    },
+    {
+      "key": "menu.view",
+      "text": "عرض"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "المسارات"
+    },
+    {
+      "key": "menu.clips",
+      "text": "مقاطع"
+    },
+    {
+      "key": "menu.options",
+      "text": "الخيارات"
+    },
+    {
+      "key": "menu.help",
+      "text": "مساعدة"
+    },
+    {
+      "key": "menu.mode",
+      "text": "الوضع"
+    },
+    {
+      "key": "language.title",
+      "text": "اللغة"
+    },
+    {
+      "key": "language.settings",
+      "text": "الإعدادات / اللغة ..."
+    },
+    {
+      "key": "language.hint",
+      "text": "يتم تطبيق اللغة على الفور ويتم حفظها لهذا المستخدم."
+    },
+    {
+      "key": "language.saved",
+      "text": "تم حفظ اللغة."
+    },
+    {
+      "key": "language.error",
+      "text": "اللغة نشطة؛ لا يمكن حفظ التفضيل."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} من رسائل {total}"
+    },
+    {
+      "key": "common.open",
+      "text": "فتح..."
+    },
+    {
+      "key": "common.save",
+      "text": "حفظ"
+    },
+    {
+      "key": "common.save_as",
+      "text": "حفظ باسم..."
+    },
+    {
+      "key": "common.cancel",
+      "text": "إلغاء"
+    },
+    {
+      "key": "common.close",
+      "text": "إغلاق"
+    },
+    {
+      "key": "common.apply",
+      "text": "تطبيق"
+    },
+    {
+      "key": "common.refresh",
+      "text": "تحديث"
+    },
+    {
+      "key": "common.undo",
+      "text": "تراجع"
+    },
+    {
+      "key": "common.redo",
+      "text": "إعادة"
+    },
+    {
+      "key": "common.delete",
+      "text": "حذف"
+    },
+    {
+      "key": "common.add",
+      "text": "إضافة"
+    },
+    {
+      "key": "common.remove",
+      "text": "إزالة"
+    },
+    {
+      "key": "common.copy",
+      "text": "نسخ"
+    },
+    {
+      "key": "common.paste",
+      "text": "لصق"
+    },
+    {
+      "key": "common.rename",
+      "text": "إعادة التسمية"
+    },
+    {
+      "key": "common.name",
+      "text": "الاسم"
+    },
+    {
+      "key": "common.title",
+      "text": "العنوان"
+    },
+    {
+      "key": "common.enabled",
+      "text": "مفعّل"
+    },
+    {
+      "key": "common.disabled",
+      "text": "متوقف"
+    },
+    {
+      "key": "common.none",
+      "text": "(لا شيء)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "تلقائي"
+    },
+    {
+      "key": "common.start",
+      "text": "ابدأ"
+    },
+    {
+      "key": "common.stop",
+      "text": "إيقاف"
+    },
+    {
+      "key": "common.reset",
+      "text": "إعادة تعيين"
+    },
+    {
+      "key": "common.settings",
+      "text": "الإعدادات"
+    },
+    {
+      "key": "common.preview",
+      "text": "معاينة"
+    },
+    {
+      "key": "common.load",
+      "text": "تحميل"
+    },
+    {
+      "key": "common.import",
+      "text": "استيراد"
+    },
+    {
+      "key": "common.export",
+      "text": "تصدير"
+    },
+    {
+      "key": "file.new",
+      "text": "أغنية جديدة Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "فتح... Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "حفظ Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "استيراد ملف MIDI..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "تصدير SMF نوع 0..."
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "تصدير SMF النوع 1..."
+    },
+    {
+      "key": "file.metadata",
+      "text": "معلومات الأغنية..."
+    },
+    {
+      "key": "file.export_audio",
+      "text": "تصدير الصوت..."
+    },
+    {
+      "key": "edit.undo",
+      "text": "التراجع عن Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "إعادة Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "تتبّع مؤشر التشغيل"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "اتبع رأس التشغيل (متوقف مؤقتًا – استئناف)"
+    },
+    {
+      "key": "view.margin",
+      "text": "اتبع: الهامش الأيمن"
+    },
+    {
+      "key": "view.mixer",
+      "text": "عرض الخلاط"
+    },
+    {
+      "key": "view.compact",
+      "text": "خلاط مدمج"
+    },
+    {
+      "key": "view.expanded",
+      "text": "خلاط موسع"
+    },
+    {
+      "key": "view.automation",
+      "text": "تحرير أتمتة المسار..."
+    },
+    {
+      "key": "view.workspace",
+      "text": "مساحة العمل"
+    },
+    {
+      "key": "view.classic",
+      "text": "كلاسيكي"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "تنشيط تشغيل المنظم"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "إيقاف مقاطع الجلسة"
+    },
+    {
+      "key": "view.master",
+      "text": "المسار الرئيسي في المنظم"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "الخلاط مرئي"
+    },
+    {
+      "key": "view.piano",
+      "text": "افتح لفة البيانو"
+    },
+    {
+      "key": "view.back",
+      "text": "قم بالتبديل إلى مساحة العمل"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "إنشاء مسار صوتي"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "إنشاء مسار MIDI"
+    },
+    {
+      "key": "track.rename",
+      "text": "تحرير اسم المسار"
+    },
+    {
+      "key": "track.delete",
+      "text": "حذف المسار"
+    },
+    {
+      "key": "clip.add",
+      "text": "إنشاء مقطع MIDI"
+    },
+    {
+      "key": "clip.copy",
+      "text": "نسخ المقطع"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "نسخ المقطع Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "حذف المقطع"
+    },
+    {
+      "key": "clip.left",
+      "text": "التحرك لليسار بنبضة واحدة"
+    },
+    {
+      "key": "clip.right",
+      "text": "التحرك لليمين بنبضة واحدة"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "تقصير نبضة واحدة"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "إطالة نبضة واحدة"
+    },
+    {
+      "key": "clip.independent",
+      "text": "جعل مثيل النمط مستقلاً"
+    },
+    {
+      "key": "clip.link",
+      "text": "رابط للنموذج"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "حدد كافة الملاحظات"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "حدد كافة الملاحظات Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "نسخ الملاحظات Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "قم بلصق الملاحظات Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "حذف الملاحظات Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "ملاحظات الكم س"
+    },
+    {
+      "key": "piano.up",
+      "text": "تبديل الملاحظات إلى نصف نغمة واحدة"
+    },
+    {
+      "key": "piano.down",
+      "text": "تبديل النوتات لأسفل نصف نغمة واحدة"
+    },
+    {
+      "key": "midi.information",
+      "text": "معلومات أغنية MIDI..."
+    },
+    {
+      "key": "midi.markers",
+      "text": "علامات الأغنية..."
+    },
+    {
+      "key": "audio.import",
+      "text": "استيراد ملف صوتي..."
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "تسجيل الصوت (مخطط له)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "الآلات / الخطوط الصوتية…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "تحرير تأثيرات الإدراج الرئيسية"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "متصفح VST3 / المسح الضوئي / الأدوات ..."
+    },
+    {
+      "key": "options.audio",
+      "text": "أجهزة الصوت…"
+    },
+    {
+      "key": "options.ai",
+      "text": "الذكاء الاصطناعي/MCP وإعداد المجموعة..."
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "تشخيص النظام..."
+    },
+    {
+      "key": "help.about",
+      "text": "حول OpenDAW..."
+    },
+    {
+      "key": "mixer.edit",
+      "text": "تحرير..."
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(بدون فتحات)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "الإدخالات (بيانات التعريف)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "المعادل / الإرسال: مخطط له"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "اضبط مستوى الصوت على 0 ديسيبل"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "الأتمتة في المنظم"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "تحرير إدراج بيانات التعريف"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "إعادة ضبط المقطع / تثبيت الذروة"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "لون المسار"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "تعلم MIDI: المجلد"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "تعلم MIDI: عموم"
+    },
+    {
+      "key": "audio.output",
+      "text": "إخراج الصوت"
+    },
+    {
+      "key": "audio.input",
+      "text": "إدخال الصوت"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "قنوات الإخراج"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "قنوات الإدخال"
+    },
+    {
+      "key": "audio.rate",
+      "text": "معدل العينة (هرتز)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "المخزن المؤقت (عينات)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "ابدأ تشغيل المحرك"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "أوقف المحرك"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "إيقاف (بدون إدخال)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "لوحة المفاتيح / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "لا يوجد جهاز MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "لا يمكن فتح منفذ MIDI. حدد المنفذ الموسيقي بدلاً من منفذ DAW."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "توقف"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "وتر: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "اللعب المصاحب"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "بدء المزامنة جاهز"
+    },
+    {
+      "key": "style.editor",
+      "text": "محرر النمط..."
+    },
+    {
+      "key": "style.root",
+      "text": "الجذر"
+    },
+    {
+      "key": "style.third",
+      "text": "ثالثا"
+    },
+    {
+      "key": "style.fifth",
+      "text": "الخامس"
+    },
+    {
+      "key": "style.seventh",
+      "text": "سابعا"
+    },
+    {
+      "key": "style.octave",
+      "text": "أوكتاف"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "لوني"
+    },
+    {
+      "key": "style.bar",
+      "text": "بار"
+    },
+    {
+      "key": "style.own_part",
+      "text": "الجزء الخاص"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "تم نسخ النموذج"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "تم تحرير النموذج"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "بدأت المعاينة"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "تم تغيير المشروع: أغلق المحرر وأعد فتحه."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "في انتظار محرك الصوت/الرسم البياني. التحقق من إعدادات الصوت. توقف عن الإلغاء."
+    },
+    {
+      "key": "export.title",
+      "text": "تصدير الصوت – المزيج الرئيسي/السيقان"
+    },
+    {
+      "key": "export.song",
+      "text": "الأغنية بأكملها"
+    },
+    {
+      "key": "export.between",
+      "text": "بين الداخل والخارج"
+    },
+    {
+      "key": "export.range",
+      "text": "نطاق التصدير"
+    },
+    {
+      "key": "export.scope",
+      "text": "نطاق التصدير"
+    },
+    {
+      "key": "export.master",
+      "text": "ماستر ميكس"
+    },
+    {
+      "key": "export.stems",
+      "text": "مسارات منفصلة (سيقان)"
+    },
+    {
+      "key": "export.tail",
+      "text": "ذيل ذو تأثير إضافي (ثواني)"
+    },
+    {
+      "key": "export.flac",
+      "text": "ضغط FLAC"
+    },
+    {
+      "key": "export.format",
+      "text": "تنسيق الصوت"
+    },
+    {
+      "key": "export.channels",
+      "text": "قنوات التصدير"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (جهاز التشفير مفقود)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "جميع المسارات"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "المسارات المحددة"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "اختيار مسار الجذع"
+    },
+    {
+      "key": "export.processing",
+      "text": "معالجة الجذع"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "امتداد الملف لا يتطابق مع تنسيق التصدير."
+    },
+    {
+      "key": "export.exists",
+      "text": "الوجهة موجودة. اختر اسم ملف أو مجلد جديد."
+    },
+    {
+      "key": "export.preparing",
+      "text": "جارٍ تحضير التصدير..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "لا يوجد عنوان للأغنية"
+    },
+    {
+      "key": "export.select_first",
+      "text": "حدد مسارًا جذعيًا واحدًا على الأقل أولاً."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "الفنان"
+    },
+    {
+      "key": "metadata.album",
+      "text": "الألبوم"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "النوع"
+    },
+    {
+      "key": "metadata.year",
+      "text": "السنة"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "تعليق"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "ملحن"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "حقوق الطبع والنشر"
+    },
+    {
+      "key": "transport.play",
+      "text": "تشغيل"
+    },
+    {
+      "key": "transport.record",
+      "text": "تسجيل"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "العلامة السابقة"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "العلامة التالية"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "إضافة علامة"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "إدخال/إخراج غير صالح: الشريط: الإيقاع: علامة"
+    },
+    {
+      "key": "automation.volume",
+      "text": "المجلد"
+    },
+    {
+      "key": "automation.pan",
+      "text": "عموم"
+    },
+    {
+      "key": "automation.read",
+      "text": "اقرأ"
+    },
+    {
+      "key": "automation.write",
+      "text": "اكتب"
+    },
+    {
+      "key": "automation.off",
+      "text": "إيقاف"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "تجاوز"
+    },
+    {
+      "key": "fx.empty",
+      "text": "فارغ"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "تحرك لأعلى"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "تحرك للأسفل"
+    },
+    {
+      "key": "fx.editor",
+      "text": "افتح المحرر"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "المسح الضوئي"
+    },
+    {
+      "key": "plugins.search",
+      "text": "بحث"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "الصك"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "البائع"
+    },
+    {
+      "key": "plugins.status",
+      "text": "الحالة"
+    },
+    {
+      "key": "plugins.path",
+      "text": "المسار"
+    },
+    {
+      "key": "plugins.error",
+      "text": "خطأ"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "إلغاء المسح"
+    },
+    {
+      "key": "common.new",
+      "text": "جديد"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "مكرر"
+    },
+    {
+      "key": "common.all",
+      "text": "الكل"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "نسخ"
+    },
+    {
+      "key": "common.description",
+      "text": "الوصف"
+    },
+    {
+      "key": "common.category",
+      "text": "الفئة"
+    },
+    {
+      "key": "common.author",
+      "text": "المؤلف"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "تم تمكين المنطقة"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ المنطقة"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "قم بإزالة المنطقة"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "تعلم سبليت"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "منطقة الذراع"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "تحديث MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "أدنى ملاحظة (شاملة)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "أعلى ملاحظة (شاملة)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "نصف النغمات"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "الحد الأدنى للسرعة"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "السرعة القصوى"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "السرعة الثابتة"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "الإدخال 0=الكل"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "الإخراج 0=إدخال المباراة"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "ملاحظة MIDI مقسمة"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "منحنى السرعة"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "خطي"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "ناعم"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "صعب"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "ثابت"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "اسم المنطقة"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "مناطق الأجهزة (حتى أربعة)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "اضغط على الوتر الأخير"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "توقف عند الإصدار"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "ابدأ بالمقدمة"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "تبدأ المزامنة عند التمكين"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "نمط التحميل"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "ملف النمط..."
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "مسارات مرافقة جديدة"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "نمط الإيقاع"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "سجل الأداء"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "إيقاف التسجيل"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "الالتزام بمقاطع MIDI"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "تجاهل الأخذ"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "تحرير النمط..."
+    },
+    {
+      "key": "style.name",
+      "text": "اسم النمط"
+    },
+    {
+      "key": "style.section",
+      "text": "القسم"
+    },
+    {
+      "key": "style.part",
+      "text": "الجزء المرافق"
+    },
+    {
+      "key": "style.bars",
+      "text": "القضبان"
+    },
+    {
+      "key": "style.channel",
+      "text": "قناة ميدي"
+    },
+    {
+      "key": "style.register",
+      "text": "التسجيل"
+    },
+    {
+      "key": "style.low",
+      "text": "أقل ملاحظة"
+    },
+    {
+      "key": "style.high",
+      "text": "أعلى ملاحظة"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "حجم الهدف"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "مقلاة الهدف"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "أداة الهدف"
+    },
+    {
+      "key": "style.transition",
+      "text": "الانتقال"
+    },
+    {
+      "key": "style.next_section",
+      "text": "القسم التالي"
+    },
+    {
+      "key": "style.grid",
+      "text": "الشبكة"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "اختبار الوتر"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "لاحظ السرعة"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "سجل اوكتاف"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "لوني 0-11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "تغيير الشبكة"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "الدور التوافقي"
+    },
+    {
+      "key": "style.part_active",
+      "text": "تم تمكين الجزء"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "السماح بالملاحظات اللونية بشكل صريح"
+    },
+    {
+      "key": "style.listen",
+      "text": "الاختبار"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "تطبيق نمط الإيقاع"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "تلقائي (رئيسي / نهائي)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "كرر القسم"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "لوحة المفاتيح > محرر النمط"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "تنسيق النمط"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "بار"
+    },
+    {
+      "key": "export.metadata",
+      "text": "تحرير البيانات التعريفية..."
+    },
+    {
+      "key": "export.cover",
+      "text": "حدد الغلاف..."
+    },
+    {
+      "key": "export.start",
+      "text": "تصدير الصوت..."
+    },
+    {
+      "key": "export.cancel",
+      "text": "إلغاء التصدير"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "عرض في الوقت الفعلي تقريبًا (توافق البرنامج المساعد)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "تطبيق Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "جاف: الآلة/المشبك، بدون مسار أو معالجة رئيسية"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "إدراجات المسار، والخلاط والأتمتة؛ لا يوجد رئيسي (افتراضي)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "المسار والمعالجة الرئيسية لكل جذع"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "فنان الألبوم"
+    },
+    {
+      "key": "metadata.date",
+      "text": "التاريخ / السنة"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "رقم المسار"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "رقم القرص"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "اختر الغلاف..."
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "قم بإزالة الغطاء"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "قائمة العلامات"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "التحديد = المنطقة"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "الإعدادات المسبقة للأداة الخاصة بي"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "إعادة فحص الكل بالكامل"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "المفضلة فقط"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "كأداة"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "تم تمكين البرنامج المساعد"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "مسح المجلدات الافتراضية + المحفوظة"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "المجلد..."
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "مسار المسح"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "إعادة فحص الإدخال"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "المفضلة"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "تحميل/تعيين"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "افتح المحرر"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "حفظ الحالة"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – معلومات الأغنية"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – تصدير الصوت"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – الأجهزة الصوتية"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – تشخيص النظام"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "إعادة التسمية"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "حذف المسار"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "نسخ"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "حذف المقطع"
+    },
+    {
+      "key": "arranger.input",
+      "text": "إدخال الصوت"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "اسم المسار"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "ذراع MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "القناة"
+    },
+    {
+      "key": "piano.snap",
+      "text": "المفاجئة"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "الكمية."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "مقطع + شريط"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "ممرات التحكم"
+    },
+    {
+      "key": "piano.title",
+      "text": "لفة البيانو – محرر ملاحظات MIDI"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "لصق"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "حذف"
+    },
+    {
+      "key": "style.double",
+      "text": "نمط مزدوج"
+    },
+    {
+      "key": "style.quantize",
+      "text": "التكميم"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "ضبط تعيين الطبلة"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "عرض ممر الطبل"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "استيراد مقطع MIDI"
+    },
+    {
+      "key": "style.source_note",
+      "text": "ملاحظة المصدر (GM)، 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "ملاحظة الهدف في الأسطوانة VSTi، -1 = إيقاف التشغيل"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "تشغيل"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "تسجيل"
+    },
+    {
+      "key": "transport.meter",
+      "text": "متر"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "أتمتة البرنامج المساعد"
+    },
+    {
+      "key": "automation.values",
+      "text": "تعيين القيم"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "جميع الأنواع"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "الأدوات"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "التأثيرات"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "لا يوجد مكون إضافي على هذه القناة"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "حدد المعلمة"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "البحث عن البرنامج المساعد: الاسم / البائع / الفئة"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "مجلد VST3 مخصص أو ملف .vst3 فردي"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "التحقق من التوقيع"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "استخدم ذاكرة التخزين المؤقت"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "تم تخطيه"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "التحقق من صحة البرنامج المساعد"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "حفظ التسجيل"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "تأكيد اكتمال الفحص"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "اكتمل"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "تم الإلغاء"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "جاهز"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 تحضير الطلب"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 الاختبار المبدئي المعزول"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 التهيئة في قائمة الانتظار"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 إنشاء البرنامج المساعد وتهيئته"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 إضافة إلى الرسم البياني الصوتي"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "اكتمل: تم نشر الرسم البياني الصوتي"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "نافذة التهيئة (متزامنة)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "النافذة جاهزة"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "فشل تهيئة النافذة"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "تم إلغاء تهيئة النافذة"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "نطاق الوتر منخفض"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "نطاق الوتر مرتفع"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "قناة MIDI (0=الكل)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "حجم المرافقة"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "إيقاع الأغنية"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – الآلات الموسيقية / الخطوط الصوتية"
+    },
+    {
+      "key": "window.style",
+      "text": "محرر نمط OpenDAW"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "حفظ أغنية OpenDAW"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "افتح أغنية OpenDAW"
+    },
+    {
+      "key": "export.headings",
+      "text": "النطاق/نطاق التصدير"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "اسم الفتحة"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "المعرف (بيانات التعريف)"
+    },
+    {
+      "key": "error.none",
+      "text": "حسنًا"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "يجب أن تتراوح سرعة الإيقاع بين 20 و400 نبضة في الدقيقة."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "64 أمرًا على الأكثر لكل دفعة."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "المخزن المؤقت للنتيجة صغير جدًا."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "الاسم: 1–128 بايت UTF-8، بدون أحرف تحكم."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "المتر: البسط 1–32؛ المقام 1، 2، 4، 8، 16 أو 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "نوع المسار غير معروف."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "لم يتم العثور على المسار."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "لم يتم العثور على المقطع."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "تتطلب مقاطع MIDI مسار MIDI."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "موضع موسيقي غير صالح."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "يجب أن يكون طول المقطع موجبًا ويتناسب مع المخطط الزمني."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "تم تجاوز الحد الأقصى لحجم المشروع."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "لا يتوفر المزيد من معرفات الكائنات."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "لا يوجد شيء للتراجع عنه."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "لا شيء يمكن إعادته."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "صفحة غير صالحة: 1–128 إدخالاً؛ يجب أن تكون الإزاحة صالحة."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "تم تغيير الأغنية. قم بالتحديث ثم أعد المحاولة."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "تعذر قراءة أو كتابة ملف المشروع."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "مشروع OpenDAW تالف أو غير متناسق."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "إصدار تنسيق المشروع غير مدعوم."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "الذاكرة غير كافية؛ لم يتم تطبيق الأمر."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "فشل الأمر بشكل غير متوقع."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "الحجم: 0–2، المقلاة: -1–1، كتم الصوت/منفرد: 0 أو 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "معلمة التشغيل الآلي أو الوقت أو القيمة غير صالحة."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "توجد نقطة أتمتة بالفعل عند هذه العلامة."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "لم يتم العثور على نقطة التشغيل الآلي."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "لم يتم العثور على فتحة بيانات تعريف التأثير."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "ملاحظة غير صالحة: تحقق من درجة الصوت والوقت والطول والسرعة والقناة."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "ملاحظة غير موجودة في هذا المقطع."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "يحدث معرف الملاحظة أكثر من مرة في الدُفعة."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "شبكة التكميم خارج النطاق الصالح."
+    },
+    {
+      "key": "error.busy",
+      "text": "قائمة انتظار المهام الصوتية ممتلئة."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "يتطلب استيراد الصوت مسارًا صوتيًا."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "لا يمكن فك تشفير الملف الصوتي."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "خدمة جهاز الصوت غير متوفرة."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "حدث MIDI غير صالح."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "لم يتم العثور على حدث MIDI."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "معرف حدث MIDI مكرر دفعة واحدة."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "خريطة الإيقاع أو العداد غير صالحة."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "ملف MIDI تالف."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "متغير ملف MIDI غير مدعوم."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "سيقوم PPQ المستهدف بتقريب الملاحظة إلى طول صفر."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "لم يتم العثور على النموذج."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "لم يتم العثور على المجموعة."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "لم يتم العثور على فتحة الصوت."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "لم يتم العثور على مثيل النمط."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "لا يزال يتم الرجوع إلى النمط/الصوت. قم بإزالة المراجع أولاً."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "تكوين النمط أو تعيين الصوت غير صالح."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "خطوة مكررة في الدفعة الذرية."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "لم يتم العثور على مرجع SoundFont."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont قيد الاستخدام. تفريغ بشكل صريح مع احتياطية جيبية."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "أداة أو إعداد مسبق غير صالح."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "لم يتم العثور على المشهد."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "مشهد غير صالح، أو تخصيص المسار أو التكميم."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "تم رفض التشغيل: قائمة الانتظار ممتلئة أو المراجعة قديمة."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "وصف أو تعيين VST3 غير صالح."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "لم يتم العثور على فتحة البرنامج المساعد."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "يتم دعم الحافلات الرئيسية أحادية/ستيريو فقط."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "تتطلب معلمة البرنامج المساعد معرفًا ثابتًا وقيمة من 0 إلى 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "البرنامج المساعد مفقود، أو غير جاهز، أو المضيف غير متاح."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "حالة البرنامج المساعد كبيرة جدًا أو تالفة."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "ملف SF2/SF3 غير صالح أو غير مدعوم. يتم الاحتفاظ بالأداة الموجودة."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "يتجاوز SoundFont 2 جيجا بايت ناقص 1 بايت. استخدم عدة بنوك أصغر."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "معرف محدد مسبقًا غير صالح."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "لم يتم العثور على الإعداد المسبق للأداة."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "تم إلغاء العملية."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "معرف فئة VST3 غير متطابق."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "الإعداد المسبق لأداة أخذ العينات تالف أو غير صالح."
+    },
+    {
+      "key": "error.unknown",
+      "text": "خطأ غير معروف."
+    },
+    {
+      "key": "style.library_search",
+      "text": "تصفح مكتبة الأنماط"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "لا يوجد مقطع MIDI"
+    },
+    {
+      "key": "style.chord",
+      "text": "وتر موسيقي"
+    },
+    {
+      "key": "menu.tools",
+      "text": "أدوات"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "محلل الصوت وMIDI…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "محلل الصوت وMIDI / القياسات والنتائج الموسيقية"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "تحليل الصوت"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "تحليل MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "تحليل كليهما"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "ملف صوتي…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "تقرير JSON..."
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "تضمين المزيج الرئيسي"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "التأثيرات الرئيسية لكل جذع"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "تقدير درجة الصوت أحادية الصوت"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "تعيين نطاق النغمات"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "الأغنية بأكملها: المسارات + الماجستير"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "المزيج الرئيسي فقط"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "ملف صوتي خارجي"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "تقدير المفتاح تلقائيًا"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "ثانوي"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "الرائد"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "التوقيت الكمي"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "التوقيت البشري"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "توقيت حر"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "التسامح في التوقيت (القراد)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI منخفض / مرتفع"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "جميع الفئات"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "مستوى الإشارة"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "الترددات"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "التآلف الموسيقي"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "مشكلات الأداة"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "تلميحات"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "تاريخ المستوى"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "سجل ارتفاع الصوت"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "طيف التردد"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "توازن ستيريو"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "اختيار المسار: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Ready. حدد نطاق التحليل والخيارات."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "لا يمكن قياسه بشكل موثوق"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "لا يغير التحليل الملاحظات أو الأدوات أو الأتمتة أو معلمات المزيج. النتائج الموسيقية هي اقتراحات غير مؤكدة."
+    },
+    {
+      "key": "fx.add",
+      "text": "إضافة مؤثر"
+    },
+    {
+      "key": "fx.replace",
+      "text": "استبدل FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "تطبيق"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "إعادة التحميل"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "مدمج/موسع"
+    },
+    {
+      "key": "common.active",
+      "text": "ممكّن"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "حذف النقطة"
+    },
+    {
+      "key": "dj.mode",
+      "text": "دي جي"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "تحليل"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "تحليل BPM..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "تصحيح BPM يدويًا"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "تم ضبط BPM يدويًا"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "خفض نبضة في الدقيقة إلى النصف"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "مضاعفة BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "الإيقاع"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "وضع الإيقاع/درجة الصوت"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "السرعة + درجة الصوت"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "الحفاظ على درجة الصوت"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "سيد الإيقاع"
+    },
+    {
+      "key": "dj.sync",
+      "text": "المزامنة"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "محاذاة مرحلة الإيقاع..."
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "هنا"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "الإشارات الساخنة"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "الإشارة الساخنة {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "حلقة"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "طول الحلقة (الدقات)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "خروج"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "التكميم"
+    },
+    {
+      "key": "dj.colour",
+      "text": "اللون"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "إعادة تسمية الإشارة الساخنة"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "التقدير: {bpm} BPM · الجودة {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "غير مؤكد: {bpm} BPM · الجودة {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "لا يوجد BPM موثوق به: قم بالتحليل أو الإدخال يدويًا."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "يغير Varispeed الإيقاع ودرجة الصوت. حافظ على وتيرة تغيرات درجة الصوت مع الحفاظ على ثبات درجة الصوت قدر الإمكان (75-150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "لا يمكن حفظ إعدادات DJ. تحقق من إمكانية الوصول للكتابة إلى مجلد DJ."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "مرشحات الإيقاع/النصف/المزدوج: {values} BPM. تقيس الجودة الدورية ولا تضمن الإيقاع الموسيقي الصحيح."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "الحفاظ على درجة الصوت: الإيقاع 75-150%، الإخراج 8-192 كيلو هرتز. تحقق من BPM وقيم سطح السفينة."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "يتبع هذا السطح مرحلة BPM ومرحلة الإيقاع المحددة لسيد الإيقاع. مطلوب شبكة نبضات ثابتة صحيحة."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "انقل شبكة النبض بمقدار 10 مللي ثانية سابقًا"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "انقل شبكة الإيقاع بعد 10 مللي ثانية"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "قم بتعيين موضع المجموعة الحالي باعتباره النغمة الأولى"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "الضربة الأولى: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "انقر لتعيين إشارة ساخنة في الموضع الحالي. انقر بزر الماوس الأيمن للحصول على قائمة جديلة."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "انقر لتشغيل الإشارة. انقر بزر الماوس الأيمن لتعيينه أو حذفه أو إعادة تسميته أو تلوينه."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "تعيين نقطة الاستماع هنا"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "قم بضبط بداية الحلقة عند موضع السطح الحالي"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "قم بتعيين نهاية الحلقة وتمكين الحلقة"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "هذا الإجراء غير متاح مع قيم المجموعة الحالية."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "تغيرت حالة سطح السفينة. Open the action again."
+    },
+    {
+      "key": "dj.deck",
+      "text": "مشغّل {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "تحميل المسار..."
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "قم بتحميل الصوت إلى Deck {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "قم بتحميل ملف WAV أو FLAC أو MP3"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "لم يتم تحميل مقطوعة"
+    },
+    {
+      "key": "dj.pause",
+      "text": "وقفة"
+    },
+    {
+      "key": "dj.gain",
+      "text": "الربح"
+    },
+    {
+      "key": "dj.low",
+      "text": "منخفض"
+    },
+    {
+      "key": "dj.mid",
+      "text": "منتصف"
+    },
+    {
+      "key": "dj.high",
+      "text": "الترددات العالية"
+    },
+    {
+      "key": "dj.kill",
+      "text": "كتم تام"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "النافذة الزمنية"
+    },
+    {
+      "key": "dj.overview",
+      "text": "نظرة عامة على الشكل الموجي"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "شكل موجة التمرير"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "جارٍ حساب الشكل الموجي في الخلفية..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "الشكل الموجي غير متوفر بعد"
+    },
+    {
+      "key": "dj.loading",
+      "text": "جارٍ تحضير المسار..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "لا يمكن تحميل الملف الصوتي أو فك تشفيره."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "تم اكتشاف تجاوز في المخزن المؤقت — تحقق من أداء الصوت."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "خافت المزج المتقاطع A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "المجلد الرئيسي"
+    },
+    {
+      "key": "dj.curve",
+      "text": "منحنى Crossfader"
+    },
+    {
+      "key": "dj.linear",
+      "text": "خطي"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "قوة متساوية"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "مخرجات {count} (DJ الرئيسي + الاستماع المسبق)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "جارٍ تحضير الصوت..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "العودة إلى DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "طابقين مستقلين. يبقى رأس تشغيل DAW دون تغيير. انقر فوق الموجي للبحث."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "أوقف تسجيل DAW قبل الدخول في وضع DJ."
+    },
+    {
+      "key": "dj.library",
+      "text": "مكتبة الموسيقى"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "إضافة مجلد..."
+    },
+    {
+      "key": "dj.load_a",
+      "text": "التحميل في السطح A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "التحميل في السطح B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "المدة"
+    },
+    {
+      "key": "dj.key",
+      "text": "المفتاح (العلامة *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "المسح الضوئي · مسارات {count}"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "مسارات {count} · * علامة لم يتم التحقق منها"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "مسارات {count} · فهرس غير كامل"
+    },
+    {
+      "key": "dj.filter",
+      "text": "مرشح"
+    },
+    {
+      "key": "dj.delay",
+      "text": "تأخير"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "تردد"
+    },
+    {
+      "key": "dj.fx",
+      "text": "تأثيرات سطح السفينة"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "قم بإيقاف كلا المجموعتين مؤقتًا لتغيير سلسلة التأثير."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "التأثير غير متاح - تحقق من التعيين وزمن الوصول."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "تحضير التأثيرات..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "تعويض زمن الوصول: عينات {frames} · ما يصل إلى 64 عنصر تحكم لكل تأثير"
+    },
+    {
+      "key": "dj.routing",
+      "text": "المخارج / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "المخرجات الرئيسية"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "مخرجات سماعة الرأس"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "غير متاح"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "جميع قنوات MIDI"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "تم تعطيل Crossfader MIDI CC · -1"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "الاتجاه المعاكس"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "اختر أزواج استريو مميزة ومتاحة."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "ابدأ تشغيل جهاز الصوت: الإعدادات → الصوت."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "يحتاج الإشارة المستقلة إلى أربعة مخرجات نشطة على الأقل."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "الزوج الرئيسي غير متاح: استخدام الزوج الأول."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "يستخدم المفتاح الرئيسي والإشارة مخرجات منفصلة."
+    },
+    {
+      "key": "dj.phones",
+      "text": "سماعات الرأس"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "الاستماع المسبق"
+    },
+    {
+      "key": "dj.cue",
+      "text": "نقطة استماع"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "جلسة DJ"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "تسجيل المزيج…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "تصدير المزيج…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "التسجيل: {seconds} s · عينات {frames} مكتوبة"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "تشغيل الملف: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "فشل تشغيل ملف DJ. تحقق من المسار والأذونات والطوابق المتوقفة مؤقتًا."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "هل تريد تجاهل إعدادات DJ غير المحفوظة وتحميل الجلسة المحددة؟"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "قم بإيقاف كلا المجموعتين مؤقتًا للحفظ أو التحميل."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "تردد القطع"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "تمرير عالي (0 = تمرير منخفض)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "مزيج رطب"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "زمن التأخير"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "التغذية الراجعة"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "حجم الغرفة"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "التخميد"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "الصوت…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "انتهى التسجيل بخطأ. تحقق من جهاز WAV والصوت."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "تحتوي جلسة DJ على إعدادات غير محفوظة. تجاهل وإغلاق؟"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "تجاهل وأغلق"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "نبضة في الدقيقة"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "تغيير حجم الجزء (مفاتيح الأسهم)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "تخطيط DJ"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "الأداء"
+    },
+    {
+      "key": "dj4.library",
+      "text": "المكتبة"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Mix"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "لقطة"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "الإرتفاع"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "قوائم التشغيل"
+    },
+    {
+      "key": "dj4.year",
+      "text": "السنة"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "التقييم"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "تعليق"
+    },
+    {
+      "key": "dj4.path",
+      "text": "مسار الملف"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "حالة التحليل"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "مرشح التحليل"
+    },
+    {
+      "key": "dj4.all",
+      "text": "جميع المقطوعات"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "تم التحليل"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "غير مؤكد / معلق"
+    },
+    {
+      "key": "dj4.new",
+      "text": "قائمة تشغيل جديدة"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "مكرر"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "مزج تلقائي"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "التحضير"
+    },
+    {
+      "key": "dj4.history",
+      "text": "السجل"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "جمع المسار"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "إضافة إلى..."
+    },
+    {
+      "key": "dj4.up",
+      "text": "تحرك لأعلى"
+    },
+    {
+      "key": "dj4.down",
+      "text": "تحرك للأسفل"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – نسخة"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "لا يمكن تطبيق التحرير"
+    },
+    {
+      "key": "dj4.start",
+      "text": "ابدأ المزج التلقائي"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "أوقف المزج التلقائي"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "السيرة الذاتية"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "تخطي إلى التالية"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "تولّي التحكم"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "ملف تعريف الانتقال"
+    },
+    {
+      "key": "dj4.length",
+      "text": "طول الفترة الانتقالية"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "تلاشي بسيط"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "مباراة البيتماتش"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "الخاتمة → المقدمة"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "حلقة انتقالية"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "تحول الطاقة"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "يدق {count}"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "الثواني"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "تطابق الإيقاع"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "مطابقة الطاقة"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "معاينة المزيج المستقل غير متاحة"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "المزج التلقائي متوقف"
+    },
+    {
+      "key": "dj4.running",
+      "text": "جارٍ التشغيل"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "التحميل المسبق للمسار التالي"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "الانتقال جاهز"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "جارٍ الانتقال"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "تم إيقاف المزج التلقائي مؤقتًا"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "اكتملت قائمة التشغيل"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "يحتاج المزج التلقائي إلى الاهتمام"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "الآن: {current} / التالي: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "امزج عند {point} s / {seconds} s / الثقة {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "التلاشي القياسي الآمن"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "عناصر التحكم اليدوية لها الأولوية"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "سطح السفينة مشغول يدويًا"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "قطع أول إدخال للمرشح النشط؛ add a filter in FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "الرجوع 4 نبضات"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "التقدّم 4 نبضات"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "العب بعد ذلك"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "لا يتوفر تحليل صوتي موثوق"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "شبكة إيقاع غير مؤكدة"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "فرق الإيقاع كبير جدًا"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "تم الوصول بالفعل إلى المسار القصير أو نقطة المزيج"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "لم يتم إعداد المزامنة أو التكرار أو التمدد بشكل آمن"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "انتهت المقطوعة"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "فرق BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "مساحة رأس المزج التلقائي"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "منظم"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "خلاط"
+    },
+    {
+      "key": "view.combined",
+      "text": "منظم + خلاط"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "عرض القناة"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "عرض نشط؛ لا يمكن حفظ التفضيل."
+    },
+    {
+      "key": "piano.audition",
+      "text": "الاختبار"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "إجراءات الاختبار..."
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "سرعة الاختبار"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "لاحظ ارتفاع الصف؛ البديل + عجلة الماوس"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "عند الخلق"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "على الحركة"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "عند الاختيار"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "الاختبار غير متاح: تحقق من الصوت والأداة."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "الاختبار: الإصدار مستدام أولاً."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "الاختبار: هذه الملاحظة قيد التشغيل بالفعل."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "الاختبار: تم كتم صوت المسار بواسطة كتم الصوت/فرديًا."
+    },
+    {
+      "key": "sf.editor",
+      "text": "محرر SoundFont"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "محرر SoundFont..."
+    },
+    {
+      "key": "sf.export",
+      "text": "تصدير SF2..."
+    },
+    {
+      "key": "sf.inspect",
+      "text": "فحص SF2..."
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "العودة إلى التحرير"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "تحضير المعاينة"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "معاينة MIDI لـ SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "الأدوات والمناطق"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "الإعدادات المسبقة"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "فحص SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "الصك"
+    },
+    {
+      "key": "sf.sample",
+      "text": "عينة"
+    },
+    {
+      "key": "sf.preset",
+      "text": "إعداد مسبق"
+    },
+    {
+      "key": "sf.bank",
+      "text": "البنك (0-128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "برنامج MIDI (0-127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "مفتاح الجذر (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "ضبط (نصف نغمة)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "الضبط الدقيق (سنتًا)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "الكسب (ديسيبل)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "بداية العينة"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "نهاية العينة"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "بداية الحلقة"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "نهاية الحلقة"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "التأخير (ملي ثانية)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "الهجوم (ملي ثانية)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "الانتظار (مللي ثانية)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "الاضمحلال (ملي ثانية)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "التوهين المستدام (ديسيبل)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "الإصدار (مللي ثانية)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "وضع الحلقة"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "مستمر"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "حتى تحرير المفتاح"
+    },
+    {
+      "key": "sf.generators",
+      "text": "مولدات SF2 إضافية (الرقم=القيمة؛ …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "معلمات SF2 في الوحدات الأصلية، على سبيل المثال. مرشح 8 = 12000؛ الرنين 9=40. يتم رفض الإدخالات غير الصالحة أو المكررة."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "المولد غير صالح: استخدم الرقم=القيمة؛."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "استيراد العينات..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "لا توجد عينة متاحة"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM مضمن؛ الأصلي يبقى دون تغيير."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "حدد أدوات متعددة بالضغط على Ctrl ثم قم بالتطبيق. برامج MIDI تعتمد على الصفر. البنك 128 هو بنك الإيقاع GM. يحتاج كل إعداد مسبق إلى زوج بنك/برنامج فريد."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "انقر مع الضغط على Ctrl: حدد أدوات متعددة لهذا الإعداد المسبق."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "يحتوي مشروع تحرير SoundFont على تغييرات غير محفوظة."
+    },
+    {
+      "key": "sf.discard",
+      "text": "تجاهل التغييرات"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "تم تغيير المحرر في هذه الأثناء. يرجى المحاولة مرة أخرى."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "فحص SF2: للقراءة فقط"
+    },
+    {
+      "key": "sf.working",
+      "text": "جارٍ تحضير SoundFont..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "معاينة SoundFont جاهزة"
+    },
+    {
+      "key": "sf.editing",
+      "text": "مشروع تحرير SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "إشعار"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "لم يتم حفظ مشروع تحرير SoundFont. قم بالإلغاء للعودة والحفظ في محرر SoundFont، أو تجاهل تغييراته عند الإغلاق."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "تجاهل وأغلق"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "ملف الإخراج هذا موجود. استبداله صراحة؟"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "قم بإزالة العينات غير المستخدمة"
+    },
+    {
+      "key": "parts.add",
+      "text": "إضافة جزء"
+    },
+    {
+      "key": "parts.up",
+      "text": "تحرك لأعلى"
+    },
+    {
+      "key": "parts.down",
+      "text": "تحرك للأسفل"
+    },
+    {
+      "key": "parts.name",
+      "text": "اسم الجزء المرافق"
+    },
+    {
+      "key": "parts.role",
+      "text": "دور التناغم والتحويل"
+    },
+    {
+      "key": "parts.drums",
+      "text": "الطبول / الإيقاع"
+    },
+    {
+      "key": "parts.bass",
+      "text": "باس"
+    },
+    {
+      "key": "parts.chord",
+      "text": "مرافقة الوتر"
+    },
+    {
+      "key": "parts.pad",
+      "text": "الوسادة / الاستدامة"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "عبارة / صوت تتابعي"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "مرافقة لحنية"
+    },
+    {
+      "key": "parts.applied",
+      "text": "تم تطبيق تغيير الجزء."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · ذروة العينة / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "بعد الكسب، EQ وFX، قبل الخافت. RMS: 300 مللي ثانية. عقد الذروة: 1.5 ثانية. الأحمر: الزائد. انقر لإعادة ضبط التعليق والمقطع."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "فتح قائمة التشغيل..."
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "حفظ قائمة التشغيل"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "حفظ قائمة التشغيل باسم..."
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "استخدم قائمة التشغيل كقائمة انتظار"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "ابدأ قائمة التشغيل"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "لنسخ قائمة التشغيل المحددة بالكامل إلى قائمة انتظار المزج التلقائي الجديدة. يتم الاحتفاظ بقائمة التشغيل."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "ينسخ قائمة التشغيل بأكملها إلى قائمة الانتظار ويبدأ المزج التلقائي. يتطلب عنوانين على الأقل وجهاز صوت نشطًا وتشكيلات متاحة."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "يبدأ قائمة انتظار المزج التلقائي. استخدم أولاً \"استخدام قائمة التشغيل كقائمة انتظار\" لنسخ قائمة التشغيل."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "لا يمكن بدء المزج التلقائي: قائمة الانتظار فارغة. انسخ قائمة تشغيل أو أضف عناوين."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "لا يمكن بدء المزج التلقائي: لا يوجد جهاز إخراج صوت نشط. قم بتشغيل محرك الصوت."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "لا يمكن بدء المزج التلقائي: قم بتمكين وضع DJ أولاً."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "لا يمكن بدء المزج التلقائي بعد: يتم تحضير تأثيرات سطح السفينة. انتظر لفترة وجيزة وحاول مرة أخرى."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "المزج التلقائي قيد التشغيل بالفعل. توقف قبل البدء بجولة جديدة."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "يتم إغلاق المزج التلقائي. لا يمكن أن يبدأ تشغيل جديد الآن."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "لا يزال يتم تحميل سطح السفينة. انتظر حتى انتهاء التحضير."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "لم تتم الموافقة على مجلد الملفات المطلوب. تحقق من أذونات الوصول."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "لا يمكن تحميل العنوان. تحقق من مساره وتوافره وتنسيق الصوت."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "تم تغيير قائمة الانتظار. أوقف المزج التلقائي وأعد التشغيل بالترتيب المطلوب."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "توقف تسليم الصوت. تحقق من المصدر وجهاز الصوت، ثم أعد تشغيله."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "حدد قائمة التشغيل أولاً."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "يحتاج المزج التلقائي لقائمة التشغيل إلى عنوانين على الأقل. أضف المزيد من العناوين."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "قم بإيقاف تشغيل المزج التلقائي أو إيقافه مؤقتًا قبل استبدال قائمة الانتظار الخاصة به."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "تم نسخ قائمة التشغيل بأكملها إلى قائمة الانتظار بالترتيب."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "تم نسخ قائمة التشغيل؛ تم طلب بدء المزج التلقائي."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "تم حفظ ملف قائمة التشغيل."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "تم فتح ملف قائمة التشغيل. تظل التشكيلات والتشغيل تحت سيطرتك."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "لا تحتوي قائمة التشغيل على مسار ملف"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "جارٍ معالجة ملف قائمة التشغيل..."
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "لا يمكن قراءة ملف قائمة التشغيل. التحقق من المسار والوصول."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "ملف قائمة التشغيل غير صالح أو تالف. يتم الاحتفاظ بقائمة التشغيل الحالية."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "إصدار ملف قائمة التشغيل هذا غير مدعوم."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "الإخراج موجود. قم بتأكيد الاستبدال صراحةً أو اختر اسمًا آخر."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "تم تغيير الملف المحفوظ خارج OpenDAW. استخدم حفظ باسم مع اسم آخر."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "تم تغيير بيانات DJ أثناء طلب الملف. تحقق من التحديد وحاول مرة أخرى."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "استخدم حفظ باسم لقائمة التشغيل هذه أولاً."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "تم الوصول إلى الحد الأقصى لقائمة التشغيل أو العنوان. يمكن أن تحتوي قائمة التشغيل على ما يصل إلى 64 عنوانًا."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "مجلد أو مسار الإخراج غير متوفر. اختر مجلدًا موجودًا قابلاً للكتابة."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "تتم الإشارة إلى الإخراج كمصدر صوت ولن تتم الكتابة فوقه."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "تم إلغاء طلب ملف قائمة التشغيل."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "تعذر إنهاء الطلب. تحقق من مسار الملف وحالة DJ الحالية."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "قائمة الانتظار: عناوين {count}"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "تم إيقاف المزج التلقائي مؤقتًا: لم يعد إخراج الصوت متاحًا. تحقق من الجهاز وأعد تشغيله."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "تمت مقاطعة المصدر الحالي. يتلاشى المزج التلقائي حتى العنوان التالي الذي تم تخزينه مؤقتًا."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "لا يمكن تحضير عملية النقل أو بدئها. تحقق من التشكيلات وحدود العناوين، ثم أعد تشغيل Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "هذا المضيف"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "إضافة مضيف آخر | المضيف LAN IP | تم تأكيد SHA-256 بشكل مستقل"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "الأجهزة المضيفة المتصلة/حالة الشبكة المُقاسة"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "مضيف LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "تم تأكيد بصمة SHA-256 بشكل مستقل من قبل المستخدم"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "بطاقة اقتران JSON العامة للمضيف الآخر"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "انسخ SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "انسخ اقتران JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "لصق"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "الصق JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "فتح ملف الاقتران ..."
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "التحقق من الشهادة"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "المضيف الموثوق…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "لقد قمت بمقارنة SHA-256 من خلال قناة مستقلة وموثوقة."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON وSHA-256 من نفس النقل ليسا دليلاً مستقلاً. قارن SHA-256 مباشرة على المضيف الآخر أو من خلال قناة موثوقة منفصلة. الاستيراد لا يمنح الثقة."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "تم التحقق من الشهادة. قم بتأكيد المقارنة المستقلة لـ SHA-256، ثم ثق بالمضيف."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "تتجاوز بيانات الاقتران حد 12,288 بايت UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON غير صالح. حدد بطاقة إقران UTF-8 عامة."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "إصدار تنسيق الاقتران غير مدعوم."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "دور مضيف خاطئ. يتطلب السيد بيانات العامل؛ يحتاج العامل إلى بيانات رئيسية."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "يُسمح فقط بحقول الاقتران العامة والشهادة العامة. لا تقم باستيراد المفاتيح الخاصة أو الحقول غير المعروفة."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "الشهادة أو معرف العقدة أو SHA-256 غير صالح أو غير متطابق. انسخ بطاقة الاقتران العامة مرة أخرى على المضيف الآخر."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "تأكد صراحةً من مقارنة SHA-256 المستقلة أولاً."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "لا يتطابق SHA-256 المؤكد بشكل مستقل مع الشهادة."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "أدخل عنوان LAN IPv4 الدقيق للمضيف الخاص."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "لا يمكن إضافة معرف العقدة هذا كمضيف آخر."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "المضيف مقترن بالفعل، أو تم الوصول إلى عنوان IP مكرر أو حد المضيف."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "تأكيد ثقة المضيف محليًا"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "الثقة"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "إلغاء"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "تم تغيير إقران البيانات أو الدور أو الأذونات. التحقق والتأكيد مرة أخرى."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "تم حفظ المضيف بعد التأكيد المحلي. تمكين الاتصال بشكل منفصل."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "شهادة المضيف العام الحالية غير جاهزة أو غير صالحة."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "تم نسخ SHA-256."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "تم نسخ الاقتران العام JSON."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "يجب أن يحتوي SHA-256 على 64 حرفًا سداسيًا عشريًا بالضبط بعد الاقتطاع."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "تم لصق SHA-256. لا تزال هناك حاجة للمقارنة المستقلة."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "معاينة: {name} | معرف العقدة: {id} | الدور: {role} | نظام التشغيل: {os}\nتم حساب بصمة الشهادة من JSON:\n{hash}\nاقتراح عنوان لم يتم التحقق منه: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "تعذر فتح ملف .json محلي عام للقراءة."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "الحافظة فارغة أو غير متوفرة. حاول مرة أخرى أو استخدم ملف الاقتران."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "الاقتران"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "المضيفون والوظائف"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "إضافة عنوان IP المحدد إلى القائمة المسموح بها..."
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "السماح بـ IP النظير الدقيق محليًا"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "قم بإضافة عنوان IP الخاص الذي يمكن الوصول إليه مباشرة فقط كـ /32. لا يغير هذا أي قاعدة لجدار الحماية ولا يمكّن المضيف."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "السماح لعنوان IP هذا"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "مطلوب عنوان IP خاص لشبكة LAN خاصة يمكن الوصول إليه مباشرةً وغرفة في القائمة المسموح بها."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "تم تغيير التكوين أو التحديث معلق. قم بمراجعة الحالة الحالية ثم أعد المحاولة."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "التحقق من صحة التغيير وتطبيقه ذريًا."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "تم حفظ المضيف؛ IP غير مسموح به بعد. اسمح بعنوان IP الدقيق محليًا ضمن المضيفين والوظائف."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "تحافظ تعديلات النظير على جلسات TLS الأخرى. قد تؤدي تعديلات الشبكة العالمية إلى إعادة تشغيل الجلسات."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "تم حظر عنوان IP بواسطة القائمة المسموح بها أو طريق LAN المباشر"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "حدد عاملًا متصلاً ومتوافقًا."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "حفظ ملف الاقتران ..."
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "تم حفظ ملف الاقتران العام: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "تعذر حفظ ملف الاقتران بأمان. اختر مجلدًا قابلاً للكتابة وملفًا بتنسيق json؛ تتطلب الملفات الموجودة تأكيد الكتابة فوقها."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "هل تريد استبدال ملف الاقتران؟"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "الملف \"{name}\" موجود بالفعل. هل تريد استبدالها ببطاقة الاقتران العامة الحالية؟"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "استبدال"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "تم تغيير دور المضيف المؤكد أو بطاقة الاقتران العامة. افتح مربع حوار الحفظ مرة أخرى."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ الكتلة"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "المسار المضيف للمجموعة"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "حدد العامل"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "حدد تلقائيًا"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "تشغيل محليا"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "عامل"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "متصل"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "غير متصل"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "العامل غير متاح. يتم الحفاظ على المهمة المحفوظة. حدد عاملاً آخر أو قم بتشغيله محليًا بشكل صريح."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "تحليل الملف المصدر غير المتصل"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "تحليل الملف المصدر محليًا"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "عرض المشروع المحفوظ دون اتصال..."
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "حالة الوظيفة"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "فتح المضيفين والوظائف"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "اختر مضيف المجموعة للمهام غير المتصلة بالإنترنت..."
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "لا يوجد تعيين مضيف - محلي"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "لا توجد وظائف دون اتصال حتى الآن. انقر بزر الماوس الأيمن لتفقد كافة الوظائف."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "خطأ"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "إغلاق"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "لا يمكن إرسال المهام دون اتصال إلا بواسطة المسؤول المحلي أو في الوضع المستقل."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "لم يعد المسار المضيف ينتمي إلى المشروع الحالي."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "تم رفض مهمة C2. تحقق من العامل أو الدور أو الموارد أو قائمة الانتظار."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "تم التحقق من صحة نتيجة C2. يغطي التحليل الملف المصدر الكامل؛ يظل المقطع والأصلي دون تغيير."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "النتيجة التاريخية: تم تغيير المقطع أو إزالته منذ الإرسال. لا يوجد تطبيق تلقائي."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "في قائمة الانتظار"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "التحضير"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "نقل"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "قيد التشغيل"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "اكتمل"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "فشل"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "تم الإلغاء"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "فقد العامل"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "القدرات المعلقة"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "تمت المصادقة عليه"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "المزامنة جاهزة"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "الحساب غير متوافق"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "المسار الرئيسي للمجموعة"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "المسار الرئيسي للعامل"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "المضيف الفرعي"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "عرض المسار الرئيسي للمضيف للربط"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "ربط المسار الرئيسي للمضيف المعروض..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "استخدم المعلمات الرئيسية؛ الاحتفاظ بالحالة السابقة محليا."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "قم بإنشاء مسار رئيسي جديد للعامل"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "إلغاء ربط المعلمات (الاحتفاظ بالبيانات)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "فتح مسار التشغيل الآلي"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "طي المسارات الفرعية"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "لون المسار"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "المستوى المشترك: 0 ديسيبل = 1؛ يتم تطبيق الكسب في الخلطة الفرعية للعامل."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "مزامنة الحجم والأتمتة"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "المزامنة"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "تعارض في المزامنة - تم الاحتفاظ بالمسودة المحلية"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "تم قطع اتصال العامل - تم الاحتفاظ بالبيانات"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "رابط المعلمة غير نشط"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "العامل غير متوفر أو لا يدعم هذا الارتباط"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "لا يدعم النظير المتصل إمكانية العرض المباشر/العرض المطلوبة."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "لم يتم تأكيد ربط المسار هذا بعد. تتم الآن مزامنة ربط موجود؛ يجب قبول ربط جديد على العامل."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "يستخدم السيد والعامل مراجعات مختلفة لمحرك الصوت. بدء تشغيل الإصدار نفسه على كلا الجهازين."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "الربط صالح، ولكن تعذر بدء معالجة الصوت الخاص بالعامل. تحقق من المكونات الإضافية العاملة ومصادر الصوت، ثم ابدأ البث المباشر مرة أخرى."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "تم تغيير الرابط - اختر مرة أخرى"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "إيماءة التحكم المحلية نشطة - تنتظر المزامنة"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "تم رفض ارتباط المعلمة غير الصالح"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "هوية المضيف المحفوظة غير متطابقة"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "غير متاح لدور المضيف هذا"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "تم الوصول إلى الحد الأقصى لارتباط المضيف المتزامن"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "لا يمكن الاحتفاظ بالتعارض - تم حظر الكتابة فوقه"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "تم الوصول إلى الحد الأقصى للإصدار - قم بإنشاء رابط جديد"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "الوضع المباشر غير متوفر بعد"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "وضع العرض / غير متصل"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "عرض قديم"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "مسار MIDI/صوتي مدمج"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "انقر نقرًا مزدوجًا: النقطة · السحب: الوقت/القيمة · السحب مع الضغط على Shift: النطاق · Ctrl/Cmd+C/X/V: نسخ/قص/لصق"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "إيقاف"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "مباشر"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "تقديم"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "تشغيل المجموعة"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – النقر المزدوج لفتح لفة البيانو"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "الصوت"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "عرض قديم"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "عرض {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "المخزن المؤقت المباشر {milliseconds} مللي ثانية"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "تشغيل المجموعة غير متوفر لهذا الاتصال حتى الآن."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "فشلت المعالجة - تم الاحتفاظ بالصوت الموجود."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Remote Host-LAN-IP / SHA-256 من الشهادة (ليس إثباتًا مستقلاً)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "تم حساب بصمة SHA-256 من الشهادة"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "حدد واجهة LAN فعلية متاحة بعنوان IPv4 الحالي الخاص بها قبل التصدير."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "لا يوجد طريق مباشر إلى IP النظير هذا من خلال واجهة LAN فعلية محلية. تحقق من IP النظير والشبكة المحلية."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "إدخال Peer-IP/CIDR الموجود غير صالح. قم بتصحيحه قبل الاستيراد؛ يتم الاحتفاظ بالإدخالات الموجودة."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "قائمة Peer-IP/CIDR ممتلئة. لا يمكن إضافة الاقتراح المطلوب /32؛ يتم الاحتفاظ بالإدخالات الموجودة."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP - تنطبق الأذونات على جلسة التطبيق هذه"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "السماح بالحذف/التجاهل/الكتابة الفوقية"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "إضافة مجلد..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "يمكن للمشاريع تحميل الأدوات/المكونات الإضافية المحفوظة الخاصة بها. يجب أن تكون وجهات الملفات الجديدة داخل المجلد المحدد. لا توجد أوامر قذيفة."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "إذن لإجراءات MCP المدمرة، بما في ذلك تجاهل المشاريع غير المحفوظة والكتابة فوق الملفات الموجودة."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "قم بتخويل مجلد للمشروع الخارجي والوصول إلى ملف MIDI"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "يستمع مقبس Unix المحلي لهذا المستخدم فقط."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "يستمع توجيه الإخراج المحلي المسمى لمستخدم Windows هذا."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "يبدأ عميل AI تشغيل خادم MCP؛ لا توجد مراقبة دائمة للعملية.\nClients = مثيلات الخادم المحلي النشطة مؤخرًا، وليس اتصالًا مباشرًا تمت المطالبة به. تؤدي تغييرات \nPermission إلى إبطال عقد إيجار الكتابة وعهود الطلب القديمة."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "الملاحظات"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "المثيلات الموجودة على المضيف المحدد | المعلمات والأتمتة والإعدادات المسبقة للدولة"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "اسم الحالة المحدد مسبقًا"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "يفتح نافذة البرنامج المساعد الأصلي على المضيف الهدف. تتطلب الصور/الإدخال عن بعد إذنًا صريحًا هناك. استخدم عناصر التحكم في المعلمات للعارضين غير المعتمدين."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "مراجعة المضيف/الأغنية قديمة. تحديث التعليقات."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| تظل عناصر التحكم في المعلمات متاحة"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "تم تغيير المراجعة عن بعد. تم الاحتفاظ بالمسودة هنا؛ إعادة التحميل يتجاهلها بشكل صريح."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "تم تغيير المضيف أثناء الاستيراد. يتم الاحتفاظ بالمسودة. إعادة تحميل يتجاهل ذلك."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "غير متصل - للقراءة فقط"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "في انتظار المضيف/الموافقة"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "فتح مشروع الكتلة على الرئيسي"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "فتح أغنية العنقودية"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "إغلاق أغنية العنقودية"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "توجد تغييرات غير محفوظة. يقوم جميع المشاركين في المشروع التاليين بالتبديل معًا:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "تجاهل التغييرات وتابع"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "تأكيد التجاهل لجميع المشاركين"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "تلقائي مع التأكيد"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "المهام المحفوظة تنتمي إلى الأغنية. تتطلب أدوات التوصيل الجديدة تحديدًا؛ الثقة تظل منفصلة."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "حدد المهمة"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "تأكيد المهمة"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "تم تغيير الأغنية أثناء الاختيار. حدد اقتران مرة أخرى."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "تلقائي للمضيفين الموثوق بهم"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "تلقائي مع تأكيد المكونات الإضافية الجديدة"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "فتح النافذة البعيدة تلقائيًا"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - اختر المضيف"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "لا يتوفر أي مضيفين معتمدين للكتلة"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "إنهاء العملية غير مؤكد"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "طلب الإلغاء - تأكيد الإنهاء"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "يعد المسح وتحميل البرنامج الإضافي عمليتين مستقلتين."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "إظهار/إخفاء الأتمتة أسفل هذا المسار"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "السماح للسيد المحدد بإنشاء روابط تلقائية"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "إلغاء كافة أذونات الربط التلقائي"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "الربط التلقائي غير مصرح به: يسمح بذلك محليًا على العامل"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "للقراءة فقط"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "قم بتأكيد كل كتابة"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "تخويل مجموعات العمل لكل جلسة عميل"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "المسارات / النقل"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI/مقاطع"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "خلاط / أتمتة"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "الأدوات / المكونات الإضافية"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "الكتلة"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "المشاريع / الملفات"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "تخويل المجموعات المحددة للجلسة المحددة"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "السماح بالإجراء المحدد مرة واحدة (60 ثانية)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "رفض الإجراء المحدد"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "اتصال MCP: للقراءة فقط"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "اتصال MCP: مطلوب ترخيص DAW"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| تغيير المضيف"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "غير متصل: تم الاحتفاظ بالارتباط المحفوظ"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "تم تحديد المضيف: الربط معلق"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "تم تحديد المضيف: لا يوجد ناقل عامل"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "الارتباطات التلقائية الجديدة مصرح بها محليًا"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "الأتمتة الرئيسية"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "التجليد معلق: القبول يدويًا على العامل"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "كتابة المجموعات المعتمدة"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "لا توجد مجموعات كتابة معتمدة"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "وضع DAW:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "المضيف غير مصرح له بالوصول إلى المجموعة"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "الربط المتعارض: مراجعة العامل"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "السماح بالتحكم الكامل من خلال MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "يتم الاتصال تلقائيًا عند بدء التشغيل"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "استعادة ارتباطات المجموعة المعتمدة مسبقًا تلقائيًا"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "حفظ الأذونات"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "إلغاء الأذونات المحفوظة والحالية"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "تنطبق المنح المستمرة على البرامج التي تم التحقق منها لمستخدم نظام التشغيل هذا. تتطلب ملفات البرنامج المتغيرة منحة جديدة. ترتبط أذونات المضيف بهوية TLS."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "حدد السيد أو العامل المقترن"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "قم بتمكين التحكم الكامل وحدد مجموعات الأذونات أولاً."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "تم حفظ الأذونات باستمرار."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "لم يتم الحفظ: حدد عميلًا قابلاً للكتابة تم التحقق منه أو مضيفًا مقترنًا."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "تم إبطال الأذونات الحالية والمحفوظة. تم قطع التحكم في المجموعة؛ تم تعطيل الاتصال التلقائي."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "تم إبطال الأذونات الحالية؛ فشل الحفظ المستمر. أعد المحاولة قبل إعادة التشغيل."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "تم التحقق من هوية البرنامج"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "منحة الجلسة فقط"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "تم الحفظ: عملاء {clients} ومضيفو {peers}"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "متصل"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "غير متصل"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "تمت مصادقة هوية TLS"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "غير مصادق عليه"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – منح الجلسة والأذونات المحفوظة"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "استعادة المنح المحفوظة عند إعادة التشغيل"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "جلسة التطبيق هذه فقط؛ لم يتم حفظ أي منح مستمرة حتى الآن"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "متزامن"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "منضم للمجموعة"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "لا يوجد ربط مجموعة بعد"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "تم تأكيد المالك: البوابة {version}، مجموعات الأذونات {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "منح جميع المجموعات الموسيقية الخمس لربط العامل. تظل أذونات الملف منفصلة."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "تحرير الآلات وSoundFonts"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "الحفظ بشكل صريح للعميل أو المضيف المحدد. يسمح بالأدوات المفهرسة والإعدادات المسبقة بما في ذلك الاستبدال. تحتفظ مسارات نظام الملفات وعمليات التثبيت والحذف بحماية منفصلة."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "لا يحتوي هذا العرض على أي مسارات. أضف مسارًا صوتيًا أو MIDI."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "لا يوجد لدى هذا العامل مسارات في حالة المشروع المؤكدة. يظهر المنزل الترتيب الرئيسي. مسار مضيف الكتلة هو ربط منفصل."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "حالة العامل قيد التحميل أو غير مؤكدة. تحقق من حالة الاتصال والإذن أعلاه."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "عرض العامل: حالة المشروع المؤكدة لهذا المضيف. المنزل: ترتيب رئيسي محلي. مسار مضيف المجموعة: عرض الارتباط المؤكد في الملف الرئيسي."
+    },
+    {
+      "key": "language.search",
+      "text": "ابحث عن اللغات حسب الاسم أو اللغة"
+    },
+    {
+      "key": "language.none",
+      "text": "لا توجد لغة مطابقة"
+    },
+    {
+      "key": "language.count",
+      "text": "اللغات المثبتة {count}"
+    },
+    {
+      "key": "language.local",
+      "text": "لغة العرض محلية لهذا التثبيت، بما في ذلك طرق العرض عن بعد."
+    },
+    {
+      "key": "about.title",
+      "text": "حول OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "محطة عمل الصوت الرقمي الموزعة"
+    },
+    {
+      "key": "about.version",
+      "text": "إصدار المنتج"
+    },
+    {
+      "key": "about.build",
+      "text": "بناء التطوير"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "لم يتم توفيره بواسطة هذا الإصدار"
+    },
+    {
+      "key": "about.platform",
+      "text": "منصة"
+    },
+    {
+      "key": "about.languages",
+      "text": "اللغات المتاحة"
+    },
+    {
+      "key": "about.features",
+      "text": "الإنشاء والترتيب والاتصال"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "إنتاج الصوت وMIDI مع منظم ولفائف البيانو"
+    },
+    {
+      "key": "about.mixer",
+      "text": "الخلاط وأتمتة المسار والأتمتة الرئيسية"
+    },
+    {
+      "key": "about.instruments",
+      "text": "أدوات وتأثيرات VST3؛ الخطوط الصوتية SF2/SF3"
+    },
+    {
+      "key": "about.cluster",
+      "text": "المعالجة الموزعة عبر مضيفي Windows وLinux وmacOS"
+    },
+    {
+      "key": "about.remote",
+      "text": "جهاز تحكم عن بعد ثنائي الاتجاه مع أذونات واضحة للمضيف المستهدف"
+    },
+    {
+      "key": "about.transport",
+      "text": "تتبع واجهة MCP وبندول الإيقاع والنقل ورأس التشغيل المركزي"
+    },
+    {
+      "key": "about.license_title",
+      "text": "التراخيص والإقرارات"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 أو المصطلحات التجارية. لا تقوم تراخيص المكونات بإعادة ترخيص المشروع بأكمله. راجع ملفات الترخيص المجمعة."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). تُرفق الإشعارات الكاملة مع الحزمة."
+    },
+    {
+      "key": "about.copy",
+      "text": "نسخ الإصدار والتشخيص"
+    },
+    {
+      "key": "about.copied",
+      "text": "تم نسخ الإصدار والتشخيصات."
+    },
+    {
+      "key": "about.privacy",
+      "text": "تحتوي التشخيصات على معلومات البنية والنظام الأساسي واللغة فقط."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "مترونوم"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "انقر: المضيف المستهدف"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "انقر: كتم الصوت"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "قم بتشغيل النقرة على إخراج الصوت لهذا المضيف المستهدف. لا يوجد نقر أو تصدير على الشبكة. كتم صوت المضيفين الآخرين بشكل منفصل."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "التتبّع مفعّل"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "التتبّع متوقف"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "استئناف التتبّع"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "توسيط رأس التشغيل. يتبع ذلك توقفات التنقل اليدوي؛ استئناف هنا."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "تيمبو"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "وتيرة المشروع"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "خريطة الإيقاع نشطة في رأس التشغيل؛ الإيقاع الأساسي مقفل. انظر معلومات أغنية MIDI."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "الإيقاع الأساسي للمشروع؛ لا توجد خريطة إيقاع نشطة"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "بسط توقيع الوقت"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "مقام توقيع الوقت"
+    },
+    {
+      "key": "transport.loop",
+      "text": "حلقة"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "تمكين الحلقة أو تعطيلها"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "في = الموضع"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "خارج = الموضع"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "دخل/خارج وابحث عن استخدام الشريط: الضرب: علامة، مع 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "الثواني"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "المازورة:النبضة:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "تنسيق عرض الوقت"
+    },
+    {
+      "key": "transport.playing",
+      "text": "جارٍ التشغيل"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "توقف"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "تم إغلاق محرك الصوت"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "متزامن"
+    },
+    {
+      "key": "transport.pending",
+      "text": "الأمر معلق"
+    },
+    {
+      "key": "transport.offline",
+      "text": "غير متصل"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "الصراع"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "إعادة المزامنة"
+    },
+    {
+      "key": "remote.reload",
+      "text": "إعادة التحميل"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "الترتيب"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "الأدوات"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "هذا العرض عن بعد للقراءة فقط."
+    },
+    {
+      "key": "menu.language",
+      "text": "اللغة"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "البحث بجميع اللغات..."
+    },
+    {
+      "key": "view.groups",
+      "text": "المجموعات"
+    },
+    {
+      "key": "view.session",
+      "text": "الجلسة/المشاهد"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "إنشاء مجموعة مزج فرعي"
+    },
+    {
+      "key": "signal.menu",
+      "text": "تشخيص إشارة MIDI والصوت"
+    },
+    {
+      "key": "signal.scope",
+      "text": "نسخة دون اتصال. لا تتغير بيانات MIDI وتعيينات الآلات."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "قراءة فقط|تحرير الموسيقى|الإنتاج|مخصص"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "إنشاء ملفات جديدة في المجلدات المعتمدة"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "الكتابة فوق ملفات المشروع الموجودة"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "إلغاء صلاحية العميل المحدد"
+    },
+    {
+      "key": "signal.stages",
+      "text": "إدخال MIDI|الآلة محملة|الإعداد صالح|تمت معالجة MIDI|صوت الآلة|صوت المازج|الصوت الرئيسي|جهاز الصوت"
+    },
+    {
+      "key": "help.manual",
+      "text": "دليل المستخدم"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "تعذّر العثور على دليل المستخدم.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "تعذّر فتح دليل المستخدم في عارض النظام.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "الدليل الألماني غير متاح. فُتح الدليل الإنجليزي.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "مهلة خمول جلسة MCP (دقيقة)"
+    }
+  ]
+}

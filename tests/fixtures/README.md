@@ -1,0 +1,3 @@
+SF3 QA: tone0.ogg and tone1.ogg encode generated, mono periodic sine waves (240/480 Hz, 24 kHz, 0.1 s), using local ffmpeg/libvorbis. No recorded samples or third-party musical content. These synthetic test waveforms are provided under CC0. They are not a GM instrument distribution. SF2/SF3 container tables are generated independently in SoundFontFixtures.h.
+
+metadata-cover.png (RGBA128x96) und metadata-cover.jpg (RGB128x96) sind eigens mit Pillow erzeugte geometrische QA-Motive ohne fremde Bildinhalte; CC0. Sie prüfen Originalbytes, MIME, Abmessungen und Farbtiefe in Projekt-/MP3-/FLAC-Metadaten. Keine Nutzerbilder.

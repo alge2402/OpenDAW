@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "et-EE",
+  "nativeName": "Eesti",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Fail"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Redigeeri"
+    },
+    {
+      "key": "menu.view",
+      "text": "Vaade"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Rajad"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klipid"
+    },
+    {
+      "key": "menu.options",
+      "text": "Valikud"
+    },
+    {
+      "key": "menu.help",
+      "text": "Abi"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Režiim"
+    },
+    {
+      "key": "language.title",
+      "text": "Keel"
+    },
+    {
+      "key": "language.settings",
+      "text": "Seaded / keel…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Keel rakendub kohe ja salvestatakse selle kasutaja jaoks."
+    },
+    {
+      "key": "language.saved",
+      "text": "Keel salvestatud."
+    },
+    {
+      "key": "language.error",
+      "text": "Keel aktiivne; eelistust ei õnnestunud salvestada."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} {total} sõnumitest"
+    },
+    {
+      "key": "common.open",
+      "text": "Avatud…"
+    },
+    {
+      "key": "common.save",
+      "text": "Salvesta"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Salvesta kui…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Tühista"
+    },
+    {
+      "key": "common.close",
+      "text": "Sule"
+    },
+    {
+      "key": "common.apply",
+      "text": "Rakenda"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Värskenda"
+    },
+    {
+      "key": "common.undo",
+      "text": "Võta tagasi"
+    },
+    {
+      "key": "common.redo",
+      "text": "Tehke uuesti"
+    },
+    {
+      "key": "common.delete",
+      "text": "Kustuta"
+    },
+    {
+      "key": "common.add",
+      "text": "Lisa"
+    },
+    {
+      "key": "common.remove",
+      "text": "Eemalda"
+    },
+    {
+      "key": "common.copy",
+      "text": "Koopia"
+    },
+    {
+      "key": "common.paste",
+      "text": "Kleebi"
+    },
+    {
+      "key": "common.rename",
+      "text": "Nimeta ümber"
+    },
+    {
+      "key": "common.name",
+      "text": "Nimi"
+    },
+    {
+      "key": "common.title",
+      "text": "Pealkiri"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Sees"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Väljas"
+    },
+    {
+      "key": "common.none",
+      "text": "(puudub)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automaatne"
+    },
+    {
+      "key": "common.start",
+      "text": "Algus"
+    },
+    {
+      "key": "common.stop",
+      "text": "Peata"
+    },
+    {
+      "key": "common.reset",
+      "text": "Lähtesta"
+    },
+    {
+      "key": "common.settings",
+      "text": "Seaded"
+    },
+    {
+      "key": "common.preview",
+      "text": "Eelvaade"
+    },
+    {
+      "key": "common.load",
+      "text": "Koormus"
+    },
+    {
+      "key": "common.import",
+      "text": "Import"
+    },
+    {
+      "key": "common.export",
+      "text": "Eksport"
+    },
+    {
+      "key": "file.new",
+      "text": "Uus laul Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Ava… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Salvestage Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Impordi MIDI-fail…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Ekspordi SMF tüüp 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Ekspordi SMF tüüp 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Laulu teave…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Ekspordi heli…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Võta Ctrl+Z tagasi"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Tehke Ctrl+Y uuesti"
+    },
+    {
+      "key": "view.follow",
+      "text": "Jälgi esituspead"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Jälgi esituspead (peatatud – jätka)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Järgige: parem veeris"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Näita mikserit"
+    },
+    {
+      "key": "view.compact",
+      "text": "Kompaktne mikser"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Laiendatud segisti"
+    },
+    {
+      "key": "view.automation",
+      "text": "Redigeeri raja automatiseerimist…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Tööruum"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klassika"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Aktiveerige Arranger Playback"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Seansi peatamise klipid"
+    },
+    {
+      "key": "view.master",
+      "text": "Arrangeri põhirada"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Segisti nähtav"
+    },
+    {
+      "key": "view.piano",
+      "text": "Avatud klaverirull"
+    },
+    {
+      "key": "view.back",
+      "text": "Lülitu tööruumile"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Loo helirada"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Loo MIDI rada"
+    },
+    {
+      "key": "track.rename",
+      "text": "Redigeeri raja nime"
+    },
+    {
+      "key": "track.delete",
+      "text": "Kustuta rada"
+    },
+    {
+      "key": "clip.add",
+      "text": "Loo MIDI klipp"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Kopeeri klipp"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Kopeeri klipp Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Kustuta klipp"
+    },
+    {
+      "key": "clip.left",
+      "text": "Liiguta üks löök vasakule"
+    },
+    {
+      "key": "clip.right",
+      "text": "Liigu ühe löögiga paremale"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Lühendage ühte lööki"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Ühe löögi pikendamine"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Muutke mustri eksemplar sõltumatuks"
+    },
+    {
+      "key": "clip.link",
+      "text": "Link mustrile"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Valige Kõik märkmed"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Valige Kõik märkmed Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Kopeeri märkmed Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Kleebi märkmed Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Kustuta märkused Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Kvantige märkmed Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Transponeerige noodid ühe pooltooni võrra ülespoole"
+    },
+    {
+      "key": "piano.down",
+      "text": "Transponeerige noodid ühe pooltooni võrra allapoole"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI laulu teave…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Laulumärgid…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Impordi helifail…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Heli salvestamine (kavandatud)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Instrumendid / helifondid…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Redigeeri põhisisestuse efekte"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 brauser / skaneerimine / instrumendid…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Heliseadmed…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP ja klastri ettevalmistamine…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Süsteemi diagnostika…"
+    },
+    {
+      "key": "help.about",
+      "text": "Teave OpenDAW kohta…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Redigeeri…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(pole pesasid)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Lisad (metaandmed)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / saadab: planeeritud"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Seadke helitugevus 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Arrangeri automatiseerimine"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Redigeeri Lisa metaandmeid"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Lähtesta lõikamise ja tipu hoidmine"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Raja värv"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: helitugevus"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI-õpe: panoraam"
+    },
+    {
+      "key": "audio.output",
+      "text": "Heliväljund"
+    },
+    {
+      "key": "audio.input",
+      "text": "Helisisend"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Väljundkanalid"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Sisendkanalid"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Diskreetsagedus (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Puhver (proovid)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Käivitage mootor"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Peatage mootor"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Väljas (sisend puudub)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Klaviatuur / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Riistvara MIDI puudub"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI-porti ei saanud avada. Valige DAW-pordi asemel muusikaport."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Peatatud"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akord: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Saatemäng"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Sünkroonimise alustamine on valmis"
+    },
+    {
+      "key": "style.editor",
+      "text": "Stiiliredaktor…"
+    },
+    {
+      "key": "style.root",
+      "text": "Juur"
+    },
+    {
+      "key": "style.third",
+      "text": "Kolmas"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Viies"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Seitsmes"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktav"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Kromaatiline"
+    },
+    {
+      "key": "style.bar",
+      "text": "Baar"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Oma osa"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Muster kopeeritud"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Muster redigeeritud"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Eelvaade alanud"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Projekt muudetud: sulgege ja avage redaktor uuesti."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Audiomootori/graafiku ootamine. Kontrollige heliseadeid; Lõpeta tühistamised."
+    },
+    {
+      "key": "export.title",
+      "text": "Heli eksport – põhimiks / varred"
+    },
+    {
+      "key": "export.song",
+      "text": "Terve laul"
+    },
+    {
+      "key": "export.between",
+      "text": "IN ja OUT vahel"
+    },
+    {
+      "key": "export.range",
+      "text": "Ekspordivahemik"
+    },
+    {
+      "key": "export.scope",
+      "text": "Ekspordi ulatus"
+    },
+    {
+      "key": "export.master",
+      "text": "Põhisegu"
+    },
+    {
+      "key": "export.stems",
+      "text": "Eraldi rajad (tüved)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Lisaefekti saba (sekundites)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC kompressioon"
+    },
+    {
+      "key": "export.format",
+      "text": "Helivorming"
+    },
+    {
+      "key": "export.channels",
+      "text": "Ekspordi kanalid"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (kodeerija puudub)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Kõik rajad"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Valitud rajad"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Varre raja valik"
+    },
+    {
+      "key": "export.processing",
+      "text": "Varre töötlemine"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Faililaiend ei ühti ekspordivorminguga."
+    },
+    {
+      "key": "export.exists",
+      "text": "Sihtkoht on olemas. Valige uue faili või kausta nimi."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Ekspordi ettevalmistamine…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Laulu pealkiri puudub"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Valige kõigepealt vähemalt üks tüvirada."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Kunstnik"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Žanr"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Aasta"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Kommentaar"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Helilooja"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Autoriõigus"
+    },
+    {
+      "key": "transport.play",
+      "text": "Esita"
+    },
+    {
+      "key": "transport.record",
+      "text": "Salvesta"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Eelmine marker"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Järgmine marker"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Lisa marker"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Kehtetu SISSE/VÄLJUS: Taba:Löök:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Maht"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Loe"
+    },
+    {
+      "key": "automation.write",
+      "text": "Kirjutage"
+    },
+    {
+      "key": "automation.off",
+      "text": "Väljas"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Möödasõit"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Tühi"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Liigu üles"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Liigu alla"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Ava redaktor"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Skanni"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Otsi"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Müüja"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Olek"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Tee"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Viga"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Tühista skannimine"
+    },
+    {
+      "key": "common.new",
+      "text": "Uus"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Duplikaat"
+    },
+    {
+      "key": "common.all",
+      "text": "Kõik"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Koopia"
+    },
+    {
+      "key": "common.description",
+      "text": "Kirjeldus"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategooria"
+    },
+    {
+      "key": "common.author",
+      "text": "Autor"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Tsoon lubatud"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Tsoon"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Eemalda tsoon"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Õpi jaotuspunkt"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Käe tsoon"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Värskenda MIDI-d"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Madalaim märkus (kaasa arvatud)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Kõrgeim märkus (kaasa arvatud)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Pooltoonid"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Minimaalne kiirus"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Maksimaalne kiirus"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Fikseeritud kiirus"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Sisend 0 = Kõik"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Väljund 0=Sobib sisendit"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Jagatud MIDI noot"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Kiirusekõver"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Lineaarne"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Pehme"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Raske"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Parandatud"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Tsooni nimi"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Instrumenti tsoonid (kuni neli)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Hoidke viimast akordi"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Peatage vabastamisel"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Alusta sissejuhatusega"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Sünkroonimise käivitamine, kui see on lubatud"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Laadimisstiil"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Stiilifail…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Uued saatelood"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Stiilitempo"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Tulemuslikkuse rekord"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Lõpetage salvestamine"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Pühenduge MIDI-klippidele"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Visake ära"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Redigeeri stiili…"
+    },
+    {
+      "key": "style.name",
+      "text": "Stiili nimi"
+    },
+    {
+      "key": "style.section",
+      "text": "jaotis"
+    },
+    {
+      "key": "style.part",
+      "text": "Saateosa"
+    },
+    {
+      "key": "style.bars",
+      "text": "Baarid"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI kanal"
+    },
+    {
+      "key": "style.register",
+      "text": "Registreeri"
+    },
+    {
+      "key": "style.low",
+      "text": "Madalaim märkus"
+    },
+    {
+      "key": "style.high",
+      "text": "Kõrgeim märkus"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Sihtmaht"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Sihtpann"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Sihtinstrument"
+    },
+    {
+      "key": "style.transition",
+      "text": "Üleminek"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Järgmine osa"
+    },
+    {
+      "key": "style.grid",
+      "text": "Võrk"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Testakord"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Märkus kiirus"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktaaviregister"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Kromaatiline 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Muuda ruudustikku"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmooniline roll"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Osa lubatud"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Luba selgesõnaliselt kromaatilisi märkusi"
+    },
+    {
+      "key": "style.listen",
+      "text": "Ülekuulamine"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Rakenda stiilitempo"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automaatne (peamine / lõpp)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Korrake lõiku"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Klaviatuur > Stiiliredaktor"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Stiilivorming"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Baar"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Muuda metaandmeid…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Valige kaas…"
+    },
+    {
+      "key": "export.start",
+      "text": "Ekspordi heli…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Tühista eksport"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Renderda peaaegu reaalajas (plugina ühilduvus)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Rakenda Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Kuiv: instrument/klipp, rajata või põhitöötlus"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Rööbastee sisestused, mikser ja automaatika; Master puudub (vaikimisi)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Track and Master Processing tüve kohta"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Albumi kunstnik"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Kuupäev/aasta"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Raja number"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Plaadi number"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Valige kaas…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Eemaldage kate"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Markerite nimekiri"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Valik = piirkond"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Minu instrumendi eelseaded"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Kontrolli kõik täielikult uuesti"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Ainult lemmikud"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Instrumentina"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Plugin lubatud"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Skannimise vaikeseade + salvestatud kaustad"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Kaust…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Skaneerimise tee"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Skanni uuesti"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Lemmik"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Laadi / määra"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Ava redaktor"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Salvesta olek"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – loo teave"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – heli eksportimine"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – heliseadmed"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – süsteemi diagnostika"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Nimeta ümber"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Kustuta rada"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Koopia"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Kustuta klipp"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Helisisend"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Raja nimi"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Käivitage MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanal"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Ruudustikule kinnitamine"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Kvant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klipp + riba"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Kontrollerirajad"
+    },
+    {
+      "key": "piano.title",
+      "text": "Klaverirull – MIDI-nootide redaktor"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Kleebi"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Kustuta"
+    },
+    {
+      "key": "style.double",
+      "text": "Topeltmuster"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kvantida"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Trummi kaardistamise seadistamine"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Näita trummirada"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Importige MIDI-klipp"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Allikamärkus (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Sihtmärkus trumlis VSTi, -1 = väljas"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Esita"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Salvesta"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Mõõtur"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Pistikprogrammi automatiseerimine"
+    },
+    {
+      "key": "automation.values",
+      "text": "Määra väärtused"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Kõik tüübid"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Instrumendid"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Toime"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Sellel kanalil pole pistikprogrammi"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Valige Parameeter"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Otsige pistikprogrammi: nimi / tarnija / kategooria"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Kohandatud VST3 kaust või üksik .vst3 fail"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Kontrollige allkirja"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Kasuta vahemälu"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Vahele jäetud"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Valideeri plugin"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Salvesta register"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Kinnitage skannimise lõpetamine"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Lõpetatud"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Tühistatud"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Valmis"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Koostage taotlus"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 isoleeritud eellend"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Initsialiseerimine järjekorras"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Plugina loomine ja initsialiseerimine"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Lisa heligraafikule"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Valmis: heligraafika avaldamine"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Initsialiseeri aken (sünkroonne)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Aken valmis"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Akna initsialiseerimine ebaõnnestus"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Akna initsialiseerimine tühistati"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Akordivahemik madal"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Kõrge akordivahemik"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI kanal (0 = kõik)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Saate maht"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Laulu tempo"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – instrumendid / helifondid"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW stiiliredaktor"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Salvesta OpenDAW laul"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Ava OpenDAW laul"
+    },
+    {
+      "key": "export.headings",
+      "text": "Vahemik / ekspordi ulatus"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Pesa nimi"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identifikaator (metaandmed)"
+    },
+    {
+      "key": "error.none",
+      "text": "OK"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempo peab olema vahemikus 20 kuni 400 lööki minutis."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Maksimaalselt 64 käsku partii kohta."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Tulemuspuhver on liiga väike."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Nimi: 1–128 UTF-8 baiti, juhtmärke pole."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Mõõtur: lugeja 1–32; nimetaja 1, 2, 4, 8, 16 või 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Tundmatu raja tüüp."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Lugu ei leitud."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Klippi ei leitud."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI-klippide jaoks on vaja MIDI-lugu."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Sobimatu muusikaline positsioon."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Klipi pikkus peab olema positiivne ja sobima ajajoonega."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Projekti suuruse piirang on ületatud."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Rohkem objekti ID-sid pole saadaval."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Midagi pole tagasi võtta."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Pole midagi ümber teha."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Kehtetu leht: 1–128 kirjet; tasaarvestus peab kehtima."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Laul muudetud. Värskendage ja proovige uuesti."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Projektifaili ei saanud lugeda ega kirjutada."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Valesti vormistatud või ebajärjekindel OpenDAW-projekt."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Toetamata projektivormingu versioon."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Ebapiisav mälu; käsku ei rakendatud."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Käsk ebaõnnestus ootamatult."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Helitugevus: 0–2, pann: -1–1, vaigistus/soolo: 0 või 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Vale automatiseerimisparameeter, aeg või väärtus."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Selle linnukese juures on automatiseerimispunkt juba olemas."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Automatiseerimispunkti ei leitud."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Efekti metaandmete pesa ei leitud."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Kehtetu märkus: kontrolli kõrgust, aega, pikkust, kiirust ja kanalit."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Märkust sellest klipist ei leitud."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Märkme ID esineb partiis rohkem kui üks kord."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kvantimisruudustik väljaspool kehtivat vahemikku."
+    },
+    {
+      "key": "error.busy",
+      "text": "Helitöö järjekord on täis."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Heli importimine nõuab heliriba."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Helifaili ei saanud dekodeerida."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Heliseadme teenus pole saadaval."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Kehtetu MIDI-sündmus."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI sündmust ei leitud."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "MIDI sündmuse ID duplikaat partiis."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Kehtetu tempo või meetri kaart."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Rikutud MIDI-fail."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Toetamata MIDI-faili variant."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Siht-PPQ ümardaks noodi pikkuseks nulli."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Mustrit ei leitud."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Gruppi ei leitud."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Helipesa ei leitud."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Mustri eksemplari ei leitud."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Muster/heli on endiselt viidatud. Kõigepealt eemaldage viited."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Vale mustri konfiguratsioon või heli määramine."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Aatompartii etapi dubleerimine."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFonti viidet ei leitud."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont on kasutusel. Selgelt mahalaadimine siinuse tagavaraga."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Kehtetu instrument või eelseadistus."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Stseeni ei leitud."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Kehtetu stseen, raja määramine või kvantifitseerimine."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Käivitamine lükati tagasi: järjekord on täis või versioon on aegunud."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Vigane VST3 kirjeldus või määrang."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Plugina pesa ei leitud."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Toetatakse ainult mono-/stereo põhisiine."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Plugina parameeter nõuab stabiilset ID-d ja väärtust vahemikus 0 kuni 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Plugin puudub, pole valmis või host pole saadaval."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Plugina olek on liiga suur või rikutud."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Kehtetu või toetamata SF2/SF3-fail. Olemasolev instrument jääb alles."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont ületab 2 GiB miinus 1 bait. Kasutage mitut väiksemat panka."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Kehtetu eelseadistatud ID."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Seadme eelseadistust ei leitud."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Operatsioon tühistati."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 klassi ID ei ühti."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Sampleri eelseadistus on rikutud või kehtetu."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Tundmatu viga."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Sirvi stiiliteeki"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "MIDI-klipp puudub"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akord"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Tööriistad"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Heli- ja MIDI-analüsaator…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Heli- ja MIDI-analüsaator / Mõõtmised ja muusikalised leiud"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analüüsige heli"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analüüsige MIDI-d"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analüüsige mõlemat"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Helifail…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON-aruanne…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Kaasa põhisegu"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Põhiefektid varre kohta"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofoonilise helikõrguse hinnang"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Määra märkuste vahemik"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Kogu lugu: Lood + Master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Ainult põhisegu"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Väline helifail"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Hinnangu võti automaatselt"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Väike"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Major"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Kvantiseeritud ajastus"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Inimese ajastus"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Vaba ajastus"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Ajastuse tolerants (puugid)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI madal / kõrge"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Kõik kategooriad"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Tase"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Sagedused"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmoonia"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Instrumentide probleemid"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Vihjeid"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Tase ajalugu"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Helitugevuse ajalugu"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Sagedusspekter"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereo tasakaal"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Loo valik: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Valmis. Valige analüüsivahemik ja valikud."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "ei ole usaldusväärselt mõõdetav"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analüüs ei muuda noote, instrumente, automatiseerimist ega segamise parameetreid. Muusikalised leiud on ebakindlad soovitused."
+    },
+    {
+      "key": "fx.add",
+      "text": "Lisa FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Asendage FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Rakenda"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Laadi uuesti"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Kompaktne / laiendatud"
+    },
+    {
+      "key": "common.active",
+      "text": "Lubatud"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Kustuta punkt"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analüüsida"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "BPM-i analüüsimine…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Parandage BPM käsitsi"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM seadistatud käsitsi"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Pool BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Kahekordista BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempo/kõrguse režiim"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Kiirus + kõrgus"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Säilitada pigi"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempomeister"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Sünkr"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Löögifaasi joondamine…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Siin"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Kuumad vihjed"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Kuum näpunäide {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Loop"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Silmuse pikkus (löögid)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Välju"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Kvantida"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Värv"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Nimetage hot cue ümber"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Hinnanguline: {bpm} BPM · Kvaliteet {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Ebakindel: {bpm} BPM · Kvaliteet {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Usaldusväärne BPM puudub: analüüsige või sisestage käsitsi."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed muudab tempot ja helikõrgust. Säilitage helikõrguse muutmise tempo, hoides samal ajal helikõrguse võimalikult stabiilsena (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ seadeid ei saanud salvestada. Kontrollige DJ-kausta kirjutamisõigust."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/pool/topelt kandidaadid: {values} BPM. Kvaliteet mõõdab perioodilisust ega garanteeri muusikaliselt õiget tempot."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Säilituskõrgus: tempo 75–150%, väljund 8–192 kHz. Kontrollige BPM-i ja teki väärtusi."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "See tekk järgib valitud tempomeistri BPM-i ja löögifaasi. Nõutav on õige konstantne beatgrid."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Liigutage beatgrid 10 ms võrra varasemaks"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Liigutage beatgrid 10 ms hiljem"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Seadke esimeseks löögiks teki praegune asukoht"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Esimene löök: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Klõpsa, et määrata kuuma näpunäide praeguses asukohas. Paremklõpsake vihjemenüü avamiseks."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Kii esitamiseks klõpsake. Selle määramiseks, kustutamiseks, ümbernimetamiseks või värvimiseks paremklõpsake."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Määrake siin"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Seadistage silmuse algus teki praegusest asukohast"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Määrake ahela lõpp ja lubage tsükkel"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "See toiming ei ole praeguste teki väärtustega saadaval."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Teki olek muutus. Avage toiming uuesti."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Tekk {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Laadi rada…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Laadige heli tekile {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Laadige WAV-, FLAC- või MP3-fail"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Rada pole laaditud"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Paus"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Kasum"
+    },
+    {
+      "key": "dj.low",
+      "text": "Madal"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Kesksagedused"
+    },
+    {
+      "key": "dj.high",
+      "text": "Kõrge"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Tapa"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Ajaaken"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Lainekuju ülevaade"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Kerimise lainekuju"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Lainekuju arvutamine taustal…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Lainekuju pole veel saadaval"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Loo ettevalmistamine…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Helifaili ei saanud laadida ega dekodeerida."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Tuvastati puhvri alakoormus – kontrollige heli jõudlust."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Põhimaht"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfader kõver"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Lineaarne"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Võrdne võimsus"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} väljundid (DJ master + eelkuulamine)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Heli ettevalmistamine…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Tagasi DAW juurde"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Kaks sõltumatut tekki. DAW esituspea jääb muutumatuks. Otsimiseks klõpsake lainekujul."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Peatage DAW-salvestus enne DJ-režiimi sisenemist."
+    },
+    {
+      "key": "dj.library",
+      "text": "Muusikakogu"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Lisa kaust…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Laadige tekile A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Laadige tekile B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Kestus"
+    },
+    {
+      "key": "dj.key",
+      "text": "Võti (silt *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Skaneerimine · {count} rajad"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} rajad · * kinnitamata silt"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} rajad · mittetäielik register"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filter"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Viivitus"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Reverb"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Tekiefektid"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Peatage mõlemad tekid efektiahela muutmiseks."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Efekt pole saadaval – kontrollige määramist ja latentsust."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Efektide ettevalmistamine…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Latentsuse kompensatsioon: {frames} proovid · kuni 64 juhtelementi efekti kohta"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Väljundid / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Põhiväljundid"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Kõrvaklappide väljundid"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Pole saadaval"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Kõik MIDI-kanalid"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 keelab"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Vastupidine suund"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Valige erinevad saadaolevad stereopaarid."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Käivitage heliseade: Seaded → Heli."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Sõltumatu vihje vajab vähemalt nelja aktiivset väljundit."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Põhipaar pole saadaval: kasutatakse esimest paari."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Juht ja näpunäide kasutavad eraldi väljundeid."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Kõrvaklapid"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Eelkuula"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Eelkuulamispunkt"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ seanss"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Salvesta miks…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Ekspordi segu…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Salvestus: {seconds} s · {frames} näidised on kirjutatud"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Faili toiming: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ-faili toiming nurjus. Kontrollige teed, õigusi ja peatatud tekke."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Kas loobuda salvestamata DJ-sätted ja laadida valitud seanss?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Peatage mõlemad tekid salvestamiseks või laadimiseks."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Lõikepiir"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Kõrgpääs (0 = madalpääs)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Märg segu"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Viivitusaeg"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Tagasiside"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Ruumi suurus"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Summutamine"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Heli…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Salvestamine lõppes veaga. Kontrollige WAV-i ja heliseadet."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ-seansil on salvestamata sätteid. Kas loobuda ja sulgeda?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Visake ära ja sulgege"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Paani suuruse muutmine (nooleklahvid)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ paigutus"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Toimivus"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Raamatukogu"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Segada"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Lõikamine"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Pearuum"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Esitusloendid"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Aasta"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Reiting"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Kommentaar"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Failitee"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Analüüsi olek"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analüüsifilter"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Kõik rajad"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analüüsitud"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Ebakindel / ootel"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Uus esitusloend"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Duplikaat"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Valmistamine"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Ajalugu"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Raja kogumine"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Lisa…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Liigu üles"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Liigu alla"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – koopia"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Muudatust ei saa rakendada"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Käivitage automaatne segamine"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Lõpetage automaatne segamine"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Jätka"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Jäta järgmine vahele"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Võtke üle"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Üleminekuprofiil"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Ülemineku pikkus"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Lihtne tuhmumine"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → sissejuhatus"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Silmuse üleminek"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Energia üleminek"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} lööb"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Sekundid"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Matši tempo"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Sobitage energia"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Sõltumatu miksi eelvaade pole saadaval"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automaatne segamine väljas"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Mängib"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Järgmise loo eellaadimine"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Üleminek valmis"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Üleminek"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automix peatatud"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Esitusloend on valmis"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix vajab tähelepanu"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Nüüd: {current} / Järgmine: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Segamine {point} s / {seconds} s / usaldusväärsus {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Ohutu standardne tuhmumine"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Käsijuhtimine on prioriteetne"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Tekk käsitsi hõivatud"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Esimese aktiivse filtri sisestuse piir; lisage FX-i filter"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Tagasi 4 lööki"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Edasi 4 lööki"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Mängi järgmisena"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Usaldusväärne helianalüüs pole saadaval"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Ebakindel beatgrid"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Tempode erinevus liiga suur"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Lühirada või mix punkt on juba saavutatud"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Sünkroonimine, silmus või venitus pole ohutult ette valmistatud"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Rada lõppes"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM erinevus {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Automix kõrgus"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Korraldaja"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Segisti"
+    },
+    {
+      "key": "view.combined",
+      "text": "Arranger + mikser"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Kanali laius"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Kuva aktiivne; eelistust ei saanud salvestada."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Ülekuulamine"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Auditeerimistoimingud…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Kuulmiskiirus"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Märkida rea kõrgus; Alt + hiire ratas"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Loomisel"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Liikumisel"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Valimisel"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Kuulamine pole saadaval: kontrollige heli ja instrumenti."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Ülekuulamine: kõigepealt vabastage sustain."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Audition: see noot juba mängib."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Kuulamine: pala vaigistatud/soolo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFonti redaktor"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFonti redaktor…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Ekspordi SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Kontrollige SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Tagasi toimetamise juurde"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Valmistage ette eelvaade"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI-st SoundFonti eelvaade"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Instrumendid ja tsoonid"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Eelseadistused"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 kontroll"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Näidis"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Eelseadistatud"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Pank (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI programm (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Juurklahv (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Häälestus (pooltoonid)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Peenhäälestus (sente)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Võimendus (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Proovi algus"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Proovi lõpp"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Silmuse algus"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Silmuse ots"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Viivitus (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Rünnak (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Hoia (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Vähenemine (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Hoide nõrgenemine (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Vabastamine (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Silmusrežiim"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Pidev"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Kuni võtme vabastamiseni"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Täiendavad SF2 generaatorid (arv = väärtus; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2 parameetrid natiivsetes ühikutes, nt. filter 8=12000; resonants 9=40. Kehtetud või korduvad kirjed lükatakse tagasi."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Kehtetu generaator: use number=value;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Näidiste importimine…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Näidis puudub"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM sisseehitatud; originaal jääb muutmata."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Valige mitu instrumenti Ctrl-klõpsuga ja rakendage. MIDI-programmid on nullpõhised. Pank 128 on GM löökpillipank. Iga eelseade vajab ainulaadset panga/programmi paari."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-klõps: valige selle eelseadistuse jaoks mitu instrumenti."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "SoundFonti redigeerimisprojektis on salvestamata muudatusi."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Loobu muudatustest"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Vahepeal muutus toimetaja. Palun proovi uuesti."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 kontroll: kirjutuskaitstud"
+    },
+    {
+      "key": "sf.working",
+      "text": "SoundFonti ettevalmistamine…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont eelvaade on valmis"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFonti redigeerimisprojekt"
+    },
+    {
+      "key": "sf.error",
+      "text": "Märkus"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "SoundFonti redigeerimisprojekt on salvestamata. Tühista naasmiseks ja SoundFonti redaktorisse salvestamiseks või sulgemisel loobuge selle muudatustest."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Visake ära ja sulgege"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "See väljundfail on olemas. Kas asendada see selgesõnaliselt?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Eemaldage kasutamata proovid"
+    },
+    {
+      "key": "parts.add",
+      "text": "Lisa osa"
+    },
+    {
+      "key": "parts.up",
+      "text": "Liigu üles"
+    },
+    {
+      "key": "parts.down",
+      "text": "Liigu alla"
+    },
+    {
+      "key": "parts.name",
+      "text": "Saateosa nimi"
+    },
+    {
+      "key": "parts.role",
+      "text": "Harmoonia ja ülevõtmise roll"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Trummid / löökpillid"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bass"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Akordisaade"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Pad / toeta"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Fraas / arpedžo"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Meloodiline saate"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Rakendatud osa muudatus."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Proovi tipp / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Pärast võimendust, EQ ja FX, enne fadereid. RMS: 300 ms. Tipphoidmine: 1,5 s. Punane: ülekoormus. Klõpsake hoidmise ja klipi lähtestamiseks."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Ava esitusloend…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Salvesta esitusloend"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Salvesta esitusloend kui…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Kasuta esitusloendit järjekorrana"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Alusta esitusloendit"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Kopeerib kogu valitud esitusloendi uude Automixi järjekorda. Esitusloend säilib."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Kopeerib kogu esitusloendi järjekorda ja käivitab Automixi. Nõuab vähemalt kahte pealkirja, aktiivset heliseadet ja saadaolevaid tekke."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Käivitab Automixi järjekorra. Esmalt kasutage esitusloendi kopeerimiseks käsku „Kasuta esitusloendit järjekorrana”."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix ei saa käivituda: järjekord on tühi. Kopeerige esitusloend või lisage pealkirju."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix ei saa käivituda: ükski heliväljundseade pole aktiivne. Käivitage helimootor."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix ei saa käivituda: esmalt lubage DJ-režiim."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix ei saa veel alata: tekiefektid valmistuvad. Oodake veidi ja proovige uuesti."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix juba töötab. Peatage enne uue jooksu alustamist."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix sulgub. Uut jooksu ei saa praegu alustada."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Tekki laaditakse endiselt. Oodake, kuni ettevalmistus on lõppenud."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Nõutavat failikausta ei kinnitata. Kontrollige juurdepääsuõigusi."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Pealkirja ei saanud laadida. Kontrollige selle teed, saadavust ja helivormingut."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Järjekord muutus. Peatage Automix ja taaskäivitage soovitud tellimusega."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Heli edastamine seiskus. Kontrollige allikat ja heliseadet ning seejärel taaskäivitage."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Valige esmalt esitusloend."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Esitusloendi Automix vajab vähemalt kahte pealkirja. Lisage rohkem pealkirju."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Peatage töötav või peatatud Automix enne selle järjekorra asendamist."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Kogu esitusloend kopeeriti järjekorras."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Esitusloend kopeeritud; Automixi käivitamine on taotletud."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Esitusloendi fail on salvestatud."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Esitusloendi fail on avatud. Tekid ja taasesitus jäävad teie kontrolli alla."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Esitusloendil pole failiteed"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Esitusloendi faili töötlemine…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Esitusloendi faili ei saa lugeda. Kontrollige teed ja juurdepääsu."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Esitusloendi fail on kehtetu või kahjustatud. Praegune esitusloend säilib."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Seda esitusloendi faili versiooni ei toetata."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Väljund on olemas. Kinnitage asendamine selgesõnaliselt või valige mõni muu nimi."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Salvestatud faili muudeti väljaspool OpenDAW-i. Kasutage Salvesta nimega teise nimega."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ andmeid muudeti failipäringu ajal. Kontrollige valikut ja proovige uuesti."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Kasutage selle esitusloendi jaoks esmalt Salvesta nimega."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Esitusloendi või pealkirja limiit on täis. Esitusloend võib sisaldada kuni 64 pealkirja."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Väljundkaust või tee pole saadaval. Valige olemasolev kirjutatav kaust."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Väljundile viidatakse heliallikana ja seda ei kirjutata üle."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Esitusloendi faili taotlus tühistati."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Taotlust ei saanud lõpule viia. Kontrollige faili teed ja praegust DJ olekut."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Järjekord: {count} pealkirjad"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix peatatud: heliväljund pole enam saadaval. Kontrollige seadet ja taaskäivitage."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Vooluallikas katkes. Automix taandub järgmisele puhverdatud pealkirjale."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Üleminekut ei saanud ette valmistada ega alustada. Kontrollige tekke ja pealkirja piire, seejärel taaskäivitage Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "See host"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Lisa veel üks host | Hosti LAN IP | sõltumatult kinnitatud SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Ühendatud hostid / mõõdetud võrgu olek"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "Hosti LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 sõrmejälg on kasutaja poolt sõltumatult kinnitatud"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Teise hosti avalik JSON-i sidumiskaart"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Kopeeri SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Kopeeri sidumise JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Kleebi"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Kleebi JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Ava sidumisfail …"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Kontrollige sertifikaati"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Usalda hosti…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Võrdlesin SHA-256 sõltumatu ja usaldusväärse kanali kaudu."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "Samast ülekandest pärit JSON ja SHA-256 ei ole sõltumatud tõendid. Võrrelge SHA-256 otse teises hostis või eraldi usaldusväärse kanali kaudu. Import ei anna usaldust."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Sertifikaat kinnitatud. Kinnitage sõltumatu SHA-256 võrdlus ja seejärel usaldage hosti."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Sidumisandmed ületavad 12 288 UTF-8 baidi piirangut."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Kehtetu JSON. Valige avalik UTF-8 sidumiskaart."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Toetamata sidumisvormingu versioon."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Vale peremehe roll. Kapten nõuab töötaja andmeid; töötaja nõuab põhiandmeid."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Lubatud on ainult avalikud sidumisväljad ja avalik sertifikaat. Ärge importige privaatvõtmeid ega tundmatuid välju."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Sertifikaat, sõlme ID või SHA-256 on kehtetu või ei ühti. Kopeerige avalik sidumiskaart uuesti teisele hostile."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Esmalt kinnitage selgesõnaliselt sõltumatu SHA-256 võrdlus."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Sõltumatult kinnitatud SHA-256 ei vasta sertifikaadile."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Sisestage täpne privaathosti LAN IPv4 aadress."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Seda sõlme ID-d ei saa teise hostina lisada."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Host on juba seotud, dubleeritud IP-aadress või hosti limiit on saavutatud."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Kinnitage kohapeal hosti usaldus"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Usaldus"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Tühista"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Sidumisandmed, roll või õigused on muudetud. Kinnitage ja kinnitage uuesti."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Host salvestati pärast kohalikku kinnitust. Lubage ühendus eraldi."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Praegune avalik hostisertifikaat ei ole valmis või on kehtetu."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 kopeeritud."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Avalik sidumise JSON kopeeritud."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "Pärast kärpimist peab SHA-256 sisaldama täpselt 64 kuueteistkümnendmärki."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 kleebitud. Sõltumatu võrdlus on endiselt vajalik."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Eelvaade: {name} | Sõlme ID: {id} | Roll: {role} | OS: {os}\nJSON-st arvutatud sertifikaadi sõrmejälg: \n{hash}\nKinnitamata aadressi soovitus: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Avalikku kohalikku json-faili ei saanud lugemiseks avada."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Lõikelaud on tühi või pole saadaval. Proovige uuesti või kasutage sidumisfaili."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Sidumine"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Saatejuhid ja töökohad"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Lisa valitud IP lubade loendisse …"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Luba kohapeal täpne partneri IP"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Lisage ainult see otse ligipääsetav privaatne IP kui /32. See ei muuda tulemüürireeglit ega luba hosti."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Luba see IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Vaja on otse ligipääsetavat privaatvõrgu IP-aadressi ja ruumi lubamisloendis."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Konfiguratsiooni muudetud või värskendus on ootel. Vaadake praegune olek üle ja proovige uuesti."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Muudatuse valideerimine ja atomaarne rakendamine."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Host salvestatud; IP pole veel lubatud. Luba täpne IP kohapeal jaotises Hosts and jobs."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Sarnased muudatused säilitavad teised TLS-i seansid. Globaalse võrgu muudatused võivad seansse taaskäivitada."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP blokeeritud lubade loendi või otsese LAN-marsruudi tõttu"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Valige ühendatud, ühilduv töötaja."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Salvesta sidumisfail …"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Avalik sidumisfail on salvestatud: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Sidumisfaili ei saanud turvaliselt salvestada. Valige kirjutatav kaust ja json-fail; olemasolevad failid nõuavad ülekirjutamise kinnitust."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Kas sidumisfail asendada?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Fail “{name}” on juba olemas. Kas asendada see praeguse avaliku sidumiskaardiga?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Asenda"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Kinnitatud hostroll või avalik sidumiskaart on muutunud. Avage uuesti salvestamise dialoog."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Kobar"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Klastri hosti rada"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Valige töötaja"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Valige automaatselt"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Käivitage kohapeal"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Töötaja"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Ühendatud"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Võrguühenduseta"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Töötaja pole saadaval. Salvestatud ülesanne säilib. Valige mõni muu töötaja või käitage otse kohapeal."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Võrguühenduseta lähtefaili analüüs"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Analüüsige lähtefaili kohapeal"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Renderda salvestatud projekt võrguühenduseta …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Töö staatus"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Avatud hostid ja töökohad"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Valige võrguühenduseta toimingute jaoks klastri host …"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Hosti määramine puudub – kohalik"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Veel pole võrguühenduseta töid. Kõigi tööde kontrollimiseks paremklõpsake."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Viga"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Sule"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Võrguühenduseta töid saab esitada ainult kohalik juht või eraldiseisvas režiimis."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Hostirada ei kuulu enam praegusesse projekti."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 töö lükati tagasi. Kontrollige töötajat, rolli, ressursse või järjekorda."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 tulemus kinnitatud. Analüüs hõlmab kogu lähtefaili; klipp ja originaal jäävad muutumatuks."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Ajalooline tulemus: klipp on pärast esitamist muutunud või eemaldatud. Automaatset rakendust pole."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Järjekorras"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Valmistamine"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Ülekandmine"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Jooksmine"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Lõpetatud"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Ebaõnnestunud"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Tühistatud"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Töötaja kadunud"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Võimalused ootel"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Autentitud"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Sünkroonimine on valmis"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Arvutus ei ühildu"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Klastri põhirada"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Töötaja juhtrada"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Hosti alammiks"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Paku linkimiseks hosti põhirada"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Pakutava hosti põhiraja linkimine…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Kasuta põhiparameetreid; säilitage kohapeal eelmine olek."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Looge uus töötaja juhtrada"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Parameetrite linkimise tühistamine (andmed säilitamine)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Avatud automaatikarada"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Ahenda alamrajad"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Raja värv"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Jagatud tase: 0 dB = 1; kasu rakendatakse töötaja alammiksis."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Helitugevus ja automatiseerimine sünkroniseeritud"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Sünkroniseerimine"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Sünkroonimiskonflikt – kohalik mustand säilib"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Töötaja ühendus katkes – andmed säilitatakse"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Parameetri link inaktiivne"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Töötaja pole saadaval või ei toeta seda linki"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Ühendatud partner ei toeta nõutavat reaalajas/renderdamise võimalust."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Seda raja sidumist pole veel kinnitatud. Olemasolevat sidumist sünkroonitakse; tuleb töötajale uus sidumine vastu võtta."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Kapten ja töötaja kasutavad erinevaid helimootori versioone. Käivitage mõlemas arvutis sama väljalaskeversioon."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Sidumine on kehtiv, kuid töötaja helitöötlust ei saanud alustada. Kontrollige töötaja pistikprogramme ja heliallikaid, seejärel käivitage uuesti otseülekanne."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Link muudetud – valige uuesti"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Kohalik juhtliigutus aktiivne – sünkroonimine ootab"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Kehtetu parameetri link lükati tagasi"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Salvestatud hosti identiteet ei ühti"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Pole selle hostrolli jaoks saadaval"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Samaaegse hosti lingi limiit on täis"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Konflikti ei saa säilitada – ülekirjutamine on blokeeritud"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Versioonilimiit täis – loo uus link"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Otseülekanne pole veel saadaval"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Renderdusrežiim / võrguühenduseta"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Renderdamine aegunud"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Kombineeritud MIDI/helirada"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Topeltklõps: punkt · Lohistamine: aeg/väärtus · Tõstuklahv ja lohistamine: vahemik · Ctrl/Cmd+C/X/V: kopeeri/lõika/kleebi"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Väljas"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Otseülekanne"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Renderdamine"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Kobaresitus"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – topeltklõps avab klaverirulli"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Heli"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Renderdamine aegunud"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Renderdamine {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Reaalajas puhver {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Selle ühenduse jaoks pole klastri taasesitus veel saadaval."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Töötlemine ebaõnnestus – olemasolev heli jäetakse alles."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Kaughost-LAN-IP / SHA-256 sertifikaadilt (pole sõltumatu tõend)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "SHA-256 sõrmejälg arvutati sertifikaadist"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Valige enne eksportimist saadaolev füüsiline LAN-liides selle praeguse IPv4-aadressiga."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Kohaliku füüsilise LAN-liidese kaudu pole otsest marsruuti selle partneri IP-ni. Kontrollige partneri IP-d ja kohalikku võrku."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Olemasolev Peer-IP/CIDR kirje on kehtetu. Parandage see enne importimist; olemasolevad kirjed säilivad."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Peer-IP/CIDR loend on täis. Nõutavat /32 soovitust ei saa lisada; olemasolevad kirjed säilivad."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP – selle rakenduse seansi jaoks kehtivad load"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Luba kustutamine / loobumine / ülekirjutamine"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Lisa kaust..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projektid saavad laadida oma salvestatud instrumendid/pluginad. Uued faili sihtkohad peavad olema valitud kaustas. Shelli käske pole."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Luba destruktiivseteks MCP-toiminguteks, sealhulgas salvestamata projektidest loobumine ja olemasolevate failide ülekirjutamine."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Volitage kaust välisprojektide ja MIDI-failide juurdepääsuks"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Kohalik Unixi pesa kuulab ainult seda kasutajat."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Kohalik nimega toru kuulab seda Windowsi kasutajat."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI-klient käivitab MCP-serveri; püsivat protsessimonitori pole.\nClients = hiljuti aktiivsed kohaliku serveri eksemplarid, mitte väidetav reaalajas ühendus.\nLubade muudatused tühistavad kirjutamisliisingu ja vanad päringuperioodid."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Tagasiside"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Eksemplarid valitud hostis | Parameetrid, automatiseerimine ja oleku eelseaded"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Oleku eelseadistatud nimi"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Avab sihthostis natiivse pistikprogrammi akna. Kaugpildid/sisend nõuavad seal selgesõnalist luba. Kasutage toetamata renderdajate jaoks parameetri juhtelemente."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Hosti/laulu versioon on aegunud. Värskendage tagasisidet."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Parameetrite juhtnupud jäävad kättesaadavaks"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Kaugredaktsioon muudetud. Eelnõu jäetakse siia alles; Uuesti laadimine jätab selle selgesõnaliselt kõrvale."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Importimise ajal muutus host. Eelnõu jäetakse alles; Uuesti laadimine loobub sellest."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Võrguühenduseta – kirjutuskaitstud"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Ootan hosti / kinnitust"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Ava klastri projekt juhtseadmel"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Ava klastri laul"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Sule klastri laul"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "On salvestamata muudatusi. Kõik järgmised projektis osalejad lülituvad koos:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Loobu muudatustest ja jätka"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Kinnitage kõigi osalejate äraviskamine"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automaatne kinnitusega"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Salvestatud ülesanded kuuluvad laulu juurde. Uued haakeseadised nõuavad valikut; usaldus jääb lahus."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Valige ülesanne"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Kinnitage määramine"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Lugu muutus valiku ajal. Valige ühendus uuesti."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automaatne usaldusväärsete hostide jaoks"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automaatne koos kinnitusega uute pluginate jaoks"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Ava kaugjuhtimisaken automaatselt"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER – valige host"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Autoriseeritud klastri hostid pole saadaval"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Protsessi lõpetamine on kinnitamata"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Taotletud tühistamist – lõpetamise kinnitamine"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Skaneerimine ja pistikprogrammide laadimine on sõltumatud toimingud."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Näita/peida automaatika selle raja all"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Luba valitud juhil luua automaatseid sidumisi"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Tühista kõik automaatse sidumise load"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Automaatne sidumine pole lubatud: luba töötajal kohapeal"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Ainult lugemiseks"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Kinnitage iga kirjutamine"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Autoriseeri tegevusrühmad kliendiseansi kohta"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Rööpad / transport"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klipid"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Mikser/automaatika"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Instrumendid/pluginad"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Klaster"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projektid/failid"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Kontrollitud rühmade volitamine valitud seansi jaoks"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Luba valitud toimingut üks kord (60 sekundit)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Keeldu valitud toimingust"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP-ühendus: kirjutuskaitstud"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP-ühendus: nõutav on DAW autoriseerimine"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Vaheta hosti"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Võrguühenduseta: salvestatud sidumine säilib"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Host valitud: sidumine ootel"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Valitud host: töötaja siini pole"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Uued automaatsed sidumised on kohapeal lubatud"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Põhiautomaatika"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Sidumine ootel: nõustuge töötajaga käsitsi"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Kirjutage grupid lubatud"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Kirjutamisrühmi pole lubatud"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW režiim:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Hostil pole klastri juurdepääsuks luba"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Vastuoluline sidumine: töötaja ülevaade"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Lubage täielik kontroll läbi MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Ühendage automaatselt käivitamisel"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Taastab automaatselt varem volitatud klastri sidumised"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Salvesta load"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Tühista salvestatud ja kehtivad load"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Selle operatsioonisüsteemi kasutaja kontrollitud programmidele kehtivad püsivad toetused. Muudetud programmifailid nõuavad uut toetust. Hostiõigused on seotud TLS-i identiteediga."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Valige seotud ülem või töötaja"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Lubage täielik kontroll ja valige esmalt lubade rühmad."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Lube salvestatakse pidevalt."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Pole salvestatud: valige kinnitatud kirjutatav klient või seotud host."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Praegused ja salvestatud load on tühistatud. Klastri juhtimine on lahti ühendatud; automaatne ühendus keelatud."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Praegused load tühistatud; püsisalvestamine ebaõnnestus. Enne taaskäivitamist proovige uuesti."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Programmi identiteet on kinnitatud"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Ainult seansitoetus"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Salvestatud: {clients} kliendid, {peers} hostid"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Ühendatud"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Ühendus katkestatud"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS-i identiteet on autentitud"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Ei ole autentitud"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – seansiload ja salvestatud load"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Taastage taaskäivitamisel salvestatud toetused"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Ainult see rakenduse seanss; püsivaid toetusi pole veel salvestatud"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Sünkroniseeritud"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Klastriga seotud"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Klastrite sidumine veel puudub"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Omanik kinnitatud: lüüs {version}, lubade rühmad {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Andke kõigile viiele muusikarühmale töötaja sidumine. Failide õigused jäävad eraldiseisvaks."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Redigeerige instrumente ja helifonte"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Salvestage konkreetselt valitud kliendi või hosti jaoks. Võimaldab kataloogitud instrumente ja eelseadistusi, sealhulgas asendamist. Failisüsteemi teed, installimised ja kustutamised säilitavad eraldi kaitse."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "See vaade ei sisalda radu. Lisage heli- või MIDI-lugu."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Sellel töötajal pole kinnitatud projekti olekus jälgi. Kodu näitab kapteni paigutust; klastri hosti rada on eraldi sidumine."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Töötaja olek on laadimisel või kinnitamata. Kontrollige ülalt ühenduse ja loa olekut."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Töötaja vaade: selle hosti kinnitatud projekti olek. Kodu: kohalik meisterkorraldus. Klastri hosti rada: kinnitatud sidumise projektsioon juhtseadmes."
+    },
+    {
+      "key": "language.search",
+      "text": "Otsige keeli nime või lokaadi järgi"
+    },
+    {
+      "key": "language.none",
+      "text": "Sobiv keel puudub"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} installitud keeled"
+    },
+    {
+      "key": "language.local",
+      "text": "Kuvakeel on selle installi, sealhulgas kaugvaadete jaoks kohalik."
+    },
+    {
+      "key": "about.title",
+      "text": "Teave OpenDAW kohta"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Hajutatud digitaalne helitööjaam"
+    },
+    {
+      "key": "about.version",
+      "text": "Toote versioon"
+    },
+    {
+      "key": "about.build",
+      "text": "Arenduskonstruktsioon"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "See konstruktsioon ei paku"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platvorm"
+    },
+    {
+      "key": "about.languages",
+      "text": "Saadaolevad keeled"
+    },
+    {
+      "key": "about.features",
+      "text": "Looge, korraldage ja ühendage"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Audio- ja MIDI-produktsioon arranžeerija ja klaverirulliga"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mikser, rööbastee automatiseerimine ja põhiautomaatika"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 instrumendid ja efektid; SF2/SF3 helifondid"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Jaotatud töötlemine Windowsi, Linuxi ja macOS-i hostide vahel"
+    },
+    {
+      "key": "about.remote",
+      "text": "Kahesuunaline kaugjuhtimispult selgesõnaliste siht-hosti õigustega"
+    },
+    {
+      "key": "about.transport",
+      "text": "Järgnevad MCP liides, metronoom, transport ja tsentreeritud esituspea"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Litsentsid ja tunnustused"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 või kaubandustingimused. Komponendilitsentsid ei litsentsi uuesti kogu projekti. Vaadake komplekteeritud litsentsifaile."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Täielikud teated on paketiga kaasas."
+    },
+    {
+      "key": "about.copy",
+      "text": "Kopeeri versioon ja diagnostika"
+    },
+    {
+      "key": "about.copied",
+      "text": "Versioon ja diagnostika kopeeritud."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Diagnostika sisaldab ainult ehituse, platvormi ja keele teavet."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronoom"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Klõpsake: sihthost"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Klõpsake: vaigistatud"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Esitage klõps selle sihtseadme heliväljundis. Ei mingit võrguklõpsu ega eksporti. Vaigista teised hostid eraldi."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Jälgimine sees"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Jälgimine väljas"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Jätka jälgimist"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Keskendage esituspea. Järgnevad käsitsi navigeerimise pausid; jätka siit."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Projekti tempo"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Esituskohas aktiivne tempokaart; baastempo on lukus. Vaadake MIDI laulu teavet."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Projekti baastempo; aktiivne tempokaart puudub"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Kellamärgi lugeja"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Ajamärgi nimetaja"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Loop"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Lubage või keelake silmus"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = asend"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = positsioon"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "SISSE/VÄLJA ja otsige kasutamist Bar:Beat:Tick, 960 PPQ-ga."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Sekundid"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Tap:Löök:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Aja kuvamise formaat"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Mängib"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Peatatud"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Helimootor on suletud"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Sünkroniseeritud"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Käsk ootel"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Võrguühenduseta"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Konflikt"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Resünkroniseerimine"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Laadi uuesti"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Paigutus"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Instrumendid"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "See kaugvaade on kirjutuskaitstud."
+    },
+    {
+      "key": "menu.language",
+      "text": "Keel"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Otsi kõigist keeltest…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Rühmad"
+    },
+    {
+      "key": "view.session",
+      "text": "Seanss / stseenid"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Loo submiksi rühm"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI-/helisignaali diagnostika"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Võrguühenduseta koopia. MIDI-andmeid ja pillimääranguid ei muudeta."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Ainult lugemine|Muusika redigeerimine|Tootmine|Kohandatud"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Loo uusi faile kinnitatud kaustades"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Kirjuta olemasolevad projektifailid üle"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Tühista valitud kliendi õigused"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI-sisend|Pill laaditud|Kehtiv eelseade|MIDI töödeldud|Pilliheli|Mikseri heli|Masteri heli|Heliseade"
+    },
+    {
+      "key": "help.manual",
+      "text": "Kasutusjuhend"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Kasutusjuhendit ei leitud.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Kasutusjuhendit ei saanud vaikerakendusega avada.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Saksakeelne juhend puudub. Avati ingliskeelne juhend.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP-seansi jõudeaeg (min)"
+    }
+  ]
+}

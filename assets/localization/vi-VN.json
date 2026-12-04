@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "vi-VN",
+  "nativeName": "Tiếng Việt",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Tệp"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Chỉnh sửa"
+    },
+    {
+      "key": "menu.view",
+      "text": "Hiển thị"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Rãnh"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Đoạn"
+    },
+    {
+      "key": "menu.options",
+      "text": "Tùy chọn"
+    },
+    {
+      "key": "menu.help",
+      "text": "Trợ giúp"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Chế độ"
+    },
+    {
+      "key": "language.title",
+      "text": "Ngôn ngữ"
+    },
+    {
+      "key": "language.settings",
+      "text": "Cài đặt / Ngôn ngữ…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Ngôn ngữ được áp dụng ngay và lưu cho người dùng này."
+    },
+    {
+      "key": "language.saved",
+      "text": "Đã lưu ngôn ngữ."
+    },
+    {
+      "key": "language.error",
+      "text": "Ngôn ngữ đã được áp dụng; không thể lưu tùy chọn."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} trong số {total} thông báo"
+    },
+    {
+      "key": "common.open",
+      "text": "Mở…"
+    },
+    {
+      "key": "common.save",
+      "text": "Lưu"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Lưu thành…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Hủy"
+    },
+    {
+      "key": "common.close",
+      "text": "Đóng"
+    },
+    {
+      "key": "common.apply",
+      "text": "Áp dụng"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Làm mới"
+    },
+    {
+      "key": "common.undo",
+      "text": "Hoàn tác"
+    },
+    {
+      "key": "common.redo",
+      "text": "Làm lại"
+    },
+    {
+      "key": "common.delete",
+      "text": "Xóa"
+    },
+    {
+      "key": "common.add",
+      "text": "Thêm"
+    },
+    {
+      "key": "common.remove",
+      "text": "Loại bỏ"
+    },
+    {
+      "key": "common.copy",
+      "text": "Sao chép"
+    },
+    {
+      "key": "common.paste",
+      "text": "Dán"
+    },
+    {
+      "key": "common.rename",
+      "text": "Đổi tên"
+    },
+    {
+      "key": "common.name",
+      "text": "Tên"
+    },
+    {
+      "key": "common.title",
+      "text": "Tiêu đề"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Bật"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Tắt"
+    },
+    {
+      "key": "common.none",
+      "text": "(không có)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Tự động"
+    },
+    {
+      "key": "common.start",
+      "text": "Bắt đầu"
+    },
+    {
+      "key": "common.stop",
+      "text": "Dừng"
+    },
+    {
+      "key": "common.reset",
+      "text": "Đặt lại"
+    },
+    {
+      "key": "common.settings",
+      "text": "Cài đặt"
+    },
+    {
+      "key": "common.preview",
+      "text": "Nghe thử"
+    },
+    {
+      "key": "common.load",
+      "text": "Nạp"
+    },
+    {
+      "key": "common.import",
+      "text": "Nhập"
+    },
+    {
+      "key": "common.export",
+      "text": "Xuất"
+    },
+    {
+      "key": "file.new",
+      "text": "Bài hát mới  Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Mở…  Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Lưu  Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Nhập tệp MIDI…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Xuất SMF loại 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Xuất SMF loại 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Thông tin bài hát…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Xuất âm thanh…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Hoàn tác  Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Làm lại  Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Theo dõi đầu phát"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Theo dõi đầu phát (tạm dừng – tiếp tục)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Theo dõi: lề phải"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Hiện bộ trộn"
+    },
+    {
+      "key": "view.compact",
+      "text": "Bộ trộn thu gọn"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Bộ trộn mở rộng"
+    },
+    {
+      "key": "view.automation",
+      "text": "Chỉnh sửa tự động hóa rãnh…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Không gian làm việc"
+    },
+    {
+      "key": "view.classic",
+      "text": "Cổ điển"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Bật phát bản phối"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Dừng các đoạn trong phiên"
+    },
+    {
+      "key": "view.master",
+      "text": "Rãnh tổng trong trình phối"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Bộ trộn đang hiển thị"
+    },
+    {
+      "key": "view.piano",
+      "text": "Mở trình sửa nốt dạng piano"
+    },
+    {
+      "key": "view.back",
+      "text": "Chuyển về không gian làm việc"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Tạo rãnh âm thanh"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Tạo rãnh MIDI"
+    },
+    {
+      "key": "track.rename",
+      "text": "Sửa tên rãnh"
+    },
+    {
+      "key": "track.delete",
+      "text": "Xóa rãnh"
+    },
+    {
+      "key": "clip.add",
+      "text": "Tạo đoạn MIDI"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Sao chép đoạn"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Sao chép đoạn  Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Xóa đoạn"
+    },
+    {
+      "key": "clip.left",
+      "text": "Dịch sang trái một phách"
+    },
+    {
+      "key": "clip.right",
+      "text": "Dịch sang phải một phách"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Rút ngắn một phách"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Kéo dài một phách"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Tách độc lập phiên bản mẫu"
+    },
+    {
+      "key": "clip.link",
+      "text": "Liên kết với mẫu"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Chọn tất cả nốt"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Chọn tất cả nốt  Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Sao chép nốt  Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Dán nốt  Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Xóa nốt  Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Lượng tử hóa nốt  Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Chuyển nốt lên một bán cung"
+    },
+    {
+      "key": "piano.down",
+      "text": "Chuyển nốt xuống một bán cung"
+    },
+    {
+      "key": "midi.information",
+      "text": "Thông tin MIDI của bài hát…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Dấu mốc bài hát…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Nhập tệp âm thanh…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Ghi âm (dự kiến)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Nhạc cụ / SoundFont…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Sửa hiệu ứng chèn kênh tổng"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "Duyệt VST3 / quét / nhạc cụ…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Thiết bị âm thanh…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP và chuẩn bị cụm máy…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Chẩn đoán hệ thống…"
+    },
+    {
+      "key": "help.about",
+      "text": "Giới thiệu OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Chỉnh sửa…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(không có khe)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Hiệu ứng chèn (siêu dữ liệu)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / gửi tín hiệu: dự kiến"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Đặt âm lượng về 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Tự động hóa trong trình phối"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Sửa siêu dữ liệu hiệu ứng chèn"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Đặt lại chỉ báo quá mức / đỉnh"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Màu rãnh"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "Học MIDI: âm lượng"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "Học MIDI: cân bằng trái phải"
+    },
+    {
+      "key": "audio.output",
+      "text": "Đầu ra âm thanh"
+    },
+    {
+      "key": "audio.input",
+      "text": "Đầu vào âm thanh"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Kênh đầu ra"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Kênh đầu vào"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Tần số lấy mẫu (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Bộ đệm (mẫu)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Khởi động bộ máy âm thanh"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Dừng bộ máy âm thanh"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Tắt (không có đầu vào)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Bàn phím đàn / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Không có phần cứng MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "Không thể mở cổng MIDI. Chọn cổng nhạc thay vì cổng DAW."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Đã dừng"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Hợp âm: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Đang phát phần đệm"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Sẵn sàng bắt đầu đồng bộ"
+    },
+    {
+      "key": "style.editor",
+      "text": "Trình sửa điệu nhạc…"
+    },
+    {
+      "key": "style.root",
+      "text": "Âm chủ"
+    },
+    {
+      "key": "style.third",
+      "text": "Quãng ba"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Quãng năm"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Quãng bảy"
+    },
+    {
+      "key": "style.octave",
+      "text": "Quãng tám"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Nửa cung"
+    },
+    {
+      "key": "style.bar",
+      "text": "Ô nhịp"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Phần riêng"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Đã sao chép mẫu"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Đã sửa mẫu"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Đã bắt đầu nghe thử"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Dự án đã thay đổi: đóng rồi mở lại trình sửa."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Đang chờ bộ máy/sơ đồ âm thanh. Kiểm tra cài đặt âm thanh; Dừng để hủy."
+    },
+    {
+      "key": "export.title",
+      "text": "Xuất âm thanh – bản trộn tổng / rãnh riêng"
+    },
+    {
+      "key": "export.song",
+      "text": "Toàn bộ bài hát"
+    },
+    {
+      "key": "export.between",
+      "text": "Giữa IN và OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Khoảng xuất"
+    },
+    {
+      "key": "export.scope",
+      "text": "Phạm vi xuất"
+    },
+    {
+      "key": "export.master",
+      "text": "Bản trộn tổng"
+    },
+    {
+      "key": "export.stems",
+      "text": "Các rãnh riêng"
+    },
+    {
+      "key": "export.tail",
+      "text": "Đuôi hiệu ứng bổ sung (giây)"
+    },
+    {
+      "key": "export.flac",
+      "text": "Nén FLAC"
+    },
+    {
+      "key": "export.format",
+      "text": "Định dạng âm thanh"
+    },
+    {
+      "key": "export.channels",
+      "text": "Kênh xuất"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (thiếu bộ mã hóa)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Tất cả rãnh"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Các rãnh đã chọn"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Chọn rãnh để xuất riêng"
+    },
+    {
+      "key": "export.processing",
+      "text": "Xử lý rãnh riêng"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Phần mở rộng tệp không khớp định dạng xuất."
+    },
+    {
+      "key": "export.exists",
+      "text": "Đích đã tồn tại. Chọn tên tệp hoặc thư mục mới."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Đang chuẩn bị xuất…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Bài hát chưa có tiêu đề"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Trước tiên hãy chọn ít nhất một rãnh để xuất riêng."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Nghệ sĩ"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Thể loại"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Năm"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Bình luận"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Nhạc sĩ sáng tác"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Bản quyền"
+    },
+    {
+      "key": "transport.play",
+      "text": "Phát"
+    },
+    {
+      "key": "transport.record",
+      "text": "Ghi"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Dấu mốc trước"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Dấu mốc tiếp theo"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Thêm dấu mốc"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "IN/OUT không hợp lệ: Ô nhịp:Phách:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Âm lượng"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Cân bằng trái phải"
+    },
+    {
+      "key": "automation.read",
+      "text": "Đọc"
+    },
+    {
+      "key": "automation.write",
+      "text": "Ghi"
+    },
+    {
+      "key": "automation.off",
+      "text": "Tắt"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Bỏ qua hiệu ứng"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Trống"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Di chuyển lên"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Di chuyển xuống"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Mở trình sửa"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Quét"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Tìm kiếm"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Nhạc cụ"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Nhà cung cấp"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Trạng thái"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Đường dẫn"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Lỗi"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Hủy quét"
+    },
+    {
+      "key": "common.new",
+      "text": "Mới"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Nhân đôi"
+    },
+    {
+      "key": "common.all",
+      "text": "Tất cả"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Sao chép"
+    },
+    {
+      "key": "common.description",
+      "text": "Mô tả"
+    },
+    {
+      "key": "common.category",
+      "text": "Danh mục"
+    },
+    {
+      "key": "common.author",
+      "text": "Tác giả"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Bật vùng"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Vùng"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Xóa vùng"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Học điểm chia"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Chuẩn bị ghi vùng"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Làm mới MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Nốt thấp nhất (bao gồm)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Nốt cao nhất (bao gồm)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Bán cung"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Lực đánh tối thiểu"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Lực đánh tối đa"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Lực đánh cố định"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Đầu vào 0=Tất cả"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Đầu ra 0=Theo đầu vào"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Nốt MIDI chia vùng"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Đường cong lực đánh"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Tuyến tính"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Nhẹ"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Mạnh"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Cố định"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Tên vùng"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Vùng nhạc cụ (tối đa bốn)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Giữ hợp âm cuối"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Dừng khi nhả phím"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Bắt đầu bằng đoạn dạo"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Bắt đầu đồng bộ khi bật"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Nạp điệu nhạc"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Tệp điệu nhạc…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Rãnh đệm mới"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Nhịp độ điệu nhạc"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Ghi phần biểu diễn"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Dừng ghi"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Lưu vào các đoạn MIDI"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Loại bỏ lần ghi"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Sửa điệu nhạc…"
+    },
+    {
+      "key": "style.name",
+      "text": "Tên điệu nhạc"
+    },
+    {
+      "key": "style.section",
+      "text": "Đoạn nhạc"
+    },
+    {
+      "key": "style.part",
+      "text": "Phần đệm"
+    },
+    {
+      "key": "style.bars",
+      "text": "Ô nhịp"
+    },
+    {
+      "key": "style.channel",
+      "text": "Kênh MIDI"
+    },
+    {
+      "key": "style.register",
+      "text": "Âm vực"
+    },
+    {
+      "key": "style.low",
+      "text": "Nốt thấp nhất"
+    },
+    {
+      "key": "style.high",
+      "text": "Nốt cao nhất"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Âm lượng đích"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Cân bằng trái phải đích"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Nhạc cụ đích"
+    },
+    {
+      "key": "style.transition",
+      "text": "Chuyển đoạn"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Đoạn tiếp theo"
+    },
+    {
+      "key": "style.grid",
+      "text": "Lưới"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Hợp âm thử"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Lực đánh nốt"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Âm vực theo quãng tám"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Nửa cung 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Đổi lưới"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Vai trò hòa âm"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Bật phần nhạc"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Cho phép rõ ràng các nốt ngoài hợp âm"
+    },
+    {
+      "key": "style.listen",
+      "text": "Nghe thử"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Áp dụng nhịp độ điệu nhạc"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Tự động (phần chính / kết)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Lặp lại đoạn"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Bàn phím đàn > Trình sửa điệu nhạc"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Định dạng điệu nhạc "
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Ô nhịp "
+    },
+    {
+      "key": "export.metadata",
+      "text": "Sửa siêu dữ liệu…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Chọn ảnh bìa…"
+    },
+    {
+      "key": "export.start",
+      "text": "Xuất âm thanh…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Hủy xuất"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Kết xuất gần thời gian thực (tương thích trình cắm)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Áp dụng tắt tiếng/solo của dự án"
+    },
+    {
+      "key": "export.dry",
+      "text": "Âm khô: nhạc cụ/đoạn, không xử lý rãnh hoặc kênh tổng"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Hiệu ứng chèn, bộ trộn và tự động hóa của rãnh; không qua kênh tổng (mặc định)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Xử lý rãnh và kênh tổng cho từng rãnh xuất riêng"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Nghệ sĩ album"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Ngày / năm"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Số bài"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Số đĩa"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Chọn ảnh bìa…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Xóa ảnh bìa"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Danh sách dấu mốc"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Vùng chọn = Vùng phát"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Thiết lập nhạc cụ của tôi"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Quét lại toàn bộ"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Chỉ mục yêu thích"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Làm nhạc cụ"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Bật trình cắm"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Quét thư mục mặc định và đã lưu"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Thư mục…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Đường dẫn quét"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Quét lại mục"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Yêu thích"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Nạp / gán"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Mở trình sửa"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Lưu trạng thái"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Thông tin bài hát"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Xuất âm thanh"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Thiết bị âm thanh"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Chẩn đoán hệ thống"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Đổi tên"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Xóa rãnh"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Sao chép"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Xóa đoạn"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Đầu vào âm thanh"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Tên rãnh"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Chuẩn bị ghi MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kênh"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Bám lưới"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Lượng tử"
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Đoạn + ô nhịp"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Làn điều khiển"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll – Trình sửa nốt MIDI"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Dán"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Xóa"
+    },
+    {
+      "key": "style.double",
+      "text": "Nhân đôi mẫu"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Lượng tử hóa"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Đặt ánh xạ trống"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Hiện làn trống"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Nhập đoạn MIDI"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Nốt nguồn (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Nốt đích trong VSTi trống, -1 = Tắt"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Phát"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Ghi"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Số chỉ nhịp"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Tự động hóa trình cắm"
+    },
+    {
+      "key": "automation.values",
+      "text": "Đặt giá trị"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Tất cả loại"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Nhạc cụ"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Hiệu ứng"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Không có trình cắm trên kênh này"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Chọn tham số"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Tìm trình cắm: tên / nhà cung cấp / danh mục"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Thư mục VST3 tùy chọn hoặc một tệp .vst3"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Kiểm tra chữ ký"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Dùng bộ nhớ đệm"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Đã bỏ qua"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Xác thực trình cắm"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Lưu sổ đăng ký"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Xác nhận hoàn tất quét"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Hoàn tất"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Đã hủy"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Sẵn sàng"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Chuẩn bị yêu cầu"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Kiểm tra sơ bộ cô lập"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Khởi tạo đang chờ"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Tạo và khởi tạo trình cắm"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Thêm vào sơ đồ âm thanh"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Hoàn tất: sơ đồ âm thanh đã được công bố"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Khởi tạo cửa sổ (đồng bộ)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Cửa sổ sẵn sàng"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Khởi tạo cửa sổ thất bại"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Đã hủy khởi tạo cửa sổ"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Giới hạn dưới của hợp âm"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Giới hạn trên của hợp âm"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "Kênh MIDI (0=Tất cả)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Âm lượng phần đệm"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Nhịp độ bài hát"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Nhạc cụ / SoundFont"
+    },
+    {
+      "key": "window.style",
+      "text": "Trình sửa điệu nhạc OpenDAW"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Lưu bài hát OpenDAW"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Mở bài hát OpenDAW"
+    },
+    {
+      "key": "export.headings",
+      "text": "Khoảng / phạm vi xuất"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Tên khe"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Định danh (siêu dữ liệu)"
+    },
+    {
+      "key": "error.none",
+      "text": "Đồng ý"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Nhịp độ phải nằm trong khoảng 20 đến 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Tối đa 64 lệnh mỗi đợt."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Bộ đệm kết quả quá nhỏ."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Tên: 1–128 byte UTF-8, không có ký tự điều khiển."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Số chỉ nhịp: tử số 1–32; mẫu số 1, 2, 4, 8, 16 hoặc 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Loại rãnh không xác định."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Không tìm thấy rãnh."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Không tìm thấy đoạn."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "Đoạn MIDI cần có rãnh MIDI."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Vị trí nhạc không hợp lệ."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Độ dài đoạn phải dương và nằm trong dòng thời gian."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Đã vượt giới hạn kích thước dự án."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Không còn ID đối tượng khả dụng."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Không có thao tác để hoàn tác."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Không có thao tác để làm lại."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Trang không hợp lệ: 1–128 mục; độ lệch phải hợp lệ."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Bài hát đã thay đổi. Làm mới rồi thử lại."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Không thể đọc hoặc ghi tệp dự án."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Dự án OpenDAW sai định dạng hoặc không nhất quán."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Phiên bản định dạng dự án không được hỗ trợ."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Không đủ bộ nhớ; lệnh chưa được áp dụng."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Lệnh thất bại ngoài dự kiến."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Âm lượng: 0–2, cân bằng: -1–1, tắt tiếng/solo: 0 hoặc 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Tham số, thời gian hoặc giá trị tự động hóa không hợp lệ."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Đã có điểm tự động hóa tại tick này."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Không tìm thấy điểm tự động hóa."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Không tìm thấy khe siêu dữ liệu hiệu ứng."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Nốt không hợp lệ: kiểm tra cao độ, thời gian, độ dài, lực đánh và kênh."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Không tìm thấy nốt trong đoạn này."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "ID nốt xuất hiện nhiều lần trong đợt."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Lưới lượng tử hóa nằm ngoài phạm vi hợp lệ."
+    },
+    {
+      "key": "error.busy",
+      "text": "Hàng đợi tác vụ âm thanh đã đầy."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Nhập âm thanh cần có rãnh âm thanh."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Không thể giải mã tệp âm thanh."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Dịch vụ thiết bị âm thanh không khả dụng."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Sự kiện MIDI không hợp lệ."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "Không tìm thấy sự kiện MIDI."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "ID sự kiện MIDI trùng lặp trong đợt."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Bản đồ nhịp độ hoặc số chỉ nhịp không hợp lệ."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Tệp MIDI bị hỏng."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Biến thể tệp MIDI không được hỗ trợ."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "PPQ đích sẽ làm tròn độ dài nốt về không."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Không tìm thấy mẫu."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Không tìm thấy nhóm."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Không tìm thấy khe âm thanh."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Không tìm thấy phiên bản mẫu."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Mẫu/âm thanh vẫn đang được tham chiếu. Xóa các tham chiếu trước."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Cấu hình mẫu hoặc gán âm thanh không hợp lệ."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Bước trùng lặp trong đợt nguyên tử."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "Không tìm thấy tham chiếu SoundFont."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont đang được dùng. Gỡ rõ ràng với âm sin thay thế."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Nhạc cụ hoặc thiết lập sẵn không hợp lệ."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Không tìm thấy cảnh."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Cảnh, gán rãnh hoặc lượng tử hóa không hợp lệ."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Từ chối khởi chạy: hàng đợi đầy hoặc bản sửa đổi đã cũ."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Mô tả hoặc gán VST3 không hợp lệ."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Không tìm thấy khe trình cắm."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Chỉ hỗ trợ bus chính mono/stereo."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Tham số trình cắm cần ID ổn định và giá trị từ 0 đến 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Trình cắm bị thiếu, chưa sẵn sàng hoặc máy chủ không khả dụng."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Trạng thái trình cắm quá lớn hoặc bị hỏng."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Tệp SF2/SF3 không hợp lệ hoặc không được hỗ trợ. Giữ nguyên nhạc cụ hiện tại."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont vượt quá 2 GiB trừ 1 byte. Hãy dùng nhiều bộ âm nhỏ hơn."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "ID thiết lập sẵn không hợp lệ."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Không tìm thấy thiết lập nhạc cụ."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Đã hủy thao tác."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "ID lớp VST3 không khớp."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Thiết lập bộ lấy mẫu bị hỏng hoặc không hợp lệ."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Lỗi không xác định."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Duyệt thư viện điệu nhạc"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Không có đoạn MIDI"
+    },
+    {
+      "key": "style.chord",
+      "text": "Hợp âm"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Công cụ"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Bộ phân tích âm thanh và MIDI…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Bộ phân tích âm thanh và MIDI / Phép đo và nhận định âm nhạc"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Phân tích âm thanh"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Phân tích MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Phân tích cả hai"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Tệp âm thanh…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "Báo cáo JSON…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Bao gồm bản trộn tổng"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Hiệu ứng kênh tổng cho từng rãnh riêng"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Ước tính cao độ đơn âm"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Đặt âm vực nốt"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Toàn bộ bài hát: các rãnh và kênh tổng"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Chỉ bản trộn tổng"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Tệp âm thanh ngoài"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Tự động ước tính giọng"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": " Thứ"
+    },
+    {
+      "key": "analyzer.major",
+      "text": " Trưởng"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Nhịp thời gian đã lượng tử hóa"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Nhịp thời gian biểu diễn tự nhiên"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Nhịp thời gian tự do"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Dung sai thời gian (tick)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI thấp / cao"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Tất cả danh mục"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Mức tín hiệu"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Tần số"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Hòa âm"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Vấn đề nhạc cụ"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Gợi ý"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Lịch sử mức tín hiệu"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Lịch sử độ lớn âm thanh"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Phổ tần số"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Cân bằng stereo"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Chọn rãnh: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Sẵn sàng. Chọn khoảng và tùy chọn phân tích."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "không thể đo đáng tin cậy"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Phân tích không thay đổi nốt, nhạc cụ, tự động hóa hoặc tham số trộn. Các nhận định âm nhạc chỉ là gợi ý chưa chắc chắn."
+    },
+    {
+      "key": "fx.add",
+      "text": "Thêm hiệu ứng"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Thay hiệu ứng"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Áp dụng"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Nạp lại"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Thu gọn / mở rộng"
+    },
+    {
+      "key": "common.active",
+      "text": "Đã bật"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Xóa điểm"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Phân tích"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Đang phân tích BPM…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Chỉnh BPM thủ công"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM được đặt thủ công"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Giảm BPM một nửa"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Tăng gấp đôi BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Nhịp độ"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Chế độ nhịp độ/cao độ"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Tốc độ và cao độ"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Giữ nguyên cao độ"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Nguồn nhịp độ chính"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Đồng bộ"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Đang căn pha phách…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Tại đây"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Điểm đánh dấu nhanh"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Điểm nhanh {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Vòng lặp"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Độ dài vòng lặp (phách)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Thoát"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Lượng tử hóa"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Màu"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Đổi tên điểm nhanh"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Ước tính: {bpm} BPM · Chất lượng {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Chưa chắc chắn: {bpm} BPM · Chất lượng {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Không có BPM đáng tin cậy: phân tích hoặc nhập thủ công."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Đổi tốc độ làm thay đổi nhịp độ và cao độ. Giữ cao độ thay đổi nhịp độ nhưng giữ cao độ ổn định nhất có thể (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "Không thể lưu cài đặt DJ. Kiểm tra quyền ghi vào thư mục DJ."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Nhịp độ/một nửa/gấp đôi đề xuất: {values} BPM. Chất lượng đo tính tuần hoàn, không đảm bảo nhịp độ đúng về âm nhạc."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Giữ cao độ: nhịp độ 75–150%, đầu ra 8–192 kHz. Kiểm tra BPM và giá trị bàn phát."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Bàn phát này theo BPM và pha phách của nguồn nhịp độ chính đã chọn. Cần lưới phách đều và chính xác."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Dịch lưới phách sớm hơn 10 ms"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Dịch lưới phách muộn hơn 10 ms"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Đặt vị trí bàn phát hiện tại làm phách đầu"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Phách đầu: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Nhấp để đặt điểm nhanh tại vị trí hiện tại. Nhấp phải để mở trình đơn điểm."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Nhấp để phát từ điểm. Nhấp phải để đặt, xóa, đổi tên hoặc đổi màu."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Đặt điểm tại đây"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Đặt đầu vòng lặp tại vị trí bàn phát hiện tại"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Đặt cuối vòng lặp và bật lặp"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Thao tác không khả dụng với giá trị bàn phát hiện tại."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Trạng thái bàn phát đã thay đổi. Mở lại thao tác."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Bàn phát {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Nạp bài nhạc…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Nạp âm thanh vào bàn phát {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Nạp tệp WAV, FLAC hoặc MP3"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Chưa nạp bài nhạc"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Tạm dừng"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Độ khuếch đại"
+    },
+    {
+      "key": "dj.low",
+      "text": "Trầm"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Trung"
+    },
+    {
+      "key": "dj.high",
+      "text": "Cao"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Tắt hoàn toàn"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Khung thời gian"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Tổng quan dạng sóng"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Dạng sóng cuộn"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Đang tính dạng sóng trong nền…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Chưa có dạng sóng"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Đang chuẩn bị bài nhạc…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Không thể nạp hoặc giải mã tệp âm thanh."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Phát hiện thiếu bộ đệm — kiểm tra hiệu năng âm thanh."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Cần trộn chéo A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Âm lượng tổng"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Đường cong cần trộn chéo"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Tuyến tính"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Công suất bằng nhau"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} đầu ra (DJ tổng + nghe trước)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Đang chuẩn bị âm thanh…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Quay về DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Hai bàn phát độc lập. Đầu phát DAW không thay đổi. Nhấp dạng sóng để chuyển vị trí."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Dừng ghi trong DAW trước khi vào chế độ DJ."
+    },
+    {
+      "key": "dj.library",
+      "text": "Thư viện nhạc"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Thêm thư mục…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Nạp vào bàn phát A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Nạp vào bàn phát B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Thời lượng"
+    },
+    {
+      "key": "dj.key",
+      "text": "Giọng (thẻ *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Đang quét · {count} bài"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} bài · * thẻ chưa xác minh"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} bài · chỉ mục chưa đầy đủ"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Bộ lọc"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Độ trễ"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Âm vang"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Hiệu ứng bàn phát"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Tạm dừng cả hai bàn phát để đổi chuỗi hiệu ứng."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Hiệu ứng không khả dụng — kiểm tra gán và độ trễ."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Đang chuẩn bị hiệu ứng…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Bù độ trễ: {frames} mẫu · tối đa 64 điều khiển mỗi hiệu ứng"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Đầu ra / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Đầu ra tổng"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Đầu ra tai nghe"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Không khả dụng"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Tất cả kênh MIDI"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "MIDI CC cần trộn chéo · -1 để tắt"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Đảo chiều"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Chọn các cặp stereo khả dụng khác nhau."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Khởi động thiết bị âm thanh: Cài đặt → Âm thanh."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Nghe trước độc lập cần ít nhất bốn đầu ra hoạt động."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Cặp tổng không khả dụng: dùng cặp đầu tiên."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Bản trộn tổng và nghe trước dùng đầu ra riêng."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Tai nghe"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Nghe trước"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Điểm nghe trước"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "Phiên DJ"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Ghi bản trộn…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Xuất bản trộn…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Đang ghi: {seconds} s · đã ghi {frames} mẫu"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Thao tác tệp: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "Thao tác tệp DJ thất bại. Kiểm tra đường dẫn, quyền và các bàn phát đã tạm dừng."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Bỏ cài đặt DJ chưa lưu và nạp phiên đã chọn?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Tạm dừng cả hai bàn phát để lưu hoặc nạp."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Tần số cắt"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Thông cao (0 = thông thấp)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Tỷ lệ tín hiệu hiệu ứng"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Thời gian trễ"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Hồi tiếp"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Kích thước phòng"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Độ giảm âm"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Âm thanh…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Ghi kết thúc với lỗi. Kiểm tra WAV và thiết bị âm thanh."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "Phiên DJ có cài đặt chưa lưu. Bỏ và đóng?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Bỏ và đóng"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Đổi kích thước khung (phím mũi tên)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "Bố cục DJ"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Biểu diễn"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Thư viện"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Bản trộn"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Quá mức tín hiệu"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Khoảng dự trữ mức"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Danh sách phát"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Năm"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Đánh giá"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Bình luận"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Đường dẫn tệp"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Trạng thái phân tích"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Bộ lọc phân tích"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Tất cả bài nhạc"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Đã phân tích"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Chưa chắc chắn / đang chờ"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Danh sách phát mới"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Nhân đôi"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Trộn tự động"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Chuẩn bị"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Lịch sử"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Bộ sưu tập bài nhạc"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Thêm vào…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Di chuyển lên"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Di chuyển xuống"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – bản sao"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Không thể áp dụng chỉnh sửa"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Bắt đầu trộn tự động"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Dừng trộn tự động"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Tiếp tục"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Bỏ qua sang bài tiếp"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Tiếp quản"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Cấu hình chuyển đoạn"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Độ dài chuyển đoạn"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Chuyển âm lượng đơn giản"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Khớp phách"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Kết → dạo đầu"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Chuyển đoạn bằng vòng lặp"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Chuyển đoạn theo năng lượng"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} phách"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Giây"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Khớp nhịp độ"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Khớp năng lượng"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Không có nghe thử bản trộn độc lập"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Trộn tự động đã tắt"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Đang phát"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Đang nạp trước bài tiếp theo"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Chuyển đoạn sẵn sàng"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Đang chuyển đoạn"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Trộn tự động đang tạm dừng"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Danh sách phát hoàn tất"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Trộn tự động cần kiểm tra"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Hiện tại: {current} / Tiếp: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Trộn tại {point} s / {seconds} s / độ tin cậy {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Chuyển âm lượng chuẩn an toàn"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Điều khiển thủ công được ưu tiên"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Bàn phát đang được dùng thủ công"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Tần số cắt của bộ lọc chèn đầu tiên đang bật; thêm bộ lọc trong FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Lùi 4 phách"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Tiến 4 phách"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Phát bài tiếp theo"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Không có phân tích âm thanh đáng tin cậy"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Lưới phách chưa chắc chắn"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Chênh lệch nhịp độ quá lớn"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Bài nhạc ngắn hoặc đã đến điểm trộn"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Đồng bộ, vòng lặp hoặc kéo giãn chưa được chuẩn bị an toàn"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Bài nhạc đã kết thúc"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "Chênh lệch BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Khoảng dự trữ mức trộn tự động"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Trình phối"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Bộ trộn"
+    },
+    {
+      "key": "view.combined",
+      "text": "Trình phối và bộ trộn"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Độ rộng kênh"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Đã áp dụng hiển thị; không thể lưu tùy chọn."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Nghe thử"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Thao tác nghe thử…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Lực đánh nghe thử"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Chiều cao hàng nốt; Alt + con lăn chuột"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Khi tạo"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Khi di chuyển"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Khi chọn"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Không thể nghe thử: kiểm tra âm thanh và nhạc cụ."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Nghe thử: nhả pedal ngân trước."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Nghe thử: nốt này đang phát."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Nghe thử: rãnh bị tắt tiếng bởi mute/solo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "Trình sửa SoundFont"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "Trình sửa SoundFont…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Xuất SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Kiểm tra SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Quay về chỉnh sửa"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Chuẩn bị nghe thử"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI tới nghe thử SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Nhạc cụ và vùng"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Thiết lập sẵn"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "Kiểm tra SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Nhạc cụ"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Mẫu âm"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Thiết lập sẵn"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Bộ âm (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "Chương trình MIDI (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Phím gốc (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Chỉnh cao độ (bán cung)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Tinh chỉnh cao độ (cent)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Độ khuếch đại (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Đầu mẫu âm"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Cuối mẫu âm"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Đầu vòng lặp"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Cuối vòng lặp"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Độ trễ (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Thời gian tăng âm (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Giữ (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Thời gian giảm âm (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Suy giảm mức ngân (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Thời gian nhả âm (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Chế độ lặp"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Liên tục"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Đến khi nhả phím"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Bộ tạo SF2 bổ sung (số=giá trị; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "Tham số SF2 theo đơn vị gốc, ví dụ bộ lọc 8=12000; cộng hưởng 9=40. Từ chối mục không hợp lệ hoặc trùng lặp."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Bộ tạo không hợp lệ: dùng số=giá trị;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Nhập mẫu âm…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Không có mẫu âm khả dụng"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM được nhúng; giữ nguyên bản gốc."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Chọn nhiều nhạc cụ bằng Ctrl-nhấp rồi áp dụng. Chương trình MIDI đếm từ số không. Bộ âm 128 là bộ gõ GM. Mỗi thiết lập cần cặp bộ âm/chương trình duy nhất."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-nhấp: chọn nhiều nhạc cụ cho thiết lập này."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "Dự án sửa SoundFont có thay đổi chưa lưu."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Bỏ thay đổi"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Trình sửa đã thay đổi trong lúc chờ. Vui lòng thử lại."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "Kiểm tra SF2: chỉ đọc"
+    },
+    {
+      "key": "sf.working",
+      "text": "Đang chuẩn bị SoundFont…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "Nghe thử SoundFont sẵn sàng"
+    },
+    {
+      "key": "sf.editing",
+      "text": "Dự án sửa SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "Thông báo"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "Dự án sửa SoundFont chưa được lưu. Hủy để quay lại lưu trong trình sửa SoundFont hoặc bỏ thay đổi khi đóng."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Bỏ và đóng"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Tệp đầu ra này đã tồn tại. Xác nhận thay thế?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Xóa mẫu âm không dùng"
+    },
+    {
+      "key": "parts.add",
+      "text": "Thêm phần"
+    },
+    {
+      "key": "parts.up",
+      "text": "Di chuyển lên"
+    },
+    {
+      "key": "parts.down",
+      "text": "Di chuyển xuống"
+    },
+    {
+      "key": "parts.name",
+      "text": "Tên phần đệm"
+    },
+    {
+      "key": "parts.role",
+      "text": "Vai trò hòa âm và chuyển giọng"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Trống / bộ gõ"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Âm trầm"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Đệm hợp âm"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Âm nền / ngân"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Câu nhạc / hợp âm rải"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Đệm giai điệu"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Đã áp dụng thay đổi phần nhạc."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Đỉnh mẫu / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Sau khuếch đại, EQ và FX, trước cần âm lượng. RMS: 300 ms. Giữ đỉnh: 1,5 s. Đỏ: quá tải. Nhấp để đặt lại đỉnh và quá mức."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Mở danh sách phát…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Lưu danh sách phát"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Lưu danh sách phát thành…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Dùng danh sách phát làm hàng đợi"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Bắt đầu danh sách phát"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Sao chép toàn bộ danh sách phát đã chọn theo thứ tự vào hàng đợi trộn tự động mới. Giữ nguyên danh sách phát."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Sao chép toàn bộ danh sách phát vào hàng đợi và bắt đầu trộn tự động. Cần ít nhất hai bài, thiết bị âm thanh hoạt động và bàn phát khả dụng."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Bắt đầu hàng đợi trộn tự động. Trước tiên dùng “Dùng danh sách phát làm hàng đợi”."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Không thể bắt đầu trộn tự động: hàng đợi trống. Sao chép danh sách phát hoặc thêm bài."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Không thể bắt đầu trộn tự động: không có thiết bị đầu ra âm thanh hoạt động. Khởi động bộ máy âm thanh."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Không thể bắt đầu trộn tự động: bật chế độ DJ trước."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Chưa thể bắt đầu trộn tự động: đang chuẩn bị hiệu ứng bàn phát. Chờ một chút rồi thử lại."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Trộn tự động đang chạy. Dừng trước khi bắt đầu lần mới."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Trộn tự động đang đóng. Chưa thể bắt đầu lần mới."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Một bàn phát vẫn đang nạp. Chờ chuẩn bị hoàn tất."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Thư mục tệp cần thiết chưa được cho phép. Kiểm tra quyền truy cập."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Không thể nạp một bài. Kiểm tra đường dẫn, tính khả dụng và định dạng âm thanh."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Hàng đợi đã thay đổi. Dừng trộn tự động rồi bắt đầu lại theo thứ tự mong muốn."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Luồng âm thanh bị đình trệ. Kiểm tra nguồn và thiết bị âm thanh rồi khởi động lại."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Trước tiên hãy chọn danh sách phát."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Trộn tự động danh sách phát cần ít nhất hai bài. Thêm bài khác."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Dừng trộn tự động đang chạy hoặc tạm dừng trước khi thay hàng đợi."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Đã sao chép toàn bộ danh sách phát theo thứ tự vào hàng đợi."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Đã sao chép danh sách phát; đã yêu cầu bắt đầu trộn tự động."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Đã lưu tệp danh sách phát."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Đã mở tệp danh sách phát. Bạn vẫn kiểm soát bàn phát và việc phát."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Danh sách phát chưa có đường dẫn tệp"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Đang xử lý tệp danh sách phát…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Không thể đọc tệp danh sách phát. Kiểm tra đường dẫn và quyền truy cập."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Tệp danh sách phát không hợp lệ hoặc bị hỏng. Giữ nguyên danh sách phát hiện tại."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Phiên bản tệp danh sách phát này không được hỗ trợ."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Đầu ra đã tồn tại. Xác nhận thay thế hoặc chọn tên khác."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Tệp đã lưu bị thay đổi bên ngoài OpenDAW. Dùng Lưu thành với tên khác."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "Dữ liệu DJ thay đổi trong lúc yêu cầu tệp. Kiểm tra lựa chọn rồi thử lại."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Trước tiên dùng Lưu thành cho danh sách phát này."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Đã đạt giới hạn danh sách phát hoặc bài. Mỗi danh sách chứa tối đa 64 bài."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Thư mục hoặc đường dẫn đầu ra không khả dụng. Chọn thư mục hiện có và ghi được."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Đầu ra đang được tham chiếu làm nguồn âm thanh và sẽ không bị ghi đè."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Đã hủy yêu cầu tệp danh sách phát."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Không thể hoàn tất yêu cầu. Kiểm tra đường dẫn tệp và trạng thái DJ hiện tại."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Hàng đợi: {count} bài"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Trộn tự động tạm dừng: đầu ra âm thanh không còn khả dụng. Kiểm tra thiết bị rồi khởi động lại."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Nguồn hiện tại bị gián đoạn. Trộn tự động đang chuyển dần sang bài tiếp theo trong bộ đệm."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Không thể chuẩn bị hoặc bắt đầu chuyển đoạn. Kiểm tra bàn phát và ranh giới bài rồi khởi động lại trộn tự động."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Máy này"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Thêm máy khác · IP LAN máy · SHA-256 được xác nhận độc lập"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Các máy đã kết nối / trạng thái mạng đo được"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "IP LAN máy"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "Dấu vân tay SHA-256 do người dùng xác nhận độc lập"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Thẻ ghép đôi JSON công khai của máy kia"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Sao chép SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Sao chép JSON ghép đôi"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Dán"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Dán JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Mở tệp ghép đôi …"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Xác minh chứng chỉ"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Tin cậy máy …"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Tôi đã so sánh SHA-256 qua kênh độc lập, đáng tin cậy."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON và SHA-256 từ cùng lượt truyền không phải bằng chứng độc lập. So sánh SHA-256 trực tiếp trên máy kia hoặc qua kênh tin cậy riêng. Nhập không cấp quyền tin cậy."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Đã xác minh chứng chỉ. Xác nhận so sánh SHA-256 độc lập rồi tin cậy máy."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Dữ liệu ghép đôi vượt giới hạn 12.288 byte UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON không hợp lệ. Chọn thẻ ghép đôi UTF-8 công khai."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Phiên bản định dạng ghép đôi không được hỗ trợ."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Vai trò máy không đúng. Máy chủ cần dữ liệu máy phụ; máy phụ cần dữ liệu máy chủ."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Chỉ cho phép trường ghép đôi công khai và chứng chỉ công khai. Không nhập khóa riêng hoặc trường không xác định."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Chứng chỉ, ID nút hoặc SHA-256 không hợp lệ hoặc không khớp. Sao chép lại thẻ công khai trên máy kia."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Trước tiên xác nhận rõ ràng việc so sánh SHA-256 độc lập."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "SHA-256 được xác nhận độc lập không khớp chứng chỉ."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Nhập đúng địa chỉ IPv4 LAN riêng của máy."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Không thể thêm ID nút này làm máy khác."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Máy đã ghép đôi, địa chỉ IP trùng lặp hoặc đã đạt giới hạn máy."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Xác nhận tin cậy máy tại chỗ"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Tin cậy"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Hủy"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Dữ liệu ghép đôi, vai trò hoặc quyền đã thay đổi. Xác minh và xác nhận lại."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Đã lưu máy sau xác nhận tại chỗ. Bật kết nối riêng."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Chứng chỉ công khai hiện tại của máy chưa sẵn sàng hoặc không hợp lệ."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "Đã sao chép SHA-256."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Đã sao chép JSON ghép đôi công khai."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 phải có đúng 64 ký tự thập lục phân sau khi bỏ khoảng trắng hai đầu."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "Đã dán SHA-256. Vẫn cần so sánh độc lập."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Xem trước: {name} · ID nút: {id} · Vai trò: {role} · HĐH: {os}\nDấu vân tay chứng chỉ tính từ JSON:\n{hash}\nĐịa chỉ đề xuất chưa xác minh: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Không thể mở tệp .json công khai tại máy để đọc."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Bộ nhớ tạm trống hoặc không khả dụng. Thử lại hoặc dùng tệp ghép đôi."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Ghép đôi"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Máy và tác vụ"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Thêm IP đã chọn vào danh sách cho phép …"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Cho phép đúng IP máy ngang hàng tại chỗ"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Chỉ thêm IP riêng có thể tới trực tiếp này dưới dạng /32. Không đổi quy tắc tường lửa và không bật máy."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Cho phép IP này"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Cần IP LAN riêng có thể tới trực tiếp và chỗ trống trong danh sách cho phép."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Cấu hình đã thay đổi hoặc đang chờ cập nhật. Kiểm tra trạng thái hiện tại rồi thử lại."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Đang xác thực và áp dụng thay đổi nguyên tử."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Đã lưu máy; IP chưa được cho phép. Cho phép đúng IP tại mục Máy và tác vụ."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Sửa máy ngang hàng giữ các phiên TLS khác. Sửa mạng toàn cục có thể khởi động lại phiên."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP bị chặn bởi danh sách cho phép hoặc tuyến LAN trực tiếp"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Chọn máy phụ đã kết nối và tương thích."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Lưu tệp ghép đôi …"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Đã lưu tệp ghép đôi công khai: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Không thể lưu tệp ghép đôi an toàn. Chọn thư mục ghi được và tệp .json; tệp hiện có cần xác nhận ghi đè."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Thay tệp ghép đôi?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Tệp “{name}” đã tồn tại. Thay bằng thẻ ghép đôi công khai hiện tại?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Thay thế"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Vai trò máy đã xác nhận hoặc thẻ ghép đôi công khai đã thay đổi. Mở lại hộp thoại lưu."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Cụm máy"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Rãnh máy cụm"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Chọn máy phụ"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Chọn tự động"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Chạy tại máy"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Máy phụ"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Đã kết nối"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Ngoại tuyến"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Máy phụ không khả dụng. Giữ nguyên gán đã lưu. Chọn máy phụ khác hoặc xác nhận chạy tại máy."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Phân tích ngoại tuyến tệp nguồn"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Phân tích tệp nguồn tại máy"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Kết xuất ngoại tuyến dự án đã lưu …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Trạng thái tác vụ"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Mở Máy và tác vụ"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Chọn máy cụm cho tác vụ ngoại tuyến …"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Chưa gán máy – tại máy"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Chưa có tác vụ ngoại tuyến. Nhấp phải để xem tất cả tác vụ."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Lỗi"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Đóng"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Chỉ máy chủ tại chỗ hoặc chế độ độc lập mới gửi được tác vụ ngoại tuyến."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Rãnh máy không còn thuộc dự án hiện tại."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "Tác vụ C2 bị từ chối. Kiểm tra máy phụ, vai trò, tài nguyên hoặc hàng đợi."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "Đã xác thực kết quả C2. Phân tích bao gồm toàn bộ tệp nguồn; đoạn và bản gốc không thay đổi."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Kết quả lịch sử: đoạn đã đổi hoặc bị xóa sau khi gửi. Không tự động áp dụng."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Trong hàng đợi"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Đang chuẩn bị"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Đang truyền"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Đang chạy"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Hoàn tất"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Thất bại"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Đã hủy"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Mất máy phụ"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Đang chờ khả năng"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Đã xác thực"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Đồng bộ sẵn sàng"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Xử lý không tương thích"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Rãnh chủ cụm"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Rãnh tổng máy phụ"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Bản trộn phụ của máy"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Đề nghị liên kết rãnh tổng của máy"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Liên kết rãnh tổng máy được đề nghị…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Dùng tham số máy chủ; giữ trạng thái trước tại máy."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Tạo rãnh tổng máy phụ mới"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Bỏ liên kết tham số (giữ dữ liệu)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Mở làn tự động hóa"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Thu gọn rãnh con"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Màu rãnh"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Mức dùng chung: 0 dB = 1; độ khuếch đại áp dụng ở bản trộn phụ máy phụ."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Âm lượng và tự động hóa đã đồng bộ"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Đang đồng bộ"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Xung đột đồng bộ – giữ bản nháp tại máy"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Máy phụ mất kết nối – giữ dữ liệu"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Liên kết tham số chưa hoạt động"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Máy phụ không khả dụng hoặc không hỗ trợ liên kết này"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Máy ngang hàng đã kết nối không hỗ trợ khả năng Live/Render cần thiết."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Liên kết rãnh này chưa được xác nhận. Đang đồng bộ liên kết hiện có; liên kết mới phải được chấp nhận trên máy phụ."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Máy chủ và máy phụ dùng bản sửa đổi bộ máy âm thanh khác nhau. Chạy cùng bản dựng phát hành trên cả hai máy."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Liên kết hợp lệ nhưng xử lý âm thanh máy phụ không thể bắt đầu. Kiểm tra trình cắm và nguồn âm thanh máy phụ rồi bắt đầu Live lại."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Liên kết đã đổi – chọn lại"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Đang thao tác điều khiển tại máy – đồng bộ chờ"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Từ chối liên kết tham số không hợp lệ"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Danh tính máy đã lưu không khớp"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Không khả dụng cho vai trò máy này"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Đã đạt giới hạn liên kết máy đồng thời"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Không thể giữ xung đột – chặn ghi đè"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Đã đạt giới hạn phiên bản – tạo liên kết mới"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Chưa có chế độ Live"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Chế độ kết xuất / ngoại tuyến"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Kết xuất đã cũ"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Rãnh MIDI/âm thanh kết hợp"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Nhấp đúp: điểm · Kéo: thời gian/giá trị · Shift-kéo: khoảng · Ctrl/Cmd+C/X/V: sao chép/cắt/dán"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Tắt"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Trực tiếp"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Kết xuất"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Phát cụm máy"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – nhấp đúp mở piano roll"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Âm thanh"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Kết xuất đã cũ"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Đang kết xuất {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Bộ đệm trực tiếp {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Chưa có phát cụm máy cho kết nối này."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Xử lý thất bại – giữ âm thanh hiện có."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "IP LAN máy từ xa / SHA-256 từ chứng chỉ (không phải bằng chứng độc lập)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "Dấu vân tay SHA-256 tính từ chứng chỉ"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Chọn giao diện LAN vật lý khả dụng có địa chỉ IPv4 hiện tại trước khi xuất."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Không có tuyến trực tiếp tới IP máy ngang hàng qua giao diện LAN vật lý tại máy. Kiểm tra IP máy kia và mạng cục bộ."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Mục IP/CIDR máy ngang hàng hiện có không hợp lệ. Sửa trước khi nhập; giữ các mục hiện có."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Danh sách IP/CIDR máy ngang hàng đã đầy. Không thể thêm đề xuất /32 cần thiết; giữ các mục hiện có."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP – quyền áp dụng cho phiên ứng dụng này"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Cho phép xóa / bỏ / ghi đè"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Thêm thư mục..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Dự án có thể nạp nhạc cụ/trình cắm đã lưu. Đích tệp mới phải nằm trong thư mục đã chọn. Không có lệnh shell."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Quyền cho thao tác MCP phá hủy, gồm bỏ dự án chưa lưu và ghi đè tệp hiện có."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Cho phép thư mục để truy cập tệp dự án và MIDI từ bên ngoài"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Socket Unix cục bộ chỉ lắng nghe người dùng này.\n"
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Ống có tên cục bộ lắng nghe người dùng Windows này.\n"
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "Máy khách AI khởi động máy chủ MCP; không có trình giám sát thường trực.\nMáy khách = các phiên bản máy chủ cục bộ hoạt động gần đây, không khẳng định kết nối đang sống.\nĐổi quyền thu hồi quyền ghi và các epoch yêu cầu cũ.\n"
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Hồi tiếp"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Các phiên bản trên máy đã chọn · tham số, tự động hóa và thiết lập trạng thái"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Tên thiết lập trạng thái"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Mở cửa sổ trình cắm gốc trên máy đích. Hình ảnh/đầu vào từ xa cần quyền rõ ràng tại đó. Dùng điều khiển tham số cho bộ dựng không được hỗ trợ."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Bản sửa đổi máy/bài hát đã cũ. Làm mới phản hồi."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": " · Vẫn có điều khiển tham số"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Bản sửa đổi từ xa đã đổi. Giữ bản nháp tại đây; Nạp lại sẽ chủ động bỏ bản nháp."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Máy đã đổi trong lúc nhập. Giữ bản nháp; Nạp lại sẽ bỏ bản nháp."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Ngoại tuyến – chỉ đọc"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Đang chờ máy / phê duyệt"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Mở dự án cụm trên máy chủ"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Mở bài hát cụm"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Đóng bài hát cụm"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Có thay đổi chưa lưu. Tất cả bên tham gia dự án sau đây chuyển cùng nhau:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Bỏ thay đổi và tiếp tục"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Xác nhận bỏ cho tất cả bên tham gia"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Tự động có xác nhận"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Gán đã lưu thuộc bài hát. Kết nối mới cần lựa chọn; tin cậy vẫn tách biệt."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Chọn gán"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Xác nhận gán"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Bài hát đã đổi trong lúc chọn. Chọn lại liên kết."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Tự động cho máy tin cậy"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Tự động có xác nhận cho trình cắm mới"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Tự động mở cửa sổ từ xa"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MÁY CHỦ – Chọn máy"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Không có máy cụm được cấp quyền khả dụng"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Chưa xác nhận kết thúc tiến trình"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Đã yêu cầu hủy – đang xác nhận kết thúc"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Quét và nạp trình cắm là thao tác độc lập."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Hiện/ẩn tự động hóa bên dưới rãnh này"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Cho phép máy chủ đã chọn tạo liên kết tự động"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Thu hồi mọi quyền liên kết tự động"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Chưa cho phép liên kết tự động: cấp quyền tại máy phụ"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Chỉ đọc"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Xác nhận từng lần ghi"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Cấp quyền nhóm thao tác theo phiên máy khách"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Rãnh / điều khiển phát"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / đoạn"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Bộ trộn / tự động hóa"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Nhạc cụ / trình cắm"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Cụm máy"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Dự án / tệp"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Cấp quyền nhóm đã đánh dấu cho phiên đã chọn"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Cho phép thao tác đã chọn một lần (60 giây)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Từ chối thao tác đã chọn"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "Kết nối MCP: chỉ đọc"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "Kết nối MCP: cần cấp quyền DAW"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": " · Đổi máy"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Ngoại tuyến: giữ liên kết đã lưu"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Đã chọn máy: chờ liên kết"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Đã chọn máy: không có bus máy phụ"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Đã cấp quyền liên kết tự động mới tại máy"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Tự động hóa kênh tổng"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Chờ liên kết: chấp nhận thủ công trên máy phụ"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Đã cấp quyền nhóm ghi"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Chưa cấp quyền nhóm ghi"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "Chế độ DAW: "
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Máy chưa được cấp quyền truy cập cụm"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Liên kết xung đột: kiểm tra trên máy phụ"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Cho phép điều khiển hoàn toàn qua MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Tự động kết nối khi khởi động"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Tự động khôi phục liên kết cụm đã cấp quyền trước đây"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Lưu quyền"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Thu hồi quyền đã lưu và hiện tại"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Quyền lâu dài áp dụng cho chương trình đã xác minh của người dùng hệ điều hành này. Tệp chương trình thay đổi cần cấp quyền lại. Quyền máy gắn với danh tính TLS."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Chọn máy chủ hoặc máy phụ đã ghép đôi"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Trước tiên bật điều khiển hoàn toàn và chọn nhóm quyền."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Đã lưu quyền lâu dài."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Chưa lưu: chọn máy khách ghi được đã xác minh hoặc máy đã ghép đôi."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Đã thu hồi quyền hiện tại và đã lưu. Ngắt điều khiển cụm; tắt kết nối tự động."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Đã thu hồi quyền hiện tại; lưu lâu dài thất bại. Thử lại trước khi khởi động lại."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Đã xác minh danh tính chương trình"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Chỉ cấp quyền cho phiên"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Đã lưu: {clients} máy khách, {peers} máy"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Đã kết nối"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Đã ngắt kết nối"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "Đã xác thực danh tính TLS"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Chưa xác thực"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – cấp quyền phiên và quyền đã lưu"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Khôi phục quyền đã lưu khi khởi động lại"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Chỉ phiên ứng dụng này; chưa lưu quyền lâu dài"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Đã đồng bộ"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Đã liên kết cụm"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Chưa có liên kết cụm"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Chủ sở hữu xác nhận: cổng trung gian {version}, nhóm quyền {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Cấp cả năm nhóm âm nhạc cho liên kết máy phụ. Quyền tệp vẫn tách biệt."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Sửa nhạc cụ và SoundFont"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Lưu rõ ràng cho máy khách hoặc máy đã chọn. Cho phép nhạc cụ và thiết lập trong danh mục, kể cả thay thế. Đường dẫn, cài đặt và xóa vẫn có bảo vệ riêng."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Chế độ xem này không có rãnh. Thêm rãnh âm thanh hoặc MIDI."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Máy phụ này không có rãnh trong trạng thái dự án đã xác nhận. Trang chủ hiển thị bản phối máy chủ; rãnh máy cụm là liên kết riêng."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Trạng thái máy phụ đang nạp hoặc chưa xác nhận. Kiểm tra kết nối và quyền phía trên."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Chế độ xem máy phụ: trạng thái dự án đã xác nhận của máy này. Trang chủ: bản phối máy chủ tại chỗ. Rãnh máy cụm: hiển thị liên kết đã xác nhận trên máy chủ."
+    },
+    {
+      "key": "language.search",
+      "text": "Tìm ngôn ngữ theo tên hoặc mã"
+    },
+    {
+      "key": "language.none",
+      "text": "Không có ngôn ngữ phù hợp"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} ngôn ngữ đã cài"
+    },
+    {
+      "key": "language.local",
+      "text": "Ngôn ngữ hiển thị chỉ áp dụng cho bản cài này, kể cả chế độ xem từ xa."
+    },
+    {
+      "key": "about.title",
+      "text": "Giới thiệu OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Trạm làm việc âm thanh kỹ thuật số phân tán"
+    },
+    {
+      "key": "about.version",
+      "text": "Phiên bản sản phẩm"
+    },
+    {
+      "key": "about.build",
+      "text": "Bản dựng phát triển"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Bản dựng này không cung cấp"
+    },
+    {
+      "key": "about.platform",
+      "text": "Nền tảng"
+    },
+    {
+      "key": "about.languages",
+      "text": "Ngôn ngữ khả dụng"
+    },
+    {
+      "key": "about.features",
+      "text": "Sáng tạo, phối nhạc và kết nối"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Sản xuất âm thanh và MIDI với trình phối và piano roll"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Bộ trộn, tự động hóa rãnh và kênh tổng"
+    },
+    {
+      "key": "about.instruments",
+      "text": "Nhạc cụ và hiệu ứng VST3; SoundFont SF2/SF3"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Xử lý phân tán trên các máy Windows, Linux và macOS"
+    },
+    {
+      "key": "about.remote",
+      "text": "Điều khiển từ xa hai chiều với quyền rõ ràng của máy đích"
+    },
+    {
+      "key": "about.transport",
+      "text": "Giao diện MCP, máy đếm nhịp, điều khiển phát và theo dõi đầu phát ở giữa"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Giấy phép và lời ghi nhận"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 hoặc điều khoản thương mại. Giấy phép thành phần không cấp lại giấy phép cho toàn bộ dự án. Xem các tệp giấy phép đi kèm."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Thông báo đầy đủ đi kèm gói."
+    },
+    {
+      "key": "about.copy",
+      "text": "Sao chép phiên bản và chẩn đoán"
+    },
+    {
+      "key": "about.copied",
+      "text": "Đã sao chép phiên bản và chẩn đoán."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Chẩn đoán chỉ chứa thông tin bản dựng, nền tảng và ngôn ngữ."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Máy đếm nhịp"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Tiếng nhịp: máy đích"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Tiếng nhịp: tắt"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Phát tiếng nhịp tại đầu ra âm thanh của máy đích này. Không truyền tiếng nhịp qua mạng hoặc xuất tệp. Tắt tiếng các máy khác riêng."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Bật theo dõi"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Tắt theo dõi"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Tiếp tục theo dõi"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Đặt đầu phát ở giữa. Điều hướng thủ công tạm dừng theo dõi; tiếp tục tại đây."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "NHỊP ĐỘ"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Nhịp độ dự án"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Bản đồ nhịp độ đang hoạt động tại đầu phát; khóa nhịp độ cơ sở. Xem thông tin MIDI bài hát."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Nhịp độ cơ sở dự án; không có bản đồ nhịp độ hoạt động"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Tử số chỉ nhịp"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Mẫu số chỉ nhịp"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Vòng lặp"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Bật hoặc tắt vòng lặp"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = vị trí"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = vị trí"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT và chuyển vị trí dùng Ô nhịp:Phách:Tick với 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Giây"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Ô nhịp:Phách:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Định dạng hiển thị thời gian"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Đang phát"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Đã dừng"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Bộ máy âm thanh đã đóng"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Đã đồng bộ"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Lệnh đang chờ"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Ngoại tuyến"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Xung đột"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Đang đồng bộ lại"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Nạp lại"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Bản phối"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Nhạc cụ"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Chế độ xem từ xa này chỉ đọc."
+    },
+    {
+      "key": "menu.language",
+      "text": "Ngôn ngữ"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Tìm trong tất cả ngôn ngữ…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Nhóm"
+    },
+    {
+      "key": "view.session",
+      "text": "Phiên / cảnh"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Tạo nhóm trộn phụ"
+    },
+    {
+      "key": "signal.menu",
+      "text": "Chẩn đoán tín hiệu MIDI/âm thanh"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Bản sao ngoại tuyến. Dữ liệu MIDI và gán nhạc cụ không thay đổi."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Chỉ đọc|Chỉnh sửa nhạc|Sản xuất|Tùy chỉnh"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Tạo tệp mới trong thư mục được duyệt"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Ghi đè tệp dự án hiện có"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Thu hồi quyền máy khách đã chọn"
+    },
+    {
+      "key": "signal.stages",
+      "text": "Đầu vào MIDI|Đã tải nhạc cụ|Preset hợp lệ|Đã xử lý MIDI|Âm thanh nhạc cụ|Âm thanh mixer|Âm thanh master|Thiết bị âm thanh"
+    },
+    {
+      "key": "help.manual",
+      "text": "Hướng dẫn sử dụng"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Không tìm thấy hướng dẫn sử dụng.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Không thể mở hướng dẫn bằng trình xem mặc định.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Thiếu hướng dẫn tiếng Đức. Đã mở bản tiếng Anh.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Thời gian chờ khi phiên MCP không hoạt động (phút)"
+    }
+  ]
+}

@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "is-IS",
+  "nativeName": "Íslenska",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Skrá"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Breyta"
+    },
+    {
+      "key": "menu.view",
+      "text": "Skoða"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Lög"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klippur"
+    },
+    {
+      "key": "menu.options",
+      "text": "Valkostir"
+    },
+    {
+      "key": "menu.help",
+      "text": "Hjálp"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Hamur"
+    },
+    {
+      "key": "language.title",
+      "text": "Tungumál"
+    },
+    {
+      "key": "language.settings",
+      "text": "Stillingar / Tungumál..."
+    },
+    {
+      "key": "language.hint",
+      "text": "Tungumálið á strax við og er vistað fyrir þennan notanda."
+    },
+    {
+      "key": "language.saved",
+      "text": "Tungumál vistað."
+    },
+    {
+      "key": "language.error",
+      "text": "Tungumál virkt; ekki var hægt að vista valið."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} af {total} skilaboðum"
+    },
+    {
+      "key": "common.open",
+      "text": "Opið…"
+    },
+    {
+      "key": "common.save",
+      "text": "Vista"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Vista sem…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Hætta við"
+    },
+    {
+      "key": "common.close",
+      "text": "Loka"
+    },
+    {
+      "key": "common.apply",
+      "text": "Sækja um"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Endurnýjaðu"
+    },
+    {
+      "key": "common.undo",
+      "text": "Afturkalla"
+    },
+    {
+      "key": "common.redo",
+      "text": "Endurtaka"
+    },
+    {
+      "key": "common.delete",
+      "text": "Eyða"
+    },
+    {
+      "key": "common.add",
+      "text": "Bæta við"
+    },
+    {
+      "key": "common.remove",
+      "text": "Fjarlægðu"
+    },
+    {
+      "key": "common.copy",
+      "text": "Afrit"
+    },
+    {
+      "key": "common.paste",
+      "text": "Límdu"
+    },
+    {
+      "key": "common.rename",
+      "text": "Endurnefna"
+    },
+    {
+      "key": "common.name",
+      "text": "Nafn"
+    },
+    {
+      "key": "common.title",
+      "text": "Titill"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Kveikt"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Slökkt"
+    },
+    {
+      "key": "common.none",
+      "text": "(engin)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Sjálfvirkur"
+    },
+    {
+      "key": "common.start",
+      "text": "Byrjaðu"
+    },
+    {
+      "key": "common.stop",
+      "text": "Stöðva"
+    },
+    {
+      "key": "common.reset",
+      "text": "Núllstilla"
+    },
+    {
+      "key": "common.settings",
+      "text": "Stillingar"
+    },
+    {
+      "key": "common.preview",
+      "text": "Forskoðun"
+    },
+    {
+      "key": "common.load",
+      "text": "Hlaða"
+    },
+    {
+      "key": "common.import",
+      "text": "Innflutningur"
+    },
+    {
+      "key": "common.export",
+      "text": "Útflutningur"
+    },
+    {
+      "key": "file.new",
+      "text": "Nýtt lag Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Opið… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Vistaðu Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Flytja inn MIDI skrá..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Flytja út SMF tegund 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Flytja út SMF tegund 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Lagaupplýsingar..."
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Flytja út hljóð…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Afturkalla Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Endurtaktu Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Fylgja spilunarvísi"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Fylgdu Playhead (í hlé – halda áfram)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Fylgdu: hægri spássía"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Sýna blöndunartæki"
+    },
+    {
+      "key": "view.compact",
+      "text": "Fyrirferðarlítill blöndunartæki"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Stækkaður blöndunartæki"
+    },
+    {
+      "key": "view.automation",
+      "text": "Breyta laga sjálfvirkni..."
+    },
+    {
+      "key": "view.workspace",
+      "text": "Vinnusvæði"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klassískt"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Virkjaðu raðspilun"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Stöðva lotuklippur"
+    },
+    {
+      "key": "view.master",
+      "text": "Meistarabraut í útsetjara"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Blöndunartæki sýnilegt"
+    },
+    {
+      "key": "view.piano",
+      "text": "Opin píanórúlla"
+    },
+    {
+      "key": "view.back",
+      "text": "Skiptu yfir í vinnusvæði"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Búðu til hljóðrás"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Búðu til MIDI lag"
+    },
+    {
+      "key": "track.rename",
+      "text": "Breyta heiti lags"
+    },
+    {
+      "key": "track.delete",
+      "text": "Eyða lag"
+    },
+    {
+      "key": "clip.add",
+      "text": "Búðu til MIDI bút"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Afrita bút"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Afrita bút Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Eyða bút"
+    },
+    {
+      "key": "clip.left",
+      "text": "Færðu einn takt til vinstri"
+    },
+    {
+      "key": "clip.right",
+      "text": "Færðu einn takt til hægri"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Styttu einn takt"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Lengdu einn takt"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Gerðu mynsturtilvik óháð"
+    },
+    {
+      "key": "clip.link",
+      "text": "Tengill á mynstur"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Veldu Allar athugasemdir"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Veldu Allar athugasemdir Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Afritaðu athugasemdir Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Límdu athugasemdir Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Eyða athugasemdum Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Quantize Notes Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Flytja nótur upp einn hálftón"
+    },
+    {
+      "key": "piano.down",
+      "text": "Flytja nótur niður einn hálftón"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI lagaupplýsingar..."
+    },
+    {
+      "key": "midi.markers",
+      "text": "Lagamerki…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Flytja inn hljóðskrá..."
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Taka upp hljóð (fyrirhugað)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Hljóðfæri / SoundFonts…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Breyta Master Insert Effects"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 vafri / skanna / hljóðfæri…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Hljóðtæki..."
+    },
+    {
+      "key": "options.ai",
+      "text": "Gervigreind / MCP og klasaundirbúningur…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Kerfisgreining…"
+    },
+    {
+      "key": "help.about",
+      "text": "Um OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Breyta…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(engin rifa)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Innskot (lýsigögn)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Sendir: fyrirhugað"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Stilltu hljóðstyrk á 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Sjálfvirkni í Arranger"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Breyta Setja inn lýsigögn"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Endurstilla klemmu / hámarkshald"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Lagarlitur"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: Hljóðstyrkur"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI-nám: víðómun"
+    },
+    {
+      "key": "audio.output",
+      "text": "Hljóðúttak"
+    },
+    {
+      "key": "audio.input",
+      "text": "Hljóðinntak"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Úttaksrásir"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Inntaksrásir"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Sýnatíðni (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Buffer (sýni)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Ræstu vél"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Stöðva vél"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Slökkt (engin inntak)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Lyklaborð / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Enginn MIDI vélbúnaður"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "Ekki var hægt að opna MIDI tengi. Veldu tónlistargáttina í stað DAW tengisins."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Hætt"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Hljómur: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Undirleikur"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Sync Start tilbúið"
+    },
+    {
+      "key": "style.editor",
+      "text": "Stíl ritstjóri…"
+    },
+    {
+      "key": "style.root",
+      "text": "Rót"
+    },
+    {
+      "key": "style.third",
+      "text": "Í þriðja lagi"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Fimmta"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Sjöunda"
+    },
+    {
+      "key": "style.octave",
+      "text": "Octave"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Krómatísk"
+    },
+    {
+      "key": "style.bar",
+      "text": "Taktur"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Eigin hluti"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Mynstur afritað"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Mynstur breytt"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Forskoðun hafin"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Verkefni breytt: lokaðu og opnaðu ritilinn aftur."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Beðið eftir hljóðvélinni/grafinu. Athugaðu hljóðstillingar; Hætta hættir við."
+    },
+    {
+      "key": "export.title",
+      "text": "Hljóðútflutningur – Master Mix / Stönglar"
+    },
+    {
+      "key": "export.song",
+      "text": "Allt lagið"
+    },
+    {
+      "key": "export.between",
+      "text": "Milli IN og OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Útflutningssvið"
+    },
+    {
+      "key": "export.scope",
+      "text": "Útflutningsumfang"
+    },
+    {
+      "key": "export.master",
+      "text": "Aðalblöndun"
+    },
+    {
+      "key": "export.stems",
+      "text": "Aðskilin lög (stilkar)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Viðbótaráhrifshali (sekúndur)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC þjöppun"
+    },
+    {
+      "key": "export.format",
+      "text": "Hljóðsnið"
+    },
+    {
+      "key": "export.channels",
+      "text": "Útflutningsrásir"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (kóðara vantar)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Öll lög"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Valin lög"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Stöngulsporsval"
+    },
+    {
+      "key": "export.processing",
+      "text": "Stöngulvinnsla"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Skráarviðbót passar ekki við útflutningssniðið."
+    },
+    {
+      "key": "export.exists",
+      "text": "Áfangastaðurinn er til. Veldu nýtt skráar- eða möppuheiti."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Undirbýr útflutning..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "Enginn söngtitill"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Veldu að minnsta kosti eitt stilkurspor fyrst."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Listamaður"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Albúm"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Tegund"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Ár"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Athugasemd"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Tónskáld"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Höfundarréttur"
+    },
+    {
+      "key": "transport.play",
+      "text": "Spila"
+    },
+    {
+      "key": "transport.record",
+      "text": "Taka upp"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Fyrri merki"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Næsta merki"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Bæta við merki"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Ógilt INN/ÚT: Bar: Slag: Tikk"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Rúmmál"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Lestu"
+    },
+    {
+      "key": "automation.write",
+      "text": "Skrifaðu"
+    },
+    {
+      "key": "automation.off",
+      "text": "Slökkt"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Hjábraut"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Tómt"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Færðu þig upp"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Færðu þig niður"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Opnaðu ritilinn"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Skanna"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Leita"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Hljóðfæri"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Söluaðili"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Staða"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Slóð"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Villa"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Hætta við skönnun"
+    },
+    {
+      "key": "common.new",
+      "text": "Nýtt"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Afrit"
+    },
+    {
+      "key": "common.all",
+      "text": "Allt"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Afrit"
+    },
+    {
+      "key": "common.description",
+      "text": "Lýsing"
+    },
+    {
+      "key": "common.category",
+      "text": "Flokkur"
+    },
+    {
+      "key": "common.author",
+      "text": "Höfundur"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Svæði virkt"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Svæði"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Fjarlægja svæði"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Lærðu Split"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Armsvæði"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Endurnýjaðu MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Lægsta athugasemd (meðtalin)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Hæsta athugasemd (meðtalin)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Hálftónar"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Lágmarkshraði"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Hámarkshraði"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Fastur hraði"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Inntak 0=Allt"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Úttak 0=Passa inntak"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Skipt MIDI athugasemd"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Hraðaferill"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Línuleg"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Mjúkt"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Erfitt"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Lagað"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Svæðisheiti"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Hljóðfærasvæði (allt að fjögur)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Haltu á síðasta streng"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Stöðva við útgáfu"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Byrjaðu með Intro"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Sync Start þegar það er virkt"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Hleðslustíll"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Stílskrá…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Ný undirleikslög"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Stíltempó"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Upptökur"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Stöðva upptöku"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Skuldbinda sig til MIDI úrklippa"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Farga Taktu"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Breyta stíl…"
+    },
+    {
+      "key": "style.name",
+      "text": "Stílsheiti"
+    },
+    {
+      "key": "style.section",
+      "text": "Hluti"
+    },
+    {
+      "key": "style.part",
+      "text": "Undirleikshluti"
+    },
+    {
+      "key": "style.bars",
+      "text": "Slár"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI rás"
+    },
+    {
+      "key": "style.register",
+      "text": "Skrá"
+    },
+    {
+      "key": "style.low",
+      "text": "Lægsta athugasemd"
+    },
+    {
+      "key": "style.high",
+      "text": "Hæsta athugasemd"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Markrúmmál"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Markspönn"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Marktæki"
+    },
+    {
+      "key": "style.transition",
+      "text": "Umskipti"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Næsti hluti"
+    },
+    {
+      "key": "style.grid",
+      "text": "Hnitanet"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Prófunarhljómur"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Athugaðu hraða"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Áttundarsvið"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Krómatísk 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Breyta töflu"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmónískt hlutverk"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Hluti virkur"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Leyfa beinlínis krómatískar athugasemdir"
+    },
+    {
+      "key": "style.listen",
+      "text": "Áheyrnarprufa"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Notaðu stíltempó"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Sjálfvirkt (Aðal / End)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Endurtaktu kafla"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Lyklaborð > Style Editor"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Stílsnið"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Bar"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Breyta lýsigögnum..."
+    },
+    {
+      "key": "export.cover",
+      "text": "Veldu forsíðu..."
+    },
+    {
+      "key": "export.start",
+      "text": "Flytja út hljóð…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Hætta við útflutning"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Gerðu næstum rauntíma (samhæfni viðbætis)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Notaðu Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Þurrt: Hljóðfæri/klemma, engin lag eða meistaravinnsla"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Lagainnskot, blöndunartæki og sjálfvirkni; Enginn meistari (sjálfgefið)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Spor- og aðalvinnsla á stilk"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Plötulistamaður"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Dagsetning / ár"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Laganúmer"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Skífunúmer"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Veldu forsíðu..."
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Fjarlægðu hlífina"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Merkalisti"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Val = Svæði"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Hljóðfæraforstillingar mínar"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Skanna allt að fullu"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Aðeins eftirlæti"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Sem hljóðfæri"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Viðbót virkt"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Sjálfgefið skanna + vistaðar möppur"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Mappa…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Skannaslóð"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Skanna færslu aftur"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Uppáhalds"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Hlaða / úthluta"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Opnaðu ritilinn"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Vista ríki"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Lagaupplýsingar"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Flytja út hljóð"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Hljóðtæki"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Kerfisgreining"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Endurnefna"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Eyða lag"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Afrit"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Eyða bút"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Hljóðinntak"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Nafn lags"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Virkja MIDI-upptöku"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Rás"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Smelltu"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Magn."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klemma + stika"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Stjórnarbrautir"
+    },
+    {
+      "key": "piano.title",
+      "text": "Píanórúlla – MIDI nóta ritstjóri"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Límdu"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Eyða"
+    },
+    {
+      "key": "style.double",
+      "text": "Tvöfalt mynstur"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Tímajafna"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Stilltu trommukortlagningu"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Sýna Drum Lane"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Flytja inn MIDI bút"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Heimildarskýring (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Marknótur í Drum VSTi, -1 = Slökkt"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Spila"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Taka upp"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Mælir"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Plugin sjálfvirkni"
+    },
+    {
+      "key": "automation.values",
+      "text": "Stilltu gildi"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Allar gerðir"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Hljóðfæri"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Áhrif"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Engin viðbót á þessari rás"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Veldu færibreytu"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Finndu viðbót: Nafn / Seljandi / Flokkur"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Sérsniðin VST3 mappa eða stök .vst3 skrá"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Athugaðu undirskrift"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Notaðu skyndiminni"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Sleppti"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Staðfestu viðbót"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Vista Registry"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Staðfestu að skönnun sé lokið"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Lokið"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Hætt við"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Tilbúið"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Undirbúa beiðni"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 einangruð forflug"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 frumstilling í biðröð"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Búa til og frumstilla viðbót"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Bæta við hljóðrit"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Lokið: Hljóðrit gefið út"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Frumstilla glugga (samstilltur)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Gluggi tilbúinn"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Frumstilling glugga mistókst"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Hætt við frumstillingu glugga"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Hljómsvið lágt"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Hljómsvið hátt"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI rás (0=Allt)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Undirleiksbindi"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Lagatempó"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Hljóðfæri / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW stílaritill"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Vista OpenDAW lag"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Opna OpenDAW lag"
+    },
+    {
+      "key": "export.headings",
+      "text": "Svið / Útflutningsumfang"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Rauf Nafn"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Auðkenni (lýsigögn)"
+    },
+    {
+      "key": "error.none",
+      "text": "Allt í lagi"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempo verður að vera á milli 20 og 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Að hámarki 64 skipanir í hverri lotu."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Niðurstöðubuffi of lítill."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Nafn: 1–128 UTF-8 bæti, engir stýristafir."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Mælir: teljari 1–32; nefnari 1, 2, 4, 8, 16 eða 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Óþekkt lagtegund."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Lag fannst ekki."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Bút fannst ekki."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI klippur þurfa MIDI lag."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Ógild tónlistarstaða."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Bútlengd verður að vera jákvæð og passa við tímalínuna."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Stærðarmörk verkefnis farið yfir."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Engin fleiri hlutauðkenni tiltæk."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Ekkert til að afturkalla."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Ekkert að endurtaka."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Ógild síða: 1–128 færslur; jöfnun verður að vera gild."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Laginu breytt. Endurnýjaðu og reyndu aftur."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Gat ekki lesið eða skrifað verkefnaskrána."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Vandað eða ósamkvæmt OpenDAW verkefni."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Óstudd útgáfa á verkefnissniði."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Ófullnægjandi minni; skipun var ekki beitt."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Skipun mistókst óvænt."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Rúmmál: 0–2, pönnu: -1–1, hljóðlaust/sóló: 0 eða 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Ógild sjálfvirknifæribreyta, tími eða gildi."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Sjálfvirknipunktur er þegar til staðar við þetta hak."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Sjálfvirknipunktur fannst ekki."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Lýsigagnarauf áhrifa fannst ekki."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Ógild athugasemd: athugaðu tónhæð, tíma, lengd, hraða og rás."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Athugasemd fannst ekki í þessu myndbandi."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Auðkenni athugasemd kemur fyrir oftar en einu sinni í lotunni."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Magngreiningarnet utan gilds bils."
+    },
+    {
+      "key": "error.busy",
+      "text": "Hljóðverksröð er full."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Hljóðinnflutningur krefst hljóðrásar."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Ekki var hægt að afkóða hljóðskrá."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Hljóðtækjaþjónusta ekki tiltæk."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Ógildur MIDI atburður."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI viðburður fannst ekki."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Afrita MIDI atburðakenni í lotu."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Ógilt tempó eða metrakort."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Spillt MIDI skrá."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Óstudd MIDI skráarafbrigði."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Markmið PPQ myndi námunda seðil í núll lengd."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Mynstur fannst ekki."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Hópur fannst ekki."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Hljóðrauf fannst ekki."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Mynsturtilvik fannst ekki."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Enn er vísað til mynsturs/hljóðs. Fjarlægðu tilvísanir fyrst."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Ógild mynsturstilling eða hljóðúthlutun."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Tvítekið skref í lotukerfinu."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont tilvísun fannst ekki."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont er í notkun. Affermdu beinlínis með sinusfallback."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Ógilt hljóðfæri eða forstilling."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Vettvangur fannst ekki."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Ógild atriði, úthlutun laga eða magngreining."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Ræsingu hafnað: biðröð full eða endurskoðun gölluð."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Ógild VST3 lýsing eða úthlutun."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Tappi rauf fannst ekki."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Aðeins mono/stereo aðalrútur eru studdar."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Plugin færibreyta krefst stöðugs auðkennis og gildis frá 0 til 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Viðbót vantar, ekki tilbúin eða gestgjafinn er ekki tiltækur."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Staða viðbótarinnar er of stór eða skemmd."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Ógild eða óstudd SF2/SF3 skrá. Núverandi hljóðfæri er haldið."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont fer yfir 2 GiB mínus 1 bæti. Notaðu nokkra smærri banka."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Ógilt forstillt auðkenni."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Forstilling tækis fannst ekki."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Hætt við aðgerð."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "Auðkenni VST3 flokks passar ekki."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Forstilling sýnishorns er skemmd eða ógild."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Óþekkt villa."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Skoðaðu stílasafn"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Engin MIDI klemmur"
+    },
+    {
+      "key": "style.chord",
+      "text": "Hljómur"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Verkfæri"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Hljóð- og MIDI greiningartæki…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Hljóð- og MIDI greiningartæki / mælingar og tónlistarniðurstöður"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Greindu hljóð"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Greindu MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Greindu bæði"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Hljóðskrá…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON skýrsla…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Láttu Master Mix fylgja með"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Aðaláhrif á stofn"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monophonic Pitch Mat"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Stilltu athugasemdasvið"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Allt lagið: Lög + Meistari"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Aðeins mastermix"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Ytri hljóðskrá"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Áætla lykill sjálfkrafa"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Minniháttar"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Major"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Magnbundin tímasetning"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Tímasetning manna"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Ókeypis tímasetning"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Tímaþol (tikk)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "Neðri / efri MIDI-mörk"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Allir flokkar"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Stig"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Tíðni"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Samhljómur"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Málefni"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Vísbendingar"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Stig Saga"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Saga hljóðstyrks"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Tíðnisvið"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereo jafnvægi"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Lagaval: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Tilbúið. Veldu greiningarsvið og valkosti."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "ekki hægt að mæla með áreiðanlegum hætti"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Greining breytir ekki nótum, tækjum, sjálfvirkni eða blöndunarbreytum. Tónlistarniðurstöður eru óvissar tillögur."
+    },
+    {
+      "key": "fx.add",
+      "text": "Bæta við FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Skiptu um FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Sækja um"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Endurhlaða"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Fyrirferðarlítið / stækkað"
+    },
+    {
+      "key": "common.active",
+      "text": "Virkt"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Eyða punkti"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Greindu"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Greinir BPM..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Leiðréttu BPM handvirkt"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM stillt handvirkt"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Helminga BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Tvöfaldur BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempo/pitch ham"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Hraði + tónhæð"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Varðveittu tónhæð"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempó meistari"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Samstilling"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Aðlaga taktfasa..."
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Hér"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Heitir vísbendingar"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Hot cue {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Lykka"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Lengd lykkja (slög)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Hætta"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Tímajafna"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Litur"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Endurnefna heitur cue"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Áætlun: {bpm} BPM · Gæði {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Óviss: {bpm} BPM · Gæði {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Engin áreiðanleg BPM: greindu eða sláðu inn handvirkt."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed breytir um takt og tónhæð. Haldið tónhæðarbreytingum á sama tíma og vellinum er eins stöðugum og hægt er (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "Ekki var hægt að vista DJ stillingar. Athugaðu skrifaðgang að DJ möppunni."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/hálf/tvöfaldur frambjóðendur: {values} BPM. Gæði mæla reglusemi og tryggja ekki tónlistarlega réttan takt."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Varðveita tónhæð: taktur 75–150%, úttak 8–192 kHz. Athugaðu BPM og þilfarsgildi."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Þessi spilastokkur fylgir BPM og taktfasa valins tempómeistara. Rétt stöðugt taktnet er krafist."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Færðu beatgrid 10 ms fyrr"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Færðu beatgrid 10 ms síðar"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Stilltu núverandi þilfarsstöðu sem fyrsta slag"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Fyrsti slagur: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Smelltu til að stilla skyndiboð á núverandi stöðu. Hægrismelltu til að sjá vísbendingavalmyndina."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Smelltu til að spila vísuna. Hægrismelltu til að stilla, eyða, endurnefna eða lita það."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Settu mark hér"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Stilltu lykkjubyrjun á núverandi þilfarsstöðu"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Stilltu lykkjuenda og virkjaðu lykkju"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Þessi aðgerð er ekki tiltæk með núverandi stokksgildum."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Ástand þilfars breyttist. Opnaðu aðgerðina aftur."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Þilfari {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Hlaða lag..."
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Hlaðið hljóð í þilfari {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Hladdu WAV, FLAC eða MP3 skrá"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Ekkert lag hlaðið"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Hlé"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Hagnaður"
+    },
+    {
+      "key": "dj.low",
+      "text": "Lágt"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Mið"
+    },
+    {
+      "key": "dj.high",
+      "text": "Hátt"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Drepa"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Tímagluggi"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Yfirlit yfir bylgjulögun"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Skrunbylgjulögun"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Reiknar út bylgjulögun í bakgrunni..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Bylgjuform ekki tiltækt ennþá"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Undirbýr lag..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Ekki var hægt að hlaða eða afkóða hljóðskrá."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Buffer vankeyrsla greinist — athugaðu hljóðflutning."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Master bindi"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfader ferill"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Línuleg"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Jafnt afl"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} úttak (DJ master + forhlustun)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Undirbýr hljóð..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Fara aftur í DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Tveir sjálfstæðir þilfar. DAW leikhaus helst óbreytt. Smelltu á bylgjuform til að leita."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Stöðvaðu DAW upptökuna áður en þú ferð í DJ ham."
+    },
+    {
+      "key": "dj.library",
+      "text": "Tónlistarsafn"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Bæta við möppu..."
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Hlaðið inn í þilfar A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Hlaðið í þilfar B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Lengd"
+    },
+    {
+      "key": "dj.key",
+      "text": "Lykill (merki *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Skönnun · {count} lög"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} lög · * óstaðfest merki"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} lög · ófullkomin vísitala"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Sía"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Töf"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Ómur"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Þilfarsáhrif"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Gerðu hlé á báðum stokkunum til að breyta áhrifakeðjunni."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Áhrif ekki tiltæk - athugaðu úthlutun og leynd."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Undirbýr áhrif..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Tímabætur: {frames} sýni · allt að 64 stýringar fyrir hverja áhrif"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Úttak / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Master úttak"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Heyrnartólútgangar"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Ekki tiltækt"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Allar MIDI rásir"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 slekkur á"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Snúið stefnu"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Veldu mismunandi tiltæk steríópör."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Ræstu hljóðtækið: Stillingar → Hljóð."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Óháður vísbending þarf að minnsta kosti fjóra virka útganga."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Aðalpar ekki tiltækt: nota fyrsta parið."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master og cue nota aðskilin úttak."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Heyrnartól"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Forhlustun"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Vísbending"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "ÚT"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ fundur"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Upptökublanda..."
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Flytja út blanda..."
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Upptaka: {seconds} s · {frames} sýni skrifuð"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Skráaraðgerð: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "Aðgerð DJ skráar mistókst. Athugaðu slóð, heimildir og hlé á þilförum."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Fleygja óvistuðum DJ stillingum og hlaða valinni lotu?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Gerðu hlé á báðum stokkunum til að vista eða hlaða."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Lokun"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Háhleðsla (0 = lágpassi)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Blaut blanda"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Seinkunartími"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Viðbrögð"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Stærð herbergis"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Dempun"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Hljóð…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Upptöku lauk með villu. Athugaðu WAV og hljóðtæki."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ lotan hefur óvistaðar stillingar. Farga og loka?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Fleygðu og lokaðu"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Breyta stærð rúðu (örvalyklar)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ skipulag"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Frammistaða"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Bókasafn"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Blanda"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Úrklippur"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Höfuðrými"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Lagalistar"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Ár"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Einkunn"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Athugasemd"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Skráarslóð"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Greiningarástand"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Greiningarsía"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Öll lög"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Greint"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Óvíst / í bið"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Nýr lagalisti"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Afrit"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Sjálfvirk blanda"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Undirbúningur"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Saga"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Lagasafn"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Bæta við..."
+    },
+    {
+      "key": "dj4.up",
+      "text": "Færðu þig upp"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Færðu þig niður"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – afrit"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Ekki er hægt að beita breytingu"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Byrjaðu sjálfvirka blanda"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Stöðva sjálfblöndun"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Halda áfram"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Slepptu því næsta"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Taktu við"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Umbreytingarsnið"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Lengd breytinga"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Einfalt hverfa"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → inngangur"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Lykkjuskipti"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Orkuskipti"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} slög"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Sekúndur"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Samsvörunartempó"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Passorka"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Forskoðun óháð blöndu er ekki tiltæk"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Slökkt á sjálfsblöndun"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Að spila"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Forhleðsla næsta lags"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Umskipti tilbúið"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Umskipti"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Sjálfvirk blanda gert hlé"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Lagalisti lokið"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix þarfnast athygli"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Nú: {current} / Næst: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Blanda við {point} s / {seconds} s / sjálfstraust {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Öruggur staðall hverfa"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Handvirkar stýringar hafa forgang"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Þilfari handvirkt"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Cutoff fyrsta virka síuinnskotið; bæta við síu í FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Aftur 4 slög"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Áfram 4 slög"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Spilaðu næst"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Áreiðanleg hljóðgreining ekki tiltæk"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Óvíst taktnet"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Hraðamunur of mikill"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Stutt lag eða blöndunarpunkti þegar náð"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Samstilling, lykkja eða teygja ekki undirbúin á öruggan hátt"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Lagi lokið"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM munur {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Automix höfuðrými"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Skipuleggjandi"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Blandari"
+    },
+    {
+      "key": "view.combined",
+      "text": "Útsetjari + hrærivél"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Rásarbreidd"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Skoða virkt; ekki var hægt að vista valið."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Áheyrnarprufa"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Prófunaraðgerðir..."
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Áheyrnarhraði"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Athugaðu línuhæð; Alt + músarhjól"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Um sköpun"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Á hreyfingu"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Um val"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Áheyrnarprufa ekki tiltæk: athugaðu hljóð og hljóðfæri."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Áheyrnarprufa: slepptu sustain fyrst."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Áheyrnarprufa: þessi nóta er þegar í spilun."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Áheyrnarprufa: lag þaggað af hljóði/sóló."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont ritstjóri"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont ritstjóri…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Flytja út SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Skoðaðu SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Fara aftur í klippingu"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Undirbúa forskoðun"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI til SoundFont forskoðun"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Hljóðfæri og svæði"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Forstillingar"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 skoðun"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Hljóðfæri"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Sýnishorn"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Forstillt"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Banki (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI forrit (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Rótarlykill (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Stilling (hálftónar)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Fínstilling (cent)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Aukning (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Sýnisbyrjun"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Sýnalok"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Lykkjubyrjun"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Lykkjuenda"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Töf (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Árás (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Haldið (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Rotnun (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Viðvarandi dempun (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Losun (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Lykkjuhamur"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Stöðugt"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Þar til lykla er sleppt"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Viðbótar SF2 rafala (tala=gildi; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2 breytur í innfæddum einingum, t.d. sía 8=12000; Ómun 9=40. Ógildum eða tvíteknum færslum er hafnað."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Ógildur rafall: notaðu tala=gildi;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Flytja inn sýni..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Ekkert tiltækt sýni"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM innbyggður; upprunalega er óbreytt."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Veldu mörg hljóðfæri með Ctrl-smelltu og notaðu. MIDI forrit eru núll byggð. Bank 128 er GM slagverksbanki. Hver forstilling þarf einstakt banka/forrit par."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-smelltu: veldu mörg hljóðfæri fyrir þessa forstillingu."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "SoundFont klippiverkefnið hefur óvistaðar breytingar."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Fleygðu breytingum"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Ritstjórinn breyttist í millitíðinni. Vinsamlegast reyndu aftur."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 skoðun: skrifvarinn"
+    },
+    {
+      "key": "sf.working",
+      "text": "Undirbýr SoundFont..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont forsýning tilbúin"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont klippiverkefni"
+    },
+    {
+      "key": "sf.error",
+      "text": "Tilkynning"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "SoundFont klippiverkefnið er óvistað. Hætta við til að skila og vista í SoundFont ritlinum, eða henda breytingum hans við lokun."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Fleygðu og lokaðu"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Þessi úttaksskrá er til. Skipta um það beinlínis?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Fjarlægðu ónotuð sýni"
+    },
+    {
+      "key": "parts.add",
+      "text": "Bættu við hluta"
+    },
+    {
+      "key": "parts.up",
+      "text": "Færðu þig upp"
+    },
+    {
+      "key": "parts.down",
+      "text": "Færðu þig niður"
+    },
+    {
+      "key": "parts.name",
+      "text": "Nafn undirleikshluta"
+    },
+    {
+      "key": "parts.role",
+      "text": "Samræmi og lögleiðingarhlutverk"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Trommur / slagverk"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bassi"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Hljómaundirleikur"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Hljómflötur / viðhald"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Setning / arpeggio"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melódískur undirleikur"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Hlutabreyting beitt."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Dæmi hámarks / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Eftir ávinning, EQ og FX, á undan faders. RMS: 300 ms. Hámarkstími: 1,5 s. Rauður: ofhleðsla. Smelltu til að endurstilla halda og klippa."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Opna spilunarlista..."
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Vista lagalista"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Vista lagalista sem…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Notaðu lagalista sem biðröð"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Byrjaðu lagalista"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Afritar allan valinn lagalistann í nýja Automix biðröð. Lagalisti er varðveittur."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Afritar allan lagalistann í biðröðina og ræsir Automix. Krefst að minnsta kosti tveggja titla, virks hljóðtækis og tiltækra spilastokka."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Ræsir Automix biðröðina. Notaðu fyrst „Nota lagalista sem biðröð“ til að afrita lagalista."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix getur ekki ræst: biðröðin er tóm. Afritaðu lagalista eða bættu við titlum."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Sjálfvirk blanda getur ekki ræst: ekkert hljóðúttakstæki er virkt. Ræstu hljóðvélina."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Sjálfvirk blanda getur ekki ræst: kveiktu á DJ stillingu fyrst."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix getur ekki ræst enn sem komið er: stokkabrellur eru að undirbúa sig. Bíddu stutt og reyndu aftur."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix er þegar í gangi. Stöðvaðu áður en þú byrjar nýtt hlaup."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix er að loka. Ný keyrsla getur ekki hafist núna."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Þilfari er enn að hlaðast. Bíddu þar til undirbúningi lýkur."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Áskilin skráarmöppu er ekki samþykkt. Athugaðu aðgangsheimildir."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Ekki var hægt að hlaða titli. Athugaðu slóð þess, framboð og hljóðsnið."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Röð breyttist. Stöðvaðu Automix og endurræstu með æskilegri röð."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Hljóðsending tafðist. Athugaðu uppruna og hljóðtæki og endurræstu síðan."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Veldu spilunarlista fyrst."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Playlist Automix þarf að minnsta kosti tvo titla. Bættu við fleiri titlum."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Stöðvaðu sjálfvirka blanda sem er í gangi eða í bið áður en þú skiptir um biðröð."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Allur lagalistinn var afritaður í röðina í röð."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Lagalisti afritaður; Beðið um ræsingu sjálfvirkrar blöndunar."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Lagalistiskrá vistuð."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Lagalistaskrá opnuð. Þilfari og spilun eru áfram undir þinni stjórn."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Lagalisti hefur enga skráarslóð"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Vinnur lagalistaskrá..."
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Get ekki lesið lagalistaskrá. Athugaðu slóðina og aðganginn."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Lagalistaskráin er ógild eða skemmd. Núverandi lagalisti er varðveittur."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Þessi lagalistaskráarútgáfa er ekki studd."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Úttakið er til. Staðfestu skiptingu sérstaklega eða veldu annað nafn."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Vistaða skráin breyttist utan OpenDAW. Notaðu Vista sem með öðru nafni."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ gögnum breytt meðan á skráarbeiðni stóð. Athugaðu valið og reyndu aftur."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Notaðu Vista sem fyrir þennan lagalista fyrst."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Lagalista eða titlahámarki náð. Lagalisti getur innihaldið allt að 64 titla."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Úttaksmappa eða slóð er ekki tiltæk. Veldu fyrirliggjandi skrifanlega möppu."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Úttakið er vísað til sem hljóðgjafa og verður ekki skrifað yfir."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Hætt við beiðni um lagalista."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Ekki tókst að klára beiðnina. Athugaðu skráarslóðina og núverandi DJ ástand."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Biðröð: {count} titlar"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Sjálfvirk blanda í bið: hljóðúttak er ekki lengur tiltækt. Athugaðu tækið og endurræstu."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Núverandi uppspretta var rofin. Automix er að hverfa til næsta titils með jafna."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Ekki var hægt að undirbúa eða hefja umskiptin. Athugaðu spilastokka og titlamörk, endurræstu síðan Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Þessi gestgjafi"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Bæta við öðrum gestgjafa | Host LAN IP | sjálfstætt staðfest SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Tengdir gestgjafar / mæld netstaða"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "LAN-IP hýsils"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 fingrafar staðfest af sjálfstætt af notanda"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Opinbert JSON pörunarkort hins gestgjafans"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Afritaðu SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Afritaðu pörun JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Límdu"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Límdu JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Opna pörunarskrá..."
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Staðfestu vottorð"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Traust gestgjafi …"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Ég bar saman SHA-256 í gegnum óháða, trausta rás."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON og SHA-256 frá sama flutningi eru ekki sjálfstæð sönnun. Berðu saman SHA-256 beint á hinum gestgjafanum eða í gegnum sérstaka trausta rás. Innflutningur veitir ekkert traust."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Vottorð staðfest. Staðfestu hinn óháða SHA-256 samanburð og treystu síðan gestgjafanum."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Pörunargögn fara yfir 12.288 UTF-8 bætamörk."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Ógilt JSON. Veldu opinbert UTF-8 pörunarkort."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Óstudd útgáfa á pörunarsniði."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Rangt hlutverk gestgjafa. Skipstjóri krefst starfsmannagagna; starfsmaður krefst aðalgagna."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Aðeins almennir pörunarreitir og opinbert vottorð eru leyfðir. Ekki flytja inn einkalykla eða óþekkta reiti."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Vottorð, auðkenni hnútar eða SHA-256 er ógilt eða ekki í samræmi. Afritaðu opinbera pörunarkortið aftur á hinum gestgjafanum."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Staðfestu óháða SHA-256 samanburðinn fyrst."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Sjálfstætt staðfest SHA-256 passar ekki við vottorðið."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Sláðu inn nákvæmlega IPv4 vistfangið fyrir LAN-net hýsingaraðila."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Þessu hnútauðkenni er ekki hægt að bæta við sem öðrum hýsil."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Gestgjafi þegar paraður, tvítekið IP-tala eða hámarki hýsils náð."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Staðfestu traust gestgjafa á staðnum"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Traust"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Hætta við"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Pörunargögnum, hlutverki eða heimildum breytt. Staðfestu og staðfestu aftur."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Gestgjafi vistaður eftir staðbundna staðfestingu. Virkjaðu tenginguna sérstaklega."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Núverandi opinber hýsingarvottorð er ekki tilbúið eða ógilt."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 afritað."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Opinber pörun JSON afrituð."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 verður að innihalda nákvæmlega 64 sextánsstafa stafi eftir klippingu."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 límt. Enn er þörf á óháðum samanburði."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Forskoðun: {name} | Hnútakenni: {id} | Hlutverk: {role} | Stýrikerfi: {os}\nSkírteini fingrafar reiknað út frá JSON:\n{hash}\nÓstaðfest tillaga að heimilisfangi: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Gat ekki opnað opinbera staðbundna .json skrá til lestrar."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Klemmuspjald er tómt eða ekki tiltækt. Reyndu aftur eða notaðu pörunarskrá."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Pörun"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Gestgjafar og störf"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Bættu völdum IP við leyfislista …"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Leyfa nákvæma jafningja-IP á staðnum"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Bættu aðeins við þessari persónulegu IP-tölu sem hægt er að nálgast beint sem /32. Þetta breytir engri eldveggsreglu og gerir hýsilinn ekki virkan."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Leyfa þessa IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Nauðsynlegt er að ná beinni LAN IP og herbergi á leyfislistanum."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Stillingu breytt eða uppfærsla í bið. Skoðaðu núverandi stöðu og reyndu aftur."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Staðfesting og frumeindabeita breytingunni."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Gestgjafi vistaður; IP er ekki leyfilegt ennþá. Leyfðu nákvæma IP staðbundið undir Gestgjafar og störf."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Jafningabreytingar varðveita aðrar TLS lotur. Alþjóðlegar netbreytingar gætu endurræst lotur."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP læst af leyfislista eða beinni staðarnetsleið"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Veldu tengdan, samhæfan starfsmann."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Vista pörunarskrá..."
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Opinber pörunarskrá vistuð: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Gat ekki vistað pörunarskrána á öruggan hátt. Veldu skrifanlega möppu og .json skrá; núverandi skrár krefjast staðfestingar á yfirskrift."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Skipta um pörunarskrá?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Skráin „{name}“ er þegar til. Skipta út fyrir núverandi opinbera pörunarkort?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Skiptu um"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Staðfestu gestgjafahlutverkið eða opinbera pörunarkortið hefur breyst. Opnaðu vistunargluggann aftur."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Þyrping"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Hýsingarlag fyrir klasa"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Veldu starfsmann"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Veldu sjálfkrafa"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Keyra á staðnum"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Starfsmaður"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Tengdur"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Ótengdur"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Starfsmaður ekki tiltækur. Vistað verkefni er varðveitt. Veldu annan starfsmann eða keyrðu beint á staðnum."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Ónettengd frumskráagreining"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Greindu upprunaskrá á staðnum"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Gerðu vistað verkefni án nettengingar …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Starfsstaða"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Opnir gestgjafar og störf"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Veldu klasahýsingu fyrir verkefni án nettengingar …"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Ekkert gestgjafaúthlutun – staðbundið"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Engin ónettengd störf ennþá. Hægrismelltu til að skoða öll störf."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Villa"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Loka"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Verk án nettengingar er aðeins hægt að senda inn af staðbundnum meistara eða í sjálfstæðri stillingu."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Hýsingarlagið tilheyrir ekki lengur núverandi verkefni."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 starfi hafnað. Athugaðu starfsmann, hlutverk, tilföng eða biðröð."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 niðurstaða staðfest. Greining nær yfir alla frumskrána; bút og frumrit haldast óbreytt."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Söguleg niðurstaða: myndbandið breyttist eða var fjarlægt frá því að það var sent inn. Engin sjálfvirk umsókn."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Biðröð"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Undirbúningur"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Flytur"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Í gangi"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Lokið"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Mistókst"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Hætt við"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Starfsmaður missti"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Geta í bið"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Staðfest"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Samstilling tilbúin"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Reikni ósamhæft"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Aðalrás klasa"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Meistarabraut verkamanna"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Hýsilblanda"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Bjóða upp á hýsingarbraut til að tengja"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Tengdu boðið hýsingarbraut..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Notaðu aðalfæribreytur; halda fyrra ríki á staðnum."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Búðu til nýtt aðallag starfsmanns"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Aftengja færibreytur (halda gögnum)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Opin sjálfvirknibraut"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Fella saman barnalög"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Lagarlitur"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Sameiginlegt stig: 0 dB = 1; ávinningi er beitt á undirblöndu starfsmanna."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Rúmmál og sjálfvirkni samstillt"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Samstilling"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Samstillingarátök – staðbundið uppkast haldið"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Starfsmaður aftengdur – gögnum haldið"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Færibreytutengill óvirkur"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Starfsmaður er ekki tiltækur eða styður ekki þennan tengil"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Tengdi jafningi styður ekki nauðsynlega Live/Render getu."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Þessi lagabinding er ekki staðfest ennþá. Verið er að samstilla núverandi bindingu; Samþykkja þarf nýja bindingu á starfsmann."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Skipstjóri og starfsmaður nota mismunandi endurskoðun hljóðvéla. Byrjaðu sömu útgáfu á báðum tölvum."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Bindingin er gild, en hljóðvinnsla starfsmanna gat ekki ræst. Athugaðu viðbætur starfsmanna og hljóðgjafa og ræstu síðan Live aftur."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Tengli breytt – veldu aftur"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Staðbundin stjórnbending virk – samstilling bíður"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Ógildum færibreytutengli hafnað"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Vistað auðkenni gestgjafa passar ekki"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Ekki tiltækt fyrir þetta gestgjafahlutverk"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Takmörkum samhliða hýsiltengla náð"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Get ekki haldið í átökum – lokað fyrir yfirskrift"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Útgáfuhámarki náð – búðu til nýjan tengil"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Lifandi stilling er ekki í boði ennþá"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Sýningarhamur / ótengdur"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Útgáfa úrelt"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Samsett MIDI/hljóðlag"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Tvísmella: benda · Draga: tími/gildi · Shift-draga: svið · Ctrl/Cmd+C/X/V: afrita/klippa/líma"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Slökkt"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Í beinni"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Gerðu"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Klasaspilun"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – tvísmellur opnar píanórúllu"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Hljóð"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Útgáfa úrelt"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Rennsli {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Lifandi biðminni {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Klasaspilun er ekki í boði fyrir þessa tengingu ennþá."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Vinnsla mistókst – núverandi hljóði er haldið."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Fjarlægur gestgjafi-LAN-IP / SHA-256 frá vottorði (ekki óháð sönnun)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "SHA-256 fingrafar reiknað út frá vottorði"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Veldu tiltækt líkamlegt staðarnetsviðmót með núverandi IPv4 vistfangi fyrir útflutning."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Engin bein leið til þessa jafningja-IP er til í gegnum staðbundið líkamlegt staðarnetsviðmót. Athugaðu IP jafningja og staðarnet."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Fyrirliggjandi Peer-IP/CIDR færsla er ógild. Leiðrétta það fyrir innflutning; núverandi færslur eru varðveittar."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Peer-IP/CIDR listinn er fullur. Ekki er hægt að bæta við nauðsynlegri /32 tillögu; núverandi færslur eru varðveittar."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP - heimildir eiga við um þessa applotu"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Leyfa eyðingu / farga / skrifa yfir"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Bæta við möppu..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Verkefni geta hlaðið vistuðum hljóðfærum/viðbótum sínum. Nýir áfangastaðir verða að vera í valinni möppu. Engar skel skipanir."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Leyfi fyrir eyðileggjandi MCP-aðgerðir, þar á meðal að farga óvistuðum verkefnum og skrifa yfir núverandi skrár."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Heimilda möppu fyrir ytra verkefni og aðgang að MIDI skrám"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Staðbundin Unix-innstungan hlustar aðeins fyrir þennan notanda."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Staðbundin nefnd pípa hlustar á þennan Windows notanda."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI biðlarinn ræsir MCP þjóninn; það er enginn varanlegur vinnsluskjár.\nClients = nýlega virk staðbundin miðlaratilvik, ekki tilkall til virkrar tengingar.\nLeyfibreytingar afturkalla skrifleigusamninginn og gamlar beiðnir."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Viðbrögð"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Tilvik á völdum hýsil | Færibreytur, sjálfvirkni og forstillingar ástands"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Tilgreina forstillt nafn"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Opnar innbyggða viðbótagluggann á miðhýslinum. Fjarmyndir/inntak krefst skýrs leyfis þar. Notaðu færibreytustýringar fyrir óstudda renderers."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Endurskoðun gestgjafa/lags er gömul. Endurnýjaðu endurgjöf."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Stillingarstýringar eru áfram tiltækar"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Fjarúttekt breytt. Drögunum er haldið hér; Endurhlaða fleygir því beinlínis."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Hýsillinn breyttist við innflutning. Drögunum er haldið; Endurhlaða fleygir því."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Ótengdur - skrifvarinn"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Bíður eftir gestgjafa / samþykki"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Opið klasaverkefni á meistaranum"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Opið klasalag"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Loka klasa lag"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Það eru óvistaðar breytingar. Allir eftirfarandi þátttakendur í verkefninu skipta saman:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Fleygðu breytingum og haltu áfram"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Staðfestu brottkast fyrir alla þátttakendur"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Sjálfvirkt með staðfestingu"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Vistuð verkefni tilheyra laginu. Ný tengi krefjast vals; traust er áfram aðskilið."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Veldu verkefni"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Staðfestu úthlutun"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Lagið breyttist við val. Veldu tengið aftur."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Sjálfvirkt fyrir trausta gestgjafa"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Sjálfvirkt með staðfestingu fyrir nýjar viðbætur"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Opnaðu ytri glugga sjálfkrafa"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - Veldu gestgjafa"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Engir viðurkenndir klasahýslar tiltækir"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Lokun ferli óstaðfest"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Afpöntun óskað - staðfestir uppsögn"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Skönnun og hleðsla viðbóta eru sjálfstæðar aðgerðir."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Sýna/fela sjálfvirkni fyrir neðan þetta lag"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Leyfa völdum meistara að búa til sjálfvirkar bindingar"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Afturkalla allar sjálfvirkar bindingarheimildir"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Sjálfvirk binding ekki leyfð: leyfð á staðnum á starfsmanni"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Lesa eingöngu"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Staðfestu hverja ritun"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Heimilda aðgerðahópa fyrir hverja viðskiptavinalotu"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Lög / flutningur"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klippur"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Blöndunartæki / sjálfvirkni"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Hljóðfæri / viðbætur"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Klasi"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Verkefni / skrár"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Heimilda merkta hópa fyrir valda lotu"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Leyfa valda aðgerð einu sinni (60 sekúndur)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Hafna valinni aðgerð"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP tenging: eingöngu lesin"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP tenging: DAW heimild krafist"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Skiptu um gestgjafa"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Ótengdur: vistuð binding varðveitt"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Gestgjafi valinn: binding í bið"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Gestgjafi valinn: engin starfsmannarúta"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Nýjar sjálfvirkar bindingar heimilar á staðnum"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Master sjálfvirkni"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Bindandi í bið: samþykkja handvirkt á starfsmanni"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Skrifahópar hafa heimild"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Engir rithópar leyfðir"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW ham:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Gestgjafi hefur ekki leyfi fyrir aðgangi að klasa"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Ágreiningsbinding: endurskoðun á starfsmanninum"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Leyfðu fullri stjórn í gegnum MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Tengstu sjálfkrafa við ræsingu"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Endurheimtu sjálfkrafa áður viðurkenndar klasabindingar"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Vista heimildir"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Afturkalla vistaðar og núverandi heimildir"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Viðvarandi styrkir gilda um staðfest forrit þessa stýrikerfisnotanda. Breyttar forritaskrár krefjast nýs styrks. Heimildir gestgjafa eru bundnar við TLS auðkennið."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Veldu paraðan meistara eða starfsmann"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Virkjaðu fulla stjórn og veldu leyfishópa fyrst."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Heimildir vistaðar stöðugt."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Ekki vistað: veldu staðfestan skrifanlegan viðskiptavin eða pörðan gestgjafa."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Núverandi og vistaðar heimildir afturkallaðar. Klasastjórnun aftengd; sjálfvirk tenging óvirk."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Núverandi heimildir afturkallaðar; viðvarandi vistun mistókst. Reyndu aftur áður en þú byrjar aftur."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Auðkenni forrits staðfest"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Eingöngu þingstyrkur"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Vistað: {clients} viðskiptavinir, {peers} gestgjafar"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Tengdur"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Aftengdur"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS auðkenni staðfest"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Ekki staðfest"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – lotustyrkir og vistaðar heimildir"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Endurheimtu vistaðar styrki við endurræsingu"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Aðeins þessi applota; engir viðvarandi styrkir sparaðir ennþá"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Samstillt"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Klasa bundinn"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Engin klasabinding ennþá"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Eigandi staðfestur: gátt {version}, leyfishópar {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Veittu öllum fimm tónlistarhópunum fyrir verkamannabindingu. Skráarheimildir eru aðskildar."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Breyta hljóðfærum og SoundFonts"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Vistaðu sérstaklega fyrir valinn viðskiptavin eða gestgjafa. Leyfir skráð hljóðfæri og forstillingar þar á meðal skipti. Slóðir, uppsetningar og eyðingar skráakerfisins halda aðskildri vernd."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Þetta útsýni inniheldur engin lög. Bættu við hljóð- eða MIDI lag."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Þessi starfsmaður hefur engin lög í staðfestu verki. Home sýnir meistaraskipan; þyrping hýsilspor er sérstök binding."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Staða starfsmanns er að hlaða eða óstaðfest. Athugaðu tenginguna og leyfisstöðuna hér að ofan."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Starfsmannssýn: staðfest verkefnisstaða þessa gestgjafa. Heimili: húsbóndaskipulag. Cluster host track: vörpun staðfestrar bindingar í master."
+    },
+    {
+      "key": "language.search",
+      "text": "Leitaðu að tungumálum eftir nafni eða staðsetningu"
+    },
+    {
+      "key": "language.none",
+      "text": "Ekkert samsvarandi tungumál"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} uppsett tungumál"
+    },
+    {
+      "key": "language.local",
+      "text": "Skjámál er staðbundið fyrir þessa uppsetningu, þar á meðal fjarsýni."
+    },
+    {
+      "key": "about.title",
+      "text": "Um OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Dreifð stafræn hljóðvinnustöð"
+    },
+    {
+      "key": "about.version",
+      "text": "Vöruútgáfa"
+    },
+    {
+      "key": "about.build",
+      "text": "Þróunarbygging"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Fæst ekki af þessari byggingu"
+    },
+    {
+      "key": "about.platform",
+      "text": "Pall"
+    },
+    {
+      "key": "about.languages",
+      "text": "Tiltæk tungumál"
+    },
+    {
+      "key": "about.features",
+      "text": "Búðu til, raðaðu og tengdu"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Hljóð- og MIDI-framleiðsla með útsetjara og píanórullu"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Blöndunartæki, sjálfvirkni brauta og sjálfvirkni meistara"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 hljóðfæri og áhrif; SF2/SF3 SoundFonts"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Dreifð vinnsla á Windows, Linux og macOS vélar"
+    },
+    {
+      "key": "about.remote",
+      "text": "Tvíátta fjarstýring með skýrum miðhýsingarheimildum"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP tengi, metronome, flutningur og miðjuspilunarhaus fylgja"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Leyfi og viðurkenningar"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 eða viðskiptaskilmálar. Íhlutaleyfi veita ekki endurleyfi fyrir allt verkefnið. Sjá búnt leyfisskrár."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Heildarleyfisupplýsingar fylgja pakkanum."
+    },
+    {
+      "key": "about.copy",
+      "text": "Afrita útgáfa og greining"
+    },
+    {
+      "key": "about.copied",
+      "text": "Útgáfa og greining afrituð."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Greining inniheldur eingöngu upplýsingar um byggingu, vettvang og tungumál."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Taktmælir"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Smelltu: miða á gestgjafa"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Smelltu: slökkt"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Spilaðu smellinn á hljóðúttak þessa miðhýsils. Enginn netsmellur eða útflutningur. Þagga aðra gestgjafa sérstaklega."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Fylgni virk"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Fylgni óvirk"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Halda fylgni áfram"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Miðja leikhausinn. Handvirkt leiðsagnarhlé fylgja; halda áfram hér."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Verkefnatempó"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Tímakort virkt við leikhaus; grunntempó er læst. Sjá upplýsingar um MIDI lag."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Grunntempó verkefnisins; ekkert virkt taktkort"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Tímamerkjateljari"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Tímamerkisnefnari"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Lykka"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Virkja eða slökkva á lykkju"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = staða"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "ÚT = staða"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT og leita að nota Bar:Beat:Tick, með 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Sekúndur"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Bar: Slag: Tikk"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Tímaskjásnið"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Að spila"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Hætt"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Hljóðvél lokuð"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Samstillt"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Skipun í bið"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Ótengdur"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Átök"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Endursamstilling"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Endurhlaða"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Fyrirkomulag"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Hljóðfæri"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Þessi fjarsýn er skrifvarinn."
+    },
+    {
+      "key": "menu.language",
+      "text": "Tungumál"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Leita í öllum tungumálum..."
+    },
+    {
+      "key": "view.groups",
+      "text": "Hópar"
+    },
+    {
+      "key": "view.session",
+      "text": "Session / atriði"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Búðu til undirblöndunarhóp"
+    },
+    {
+      "key": "signal.menu",
+      "text": "Greining MIDI-/hljóðmerkis"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Ótengd afrit. MIDI-gögnum og hljóðfæratengingum er ekki breytt."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Aðeins lestur|Tónlistarvinnsla|Framleiðsla|Sérsniðið"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Búa til nýjar skrár í samþykktum möppum"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Yfirskrifa fyrirliggjandi verkefnaskrár"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Afturkalla valinn biðlara"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI-inntak|Hljóðfæri hlaðið|Gild forstilling|MIDI unnið|Hljóðfærishljóð|Hljóðblandari|Aðalhljóð|Hljóðtæki"
+    },
+    {
+      "key": "help.manual",
+      "text": "Notendahandbók"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Notendahandbókin fannst ekki.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Ekki tókst að opna handbókina í sjálfgefnu forriti.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Þýska handbókina vantar. Enska handbókin var opnuð.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Óvirknitími MCP-lotu (mín.)"
+    }
+  ]
+}

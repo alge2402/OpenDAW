@@ -1,0 +1,41 @@
+include(FetchContent)
+include("${CMAKE_CURRENT_LIST_DIR}/PatchJuceReportMetadata.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/TrackJuceVersion.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/PatchJuceVst3.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/PatchJuceMidi.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/PatchJucePreflight.cmake")
+
+set(OPENDAW_JUCE_SOURCE_DIR "" CACHE PATH "Optional existing JUCE source tree for offline builds")
+if(OPENDAW_JUCE_SOURCE_DIR)
+    if(NOT EXISTS "${OPENDAW_JUCE_SOURCE_DIR}/modules/juce_gui_basics/juce_gui_basics.h")
+        message(FATAL_ERROR "OPENDAW_JUCE_SOURCE_DIR must point to a JUCE source tree")
+    endif()
+    # Never patch a user's external checkout. Work on a project-local shadow copy.
+    set(opendaw_juce_shadow "${PROJECT_SOURCE_DIR}/out/vendor/juce")
+    if(NOT EXISTS "${opendaw_juce_shadow}/CMakeLists.txt")
+        file(MAKE_DIRECTORY "${opendaw_juce_shadow}")
+        file(COPY "${OPENDAW_JUCE_SOURCE_DIR}/" DESTINATION "${opendaw_juce_shadow}")
+    endif()
+    opendaw_patch_juce("${opendaw_juce_shadow}")
+    opendaw_patch_midi("${opendaw_juce_shadow}")
+    opendaw_patch_preflight("${opendaw_juce_shadow}")
+    opendaw_patch_report_metadata("${opendaw_juce_shadow}")
+    add_subdirectory("${opendaw_juce_shadow}" "${CMAKE_BINARY_DIR}/juce")
+else()
+    # JUCE 8.0.16-security: immutable commit and verified source archive.
+    FetchContent_Declare(JUCE
+        URL https://github.com/juce-framework/JUCE/archive/a74b024c188339fdfe07b73088e6f6961ff66709.zip
+        URL_HASH SHA256=83892c34d2e487d3826d06f151c67ad4f7950308d168f27dc9bca1fd1101e244
+        DOWNLOAD_EXTRACT_TIMESTAMP FALSE
+    )
+    FetchContent_MakeAvailable(JUCE)
+    FetchContent_GetProperties(JUCE SOURCE_DIR opendaw_juce_source)
+    cmake_path(IS_PREFIX PROJECT_SOURCE_DIR "${opendaw_juce_source}" NORMALIZE within_project)
+    if(NOT within_project)
+        message(FATAL_ERROR "JUCE FetchContent source must be inside the OpenDAW project")
+    endif()
+    opendaw_patch_juce("${opendaw_juce_source}")
+    opendaw_patch_midi("${opendaw_juce_source}")
+    opendaw_patch_preflight("${opendaw_juce_source}")
+    opendaw_patch_report_metadata("${opendaw_juce_source}")
+endif()

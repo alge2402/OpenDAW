@@ -1,0 +1,3 @@
+# Independent file/tag checks and generated image fixtures; never runtime dependencies.
+mutagen==1.47.0
+Pillow==12.0.0

@@ -1,0 +1,41 @@
+# JUCE is built once per executable, as in the existing desktop adapter.
+add_library(opendaw_plugins INTERFACE)
+target_sources(opendaw_plugins INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/Vst3Host.cpp ${CMAKE_CURRENT_SOURCE_DIR}/PluginScanner.cpp)
+target_include_directories(opendaw_plugins INTERFACE include)
+target_link_libraries(opendaw_plugins INTERFACE opendaw_control juce::juce_audio_processors juce::juce_cryptography)
+target_compile_definitions(opendaw_plugins INTERFACE JUCE_PLUGINHOST_VST3=1 JUCE_VST3_CAN_REPLACE_VST2=0)
+target_sources(opendaw_plugins INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/NativeEditorService.cpp)
+if(WIN32)
+    target_sources(opendaw_plugins INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/NativeEditorWindows.cpp)
+    target_link_libraries(opendaw_plugins INTERFACE windowsapp d3d11 dxgi dwmapi)
+elseif(APPLE)
+    target_sources(opendaw_plugins INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/NativeEditorMac.mm)
+else()
+    target_sources(opendaw_plugins INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/NativeEditorLinux.cpp)
+    target_link_libraries(opendaw_plugins INTERFACE X11 dl)
+endif()
+if(WIN32)
+    # Native Unicode command line and JUCE message loop, without a console argv
+    # round-trip through the Windows ANSI code page.
+    juce_add_gui_app(OpenDAWPluginScanner PRODUCT_NAME "OpenDAWPluginScanner"
+        COMPANY_NAME "OpenDAW" BUNDLE_ID "org.opendaw.scanner" VERSION "${PROJECT_VERSION}"
+        NEEDS_CURL FALSE NEEDS_WEB_BROWSER FALSE)
+else()
+    juce_add_console_app(OpenDAWPluginScanner PRODUCT_NAME "OpenDAWPluginScanner")
+endif()
+target_sources(OpenDAWPluginScanner PRIVATE ScannerMain.cpp)
+opendaw_track_juce_version(OpenDAWPluginScanner)
+target_include_directories(OpenDAWPluginScanner PRIVATE include)
+target_link_libraries(OpenDAWPluginScanner PRIVATE opendaw_model juce::juce_audio_processors juce::juce_recommended_config_flags)
+target_compile_definitions(OpenDAWPluginScanner PRIVATE OPENDAW_VERSION="${PROJECT_VERSION}" JUCE_PLUGINHOST_VST3=1 JUCE_VST3_CAN_REPLACE_VST2=0 JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0)
+target_compile_definitions(OpenDAWPluginScanner PRIVATE $<$<CONFIG:Debug>:JUCE_LOG_ASSERTIONS=1>)
+if(MSVC)
+    target_compile_options(OpenDAWPluginScanner PRIVATE /utf-8)
+endif()
+
+
+target_compile_definitions(OpenDAWPluginScanner PRIVATE OPENDAW_PROJECT_DIRECTORY="${PROJECT_SOURCE_DIR}")
+if(WIN32)
+    target_link_libraries(OpenDAWPluginScanner PRIVATE dbghelp)
+endif()
+opendaw_configure_linux_event_loop(OpenDAWPluginScanner)

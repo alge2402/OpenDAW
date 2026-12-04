@@ -1,0 +1,29 @@
+#include <opendaw/control/CommandService.h>
+#include "SoundFontFixtures.h"
+#include <atomic>
+#include <cstdlib>
+#include <iostream>
+#include <chrono>
+thread_local bool sfPreviewRealtime{};std::atomic<unsigned> sfPreviewHeapCalls{};
+void* operator new(std::size_t n){if(sfPreviewRealtime)++sfPreviewHeapCalls;if(auto* p=std::malloc(n?n:1))return p;throw std::bad_alloc();}
+void operator delete(void* p) noexcept{if(sfPreviewRealtime && p)++sfPreviewHeapCalls;std::free(p);}
+void* operator new[](std::size_t n){return ::operator new(n);}void operator delete[](void* p) noexcept{::operator delete(p);}
+void operator delete(void* p,std::size_t) noexcept{::operator delete(p);}void operator delete[](void* p,std::size_t) noexcept{::operator delete(p);}
+using namespace opendaw;using namespace control;using namespace model;
+int main(int argc,char** argv)
+{
+    try
+    {
+        const auto check=[](bool b,const char* message){if(!b)throw std::runtime_error(message);};check(argc==2,"directory");const auto dir=std::filesystem::absolute(argv[1]);std::filesystem::create_directories(dir);const auto path=dir/"preview.sf2";sfFixtures::write(path,sfFixtures::font(false,{}));const auto loaded=instruments::loadSoundFont(path,false);check(bool(loaded.bank),"load preview bank");auto synth=std::make_shared<instruments::SoundFontSynth>(loaded.bank,0,0);
+        auto audio=std::make_unique<engine::AudioEngine>();check(audio->prepare(48000),"prepare");CommandService c(*audio);std::array<float,256> left{},right{};check(audio->waitForGraph(c.snapshot().revision),"empty graph");audio->render(left.data(),right.data(),0);const auto revision=c.snapshot().revision;
+        check(audio->setInstrumentPreview(synth),"publish prepared preview");audio->render(left.data(),right.data(),0);check(audio->instrumentPreviewReady(),"preview adoption");
+        const auto render=[&](int count){double energy=0;while(count){const auto n=std::min(256,count);sfPreviewRealtime=true;audio->render(left.data(),right.data(),n);sfPreviewRealtime=false;for(int i=0;i<n;++i)energy+=left[i]*left[i]+right[i]*right[i];count-=n;}return energy;};
+        sfPreviewHeapCalls=0;check(audio->sendInstrumentPreviewMidi(0x90,60,100),"preview key");check(render(2048)>.0001,"actual auxiliary SoundFont PCM with zero DAW tracks");check(c.snapshot().trackCount==0 && c.snapshot().revision==revision && !c.snapshot().dirty,"preview changes no DAW project");check(audio->sendInstrumentPreviewMidi(0x80,60,0),"preview release");render(48000);check(render(1024)<1e-8,"preview note-off releases");
+        const auto track=c.execute(AddTrack{TrackKind::midi,"Record isolation"}).id;c.setMidiInputRoute(track,true);check(c.execute(SetRecordArm{track,1}).ok(),"arm");check(audio->waitForGraph(c.snapshot().revision),"armed graph");audio->render(left.data(),right.data(),0);check(c.execute(Record{}).ok(),"record start");render(256);check(audio->setInstrumentPreviewCapture(true),"explicit editor MIDI capture");check(audio->sendLiveMidi(track,0x90,60,100,1),"physical input redirected to preview");check(render(2048)>.0001,"physical preview PCM");check(audio->sendLiveMidi(track,0x80,60,0,1),"physical preview release");render(1024);check(!c.pollMidiRecording() && c.snapshot().clipCount==0,"editor MIDI never enters DAW recording");check(c.execute(Stop{}).ok(),"stop");render(256);audio->setInstrumentPreviewCapture(false);
+        check(audio->setInstrumentPreviewCapture(true),"retain explicit MIDI destination");check(audio->setInstrumentPreview({},true),"invalidate editor preview during preparation");render(256);check(audio->instrumentPreviewCapture() && !audio->instrumentPreviewReady() && !audio->sendLiveMidi(track,0x90,60,100,1),"preparation keeps physical MIDI out of the song while preview is unavailable");check(audio->setInstrumentPreview(std::make_shared<instruments::SoundFontSynth>(loaded.bank,0,0)),"fresh prepared synth");render(256);check(audio->instrumentPreviewCapture() && audio->instrumentPreviewReady(),"MIDI preview resumes after publication");audio->setInstrumentPreviewCapture(false);
+        check(audio->sendInstrumentPreviewMidi(0xb0,64,127) && audio->sendInstrumentPreviewMidi(0x90,60,100),"preview sustain down");render(1024);audio->sendInstrumentPreviewMidi(0x80,60,0);check(render(4800)>.0001,"preview sustain works");audio->panicLiveMidi();render(1024);check(render(1024)<1e-8,"input-loss panic releases sustained preview");audio->sendInstrumentPreviewMidi(0x90,60,100);render(1024);audio->sendInstrumentPreviewMidi(0x80,60,0);render(48000);check(render(1024)<1e-8,"panic also clears pedal state for subsequent preview notes");
+        double worst=0;for(int n=0;n<128;++n){check(audio->sendInstrumentPreviewMidi(0x90,n,100),"bounded realtime preview on");const auto start=std::chrono::steady_clock::now();render(256);worst=std::max(worst,std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-start).count());check(audio->sendInstrumentPreviewMidi(0x80,n,0),"bounded realtime preview off");render(256);}check(sfPreviewHeapCalls==0 && worst<50,"auxiliary callback allocates/frees nothing and stays bounded");
+        for(int n=0;n<256;++n)audio->sendInstrumentPreviewMidi(0x90,60,100);audio->stopInstrumentPreview();render(2048);check(render(1024)<1e-8,"queue overflow and panic release preview");check(audio->setInstrumentPreviewCapture(true),"capture before close");check(audio->setInstrumentPreview({}),"close preview");render(1024);audio->collectInstrumentPreviewGarbage();check(!audio->instrumentPreviewReady() && !audio->instrumentPreviewCapture() && render(1024)<1e-8,"closing retires synth and releases MIDI redirection");std::cout<<"PASS SF2 standalone preview, MIDI capture isolation, RT heap calls="<<sfPreviewHeapCalls<<" worst_ms="<<worst<<'\n';return 0;
+    }
+    catch(const std::exception& e){sfPreviewRealtime=false;std::cerr<<e.what()<<'\n';return 1;}
+}

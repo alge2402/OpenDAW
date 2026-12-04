@@ -1,0 +1,11 @@
+/out/*
+!/out/vendor/
+/out/vendor/*
+!/out/vendor/juce/
+/build/
+/.vs/
+/.venv/
+/CMakeUserPresets.json
+*.user
+.DS_Store
+__pycache__/

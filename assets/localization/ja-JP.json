@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "ja-JP",
+  "nativeName": "日本語",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "ファイル"
+    },
+    {
+      "key": "menu.edit",
+      "text": "編集"
+    },
+    {
+      "key": "menu.view",
+      "text": "ビュー"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "トラック"
+    },
+    {
+      "key": "menu.clips",
+      "text": "クリップ"
+    },
+    {
+      "key": "menu.options",
+      "text": "オプション"
+    },
+    {
+      "key": "menu.help",
+      "text": "ヘルプ"
+    },
+    {
+      "key": "menu.mode",
+      "text": "モード"
+    },
+    {
+      "key": "language.title",
+      "text": "言語"
+    },
+    {
+      "key": "language.settings",
+      "text": "設定/言語…"
+    },
+    {
+      "key": "language.hint",
+      "text": "言語はすぐに適用され、このユーザー用に保存されます。"
+    },
+    {
+      "key": "language.saved",
+      "text": "言語が保存されました。"
+    },
+    {
+      "key": "language.error",
+      "text": "言語がアクティブです。設定を保存できませんでした。"
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated}/{total} メッセージ"
+    },
+    {
+      "key": "common.open",
+      "text": "開いて…"
+    },
+    {
+      "key": "common.save",
+      "text": "保存"
+    },
+    {
+      "key": "common.save_as",
+      "text": "名前を付けて保存…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "キャンセル"
+    },
+    {
+      "key": "common.close",
+      "text": "閉じる"
+    },
+    {
+      "key": "common.apply",
+      "text": "適用する"
+    },
+    {
+      "key": "common.refresh",
+      "text": "リフレッシュ"
+    },
+    {
+      "key": "common.undo",
+      "text": "元に戻す"
+    },
+    {
+      "key": "common.redo",
+      "text": "やり直し"
+    },
+    {
+      "key": "common.delete",
+      "text": "削除"
+    },
+    {
+      "key": "common.add",
+      "text": "追加"
+    },
+    {
+      "key": "common.remove",
+      "text": "削除"
+    },
+    {
+      "key": "common.copy",
+      "text": "コピー"
+    },
+    {
+      "key": "common.paste",
+      "text": "ペースト"
+    },
+    {
+      "key": "common.rename",
+      "text": "名前の変更"
+    },
+    {
+      "key": "common.name",
+      "text": "名前"
+    },
+    {
+      "key": "common.title",
+      "text": "タイトル"
+    },
+    {
+      "key": "common.enabled",
+      "text": "オン"
+    },
+    {
+      "key": "common.disabled",
+      "text": "オフ"
+    },
+    {
+      "key": "common.none",
+      "text": "(なし)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "自動"
+    },
+    {
+      "key": "common.start",
+      "text": "スタート"
+    },
+    {
+      "key": "common.stop",
+      "text": "停止"
+    },
+    {
+      "key": "common.reset",
+      "text": "リセット"
+    },
+    {
+      "key": "common.settings",
+      "text": "設定"
+    },
+    {
+      "key": "common.preview",
+      "text": "プレビュー"
+    },
+    {
+      "key": "common.load",
+      "text": "ロード"
+    },
+    {
+      "key": "common.import",
+      "text": "インポート"
+    },
+    {
+      "key": "common.export",
+      "text": "エクスポート"
+    },
+    {
+      "key": "file.new",
+      "text": "新曲 Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "開いて…Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Ctrl+Sを保存します"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "MIDI ファイルをインポート…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "SMF タイプ 0 をエクスポート…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "SMF タイプ 1 をエクスポート…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "楽曲情報…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "オーディオをエクスポート…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Ctrl+Zを元に戻す"
+    },
+    {
+      "key": "edit.redo",
+      "text": "やり直しCtrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "再生ヘッドに追従"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "再生ヘッドに従う（一時停止 – 再開）"
+    },
+    {
+      "key": "view.margin",
+      "text": "フォロー: 右マージン"
+    },
+    {
+      "key": "view.mixer",
+      "text": "ショーミキサー"
+    },
+    {
+      "key": "view.compact",
+      "text": "コンパクトミキサー"
+    },
+    {
+      "key": "view.expanded",
+      "text": "拡張ミキサー"
+    },
+    {
+      "key": "view.automation",
+      "text": "トラックオートメーションを編集…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "ワークスペース"
+    },
+    {
+      "key": "view.classic",
+      "text": "クラシック"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "アレンジャー再生を有効にする"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "セッションクリップの停止"
+    },
+    {
+      "key": "view.master",
+      "text": "アレンジャーのマスタートラック"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "ミキサーが表示されます"
+    },
+    {
+      "key": "view.piano",
+      "text": "ピアノロールを開く"
+    },
+    {
+      "key": "view.back",
+      "text": "ワークスペースに切り替える"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "オーディオトラックの作成"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "MIDIトラックの作成"
+    },
+    {
+      "key": "track.rename",
+      "text": "トラック名の編集"
+    },
+    {
+      "key": "track.delete",
+      "text": "トラックの削除"
+    },
+    {
+      "key": "clip.add",
+      "text": "MIDI クリップの作成"
+    },
+    {
+      "key": "clip.copy",
+      "text": "クリップをコピー"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "クリップのコピー Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "クリップの削除"
+    },
+    {
+      "key": "clip.left",
+      "text": "1 拍左に移動"
+    },
+    {
+      "key": "clip.right",
+      "text": "1 拍右に移動"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "1拍を短くする"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "1拍を長くする"
+    },
+    {
+      "key": "clip.independent",
+      "text": "パターンインスタンスを独立させます"
+    },
+    {
+      "key": "clip.link",
+      "text": "パターンへのリンク"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "すべてのノートを選択"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "すべてのノートを選択 Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "メモをコピー Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "ノートの貼り付け Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "メモの削除 Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "ノートをクオンタイズ Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "ノートを半音上にトランスポーズします"
+    },
+    {
+      "key": "piano.down",
+      "text": "ノートを半音下にトランスポーズします"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDIソング情報…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "ソングマーカー…"
+    },
+    {
+      "key": "audio.import",
+      "text": "オーディオファイルをインポート…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "音声録音（予定）"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "インストゥルメント/サウンドフォント…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "マスターインサートエフェクトの編集"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 ブラウザ / スキャン / インストゥルメント…"
+    },
+    {
+      "key": "options.audio",
+      "text": "オーディオデバイス…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI/MCP およびクラスターの準備…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "システム診断…"
+    },
+    {
+      "key": "help.about",
+      "text": "OpenDAWについて…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "編集…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(スロットなし)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "挿入 (メタデータ)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / センド: 予定"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "音量を0dBに設定します"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "アレンジャーでのオートメーション"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "メタデータの編集挿入"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "リセットクリップ/ピークホールド"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "トラックカラー"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDIラーン: ボリューム"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDIラーン:パン"
+    },
+    {
+      "key": "audio.output",
+      "text": "オーディオ出力"
+    },
+    {
+      "key": "audio.input",
+      "text": "オーディオ入力"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "出力チャンネル"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "入力チャンネル"
+    },
+    {
+      "key": "audio.rate",
+      "text": "サンプルレート (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "バッファー（サンプル）"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "エンジン始動"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "エンジンを停止します"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "オフ（入力なし）"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "キーボード/DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "ハードウェア MIDI がありません"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDIポートを開けませんでした。 DAW ポートの代わりに音楽ポートを選択します。"
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "停止しました"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "コード: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "伴奏演奏"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "同期開始準備完了"
+    },
+    {
+      "key": "style.editor",
+      "text": "スタイルエディタ…"
+    },
+    {
+      "key": "style.root",
+      "text": "ルート"
+    },
+    {
+      "key": "style.third",
+      "text": "3番目"
+    },
+    {
+      "key": "style.fifth",
+      "text": "5番目"
+    },
+    {
+      "key": "style.seventh",
+      "text": "セブンス"
+    },
+    {
+      "key": "style.octave",
+      "text": "オクターブ"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "クロマティック"
+    },
+    {
+      "key": "style.bar",
+      "text": "バー"
+    },
+    {
+      "key": "style.own_part",
+      "text": "自分のパート"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "パターンをコピーしました"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "パターンを編集しました"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "プレビューを開始しました"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "プロジェクトが変更されました: エディタを閉じて再度開きます。"
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "オーディオ エンジン/グラフを待機しています。オーディオ設定を確認してください。停止はキャンセルします。"
+    },
+    {
+      "key": "export.title",
+      "text": "オーディオ エクスポート – マスター ミックス / ステム"
+    },
+    {
+      "key": "export.song",
+      "text": "全曲"
+    },
+    {
+      "key": "export.between",
+      "text": "INとOUTの間"
+    },
+    {
+      "key": "export.range",
+      "text": "エクスポート範囲"
+    },
+    {
+      "key": "export.scope",
+      "text": "エクスポート範囲"
+    },
+    {
+      "key": "export.master",
+      "text": "マスターミックス"
+    },
+    {
+      "key": "export.stems",
+      "text": "セパレートトラック（ステム）"
+    },
+    {
+      "key": "export.tail",
+      "text": "追加エフェクトテール(秒)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC圧縮"
+    },
+    {
+      "key": "export.format",
+      "text": "オーディオフォーマット"
+    },
+    {
+      "key": "export.channels",
+      "text": "チャネルのエクスポート"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (エンコーダーがありません)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "全トラック"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "選択されたトラック"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "ステムトラックの選択"
+    },
+    {
+      "key": "export.processing",
+      "text": "ステム加工"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "ファイル拡張子がエクスポート形式と一致しません。"
+    },
+    {
+      "key": "export.exists",
+      "text": "宛先が存在します。新しいファイル名またはフォルダー名を選択します。"
+    },
+    {
+      "key": "export.preparing",
+      "text": "エクスポートを準備中…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "曲名がありません"
+    },
+    {
+      "key": "export.select_first",
+      "text": "最初に少なくとも 1 つのステム トラックを選択してください。"
+    },
+    {
+      "key": "metadata.artist",
+      "text": "アーティスト"
+    },
+    {
+      "key": "metadata.album",
+      "text": "アルバム"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "ジャンル"
+    },
+    {
+      "key": "metadata.year",
+      "text": "年"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "コメント"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "作曲家"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "著作権"
+    },
+    {
+      "key": "transport.play",
+      "text": "再生"
+    },
+    {
+      "key": "transport.record",
+      "text": "録音"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "前のマーカー"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "次のマーカー"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "マーカーの追加"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "無効な IN/OUT: 小節:ビート:ティック"
+    },
+    {
+      "key": "automation.volume",
+      "text": "ボリューム"
+    },
+    {
+      "key": "automation.pan",
+      "text": "パン"
+    },
+    {
+      "key": "automation.read",
+      "text": "読み取り"
+    },
+    {
+      "key": "automation.write",
+      "text": "書き込み"
+    },
+    {
+      "key": "automation.off",
+      "text": "オフ"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "バイパス"
+    },
+    {
+      "key": "fx.empty",
+      "text": "空です"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "上に移動"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "下に移動"
+    },
+    {
+      "key": "fx.editor",
+      "text": "エディターを開く"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "スキャン"
+    },
+    {
+      "key": "plugins.search",
+      "text": "検索"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "楽器"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "ベンダー"
+    },
+    {
+      "key": "plugins.status",
+      "text": "ステータス"
+    },
+    {
+      "key": "plugins.path",
+      "text": "パス"
+    },
+    {
+      "key": "plugins.error",
+      "text": "エラー"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "スキャンのキャンセル"
+    },
+    {
+      "key": "common.new",
+      "text": "新規"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "重複"
+    },
+    {
+      "key": "common.all",
+      "text": "すべて"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "コピー"
+    },
+    {
+      "key": "common.description",
+      "text": "説明"
+    },
+    {
+      "key": "common.category",
+      "text": "カテゴリ"
+    },
+    {
+      "key": "common.author",
+      "text": "著者"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "ゾーンが有効になりました"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ ゾーン"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "ゾーンの削除"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "スプリットを学ぶ"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "アームゾーン"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "MIDIをリフレッシュ"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "最低音 (両端を含む)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "最高音 (包括的)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "半音"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "最小速度"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "最大速度"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "固定速度"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "入力 0=すべて"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "出力 0=入力の一致"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "スプリット MIDI ノート"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "ベロシティカーブ"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "リニア"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "ソフト"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "ハード"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "修正されました"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "ゾーン名"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "インストゥルメントゾーン (最大 4 つ)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "ホールドラストコード"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "リリース時に停止"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "イントロから始める"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "有効時の同期開始"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "ロードスタイル"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "スタイルファイル…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "新しい伴奏トラック"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "スタイルテンポ"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "レコードパフォーマンス"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "記録を停止します"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "MIDI クリップへのコミット"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "テイクを破棄"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "スタイルを編集…"
+    },
+    {
+      "key": "style.name",
+      "text": "スタイル名"
+    },
+    {
+      "key": "style.section",
+      "text": "セクション"
+    },
+    {
+      "key": "style.part",
+      "text": "伴奏パート"
+    },
+    {
+      "key": "style.bars",
+      "text": "バー"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDIチャンネル"
+    },
+    {
+      "key": "style.register",
+      "text": "レジスター"
+    },
+    {
+      "key": "style.low",
+      "text": "最低音"
+    },
+    {
+      "key": "style.high",
+      "text": "最高音"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "ターゲットボリューム"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "ターゲットパン"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "対象楽器"
+    },
+    {
+      "key": "style.transition",
+      "text": "遷移"
+    },
+    {
+      "key": "style.next_section",
+      "text": "次のセクション"
+    },
+    {
+      "key": "style.grid",
+      "text": "グリッド"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "テストコード"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "ノートベロシティ"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "オクターブレジスター"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "クロマチック 0 ～ 11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "グリッドの変更"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "ハーモニックの役割"
+    },
+    {
+      "key": "style.part_active",
+      "text": "パーツが有効になりました"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "半音符を明示的に許可する"
+    },
+    {
+      "key": "style.listen",
+      "text": "オーディション"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "スタイルテンポを適用する"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "自動(メイン/エンド)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "リピートセクション"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "キーボード > スタイルエディター"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "スタイルフォーマット"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "バー"
+    },
+    {
+      "key": "export.metadata",
+      "text": "メタデータを編集…"
+    },
+    {
+      "key": "export.cover",
+      "text": "表紙を選択…"
+    },
+    {
+      "key": "export.start",
+      "text": "オーディオをエクスポート…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "エクスポートのキャンセル"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "ほぼリアルタイムでレンダリング (プラグインの互換性)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "プロジェクトミュート/ソロを適用する"
+    },
+    {
+      "key": "export.dry",
+      "text": "ドライ: インストゥルメント/クリップ、トラックまたはマスター処理なし"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "トラックインサート、ミキサー、オートメーション。マスターなし (デフォルト)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "ステムごとのトラックとマスターの処理"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "アルバムアーティスト"
+    },
+    {
+      "key": "metadata.date",
+      "text": "日付/年"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "トラック番号"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "ディスク番号"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "カバーを選択してください…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "カバーを取り外す"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "マーカーリスト"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "選択 = 領域"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "私の楽器のプリセット"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "すべてを完全に再スキャンします"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "お気に入りのみ"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "楽器として"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "プラグインが有効になりました"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "デフォルト + 保存フォルダーをスキャン"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "フォルダー…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "スキャンパス"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "再スキャンエントリ"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "お気に入り"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "ロード/割り当て"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "エディターを開く"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "状態の保存"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – 曲情報"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – オーディオのエクスポート"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – オーディオデバイス"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – システム診断"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "名前の変更"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "トラックの削除"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "コピー"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "クリップの削除"
+    },
+    {
+      "key": "arranger.input",
+      "text": "オーディオ入力"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "トラック名"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "アームMIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "チャンネル"
+    },
+    {
+      "key": "piano.snap",
+      "text": "スナップ"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "定量。"
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "クリップ + バー"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "コントローラーレーン"
+    },
+    {
+      "key": "piano.title",
+      "text": "ピアノロール – MIDIノートエディター"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "ペースト"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "削除"
+    },
+    {
+      "key": "style.double",
+      "text": "ダブルパターン"
+    },
+    {
+      "key": "style.quantize",
+      "text": "クオンタイズ"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "ドラムマッピングの設定"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "ドラムレーンを表示"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "MIDI クリップのインポート"
+    },
+    {
+      "key": "style.source_note",
+      "text": "ソースノート (GM)、0 ～ 127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "ドラム VSTi のターゲットノート、-1 = オフ"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "再生"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "録音"
+    },
+    {
+      "key": "transport.meter",
+      "text": "メーター"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "プラグインオートメーション"
+    },
+    {
+      "key": "automation.values",
+      "text": "設定値"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "全種類"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "楽器"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "効果"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "このチャンネルにはプラグインがありません"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "パラメータの選択"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "プラグインの検索: 名前 / ベンダー / カテゴリ"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "カスタム VST3 フォルダーまたは単一の .vst3 ファイル"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "署名のチェック"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "キャッシュを使用する"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "スキップされました"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "プラグインの検証"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "レジストリの保存"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "スキャン完了の確認"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "完了しました"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "キャンセルされました"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "準備完了"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 準備リクエスト"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 孤立したプリフライト"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 初期化がキューに登録されました"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 プラグインの作成と初期化"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 オーディオグラフに追加"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "完了: オーディオ グラフの公開"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "ウィンドウの初期化（同期）"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "ウィンドウレディ"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "ウィンドウの初期化に失敗しました"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "ウィンドウの初期化がキャンセルされました"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "コードレンジが低い"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "コードレンジ高"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI チャンネル (0=すべて)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "伴奏ボリューム"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "ソングテンポ"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – インストゥルメント / サウンドフォント"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW スタイルエディター"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "OpenDAWソングの保存"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "OpenDAWソングを開く"
+    },
+    {
+      "key": "export.headings",
+      "text": "範囲/エクスポート範囲"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "スロット名"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "識別子（メタデータ）"
+    },
+    {
+      "key": "error.none",
+      "text": "OK"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "テンポは 20 ～ 400 BPM でなければなりません。"
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "バッチあたり最大 64 コマンド。"
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "結果バッファが小さすぎます。"
+    },
+    {
+      "key": "error.invalidName",
+      "text": "名前: 1 ～ 128 UTF-8 バイト、制御文字なし。"
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "メーター: 分子 1 ～ 32。分母 1、2、4、8、16、または 32。"
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "不明なトラックタイプです。"
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "トラックが見つかりません。"
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "クリップが見つかりません。"
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI クリップには MIDI トラックが必要です。"
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "音楽位置が無効です。"
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "クリップの長さは正の値であり、タイムラインに適合する必要があります。"
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "プロジェクトのサイズ制限を超えました。"
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "使用できるオブジェクト ID はもうありません。"
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "元に戻すことはできません。"
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "やり直すことはありません。"
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "無効なページ: 1 ～ 128 エントリ。オフセットは有効でなければなりません。"
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "曲が変更されました。更新して再試行してください。"
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "プロジェクトファイルの読み込みまたは書き込みができませんでした。"
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "不正な形式または一貫性のない OpenDAW プロジェクト。"
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "サポートされていないプロジェクト形式のバージョンです。"
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "メモリが不十分です。コマンドは適用されませんでした。"
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "コマンドが予期せず失敗しました。"
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "ボリューム：0 ～ 2、パン：-1 ～ 1、ミュート/ソロ：0 または 1。"
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "無効な自動化パラメータ、時間、または値です。"
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "オートメーション ポイントはこのティックにすでに存在します。"
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "オートメーションポイントが見つかりません。"
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "エフェクトメタデータスロットが見つかりません。"
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "無効なノート: ピッチ、時間、長さ、ベロシティ、チャンネルを確認してください。"
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "このクリップにはメモが見つかりません。"
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "ノート ID がバッチ内で複数回発生します。"
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "量子化グリッドが有効範囲外です。"
+    },
+    {
+      "key": "error.busy",
+      "text": "オーディオジョブキューがいっぱいです。"
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "オーディオのインポートにはオーディオ トラックが必要です。"
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "音声ファイルをデコードできませんでした。"
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "オーディオデバイスサービスが利用できません。"
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "無効な MIDI イベントです。"
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDIイベントが見つかりません。"
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "MIDIイベントIDがバッチ内で重複しています。"
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "テンポまたはメーターマップが無効です。"
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "MIDI ファイルが壊れています。"
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "サポートされていない MIDI ファイルのバリアントです。"
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "ターゲット PPQ は音符の長さをゼロに丸めます。"
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "パターンが見つかりません。"
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "グループが見つかりません。"
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "サウンドスロットが見つかりません。"
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "パターンインスタンスが見つかりません。"
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "パターン/サウンドは引き続き参照されます。まず参照を削除します。"
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "パターン設定またはサウンドの割り当てが無効です。"
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "アトミックバッチ内のステップが重複しています。"
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "サウンドフォントの参照が見つかりません。"
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "サウンドフォントは使用中です。サインフォールバックを使用して明示的にアンロードします。"
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "無効なインストゥルメントまたはプリセットです。"
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "シーンが見つかりません。"
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "シーン、トラックの割り当て、または量子化が無効です。"
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "起動が拒否されました: キューがいっぱいであるか、リビジョンが古いです。"
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "VST3 の説明または割り当てが無効です。"
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "プラグインスロットが見つかりません。"
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "モノラル/ステレオメインバスのみがサポートされています。"
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "プラグインパラメータには安定した ID と 0 ～ 1 の値が必要です。"
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "プラグインが見つからないか、準備ができていないか、ホストが利用できません。"
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "プラグインの状態が大きすぎるか壊れています。"
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "SF2/SF3 ファイルが無効またはサポートされていません。既存の機器は保持されます。"
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "サウンドフォントが 2 GiB マイナス 1 バイトを超えています。いくつかの小規模な銀行を使用します。"
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "プリセットIDが無効です。"
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "インストゥルメントプリセットが見つかりません。"
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "操作がキャンセルされました。"
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 クラス ID が一致しません。"
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "サンプラーのプリセットが破損しているか無効です。"
+    },
+    {
+      "key": "error.unknown",
+      "text": "不明なエラーです。"
+    },
+    {
+      "key": "style.library_search",
+      "text": "スタイル ライブラリの参照"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "MIDI クリップがありません"
+    },
+    {
+      "key": "style.chord",
+      "text": "コード"
+    },
+    {
+      "key": "menu.tools",
+      "text": "ツール"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "オーディオ&MIDIアナライザー…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "オーディオ & MIDI アナライザー / 測定と音楽的発見"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "オーディオを分析する"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "MIDIを解析する"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "両方を分析する"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "音声ファイル…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSONレポート…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "マスターミックスを含む"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "ステムごとのマスターエフェクト"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "モノラルピッチ推定"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "ノート範囲の設定"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "曲全体: トラック + マスター"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "マスターミックスのみ"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "外部音声ファイル"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "キーを自動的に推定する"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "マイナー"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "少佐"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "量子化されたタイミング"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "人間のタイミング"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "フリータイミング"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "タイミング許容誤差 (ティック)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI 低 / 高"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "すべてのカテゴリ"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "レベル"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "周波数"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "ハーモニー"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "機器の問題"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "ヒント"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "レベル履歴"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "ラウドネス履歴"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "周波数スペクトル"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "ステレオバランス"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "トラック選択: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "準備完了です。分析範囲とオプションを選択します。"
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "確実に測定できない"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "分析では、ノート、楽器、オートメーション、またはミックスパラメータは変更されません。音楽的な発見は不確実な示唆です。"
+    },
+    {
+      "key": "fx.add",
+      "text": "FXを追加"
+    },
+    {
+      "key": "fx.replace",
+      "text": "FXを置き換える"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "適用する"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "リロード"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "コンパクト / 拡張"
+    },
+    {
+      "key": "common.active",
+      "text": "有効"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "ポイントの削除"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "分析する"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "BPMを解析中…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "BPMを手動で修正する"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM を手動で設定しました"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "BPMを半分にします"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "BPM2倍"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "テンポ"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "テンポ/ピッチモード"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "スピード+ピッチ"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "ピッチを保持"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "テンポマスター"
+    },
+    {
+      "key": "dj.sync",
+      "text": "同期"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "ビート位相を調整中…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "ここ"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "ホットキュー"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "ホットキュー {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "ループ"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "ループ長（ビート）"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "終了"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "クオンタイズ"
+    },
+    {
+      "key": "dj.colour",
+      "text": "カラー"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "ホットキューの名前を変更する"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "推定値：{bpm} BPM・品質 {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "不確実: {bpm} BPM · 品質 {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "信頼できる BPM がありません: 手動で分析または入力します。"
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed はテンポとピッチを変更します。 「ピッチを維持」は、ピッチをできるだけ安定させながらテンポを変更します (75 ～ 150%)。"
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ設定を保存できませんでした。 DJ フォルダーへの書き込みアクセスを確認します。"
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "テンポ/ハーフ/ダブル候補: {values} BPM。品質は周期性を測定するものであり、音楽的に正しいテンポを保証するものではありません。"
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "ピッチを保持: テンポ 75 ～ 150%、出力 8 ～ 192 kHz。 BPMとデッキの値を確認してください。"
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "このデッキは、選択したテンポマスターのBPMとビートフェーズに従います。正しい一定のビートグリッドが必要です。"
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "ビートグリッドを 10 ミリ秒早く移動します"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "ビートグリッドを 10 ミリ秒後に移動します"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "現在のデッキ位置を最初のビートとして設定します"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "1 拍目: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "クリックすると、現在位置にホットキューが設定されます。右クリックするとキューメニューが表示されます。"
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "クリックしてキューを再生します。右クリックして設定、削除、名前変更、または色付けを行います。"
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "ここにキューを設定します"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "現在のデッキ位置でループ開始を設定します"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "ループ終了の設定とループの有効化"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "このアクションは現在のデッキ値では使用できません。"
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "デッキの状態が変化しました。アクションを再度開きます。"
+    },
+    {
+      "key": "dj.deck",
+      "text": "デッキ{deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "トラックをロード…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "オーディオをデッキ {deck} にロードします"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "WAV、FLAC、または MP3 ファイルをロードする"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "トラックがロードされていません"
+    },
+    {
+      "key": "dj.pause",
+      "text": "一時停止"
+    },
+    {
+      "key": "dj.gain",
+      "text": "ゲイン"
+    },
+    {
+      "key": "dj.low",
+      "text": "低い"
+    },
+    {
+      "key": "dj.mid",
+      "text": "ミッド"
+    },
+    {
+      "key": "dj.high",
+      "text": "高"
+    },
+    {
+      "key": "dj.kill",
+      "text": "殺す"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "タイムウィンドウ"
+    },
+    {
+      "key": "dj.overview",
+      "text": "波形概要"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "スクロール波形"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "バックグラウンドで波形を計算しています…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "波形はまだ利用できません"
+    },
+    {
+      "key": "dj.loading",
+      "text": "トラックを準備しています…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "オーディオファイルをロードまたはデコードできませんでした。"
+    },
+    {
+      "key": "dj.underrun",
+      "text": "バッファ アンダーランが検出されました — オーディオ パフォーマンスをチェックしてください。"
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "クロスフェーダーA ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "マスターボリューム"
+    },
+    {
+      "key": "dj.curve",
+      "text": "クロスフェーダーカーブ"
+    },
+    {
+      "key": "dj.linear",
+      "text": "リニア"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "イコールパワー"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} 出力 (DJ マスター + 試聴)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "オーディオを準備しています…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "DAWに戻る"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "2 つの独立したデッキ。 DAW の再生ヘッドは変更されません。シークする波形をクリックします。"
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "DJ モードに入る前に DAW の録音を停止してください。"
+    },
+    {
+      "key": "dj.library",
+      "text": "ミュージックライブラリ"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "フォルダーを追加…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "デッキAにロード"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "デッキBにロード"
+    },
+    {
+      "key": "dj.duration",
+      "text": "持続時間"
+    },
+    {
+      "key": "dj.key",
+      "text": "キー (タグ *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "スキャン中・{count} トラック"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} トラック · * 未検証のタグ"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} トラック · 不完全なインデックス"
+    },
+    {
+      "key": "dj.filter",
+      "text": "フィルター"
+    },
+    {
+      "key": "dj.delay",
+      "text": "遅延"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "リバーブ"
+    },
+    {
+      "key": "dj.fx",
+      "text": "デッキ効果"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "両方のデッキを一時停止して、エフェクトチェーンを変更します。"
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "エフェクトが利用できません — 割り当てとレイテンシーを確認してください。"
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "エフェクトを準備中…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "レイテンシー補正: {frames} サンプル · エフェクトあたり最大 64 コントロール"
+    },
+    {
+      "key": "dj.routing",
+      "text": "出力 / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "マスター出力"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "ヘッドフォン出力"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "利用できません"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "すべての MIDI チャンネル"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "クロスフェーダーMIDI CC・-1無効"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "逆方向"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "利用可能な個別のステレオ ペアを選択します。"
+    },
+    {
+      "key": "dj.device_required",
+      "text": "オーディオデバイスを起動します: [設定] → [オーディオ]。"
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "独立したキューには、少なくとも 4 つのアクティブな出力が必要です。"
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "マスター ペアが利用できません: 最初のペアを使用しています。"
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "マスターとキューは別々の出力を使用します。"
+    },
+    {
+      "key": "dj.phones",
+      "text": "ヘッドフォン"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "試聴"
+    },
+    {
+      "key": "dj.cue",
+      "text": "キュー"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "アウト"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJセッション"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "レコードミックス…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "ミックスをエクスポート…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "レコーディング: {seconds} s · {frames} サンプルが書き込まれました"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "ファイル操作: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJファイル操作に失敗しました。パス、権限、一時停止したデッキを確認してください。"
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "保存されていない DJ 設定を破棄し、選択したセッションをロードしますか?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "両方のデッキを一時停止して保存またはロードします。"
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "カットオフ"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "ハイパス (0 = ローパス)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "ウェットミックス"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "遅延時間"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "フィードバック"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "部屋の広さ"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "ダンピング"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "オーディオ…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "記録がエラー終了しました。 WAVとオーディオデバイスを確認してください。"
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ セッションに保存されていない設定があります。破棄して閉じますか？"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "破棄して閉じます"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "ペインのサイズ変更 (矢印キー)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJレイアウト"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "パフォーマンス"
+    },
+    {
+      "key": "dj4.library",
+      "text": "ライブラリ"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "ミックス"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "クリッピング"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "ヘッドルーム"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "プレイリスト"
+    },
+    {
+      "key": "dj4.year",
+      "text": "年"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "評価"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "コメント"
+    },
+    {
+      "key": "dj4.path",
+      "text": "ファイルパス"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "解析状態"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "分析フィルター"
+    },
+    {
+      "key": "dj4.all",
+      "text": "全トラック"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "分析済み"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "不確実 / 保留中"
+    },
+    {
+      "key": "dj4.new",
+      "text": "新しいプレイリスト"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "重複"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "オートミックス"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "準備"
+    },
+    {
+      "key": "dj4.history",
+      "text": "歴史"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "トラックコレクション"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "追加…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "上に移動"
+    },
+    {
+      "key": "dj4.down",
+      "text": "下に移動します"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – コピー"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "編集を適用できません"
+    },
+    {
+      "key": "dj4.start",
+      "text": "オートミックスを開始します"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "オートミックスを停止します"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "履歴書"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "次へスキップ"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "引き継ぎ"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "移行プロファイル"
+    },
+    {
+      "key": "dj4.length",
+      "text": "遷移長"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "シンプルフェード"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "ビートマッチ"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "アウトロ→イントロ"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "ループ遷移"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "エネルギー遷移"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} ビート"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "秒"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "マッチテンポ"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "マッチエネルギー"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "独立したミックスのプレビューは利用できません"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "オートミックスオフ"
+    },
+    {
+      "key": "dj4.running",
+      "text": "遊ぶ"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "次のトラックをプリロードしています"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "移行準備完了"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "移行中"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "オートミックスが一時停止されました"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "プレイリストが完成しました"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "オートミックスには注意が必要です"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "現在: {current} / 次: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "{point} s / {seconds} s / 信頼度 {confidence}% / {progress}% での混合"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "セーフスタンダードフェード"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "手動制御が優先されます"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "デッキを手動で占有しました"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "最初のアクティブフィルターインサートのカットオフ。 FXにフィルターを追加する"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "バック4ビート"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "4拍送り"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "次に再生"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "信頼性の高い音声分析が利用できません"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "不確実なビートグリッド"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "テンポの差が大きすぎます"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "ショート トラックまたはミックス ポイントにすでに到達しています"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "同期、ループ、またはストレッチが安全に準備されていません"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "トラックが終了しました"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM差 {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "オートミックスヘッドルーム"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "アレンジャー"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "ミキサー"
+    },
+    {
+      "key": "view.combined",
+      "text": "アレンジャー＋ミキサー"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "チャネル幅"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "ビューがアクティブです。設定を保存できませんでした。"
+    },
+    {
+      "key": "piano.audition",
+      "text": "オーディション"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "オーディションアクション…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "オーディションベロシティ"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "行の高さに注意してください。 Alt + マウスホイール"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "作成時"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "移動中"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "選択時"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "試聴できません: オーディオと楽器を確認してください。"
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "試聴: 最初にサステインをリリースします。"
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "試聴: このノートはすでに再生されています。"
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "試聴: ミュート/ソロによってトラックがミュートされました。"
+    },
+    {
+      "key": "sf.editor",
+      "text": "サウンドフォントエディター"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "サウンドフォントエディタ…"
+    },
+    {
+      "key": "sf.export",
+      "text": "SF2をエクスポート…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "SF2を検査…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "編集に戻る"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "プレビューの準備"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI からサウンドフォントへのプレビュー"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "インストゥルメントとゾーン"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "プリセット"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2検査"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "楽器"
+    },
+    {
+      "key": "sf.sample",
+      "text": "サンプル"
+    },
+    {
+      "key": "sf.preset",
+      "text": "プリセット"
+    },
+    {
+      "key": "sf.bank",
+      "text": "バンク (0 ～ 128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDIプログラム（0〜127）"
+    },
+    {
+      "key": "sf.root",
+      "text": "ルートキー(MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "チューニング（半音）"
+    },
+    {
+      "key": "sf.fine",
+      "text": "微調整（セント）"
+    },
+    {
+      "key": "sf.gain",
+      "text": "ゲイン(dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "サンプルスタート"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "サンプル終了"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "ループスタート"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "ループエンド"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "遅延 (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "攻撃力(ミリ秒)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "ホールド (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "減衰 (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "サステイン減衰量 (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "リリース (ミリ秒)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "ループモード"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "連続"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "キーを離すまで"
+    },
+    {
+      "key": "sf.generators",
+      "text": "追加の SF2 ジェネレーター (数値=値; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "ネイティブ単位のＳＦ２パラメータ、例えば、フィルタ 8=12000;共鳴9=40。無効または重複したエントリは拒否されます。"
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "無効なジェネレータ:number=value; を使用してください。"
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "サンプルをインポート…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "利用可能なサンプルがありません"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM 埋め込み。オリジナルのままです。"
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Ctrl キーを押しながらクリックして複数のインストゥルメントを選択し、適用します。 MIDI プログラムはゼロベースです。バンク 128 は GM パーカッション バンクです。各プリセットには一意のバンク/プログラムのペアが必要です。"
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl キーを押しながらクリック: このプリセットに対して複数のインストゥルメントを選択します。"
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "サウンドフォント編集プロジェクトに未保存の変更があります。"
+    },
+    {
+      "key": "sf.discard",
+      "text": "変更を破棄します"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "途中で編集者が変わりました。もう一度試してください。"
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 検査: 読み取り専用"
+    },
+    {
+      "key": "sf.working",
+      "text": "サウンドフォントを準備中…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "サウンドフォントのプレビューが準備されました"
+    },
+    {
+      "key": "sf.editing",
+      "text": "サウンドフォント編集プロジェクト"
+    },
+    {
+      "key": "sf.error",
+      "text": "お知らせ"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "サウンドフォント編集プロジェクトが保存されていません。キャンセルしてサウンドフォントエディタに戻って保存するか、閉じるときに変更を破棄します。"
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "破棄して閉じます"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "この出力ファイルは存在します。明示的に置き換えますか?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "未使用のサンプルを削除します"
+    },
+    {
+      "key": "parts.add",
+      "text": "パーツを追加"
+    },
+    {
+      "key": "parts.up",
+      "text": "上に移動"
+    },
+    {
+      "key": "parts.down",
+      "text": "下に移動します"
+    },
+    {
+      "key": "parts.name",
+      "text": "伴奏パート名"
+    },
+    {
+      "key": "parts.role",
+      "text": "ハーモニーと移調の役割"
+    },
+    {
+      "key": "parts.drums",
+      "text": "ドラム/パーカッション"
+    },
+    {
+      "key": "parts.bass",
+      "text": "ベース"
+    },
+    {
+      "key": "parts.chord",
+      "text": "コード伴奏"
+    },
+    {
+      "key": "parts.pad",
+      "text": "パッド / サステイン"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "フレーズ / アルペジオ"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "メロディック伴奏"
+    },
+    {
+      "key": "parts.applied",
+      "text": "部品変更が適用されました。"
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL・サンプルピーク/RMS・dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "ゲイン、EQ、FX の後、フェーダーの前。 RMS: 300ミリ秒。ピークホールド：1.5秒。赤：過負荷。クリックするとホールドとクリップがリセットされます。"
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "プレイリストを開きます…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "プレイリストの保存"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "プレイリストに名前を付けて保存…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "プレイリストをキューとして使用する"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "プレイリストの開始"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "選択したプレイリスト全体を新しいオートミックス キューに順番にコピーします。プレイリストは保存されます。"
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "プレイリスト全体をキューにコピーし、オートミックスを開始します。少なくとも 2 つのタイトル、アクティブなオーディオ デバイス、および利用可能なデッキが必要です。"
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "オートミックスキューを開始します。まず「プレイリストをキューとして使用」を使用してプレイリストをコピーします。"
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "オートミックスを開始できません: キューが空です。プレイリストをコピーするか、タイトルを追加します。"
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "オートミックスを開始できません: アクティブなオーディオ出力デバイスがありません。オーディオエンジンを起動します。"
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "オートミックスを開始できません: まず DJ モードを有効にしてください。"
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "オートミックスはまだ開始できません: デッキエフェクトが準備中です。少し待ってからもう一度試してください。"
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "オートミックスはすでに実行されています。新しい実行を開始する前に停止してください。"
+    },
+    {
+      "key": "dj5.closing",
+      "text": "オートミックスを終了します。新しい実行を今すぐ開始することはできません。"
+    },
+    {
+      "key": "dj5.loading",
+      "text": "デッキはまだロード中です。準備が完了するまでお待ちください。"
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "必要なファイルフォルダが承認されていません。アクセス権限を確認してください。"
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "タイトルを読み込めませんでした。パス、可用性、オーディオ形式を確認してください。"
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "キューが変更されました。オートミックスを停止し、希望の順序で再開します。"
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "音声配信が停止しました。ソースとオーディオデバイスを確認し、再起動してください。"
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "まずプレイリストを選択します。"
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "プレイリスト オートミックスには少なくとも 2 タイトルが必要です。さらにタイトルを追加します。"
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "キューを置き換える前に、実行中または一時停止中の Automix を停止します。"
+    },
+    {
+      "key": "dj5.queued",
+      "text": "プレイリスト全体が順番にキューにコピーされました。"
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "プレイリストがコピーされました。オートミックスの開始が要求されました。"
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "プレイリストファイルが保存されました。"
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "プレイリストファイルがオープンされました。デッキと再生は引き続きあなたのコントロール下にあります。"
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "プレイリストにファイルパスがありません"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "プレイリスト ファイルを処理しています…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "プレイリストファイルを読み込めません。パスとアクセスを確認してください。"
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "プレイリストファイルが無効か破損しています。現在のプレイリストは保存されます。"
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "このプレイリスト ファイルのバージョンはサポートされていません。"
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "出力が存在します。置換を明示的に確認するか、別の名前を選択します。"
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "保存されたファイルが OpenDAW の外で変更されました。別の名前を付けて「名前を付けて保存」を使用します。"
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "ファイルリクエスト中に DJ データが変更されました。選択内容を確認して、再試行してください。"
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "まず、このプレイリストに対して「名前を付けて保存」を使用してください。"
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "プレイリストまたはタイトルの制限に達しました。プレイリストには最大 64 タイトルを含めることができます。"
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "出力フォルダーまたはパスが使用できません。既存の書き込み可能なフォルダーを選択します。"
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "出力はオーディオ ソースとして参照され、上書きされません。"
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "プレイリスト ファイルのリクエストがキャンセルされました。"
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "リクエストを完了できませんでした。ファイルパスと現在の DJ 状態を確認します。"
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "キュー: {count} タイトル"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "オートミックスが一時停止されました: オーディオ出力は利用できなくなりました。デバイスを確認して再起動してください。"
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "電流源が遮断されました。オートミックスはバッファリングされた次のタイトルにフェードアウトします。"
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "移行を準備または開始できませんでした。デッキとタイトルの境界を確認してから、Automix を再起動してください。"
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "このホスト"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "別のホストを追加します。ホスト LAN IP |独自に確認された SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "接続ホスト/測定されたネットワークステータス"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "ホスト LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 フィンガープリントはユーザーによって個別に確認されました"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "他のホストのパブリック JSON ペアリング カード"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "SHA-256 をコピーします"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "ペアリング JSON をコピーします"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "ペースト"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "JSONを貼り付け"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "ペアリングファイルを開きます…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "証明書の検証"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "ホストを信頼します…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "独立した信頼できるチャネルを通じて SHA-256 を比較しました。"
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "同じ転送からの JSON と SHA-256 は独立した証明ではありません。 SHA-256 を他のホスト上で直接比較するか、別の信頼できるチャネルを通じて比較します。インポートでは信頼が付与されません。"
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "証明書が検証されました。独立した SHA-256 比較を確認し、ホストを信頼します。"
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "ペアリング データが 12,288 UTF-8 バイト制限を超えています。"
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON が無効です。パブリック UTF-8 ペアリング カードを選択します。"
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "サポートされていないペアリング形式のバージョンです。"
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "ホストの役割が間違っています。マスターにはワーカー データが必要です。ワーカーにはマスターデータが必要です。"
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "パブリック ペアリング フィールドとパブリック証明書のみが許可されます。秘密キーや不明なフィールドをインポートしないでください。"
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "証明書、ノード ID、または SHA-256 が無効であるか、不一致です。パブリック ペアリング カードを他のホストに再度コピーします。"
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "最初に独立した SHA-256 比較を明示的に確認します。"
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "独立して確認された SHA-256 が証明書と一致しません。"
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "正確なプライベート ホスト LAN IPv4 アドレスを入力します。"
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "このノードIDは別のホストとして追加できません。"
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "ホストはすでにペアリングされています。IP アドレスが重複しているか、ホストの制限に達しています。"
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "ホストの信頼をローカルで確認する"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "信頼"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "キャンセル"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "ペアリングデータ、ロール、または権限が変更されました。もう一度確認して確認してください。"
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "ローカル確認後にホストが保存されました。接続を個別に有効にします。"
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "現在のパブリック ホスト証明書の準備ができていないか、無効です。"
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 がコピーされました。"
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "パブリック ペアリング JSON がコピーされました。"
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 には、トリミング後に正確に 64 個の 16 進文字が含まれている必要があります。"
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256を貼り付けました。独立した比較が引き続き必要です。"
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "プレビュー: {name} |ノードID: {id} |役割: {role} | OS: {os}\nJSON から計算された証明書のフィンガープリント:\n{hash}\n未確認のアドレスの提案: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "パブリックローカル .json ファイルを読み取り用に開くことができませんでした。"
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "クリップボードが空か、使用できません。もう一度試すか、ペアリング ファイルを使用してください。"
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "ペアリング"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "ホストとジョブ"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "選択した IP をホワイトリストに追加します…"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "ローカルで正確なピア IP を許可します"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "この直接到達可能なプライベート IP のみを /32 として追加します。これによりファイアウォール ルールは変更されず、ホストは有効になりません。"
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "このIPを許可します"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "直接到達可能なプライベート LAN IP とホワイトリスト内のスペースが必要です。"
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "構成が変更されたか、更新が保留されています。現在の状態を確認して再試行してください。"
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "変更を検証し、アトミックに適用します。"
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "ホストが保存されました。 IP はまだ許可されていません。 [ホストとジョブ] でローカルに正確な IP を許可します。"
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "ピア編集では他の TLS セッションが保持されます。グローバル ネットワークを編集すると、セッションが再起動される場合があります。"
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP がホワイトリストまたは直接 LAN ルートによってブロックされています"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "接続されている互換性のあるワーカーを選択します。"
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "ペアリングファイルを保存します…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "パブリックペアリングファイルが保存されました: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "ペアリングファイルを安全に保存できませんでした。書き込み可能なフォルダーと .json ファイルを選択します。既存のファイルには上書きの確認が必要です。"
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "ペアリングファイルを置き換えますか?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "ファイル「{name}」は既に存在します。現在の公開ペアリング カードと置き換えますか?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "交換"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "確認されたホストロールまたはパブリックペアリングカードが変更されました。保存ダイアログを再度開きます。"
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ クラスター"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "クラスターホストトラック"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "ワーカーを選択してください"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "自動選択"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "ローカルで実行"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "ワーカー"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "接続されました"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "オフライン"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "ワーカーが利用できません。保存された割り当ては保存されます。別のワーカーを選択するか、ローカルで明示的に実行します。"
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "オフラインソースファイル解析"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "ソースファイルをローカルで解析します"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "保存されたプロジェクトをオフラインでレンダリングします…"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "ジョブステータス"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "ホストとジョブを開く"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "オフライン タスク用のクラスター ホストを選択してください…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "ホスト割り当てなし – ローカル"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "オフライン ジョブはまだありません。右クリックしてすべてのジョブを検査します。"
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "エラー"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "閉じる"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "オフライン ジョブは、ローカル マスターまたはスタンドアロン モードでのみ送信できます。"
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "ホスト トラックは現在のプロジェクトに属していません。"
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2ジョブが拒否されました。ワーカー、ロール、リソース、またはキューを確認します。"
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 結果が検証されました。分析ではソース ファイル全体が対象になります。クリップとオリジナルは変更されません。"
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "履歴結果: クリップは送信後に変更または削除されました。自動適用はありません。"
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "キューに登録されました"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "準備中"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "転送中"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "ランニング"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "完了しました"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "失敗しました"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "キャンセルされました"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "ワーカーが失われました"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "保留中の機能"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "認証されました"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "同期準備完了"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "コンピューティングに互換性がありません"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "クラスターマスタートラック"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "ワーカーマスタートラック"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "ホストサブミックス"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "リンク用のホストマスタートラックを提供します"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "提供されたホストマスタートラックをリンクします…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "マスターパラメータを使用します。以前の状態をローカルに保持します。"
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "新しいワーカーマスタートラックを作成します"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "パラメータのリンクを解除します (データを保持します)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "オートメーションレーンを開く"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "子トラックを折りたたむ"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "トラックの色"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "共有レベル: 0 dB = 1;ゲインはワーカー サブミックスで適用されます。"
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "ボリュームとオートメーションが同期されました"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "同期中"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "同期の競合 - ローカル ドラフトが保持される"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "ワーカーが切断されました – データは保持されます"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "パラメータリンクが無効です"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "ワーカーが利用できないか、このリンクがサポートされていません"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "接続されたピアは、必要なライブ/レンダリング機能をサポートしていません。"
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "このトラックのバインディングはまだ確認されていません。既存のバインディングが同期されています。新しいバインディングはワーカー上で受け入れられる必要があります。"
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "マスターとワーカーは異なるオーディオ エンジン リビジョンを使用します。両方のコンピューターで同じリリースのビルドを開始します。"
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "バインディングは有効ですが、ワーカーのオーディオ処理を開始できませんでした。ワーカーのプラグインと音源を確認してから、Live を再起動してください。"
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "リンクが変更されました – 再度選択してください"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "ローカル コントロール ジェスチャがアクティブ – 同期が待機しています"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "無効なパラメータリンクが拒否されました"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "保存されたホスト ID が一致しません"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "このホストの役割には使用できません"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "同時ホストリンク制限に達しました"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "競合を保持できません – 上書きがブロックされました"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "バージョン制限に達しました – 新しいリンクを作成します"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "ライブモードはまだ利用できません"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "レンダリングモード / オフライン"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "レンダリングが期限切れです"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "結合された MIDI/オーディオ トラック"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "ダブルクリック: ポイント · ドラッグ: 時間/値 · Shift-ドラッグ: 範囲 · Ctrl/Cmd+C/X/V: コピー/カット/ペースト"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "オフ"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "ライブ"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "レンダリング"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "クラスター再生"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – ダブルクリックでピアノロールが開きます"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "オーディオ"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "レンダリングが期限切れです"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "レンダリング {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "ライブバッファ {milliseconds} ミリ秒"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "この接続ではクラスター再生はまだ利用できません。"
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "処理が失敗しました – 既存のオーディオは保持されます。"
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "証明書からのリモート ホスト-LAN-IP / SHA-256 (独立した証明ではありません)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "証明書から計算された SHA-256 フィンガープリント"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "エクスポートする前に、現在の IPv4 アドレスを持つ使用可能な物理 LAN インターフェイスを選択します。"
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "ローカル物理 LAN インターフェイスを介した、このピア IP への直接ルートは存在しません。ピア IP とローカル ネットワークを確認してください。"
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "既存の Peer-IP/CIDR エントリが無効です。インポートする前に修正してください。既存のエントリは保存されます。"
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Peer-IP/CIDR リストがいっぱいです。必要な /32 提案を追加できません。既存のエントリは保存されます。"
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP - 権限はこのアプリセッションに適用されます"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "削除/破棄/上書きを許可する"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "フォルダーを追加..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "プロジェクトは、保存したインストゥルメント/プラグインをロードできます。新しいファイルの宛先は、選択したフォルダー内にある必要があります。シェルコマンドはありません。"
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "未保存のプロジェクトの破棄や既存のファイルの上書きなど、破壊的な MCP アクションの許可。"
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "フォルダーに外部プロジェクトと MIDI ファイルへのアクセスを許可する"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "ローカル Unix ソケットはこのユーザーのみをリッスンします。"
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "ローカルの名前付きパイプは、この Windows ユーザーをリッスンします。"
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI クライアントが MCP サーバーを起動します。永続的なプロセス モニターはありません。\nClients = 最近アクティブなローカル サーバー インスタンスであり、要求されたライブ接続ではありません。\nパーミッションの変更により、書き込みリースと古いリクエスト エポックが取り消されます。"
+    },
+    {
+      "key": "remote.feedback",
+      "text": "フィードバック"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "選択したホスト上のインスタンス |パラメータ、オートメーション、および状態のプリセット"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "ステートプリセット名"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "ターゲットホスト上でネイティブプラグインウィンドウを開きます。リモート画像/入力には明示的な許可が必要です。サポートされていないレンダラにはパラメータ コントロールを使用してください。"
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "ホスト/ソングのリビジョンが古くなっています。フィードバックを更新します。"
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "|パラメータコントロールは引き続き利用可能"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "リモートのリビジョンが変更されました。ドラフトはここに保存されます。リロードすると明示的に破棄されます。"
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "インポート中にホストが変更されました。下書きは保存されます。リロードすると破棄されます。"
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "オフライン - 読み取り専用"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "ホスト/承認待ち"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "マスター上でクラスタープロジェクトを開く"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "散開星団の歌"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "クローズクラスターソング"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "未保存の変更があります。次のプロジェクト参加者全員が一緒に切り替わります。"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "変更を破棄して続行します"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "参加者全員の破棄を確認"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "確認付き自動"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "保存された割り当てはソングに属します。新しいカップリングには選択が必要です。信頼は分離されたままです。"
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "割り当ての選択"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "割り当ての確認"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "選択中に曲が変更されました。カップリングを再度選択してください。"
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "信頼できるホストの場合は自動"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "新しいプラグインの確認付き自動"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "リモートウィンドウを自動的に開きます"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - ホストの選択"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "使用可能な認可されたクラスター ホストがありません"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "プロセス終了未確認"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "キャンセルが要求されました - 終了の確認"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "スキャンとプラグインのロードは独立した操作です。"
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "このトラックの下のオートメーションの表示/非表示"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "選択したマスターに自動バインディングの作成を許可します"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "すべての自動バインディング権限を取り消します"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "自動バインドが許可されていません: ワーカー上でローカルに許可します"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "読み取り専用"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "各書き込みを確認する"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "クライアントセッションごとにアクショングループを認可する"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "トラック/トランスポート"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / クリップ"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "ミキサー / オートメーション"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "インストゥルメント/プラグイン"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "クラスター"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "プロジェクト/ファイル"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "選択したセッションに対してチェックしたグループを許可します"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "選択したアクションを 1 回だけ許可します (60 秒)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "選択したアクションを拒否します"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP 接続: 読み取り専用"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP 接続: DAW 認証が必要です"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "|ホストを変更する"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "オフライン: 保存されたバインディングが保持されます"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "選択されたホスト: バインディング保留中"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "ホストが選択されました: ワーカー バスがありません"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "ローカルで承認された新しい自動バインディング"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "マスターオートメーション"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "バインディング保留中: ワーカーで手動で受け入れます"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "書き込みグループが許可されました"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "許可された書き込みグループがありません"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAWモード:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "ホストにクラスタへのアクセスが許可されていません"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "バインディングの競合: ワーカーのレビュー"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "MCP による完全な制御を許可する"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "起動時に自動接続します"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "以前に承認されたクラスターバインディングを自動的に復元します"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "保存権限"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "保存された現在の権限を取り消します"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "永続的許可は、このオペレーティング システム ユーザーの検証済みプログラムに適用されます。変更されたプログラム ファイルには新しい許可が必要です。ホストのアクセス許可は TLS ID にバインドされます。"
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "ペアリングされたマスターまたはワーカーを選択してください"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "フル コントロールを有効にして、最初に権限グループを選択します。"
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "権限は永続的に保存されます。"
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "保存されていません: 検証済みの書き込み可能なクライアントまたはペアリングされたホストを選択してください。"
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "現在および保存されている権限が取り消されました。クラスター制御が切断されました。自動接続が無効になっています。"
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "現在の権限が取り消されました。永続的な保存に失敗しました。再起動する前に再試行してください。"
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "プログラムのアイデンティティが検証されました"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "セッション許可のみ"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "保存済み: {clients} クライアント、{peers} ホスト"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "接続されました"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "切断されました"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS ID が認証されました"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "認証されていません"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – セッション許可と保存された権限"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "再起動時に保存された許可を復元します"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "このアプリセッションのみ。永続的な許可はまだ保存されていません"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "同期済み"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "クラスタバウンド"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "まだクラスタバインディングがありません"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "所有者が確認されました: ゲートウェイ {version}、権限グループ {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "ワーカー バインディングに対して 5 つの音楽グループすべてを許可します。ファイルのアクセス許可は個別のままです。"
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "インストゥルメントとサウンドフォントを編集する"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "選択したクライアントまたはホストに対して明示的に保存します。カタログ化されたインストゥルメントとプリセット（置換を含む）が可能です。ファイルシステムのパス、インストール、削除は個別に保護されます。"
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "このビューにはトラックが含まれていません。オーディオまたはMIDIトラックを追加します。"
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "このワーカーには確認済みプロジェクト状態のトラックがありません。ホームはマスターアレンジメントを示しています。クラスターホストトラックは別個のバインディングです。"
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "ワーカーの状態はロード中または未確認です。上記の接続と許可のステータスを確認してください。"
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "ワーカービュー: このホストのプロジェクト状態を確認しました。ホーム：ローカルマスター配置。クラスターホストトラック: マスター内の確認されたバインディングの投影。"
+    },
+    {
+      "key": "language.search",
+      "text": "名前またはロケールで言語を検索します"
+    },
+    {
+      "key": "language.none",
+      "text": "一致する言語がありません"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} にインストールされている言語"
+    },
+    {
+      "key": "language.local",
+      "text": "表示言語は、リモート ビューを含め、このインストールに対してローカルです。"
+    },
+    {
+      "key": "about.title",
+      "text": "OpenDAWについて"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "分散型デジタルオーディオワークステーション"
+    },
+    {
+      "key": "about.version",
+      "text": "製品バージョン"
+    },
+    {
+      "key": "about.build",
+      "text": "開発ビルド"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "このビルドでは提供されていません"
+    },
+    {
+      "key": "about.platform",
+      "text": "プラットフォーム"
+    },
+    {
+      "key": "about.languages",
+      "text": "利用可能な言語"
+    },
+    {
+      "key": "about.features",
+      "text": "つくる、並べる、つなげる"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "アレンジャーとピアノロールによるオーディオとMIDIの制作"
+    },
+    {
+      "key": "about.mixer",
+      "text": "ミキサー、トラックオートメーション、マスターオートメーション"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 インストゥルメントとエフェクト。 SF2/SF3 サウンドフォント"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Windows、Linux、macOS ホストにわたる分散処理"
+    },
+    {
+      "key": "about.remote",
+      "text": "明示的なターゲット-ホスト権限を使用した双方向リモート コントロール"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP インターフェイス、メトロノーム、トランスポート、中央再生ヘッドが続きます"
+    },
+    {
+      "key": "about.license_title",
+      "text": "ライセンスと承認"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 または商業用語。コンポーネント ライセンスでは、プロジェクト全体に再ライセンスが付与されるわけではありません。バンドルされたライセンス ファイルを参照してください。"
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). 完全なライセンス表記はパッケージに同梱されています。"
+    },
+    {
+      "key": "about.copy",
+      "text": "バージョンと診断をコピーします"
+    },
+    {
+      "key": "about.copied",
+      "text": "バージョンと診断がコピーされました。"
+    },
+    {
+      "key": "about.privacy",
+      "text": "診断には、ビルド、プラットフォーム、および言語の情報のみが含まれます。"
+    },
+    {
+      "key": "transport.metronome",
+      "text": "メトロノーム"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "クリック: ターゲットホスト"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "クリック: ミュート"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "このターゲット ホストのオーディオ出力でクリック音を再生します。ネットワーククリックやエクスポートはありません。他のホストを個別にミュートします。"
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "追従オン"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "追従オフ"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "追従を再開"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "再生ヘッドを中央に配置します。手動ナビゲーションの一時停止が続きます。ここで再開します。"
+    },
+    {
+      "key": "transport.tempo",
+      "text": "テンポ"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "プロジェクトのテンポ"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "再生ヘッドでテンポ マップがアクティブです。ベーステンポはロックされています。 MIDI ソング情報を参照してください。"
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "プロジェクトのベーステンポ。アクティブなテンポマップがありません"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "拍子記号の分子"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "拍子の分母"
+    },
+    {
+      "key": "transport.loop",
+      "text": "ループ"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "ループの有効化または無効化"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = 位置"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = 位置"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT およびシークは Bar:Beat:Tick、960 PPQ を使用します。"
+    },
+    {
+      "key": "transport.seconds",
+      "text": "秒"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "小節:ビート:ティック"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "時刻表示形式"
+    },
+    {
+      "key": "transport.playing",
+      "text": "遊ぶ"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "停止しました"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "オーディオ エンジンが閉じられました"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "同期済み"
+    },
+    {
+      "key": "transport.pending",
+      "text": "コマンド保留中"
+    },
+    {
+      "key": "transport.offline",
+      "text": "オフライン"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "競合"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "再同期中"
+    },
+    {
+      "key": "remote.reload",
+      "text": "リロード"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "アレンジメント"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "楽器"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "このリモートビューは読み取り専用です。"
+    },
+    {
+      "key": "menu.language",
+      "text": "言語"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "すべての言語を検索…"
+    },
+    {
+      "key": "view.groups",
+      "text": "グループ"
+    },
+    {
+      "key": "view.session",
+      "text": "セッション/シーン"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "サブミックスグループの作成"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI／オーディオ信号診断"
+    },
+    {
+      "key": "signal.scope",
+      "text": "オフラインコピー。MIDIデータと楽器の割り当ては変更されません。"
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "読み取り専用|音楽編集|制作|カスタム"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "承認済みフォルダーに新規ファイルを作成"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "既存のプロジェクトファイルを上書き"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "選択したクライアントの権限を取り消す"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI入力|楽器読み込み済み|プリセット有効|MIDI処理済み|楽器の音声|ミキサー音声|マスター音声|オーディオデバイス"
+    },
+    {
+      "key": "help.manual",
+      "text": "ユーザーマニュアル"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "ユーザーマニュアルが見つかりませんでした。\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "既定のビューアーでマニュアルを開けませんでした。\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "ドイツ語のマニュアルがないため、英語版を開きました。\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP セッションの無操作タイムアウト（分）"
+    }
+  ]
+}

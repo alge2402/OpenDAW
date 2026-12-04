@@ -1,0 +1,15 @@
+# Independent worker package reuses Foundation, JUCE core, protocol and TLS.
+# It has no dependency on devices, plugins, project files or an audio engine.
+set(JUCE_MODULES_ONLY ON CACHE BOOL "" FORCE)
+include("${PROJECT_SOURCE_DIR}/cmake/Juce.cmake")
+add_library(opendaw_protocol INTERFACE)
+target_sources(opendaw_protocol INTERFACE ${PROJECT_SOURCE_DIR}/src/bridge/ProtocolCore.cpp)
+target_include_directories(opendaw_protocol INTERFACE ${PROJECT_SOURCE_DIR}/src/bridge/include)
+target_compile_definitions(opendaw_protocol INTERFACE JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1 JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 NOMINMAX=1)
+target_link_libraries(opendaw_protocol INTERFACE juce::juce_core)
+include("${PROJECT_SOURCE_DIR}/cmake/Cluster.cmake")
+option(OPENDAW_CLUSTER_NATIVE_QA "Build headless C1 policy/TLS regressions alongside the worker" OFF)
+if(OPENDAW_CLUSTER_NATIVE_QA)
+    include(CTest)
+    add_subdirectory("${PROJECT_SOURCE_DIR}/tests/cluster-native" "${CMAKE_BINARY_DIR}/cluster-native")
+endif()

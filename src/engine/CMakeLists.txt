@@ -1,0 +1,28 @@
+# Vendored, unmodified MP3 decoder; no build-time fetch and no JUCE source patch.
+file(SHA256 "${PROJECT_SOURCE_DIR}/third_party/dr_libs/dr_mp3.h" opendaw_mp3_sha256)
+if(NOT opendaw_mp3_sha256 STREQUAL "f5c8020eeebb79877184432efdd2651f24869f5bb8f379d45450fd0aed1ee915")
+    message(FATAL_ERROR "Unexpected dr_mp3 source; verify the pinned dependency before building")
+endif()
+add_library(opendaw_sample_formats STATIC AudioFileDecoder.cpp AudioFileEncoder.cpp DjTrackStore.cpp DjNativeEffects.cpp AudioTags.cpp DjSession.cpp DjCollections.cpp DjPlaylistFile.cpp)
+target_include_directories(opendaw_sample_formats PRIVATE include ${PROJECT_SOURCE_DIR}/src/model/include)
+target_compile_definitions(opendaw_sample_formats PRIVATE JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0 JUCE_MODAL_LOOPS_PERMITTED=1 $<$<CONFIG:Debug>:JUCE_LOG_ASSERTIONS=1>)
+target_link_libraries(opendaw_sample_formats PRIVATE opendaw_model juce::juce_audio_formats juce::juce_graphics ${CMAKE_DL_LIBS})
+if(MSVC)
+    target_compile_options(opendaw_sample_formats PRIVATE /utf-8 /EHsc)
+endif()
+add_library(opendaw_engine STATIC Arranger.cpp OfflineSupport.cpp AudioExport.cpp AudioRecorder.cpp SampleStreaming.cpp SamplerSynth.cpp GraphSamplers.cpp ControlRuntime.cpp PluginGraph.cpp AudioEngine.cpp MixerRuntime.cpp RenderGraph.cpp GraphMidi.cpp MidiPlayback.cpp LiveMidi.cpp WaveFile.cpp GraphInstruments.cpp GraphSession.cpp SessionPlayback.cpp)
+target_link_libraries(opendaw_engine PUBLIC opendaw_model opendaw_instruments)
+find_package(Threads REQUIRED)
+target_link_libraries(opendaw_engine PRIVATE Threads::Threads)
+target_include_directories(opendaw_engine PUBLIC include)
+target_sources(opendaw_engine PRIVATE SoundFontSampleImport.cpp InstrumentPreview.cpp ClusterStream.cpp SignalDiagnosis.cpp)
+target_compile_features(opendaw_engine PUBLIC cxx_std_20)
+
+target_link_libraries(opendaw_engine PRIVATE opendaw_sample_formats)
+include("${PROJECT_SOURCE_DIR}/cmake/DjDependencies.cmake")
+add_library(opendaw_dj_stretch STATIC DjStretch.cpp)
+target_include_directories(opendaw_dj_stretch PRIVATE
+    "${PROJECT_SOURCE_DIR}/third_party/signalsmith-stretch/include"
+    "${PROJECT_SOURCE_DIR}/third_party/signalsmith-linear/include")
+target_sources(opendaw_engine PRIVATE DjEngine.cpp DjAnalysis.cpp DjEffects.cpp DjLibrary.cpp DjMixExport.cpp DjWorkspace.cpp DjAutomix.cpp)
+target_link_libraries(opendaw_engine PRIVATE opendaw_dj_stretch opendaw_audio_analysis)

@@ -1,0 +1,1072 @@
+# key|sr-Latn-RS|vi-VN|id-ID
+menu.file|Datoteka|Tệp|Berkas
+menu.edit|Uređivanje|Chỉnh sửa|Sunting
+menu.view|Prikaz|Hiển thị|Tampilan
+menu.tracks|Trake|Rãnh|Trek
+menu.clips|Klipovi|Đoạn|Klip
+menu.options|Opcije|Tùy chọn|Opsi
+menu.help|Pomoć|Trợ giúp|Bantuan
+menu.mode|Režim|Chế độ|Mode
+language.title|Jezik|Ngôn ngữ|Bahasa
+language.settings|Podešavanja / Jezik…|Cài đặt / Ngôn ngữ…|Pengaturan / Bahasa…
+language.hint|Jezik se odmah primenjuje i čuva za ovog korisnika.|Ngôn ngữ được áp dụng ngay và lưu cho người dùng này.|Bahasa langsung diterapkan dan disimpan untuk pengguna ini.
+language.saved|Jezik je sačuvan.|Đã lưu ngôn ngữ.|Bahasa disimpan.
+language.error|Jezik je aktivan; podešavanje nije moglo da se sačuva.|Ngôn ngữ đã được áp dụng; không thể lưu tùy chọn.|Bahasa aktif; preferensi tidak dapat disimpan.
+language.coverage|{translated} od {total} poruka|{translated} trong số {total} thông báo|{translated} dari {total} pesan
+common.open|Otvori…|Mở…|Buka…
+common.save|Sačuvaj|Lưu|Simpan
+common.save_as|Sačuvaj kao…|Lưu thành…|Simpan sebagai…
+common.cancel|Otkaži|Hủy|Batal
+common.close|Zatvori|Đóng|Tutup
+common.apply|Primeni|Áp dụng|Terapkan
+common.refresh|Osveži|Làm mới|Segarkan
+common.undo|Opozovi|Hoàn tác|Urungkan
+common.redo|Ponovi|Làm lại|Ulangi
+common.delete|Izbriši|Xóa|Hapus
+common.add|Dodaj|Thêm|Tambah
+common.remove|Ukloni|Loại bỏ|Singkirkan
+common.copy|Kopiraj|Sao chép|Salin
+common.paste|Nalepi|Dán|Tempel
+common.rename|Preimenuj|Đổi tên|Ganti nama
+common.name|Naziv|Tên|Nama
+common.title|Naslov|Tiêu đề|Judul
+common.enabled|Uključeno|Bật|Aktif
+common.disabled|Isključeno|Tắt|Nonaktif
+common.none|(nema)|(không có)|(tidak ada)
+common.automatic|Automatski|Tự động|Otomatis
+common.start|Pokreni|Bắt đầu|Mulai
+common.stop|Zaustavi|Dừng|Hentikan
+common.reset|Vrati na početno|Đặt lại|Atur ulang
+common.settings|Podešavanja|Cài đặt|Pengaturan
+common.preview|Pregled|Nghe thử|Pratinjau
+common.load|Učitaj|Nạp|Muat
+common.import|Uvezi|Nhập|Impor
+common.export|Izvezi|Xuất|Ekspor
+file.new|Nova pesma  Ctrl+N|Bài hát mới  Ctrl+N|Lagu baru  Ctrl+N
+file.open|Otvori…  Ctrl+O|Mở…  Ctrl+O|Buka…  Ctrl+O
+file.save|Sačuvaj  Ctrl+S|Lưu  Ctrl+S|Simpan  Ctrl+S
+file.import_midi|Uvezi MIDI datoteku…|Nhập tệp MIDI…|Impor berkas MIDI…
+file.export_midi0|Izvezi SMF tipa 0…|Xuất SMF loại 0…|Ekspor SMF tipe 0…
+file.export_midi1|Izvezi SMF tipa 1…|Xuất SMF loại 1…|Ekspor SMF tipe 1…
+file.metadata|Podaci o pesmi…|Thông tin bài hát…|Informasi lagu…
+file.export_audio|Izvezi zvuk…|Xuất âm thanh…|Ekspor audio…
+edit.undo|Opozovi  Ctrl+Z|Hoàn tác  Ctrl+Z|Urungkan  Ctrl+Z
+edit.redo|Ponovi  Ctrl+Y|Làm lại  Ctrl+Y|Ulangi  Ctrl+Y
+view.follow|Prati kursor reprodukcije|Theo dõi đầu phát|Ikuti kursor pemutaran
+view.follow_paused|Prati kursor reprodukcije (pauzirano – nastavi)|Theo dõi đầu phát (tạm dừng – tiếp tục)|Ikuti kursor pemutaran (dijeda – lanjutkan)
+view.margin|Praćenje: desna margina|Theo dõi: lề phải|Ikuti: margin kanan
+view.mixer|Prikaži mikser|Hiện bộ trộn|Tampilkan mixer
+view.compact|Sažeti mikser|Bộ trộn thu gọn|Mixer ringkas
+view.expanded|Prošireni mikser|Bộ trộn mở rộng|Mixer diperluas
+view.automation|Uredi automatizaciju trake…|Chỉnh sửa tự động hóa rãnh…|Sunting otomatisasi trek…
+view.workspace|Radni prostor|Không gian làm việc|Ruang kerja
+view.classic|Klasični|Cổ điển|Klasik
+view.arranger_play|Aktiviraj reprodukciju aranžmana|Bật phát bản phối|Aktifkan pemutaran aransemen
+view.session_stop|Zaustavi klipove sesije|Dừng các đoạn trong phiên|Hentikan klip sesi
+view.master|Glavna traka u aranžeru|Rãnh tổng trong trình phối|Trek master di pengaransemen
+view.mixer_visible|Mikser je vidljiv|Bộ trộn đang hiển thị|Mixer terlihat
+view.piano|Otvori klavirski editor|Mở trình sửa nốt dạng piano|Buka editor piano roll
+view.back|Pređi na radni prostor|Chuyển về không gian làm việc|Beralih ke ruang kerja
+track.add_audio|Napravi audio-traku|Tạo rãnh âm thanh|Buat trek audio
+track.add_midi|Napravi MIDI traku|Tạo rãnh MIDI|Buat trek MIDI
+track.rename|Uredi naziv trake|Sửa tên rãnh|Sunting nama trek
+track.delete|Izbriši traku|Xóa rãnh|Hapus trek
+clip.add|Napravi MIDI klip|Tạo đoạn MIDI|Buat klip MIDI
+clip.copy|Kopiraj klip|Sao chép đoạn|Salin klip
+clip.copy_shortcut|Kopiraj klip  Ctrl+D|Sao chép đoạn  Ctrl+D|Salin klip  Ctrl+D
+clip.delete|Izbriši klip|Xóa đoạn|Hapus klip
+clip.left|Pomeri ulevo za jedan udar|Dịch sang trái một phách|Geser satu ketukan ke kiri
+clip.right|Pomeri udesno za jedan udar|Dịch sang phải một phách|Geser satu ketukan ke kanan
+clip.shorten|Skrati za jedan udar|Rút ngắn một phách|Pendekkan satu ketukan
+clip.lengthen|Produži za jedan udar|Kéo dài một phách|Perpanjang satu ketukan
+clip.independent|Odvoji instancu obrasca|Tách độc lập phiên bản mẫu|Jadikan instans pola mandiri
+clip.link|Poveži sa obrascem|Liên kết với mẫu|Tautkan ke pola
+piano.select_all|Izaberi sve note|Chọn tất cả nốt|Pilih semua not
+piano.select_shortcut|Izaberi sve note  Ctrl+A|Chọn tất cả nốt  Ctrl+A|Pilih semua not  Ctrl+A
+piano.copy|Kopiraj note  Ctrl+C|Sao chép nốt  Ctrl+C|Salin not  Ctrl+C
+piano.paste|Nalepi note  Ctrl+V|Dán nốt  Ctrl+V|Tempel not  Ctrl+V
+piano.delete|Izbriši note  Del|Xóa nốt  Del|Hapus not  Del
+piano.quantize|Kvantizuj note  Q|Lượng tử hóa nốt  Q|Kuantisasi not  Q
+piano.up|Transponuj note naviše za polustepen|Chuyển nốt lên một bán cung|Transposisikan not naik satu semiton
+piano.down|Transponuj note naniže za polustepen|Chuyển nốt xuống một bán cung|Transposisikan not turun satu semiton
+midi.information|MIDI podaci o pesmi…|Thông tin MIDI của bài hát…|Informasi MIDI lagu…
+midi.markers|Markeri pesme…|Dấu mốc bài hát…|Penanda lagu…
+audio.import|Uvezi audio-datoteku…|Nhập tệp âm thanh…|Impor berkas audio…
+audio.record_planned|Snimanje zvuka (planirano)|Ghi âm (dự kiến)|Rekam audio (direncanakan)
+plugins.instruments|Instrumenti / SoundFont banke…|Nhạc cụ / SoundFont…|Instrumen / SoundFont…
+plugins.master_fx|Uredi insert efekte glavnog kanala|Sửa hiệu ứng chèn kênh tổng|Sunting efek sisipan master
+plugins.browser|VST3 preglednik / skeniranje / instrumenti…|Duyệt VST3 / quét / nhạc cụ…|Peramban VST3 / pemindaian / instrumen…
+options.audio|Audio-uređaji…|Thiết bị âm thanh…|Perangkat audio…
+options.ai|AI / MCP i priprema klastera…|AI / MCP và chuẩn bị cụm máy…|AI / MCP dan persiapan klaster…
+help.diagnostics|Dijagnostika sistema…|Chẩn đoán hệ thống…|Diagnostik sistem…
+help.about|O programu OpenDAW…|Giới thiệu OpenDAW…|Tentang OpenDAW…
+mixer.edit|Uredi…|Chỉnh sửa…|Sunting…
+mixer.no_slots|(nema mesta)|(không có khe)|(tidak ada slot)
+mixer.inserts|Inserti (metapodaci)|Hiệu ứng chèn (siêu dữ liệu)|Sisipan (metadata)
+mixer.eq_planned|EQ / slanja: planirano|EQ / gửi tín hiệu: dự kiến|EQ / pengiriman: direncanakan
+mixer.volume_reset|Postavi jačinu na 0 dB|Đặt âm lượng về 0 dB|Atur volume ke 0 dB
+mixer.automation|Automatizacija u aranžeru|Tự động hóa trong trình phối|Otomatisasi di pengaransemen
+mixer.insert_metadata|Uredi metapodatke inserta|Sửa siêu dữ liệu hiệu ứng chèn|Sunting metadata sisipan
+mixer.reset_peak|Poništi zadržavanje klipovanja / vrha|Đặt lại chỉ báo quá mức / đỉnh|Atur ulang penahan kliping / puncak
+mixer.track_colour|Boja trake|Màu rãnh|Warna trek
+mixer.learn_volume|MIDI učenje: jačina|Học MIDI: âm lượng|Pelajari MIDI: volume
+mixer.learn_pan|MIDI učenje: panorama|Học MIDI: cân bằng trái phải|Pelajari MIDI: panorama
+audio.output|Audio-izlaz|Đầu ra âm thanh|Keluaran audio
+audio.input|Audio-ulaz|Đầu vào âm thanh|Masukan audio
+audio.output_channels|Izlazni kanali|Kênh đầu ra|Kanal keluaran
+audio.input_channels|Ulazni kanali|Kênh đầu vào|Kanal masukan
+audio.rate|Frekvencija uzorkovanja (Hz)|Tần số lấy mẫu (Hz)|Laju sampel (Hz)
+audio.buffer|Bafer (uzorci)|Bộ đệm (mẫu)|Penyangga (sampel)
+audio.start_engine|Pokreni audio-pogon|Khởi động bộ máy âm thanh|Jalankan mesin audio
+audio.stop_engine|Zaustavi audio-pogon|Dừng bộ máy âm thanh|Hentikan mesin audio
+audio.no_input|Isključeno (bez ulaza)|Tắt (không có đầu vào)|Nonaktif (tanpa masukan)
+keyboard.mode|Klavijatura / DAW|Bàn phím đàn / DAW|Keyboard / DAW
+keyboard.no_midi|Nema MIDI hardvera|Không có phần cứng MIDI|Tidak ada perangkat keras MIDI
+keyboard.port_error|MIDI port nije mogao da se otvori. Izaberite muzički port umesto DAW porta.|Không thể mở cổng MIDI. Chọn cổng nhạc thay vì cổng DAW.|Port MIDI tidak dapat dibuka. Pilih port musik, bukan port DAW.
+keyboard.stopped|Zaustavljeno|Đã dừng|Dihentikan
+keyboard.chord_none|Akord: --|Hợp âm: --|Akor: --
+keyboard.running|Pratnja se reprodukuje|Đang phát phần đệm|Pengiring sedang diputar
+keyboard.sync_ready|Sinhronizovano pokretanje spremno|Sẵn sàng bắt đầu đồng bộ|Mulai sinkron siap
+style.editor|Editor stilova…|Trình sửa điệu nhạc…|Editor gaya…
+style.root|Osnovni ton|Âm chủ|Nada dasar
+style.third|Terca|Quãng ba|Terts
+style.fifth|Kvinta|Quãng năm|Kuint
+style.seventh|Septima|Quãng bảy|Septim
+style.octave|Oktava|Quãng tám|Oktaf
+style.chromatic|Hromatski|Nửa cung|Kromatis
+style.bar|Takt|Ô nhịp|Birama
+style.own_part|Sopstvena deonica|Phần riêng|Bagian sendiri
+style.pattern_copied|Obrazac je kopiran|Đã sao chép mẫu|Pola disalin
+style.pattern_edited|Obrazac je izmenjen|Đã sửa mẫu|Pola disunting
+style.preview_started|Pregled je pokrenut|Đã bắt đầu nghe thử|Pratinjau dimulai
+style.project_changed|Projekat je promenjen: zatvorite i ponovo otvorite editor.|Dự án đã thay đổi: đóng rồi mở lại trình sửa.|Proyek berubah: tutup dan buka kembali editor.
+style.wait_engine|Čeka se audio-pogon/graf. Proverite audio-podešavanja; Zaustavi otkazuje.|Đang chờ bộ máy/sơ đồ âm thanh. Kiểm tra cài đặt âm thanh; Dừng để hủy.|Menunggu mesin/graf audio. Periksa pengaturan audio; Hentikan untuk membatalkan.
+export.title|Izvoz zvuka – glavni miks / odvojene trake|Xuất âm thanh – bản trộn tổng / rãnh riêng|Ekspor audio – campuran master / stem
+export.song|Cela pesma|Toàn bộ bài hát|Seluruh lagu
+export.between|Između IN i OUT|Giữa IN và OUT|Antara IN dan OUT
+export.range|Opseg izvoza|Khoảng xuất|Rentang ekspor
+export.scope|Obuhvat izvoza|Phạm vi xuất|Cakupan ekspor
+export.master|Glavni miks|Bản trộn tổng|Campuran master
+export.stems|Odvojene trake|Các rãnh riêng|Trek terpisah (stem)
+export.tail|Dodatni rep efekta (sekunde)|Đuôi hiệu ứng bổ sung (giây)|Ekor efek tambahan (detik)
+export.flac|FLAC kompresija|Nén FLAC|Kompresi FLAC
+export.format|Audio-format|Định dạng âm thanh|Format audio
+export.channels|Kanali za izvoz|Kênh xuất|Kanal ekspor
+export.no_encoder|MP3 (nedostaje enkoder)|MP3 (thiếu bộ mã hóa)|MP3 (encoder tidak tersedia)
+export.all_tracks|Sve trake|Tất cả rãnh|Semua trek
+export.selected_tracks|Izabrane trake|Các rãnh đã chọn|Trek terpilih
+export.track_selection|Izbor traka za odvojeni izvoz|Chọn rãnh để xuất riêng|Pemilihan trek stem
+export.processing|Obrada odvojenih traka|Xử lý rãnh riêng|Pemrosesan stem
+export.extension_error|Ekstenzija datoteke ne odgovara formatu izvoza.|Phần mở rộng tệp không khớp định dạng xuất.|Ekstensi berkas tidak cocok dengan format ekspor.
+export.exists|Odredište postoji. Izaberite nov naziv datoteke ili fascikle.|Đích đã tồn tại. Chọn tên tệp hoặc thư mục mới.|Tujuan sudah ada. Pilih nama berkas atau folder baru.
+export.preparing|Priprema izvoza…|Đang chuẩn bị xuất…|Menyiapkan ekspor…
+export.no_title|Pesma nema naslov|Bài hát chưa có tiêu đề|Lagu tanpa judul
+export.select_first|Najpre izaberite bar jednu traku za izvoz.|Trước tiên hãy chọn ít nhất một rãnh để xuất riêng.|Pilih setidaknya satu trek stem terlebih dahulu.
+metadata.artist|Izvođač|Nghệ sĩ|Artis
+metadata.album|Album|Album|Album
+metadata.genre|Žanr|Thể loại|Genre
+metadata.year|Godina|Năm|Tahun
+metadata.comment|Komentar|Bình luận|Komentar
+metadata.composer|Kompozitor|Nhạc sĩ sáng tác|Komponis
+metadata.copyright|Autorska prava|Bản quyền|Hak cipta
+transport.play|Reprodukuj|Phát|Putar
+transport.record|Snimi|Ghi|Rekam
+transport.previous_marker|Prethodni marker|Dấu mốc trước|Penanda sebelumnya
+transport.next_marker|Sledeći marker|Dấu mốc tiếp theo|Penanda berikutnya
+transport.add_marker|Dodaj marker|Thêm dấu mốc|Tambah penanda
+transport.invalid_region|Nevažeći IN/OUT: Takt:Udar:Tik|IN/OUT không hợp lệ: Ô nhịp:Phách:Tick|IN/OUT tidak valid: Birama:Ketukan:Tick
+automation.volume|Jačina|Âm lượng|Volume
+automation.pan|Panorama|Cân bằng trái phải|Panorama
+automation.read|Čitanje|Đọc|Baca
+automation.write|Upis|Ghi|Tulis
+fx.bypass|Zaobiđi|Bỏ qua hiệu ứng|Lewati efek
+fx.empty|Prazno|Trống|Kosong
+fx.move_up|Pomeri nagore|Di chuyển lên|Geser ke atas
+fx.move_down|Pomeri nadole|Di chuyển xuống|Geser ke bawah
+fx.editor|Otvori editor|Mở trình sửa|Buka editor
+plugins.scan|Skeniraj|Quét|Pindai
+plugins.search|Pretraži|Tìm kiếm|Cari
+plugins.instrument|Instrument|Nhạc cụ|Instrumen
+plugins.vendor|Proizvođač|Nhà cung cấp|Vendor
+plugins.status|Stanje|Trạng thái|Status
+plugins.path|Putanja|Đường dẫn|Jalur
+plugins.error|Greška|Lỗi|Kesalahan
+plugins.scan_cancel|Otkaži skeniranje|Hủy quét|Batalkan pemindaian
+common.new|Novo|Mới|Baru
+common.duplicate|Udvostruči|Nhân đôi|Duplikat
+common.all|Sve|Tất cả|Semua
+common.description|Opis|Mô tả|Deskripsi
+common.category|Kategorija|Danh mục|Kategori
+common.author|Autor|Tác giả|Penulis
+keyboard.zone_active|Zona je uključena|Bật vùng|Zona aktif
+keyboard.add_zone|+ Zona|+ Vùng|+ Zona
+keyboard.remove_zone|Ukloni zonu|Xóa vùng|Hapus zona
+keyboard.learn_split|Nauči tačku podele|Học điểm chia|Pelajari titik pemisah
+keyboard.record_zone|Pripremi zonu za snimanje|Chuẩn bị ghi vùng|Siapkan perekaman zona
+keyboard.refresh_midi|Osveži MIDI|Làm mới MIDI|Segarkan MIDI
+keyboard.low|Najniža nota (uključena)|Nốt thấp nhất (bao gồm)|Not terendah (termasuk)
+keyboard.high|Najviša nota (uključena)|Nốt cao nhất (bao gồm)|Not tertinggi (termasuk)
+keyboard.semitones|Polustepeni|Bán cung|Semiton
+keyboard.velocity_low|Najmanja jačina udara|Lực đánh tối thiểu|Kekuatan pukulan minimum
+keyboard.velocity_high|Najveća jačina udara|Lực đánh tối đa|Kekuatan pukulan maksimum
+keyboard.fixed_velocity|Fiksna jačina udara|Lực đánh cố định|Kekuatan pukulan tetap
+keyboard.input_channel|Ulaz 0=Svi|Đầu vào 0=Tất cả|Masukan 0=Semua
+keyboard.output_channel|Izlaz 0=Prati ulaz|Đầu ra 0=Theo đầu vào|Keluaran 0=Ikuti masukan
+keyboard.split_note|MIDI nota podele|Nốt MIDI chia vùng|Not MIDI pemisah
+keyboard.velocity_curve|Kriva jačine udara|Đường cong lực đánh|Kurva kekuatan pukulan
+keyboard.linear|Linearno|Tuyến tính|Linear
+keyboard.soft|Blago|Nhẹ|Lembut
+keyboard.hard|Snažno|Mạnh|Kuat
+keyboard.fixed|Fiksno|Cố định|Tetap
+keyboard.zone_name|Naziv zone|Tên vùng|Nama zona
+keyboard.zones|Zone instrumenata (do četiri)|Vùng nhạc cụ (tối đa bốn)|Zona instrumen (hingga empat)
+keyboard.hold|Zadrži poslednji akord|Giữ hợp âm cuối|Tahan akor terakhir
+keyboard.release_stop|Zaustavi pri otpuštanju|Dừng khi nhả phím|Hentikan saat dilepas
+keyboard.start_intro|Počni uvodom|Bắt đầu bằng đoạn dạo|Mulai dengan intro
+keyboard.sync_default|Sinhronizovano pokretanje kada je uključeno|Bắt đầu đồng bộ khi bật|Mulai sinkron saat diaktifkan
+keyboard.load_style|Učitaj stil|Nạp điệu nhạc|Muat gaya
+keyboard.style_file|Datoteka stila…|Tệp điệu nhạc…|Berkas gaya…
+keyboard.new_tracks|Nove trake pratnje|Rãnh đệm mới|Trek pengiring baru
+keyboard.style_tempo|Tempo stila|Nhịp độ điệu nhạc|Tempo gaya
+keyboard.record_performance|Snimi izvođenje|Ghi phần biểu diễn|Rekam permainan
+keyboard.stop_recording|Zaustavi snimanje|Dừng ghi|Hentikan perekaman
+keyboard.commit_take|Sačuvaj u MIDI klipove|Lưu vào các đoạn MIDI|Simpan ke klip MIDI
+keyboard.discard_take|Odbaci snimak|Loại bỏ lần ghi|Buang rekaman
+keyboard.edit_style|Uredi stil…|Sửa điệu nhạc…|Sunting gaya…
+style.name|Naziv stila|Tên điệu nhạc|Nama gaya
+style.section|Odeljak|Đoạn nhạc|Bagian
+style.part|Deonica pratnje|Phần đệm|Bagian pengiring
+style.bars|Taktovi|Ô nhịp|Birama
+style.channel|MIDI kanal|Kênh MIDI|Kanal MIDI
+style.register|Registar|Âm vực|Register
+style.low|Najniža nota|Nốt thấp nhất|Not terendah
+style.high|Najviša nota|Nốt cao nhất|Not tertinggi
+style.target_volume|Ciljna jačina|Âm lượng đích|Volume tujuan
+style.target_pan|Ciljna panorama|Cân bằng trái phải đích|Panorama tujuan
+style.target_instrument|Ciljni instrument|Nhạc cụ đích|Instrumen tujuan
+style.transition|Prelaz|Chuyển đoạn|Transisi
+style.next_section|Sledeći odeljak|Đoạn tiếp theo|Bagian berikutnya
+style.grid|Mreža|Lưới|Kisi
+style.test_chord|Probni akord|Hợp âm thử|Akor uji
+style.note_velocity|Jačina udara note|Lực đánh nốt|Kekuatan pukulan not
+style.octave_register|Oktavni registar|Âm vực theo quãng tám|Register oktaf
+style.chromatic_range|Hromatski 0–11|Nửa cung 0–11|Kromatis 0–11
+style.change_grid|Promeni mrežu|Đổi lưới|Ubah kisi
+style.harmonic_role|Harmonska uloga|Vai trò hòa âm|Peran harmoni
+style.part_active|Deonica je uključena|Bật phần nhạc|Bagian aktif
+style.allow_chromatic|Izričito dozvoli hromatske note|Cho phép rõ ràng các nốt ngoài hợp âm|Izinkan not kromatis secara eksplisit
+style.listen|Preslušaj|Nghe thử|Dengarkan
+style.apply_tempo|Primeni tempo stila|Áp dụng nhịp độ điệu nhạc|Terapkan tempo gaya
+style.auto_transition|Automatski (glavni deo / kraj)|Tự động (phần chính / kết)|Otomatis (utama / akhir)
+style.repeat|Ponovi odeljak|Lặp lại đoạn|Ulangi bagian
+style.editor_heading|Klavijatura > Editor stilova|Bàn phím đàn > Trình sửa điệu nhạc|Keyboard > Editor gaya
+style.format_prefix|Format stila |Định dạng điệu nhạc |Format gaya 
+style.bar_prefix|Takt |Ô nhịp |Birama 
+export.metadata|Uredi metapodatke…|Sửa siêu dữ liệu…|Sunting metadata…
+export.cover|Izaberi omot…|Chọn ảnh bìa…|Pilih sampul…
+export.cancel|Otkaži izvoz|Hủy xuất|Batalkan ekspor
+export.near_realtime|Renderuj približno u realnom vremenu (kompatibilnost dodataka)|Kết xuất gần thời gian thực (tương thích trình cắm)|Render mendekati waktu nyata (kompatibilitas plugin)
+export.mute_solo|Primeni utišavanje/solo iz projekta|Áp dụng tắt tiếng/solo của dự án|Terapkan bisu/solo proyek
+export.dry|Suvo: instrument/klip, bez obrade trake ili glavnog kanala|Âm khô: nhạc cụ/đoạn, không xử lý rãnh hoặc kênh tổng|Kering: instrumen/klip, tanpa pemrosesan trek atau master
+export.track_fx|Inserti trake, mikser i automatizacija; bez glavnog kanala (podrazumevano)|Hiệu ứng chèn, bộ trộn và tự động hóa của rãnh; không qua kênh tổng (mặc định)|Sisipan trek, mixer dan otomatisasi; tanpa master (bawaan)
+export.master_fx|Obrada trake i glavnog kanala za svaku odvojenu traku|Xử lý rãnh và kênh tổng cho từng rãnh xuất riêng|Pemrosesan trek dan master per stem
+metadata.album_artist|Izvođač albuma|Nghệ sĩ album|Artis album
+metadata.date|Datum / godina|Ngày / năm|Tanggal / tahun
+metadata.track_number|Broj numere|Số bài|Nomor trek
+metadata.disc_number|Broj diska|Số đĩa|Nomor cakram
+metadata.choose_cover|Izaberi omot…|Chọn ảnh bìa…|Pilih sampul…
+metadata.clear_cover|Ukloni omot|Xóa ảnh bìa|Hapus sampul
+transport.marker_list|Spisak markera|Danh sách dấu mốc|Daftar penanda
+transport.selection_region|Izbor = Opseg|Vùng chọn = Vùng phát|Pilihan = Wilayah
+plugins.my_presets|Moji predlošci instrumenata|Thiết lập nhạc cụ của tôi|Preset instrumen saya
+plugins.full_scan|Ponovo potpuno skeniraj sve|Quét lại toàn bộ|Pindai ulang semua sepenuhnya
+plugins.favourites|Samo omiljeni|Chỉ mục yêu thích|Hanya favorit
+plugins.as_instrument|Kao instrument|Làm nhạc cụ|Sebagai instrumen
+plugins.enabled|Dodatak je uključen|Bật trình cắm|Plugin aktif
+plugins.scan_default|Skeniraj podrazumevane i sačuvane fascikle|Quét thư mục mặc định và đã lưu|Pindai folder bawaan dan tersimpan
+plugins.folder|Fascikla…|Thư mục…|Folder…
+plugins.scan_path|Putanja za skeniranje|Đường dẫn quét|Jalur pemindaian
+plugins.rescan|Ponovo skeniraj stavku|Quét lại mục|Pindai ulang entri
+plugins.favourite|Omiljeni|Yêu thích|Favorit
+plugins.assign|Učitaj / dodeli|Nạp / gán|Muat / tetapkan
+plugins.save_state|Sačuvaj stanje|Lưu trạng thái|Simpan status
+window.metadata|OpenDAW – Podaci o pesmi|OpenDAW – Thông tin bài hát|OpenDAW – Informasi lagu
+window.export|OpenDAW – Izvoz zvuka|OpenDAW – Xuất âm thanh|OpenDAW – Ekspor audio
+window.audio|OpenDAW – Audio-uređaji|OpenDAW – Thiết bị âm thanh|OpenDAW – Perangkat audio
+window.diagnostics|OpenDAW – Dijagnostika sistema|OpenDAW – Chẩn đoán hệ thống|OpenDAW – Diagnostik sistem
+arranger.name_hint|Naziv trake|Tên rãnh|Nama trek
+arranger.arm|Pripremi MIDI za snimanje|Chuẩn bị ghi MIDI|Siapkan perekaman MIDI
+piano.channel|Kanal|Kênh|Kanal
+piano.snap|Prijanjanje|Bám lưới|Lekatkan ke kisi
+piano.quantize_short|Kvant.|Lượng tử|Kuant.
+piano.add_bar|Klip + takt|Đoạn + ô nhịp|Klip + birama
+piano.controllers|Trake kontrolera|Làn điều khiển|Lajur pengontrol
+piano.title|Klavirski editor – editor MIDI nota|Piano Roll – Trình sửa nốt MIDI|Piano Roll – Editor not MIDI
+style.double|Udvostruči obrazac|Nhân đôi mẫu|Gandakan pola
+style.quantize|Kvantizuj|Lượng tử hóa|Kuantisasi
+style.drum_map|Podesi mapiranje bubnjeva|Đặt ánh xạ trống|Atur pemetaan drum
+style.drum_lane|Prikaži traku bubnja|Hiện làn trống|Tampilkan lajur drum
+style.import_clip|Uvezi MIDI klip|Nhập đoạn MIDI|Impor klip MIDI
+style.source_note|Izvorna nota (GM), 0–127|Nốt nguồn (GM), 0–127|Not sumber (GM), 0–127
+style.destination_note|Ciljna nota u bubnjarskom VSTi, -1 = Isključeno|Nốt đích trong VSTi trống, -1 = Tắt|Not tujuan di VSTi drum, -1 = Nonaktif
+transport.meter|Mera|Số chỉ nhịp|Tanda birama
+automation.plugin|Automatizacija dodatka|Tự động hóa trình cắm|Otomatisasi plugin
+automation.values|Podesi vrednosti|Đặt giá trị|Atur nilai
+plugins.all_types|Sve vrste|Tất cả loại|Semua jenis
+plugins.instruments_type|Instrumenti|Nhạc cụ|Instrumen
+plugins.effects_type|Efekti|Hiệu ứng|Efek
+plugins.none_channel|Nema dodatka na ovom kanalu|Không có trình cắm trên kênh này|Tidak ada plugin di kanal ini
+plugins.choose_parameter|Izaberi parametar|Chọn tham số|Pilih parameter
+plugins.search_hint|Pronađi dodatak: naziv / proizvođač / kategorija|Tìm trình cắm: tên / nhà cung cấp / danh mục|Cari plugin: nama / vendor / kategori
+plugins.path_hint|Prilagođena VST3 fascikla ili pojedinačna .vst3 datoteka|Thư mục VST3 tùy chọn hoặc một tệp .vst3|Folder VST3 khusus atau satu berkas .vst3
+plugins.signature|Proveri potpis|Kiểm tra chữ ký|Periksa tanda tangan
+plugins.cache|Koristi keš|Dùng bộ nhớ đệm|Gunakan cache
+plugins.skipped|Preskočeno|Đã bỏ qua|Dilewati
+plugins.validate|Proveri dodatak|Xác thực trình cắm|Validasi plugin
+plugins.registry|Sačuvaj registar|Lưu sổ đăng ký|Simpan registri
+plugins.finalizing|Potvrdi završetak skeniranja|Xác nhận hoàn tất quét|Konfirmasi penyelesaian pemindaian
+plugins.completed|Završeno|Hoàn tất|Selesai
+plugins.cancelled|Otkazano|Đã hủy|Dibatalkan
+plugins.ready|Spremno|Sẵn sàng|Siap
+plugins.prepare|1/5 Pripremi zahtev|1/5 Chuẩn bị yêu cầu|1/5 Siapkan permintaan
+plugins.preflight|2/5 Izdvojena prethodna provera|2/5 Kiểm tra sơ bộ cô lập|2/5 Pemeriksaan awal terisolasi
+plugins.queued|3/5 Inicijalizacija je u redu čekanja|3/5 Khởi tạo đang chờ|3/5 Inisialisasi dalam antrean
+plugins.creating|3/5 Napravi i inicijalizuj dodatak|3/5 Tạo và khởi tạo trình cắm|3/5 Buat dan inisialisasi plugin
+plugins.graph_handoff|5/5 Dodaj u audio-graf|5/5 Thêm vào sơ đồ âm thanh|5/5 Tambahkan ke graf audio
+plugins.graph_ready|Završeno: audio-graf je objavljen|Hoàn tất: sơ đồ âm thanh đã được công bố|Selesai: graf audio dipublikasikan
+plugins.editor_start|Inicijalizuj prozor (sinhrono)|Khởi tạo cửa sổ (đồng bộ)|Inisialisasi jendela (sinkron)
+plugins.editor_ready|Prozor je spreman|Cửa sổ sẵn sàng|Jendela siap
+plugins.editor_failed|Inicijalizacija prozora nije uspela|Khởi tạo cửa sổ thất bại|Inisialisasi jendela gagal
+plugins.editor_cancelled|Inicijalizacija prozora je otkazana|Đã hủy khởi tạo cửa sổ|Inisialisasi jendela dibatalkan
+keyboard.chord_low|Donja granica akorda|Giới hạn dưới của hợp âm|Batas bawah akor
+keyboard.chord_high|Gornja granica akorda|Giới hạn trên của hợp âm|Batas atas akor
+keyboard.all_channels|MIDI kanal (0=Svi)|Kênh MIDI (0=Tất cả)|Kanal MIDI (0=Semua)
+keyboard.accompaniment_volume|Jačina pratnje|Âm lượng phần đệm|Volume pengiring
+keyboard.song_tempo|Tempo pesme|Nhịp độ bài hát|Tempo lagu
+window.instruments|OpenDAW – Instrumenti / SoundFont banke|OpenDAW – Nhạc cụ / SoundFont|OpenDAW – Instrumen / SoundFont
+window.style|OpenDAW editor stilova|Trình sửa điệu nhạc OpenDAW|Editor gaya OpenDAW
+file.save_dialog|Sačuvaj OpenDAW pesmu|Lưu bài hát OpenDAW|Simpan lagu OpenDAW
+file.open_dialog|Otvori OpenDAW pesmu|Mở bài hát OpenDAW|Buka lagu OpenDAW
+export.headings|Opseg / obuhvat izvoza|Khoảng / phạm vi xuất|Rentang / cakupan ekspor
+fx.name_hint|Naziv mesta|Tên khe|Nama slot
+fx.id_hint|Identifikator (metapodaci)|Định danh (siêu dữ liệu)|Pengenal (metadata)
+error.none|U redu|Đồng ý|Oke
+error.invalidTempo|Tempo mora biti između 20 i 400 BPM.|Nhịp độ phải nằm trong khoảng 20 đến 400 BPM.|Tempo harus antara 20 dan 400 BPM.
+error.batchTooLarge|Najviše 64 komande po paketu.|Tối đa 64 lệnh mỗi đợt.|Maksimal 64 perintah per kelompok.
+error.resultBufferTooSmall|Bafer rezultata je premali.|Bộ đệm kết quả quá nhỏ.|Penyangga hasil terlalu kecil.
+error.invalidName|Naziv: 1–128 UTF-8 bajtova, bez kontrolnih znakova.|Tên: 1–128 byte UTF-8, không có ký tự điều khiển.|Nama: 1–128 byte UTF-8, tanpa karakter kontrol.
+error.invalidTimeSignature|Mera: brojilac 1–32; imenilac 1, 2, 4, 8, 16 ili 32.|Số chỉ nhịp: tử số 1–32; mẫu số 1, 2, 4, 8, 16 hoặc 32.|Tanda birama: pembilang 1–32; penyebut 1, 2, 4, 8, 16 atau 32.
+error.invalidTrackKind|Nepoznata vrsta trake.|Loại rãnh không xác định.|Jenis trek tidak dikenal.
+error.trackNotFound|Traka nije pronađena.|Không tìm thấy rãnh.|Trek tidak ditemukan.
+error.clipNotFound|Klip nije pronađen.|Không tìm thấy đoạn.|Klip tidak ditemukan.
+error.midiTrackRequired|MIDI klipovi zahtevaju MIDI traku.|Đoạn MIDI cần có rãnh MIDI.|Klip MIDI memerlukan trek MIDI.
+error.invalidPosition|Nevažeća muzička pozicija.|Vị trí nhạc không hợp lệ.|Posisi musikal tidak valid.
+error.invalidLength|Dužina klipa mora biti pozitivna i stati u vremensku liniju.|Độ dài đoạn phải dương và nằm trong dòng thời gian.|Panjang klip harus positif dan muat dalam garis waktu.
+error.limitExceeded|Prekoračeno je ograničenje veličine projekta.|Đã vượt giới hạn kích thước dự án.|Batas ukuran proyek terlampaui.
+error.idExhausted|Nema više dostupnih identifikatora objekata.|Không còn ID đối tượng khả dụng.|ID objek tidak tersedia lagi.
+error.nothingToUndo|Nema radnje za opoziv.|Không có thao tác để hoàn tác.|Tidak ada tindakan untuk diurungkan.
+error.nothingToRedo|Nema radnje za ponavljanje.|Không có thao tác để làm lại.|Tidak ada tindakan untuk diulang.
+error.invalidPage|Nevažeća stranica: 1–128 stavki; pomeraj mora biti važeći.|Trang không hợp lệ: 1–128 mục; độ lệch phải hợp lệ.|Halaman tidak valid: 1–128 entri; offset harus valid.
+error.staleRevision|Pesma je promenjena. Osvežite i pokušajte ponovo.|Bài hát đã thay đổi. Làm mới rồi thử lại.|Lagu berubah. Segarkan lalu coba lagi.
+error.ioFailure|Projektna datoteka nije mogla da se pročita ili upiše.|Không thể đọc hoặc ghi tệp dự án.|Berkas proyek tidak dapat dibaca atau ditulis.
+error.invalidProject|Neispravan ili nedosledan OpenDAW projekat.|Dự án OpenDAW sai định dạng hoặc không nhất quán.|Proyek OpenDAW rusak atau tidak konsisten.
+error.unsupportedVersion|Nepodržana verzija formata projekta.|Phiên bản định dạng dự án không được hỗ trợ.|Versi format proyek tidak didukung.
+error.allocationFailure|Nedovoljno memorije; komanda nije primenjena.|Không đủ bộ nhớ; lệnh chưa được áp dụng.|Memori tidak cukup; perintah tidak diterapkan.
+error.internalFailure|Komanda je neočekivano otkazala.|Lệnh thất bại ngoài dự kiến.|Perintah gagal secara tidak terduga.
+error.invalidMixerParameter|Jačina: 0–2, panorama: -1–1, utišavanje/solo: 0 ili 1.|Âm lượng: 0–2, cân bằng: -1–1, tắt tiếng/solo: 0 hoặc 1.|Volume: 0–2, panorama: -1–1, bisu/solo: 0 atau 1.
+error.invalidAutomationPoint|Nevažeći parametar, vreme ili vrednost automatizacije.|Tham số, thời gian hoặc giá trị tự động hóa không hợp lệ.|Parameter, waktu atau nilai otomatisasi tidak valid.
+error.automationConflict|Tačka automatizacije već postoji na ovom tiku.|Đã có điểm tự động hóa tại tick này.|Titik otomatisasi sudah ada pada tick ini.
+error.pointNotFound|Tačka automatizacije nije pronađena.|Không tìm thấy điểm tự động hóa.|Titik otomatisasi tidak ditemukan.
+error.effectNotFound|Mesto metapodataka efekta nije pronađeno.|Không tìm thấy khe siêu dữ liệu hiệu ứng.|Slot metadata efek tidak ditemukan.
+error.invalidNote|Nevažeća nota: proverite visinu, vreme, dužinu, jačinu udara i kanal.|Nốt không hợp lệ: kiểm tra cao độ, thời gian, độ dài, lực đánh và kênh.|Not tidak valid: periksa nada, waktu, panjang, kekuatan pukulan dan kanal.
+error.noteNotFound|Nota nije pronađena u ovom klipu.|Không tìm thấy nốt trong đoạn này.|Not tidak ditemukan dalam klip ini.
+error.duplicateNoteId|Identifikator note se ponavlja u paketu.|ID nốt xuất hiện nhiều lần trong đợt.|ID not muncul lebih dari sekali dalam kelompok.
+error.invalidQuantization|Mreža kvantizacije je van važećeg opsega.|Lưới lượng tử hóa nằm ngoài phạm vi hợp lệ.|Kisi kuantisasi di luar rentang valid.
+error.busy|Red audio-poslova je pun.|Hàng đợi tác vụ âm thanh đã đầy.|Antrean tugas audio penuh.
+error.audioTrackRequired|Uvoz zvuka zahteva audio-traku.|Nhập âm thanh cần có rãnh âm thanh.|Impor audio memerlukan trek audio.
+error.invalidAudioFile|Audio-datoteka nije mogla da se dekodira.|Không thể giải mã tệp âm thanh.|Berkas audio tidak dapat didekodekan.
+error.engineUnavailable|Servis audio-uređaja nije dostupan.|Dịch vụ thiết bị âm thanh không khả dụng.|Layanan perangkat audio tidak tersedia.
+error.invalidMidiEvent|Nevažeći MIDI događaj.|Sự kiện MIDI không hợp lệ.|Peristiwa MIDI tidak valid.
+error.midiEventNotFound|MIDI događaj nije pronađen.|Không tìm thấy sự kiện MIDI.|Peristiwa MIDI tidak ditemukan.
+error.duplicateMidiEventId|Ponovljen identifikator MIDI događaja u paketu.|ID sự kiện MIDI trùng lặp trong đợt.|ID peristiwa MIDI duplikat dalam kelompok.
+error.invalidTempoMap|Nevažeća mapa tempa ili mere.|Bản đồ nhịp độ hoặc số chỉ nhịp không hợp lệ.|Peta tempo atau tanda birama tidak valid.
+error.invalidMidiFile|Oštećena MIDI datoteka.|Tệp MIDI bị hỏng.|Berkas MIDI rusak.
+error.unsupportedMidiFile|Nepodržana varijanta MIDI datoteke.|Biến thể tệp MIDI không được hỗ trợ.|Varian berkas MIDI tidak didukung.
+error.midiQuantizationFailure|Ciljni PPQ bi zaokružio notu na nultu dužinu.|PPQ đích sẽ làm tròn độ dài nốt về không.|PPQ tujuan akan membulatkan panjang not menjadi nol.
+error.patternNotFound|Obrazac nije pronađen.|Không tìm thấy mẫu.|Pola tidak ditemukan.
+error.groupNotFound|Grupa nije pronađena.|Không tìm thấy nhóm.|Grup tidak ditemukan.
+error.slotNotFound|Mesto zvuka nije pronađeno.|Không tìm thấy khe âm thanh.|Slot suara tidak ditemukan.
+error.instanceNotFound|Instanca obrasca nije pronađena.|Không tìm thấy phiên bản mẫu.|Instans pola tidak ditemukan.
+error.patternInUse|Obrazac/zvuk se još koristi. Najpre uklonite reference.|Mẫu/âm thanh vẫn đang được tham chiếu. Xóa các tham chiếu trước.|Pola/suara masih dirujuk. Hapus rujukan terlebih dahulu.
+error.invalidPattern|Nevažeća konfiguracija obrasca ili dodela zvuka.|Cấu hình mẫu hoặc gán âm thanh không hợp lệ.|Konfigurasi pola atau penetapan suara tidak valid.
+error.duplicateStep|Ponovljen korak u atomskom paketu.|Bước trùng lặp trong đợt nguyên tử.|Langkah duplikat dalam kelompok atomik.
+error.fontNotFound|Referenca na SoundFont nije pronađena.|Không tìm thấy tham chiếu SoundFont.|Rujukan SoundFont tidak ditemukan.
+error.fontInUse|SoundFont se koristi. Izričito ga uklonite uz sinusnu zamenu.|SoundFont đang được dùng. Gỡ rõ ràng với âm sin thay thế.|SoundFont sedang digunakan. Lepaskan secara eksplisit dengan pengganti sinus.
+error.invalidInstrument|Nevažeći instrument ili predložak.|Nhạc cụ hoặc thiết lập sẵn không hợp lệ.|Instrumen atau preset tidak valid.
+error.sceneNotFound|Scena nije pronađena.|Không tìm thấy cảnh.|Adegan tidak ditemukan.
+error.invalidScene|Nevažeća scena, dodela trake ili kvantizacija.|Cảnh, gán rãnh hoặc lượng tử hóa không hợp lệ.|Adegan, penetapan trek atau kuantisasi tidak valid.
+error.launchRejected|Pokretanje odbijeno: red je pun ili je revizija zastarela.|Từ chối khởi chạy: hàng đợi đầy hoặc bản sửa đổi đã cũ.|Peluncuran ditolak: antrean penuh atau revisi kedaluwarsa.
+error.invalidPlugin|Nevažeći VST3 opis ili dodela.|Mô tả hoặc gán VST3 không hợp lệ.|Deskripsi atau penetapan VST3 tidak valid.
+error.pluginNotFound|Mesto dodatka nije pronađeno.|Không tìm thấy khe trình cắm.|Slot plugin tidak ditemukan.
+error.unsupportedPluginBus|Podržane su samo mono/stereo glavne magistrale.|Chỉ hỗ trợ bus chính mono/stereo.|Hanya bus utama mono/stereo yang didukung.
+error.invalidPluginParameter|Parametar dodatka zahteva stabilan identifikator i vrednost od 0 do 1.|Tham số trình cắm cần ID ổn định và giá trị từ 0 đến 1.|Parameter plugin memerlukan ID stabil dan nilai dari 0 hingga 1.
+error.pluginUnavailable|Dodatak nedostaje, nije spreman ili host nije dostupan.|Trình cắm bị thiếu, chưa sẵn sàng hoặc máy chủ không khả dụng.|Plugin tidak ada, belum siap, atau host tidak tersedia.
+error.pluginStateInvalid|Stanje dodatka je preveliko ili oštećeno.|Trạng thái trình cắm quá lớn hoặc bị hỏng.|Status plugin terlalu besar atau rusak.
+error.invalidSoundFont|Nevažeća ili nepodržana SF2/SF3 datoteka. Postojeći instrument se zadržava.|Tệp SF2/SF3 không hợp lệ hoặc không được hỗ trợ. Giữ nguyên nhạc cụ hiện tại.|Berkas SF2/SF3 tidak valid atau tidak didukung. Instrumen yang ada dipertahankan.
+error.soundFontTooLarge|SoundFont premašuje 2 GiB manje 1 bajt. Koristite više manjih banaka.|SoundFont vượt quá 2 GiB trừ 1 byte. Hãy dùng nhiều bộ âm nhỏ hơn.|SoundFont melebihi 2 GiB dikurangi 1 byte. Gunakan beberapa bank yang lebih kecil.
+error.invalidPresetId|Nevažeći identifikator predloška.|ID thiết lập sẵn không hợp lệ.|ID preset tidak valid.
+error.presetNotFound|Predložak instrumenta nije pronađen.|Không tìm thấy thiết lập nhạc cụ.|Preset instrumen tidak ditemukan.
+error.operationCancelled|Radnja je otkazana.|Đã hủy thao tác.|Operasi dibatalkan.
+error.pluginIdentityMismatch|VST3 identifikator klase se ne podudara.|ID lớp VST3 không khớp.|ID kelas VST3 tidak cocok.
+error.invalidSamplerPreset|Predložak semplera je oštećen ili nevažeći.|Thiết lập bộ lấy mẫu bị hỏng hoặc không hợp lệ.|Preset sampler rusak atau tidak valid.
+error.unknown|Nepoznata greška.|Lỗi không xác định.|Kesalahan tidak dikenal.
+style.library_search|Pregledaj biblioteku stilova|Duyệt thư viện điệu nhạc|Jelajahi pustaka gaya
+style.no_midi|Nema MIDI klipa|Không có đoạn MIDI|Tidak ada klip MIDI
+style.chord|Akord|Hợp âm|Akor
+menu.tools|Alatke|Công cụ|Alat
+analyzer.menu|Audio i MIDI analizator…|Bộ phân tích âm thanh và MIDI…|Penganalisis audio dan MIDI…
+analyzer.title|Audio i MIDI analizator / merenja i muzički nalazi|Bộ phân tích âm thanh và MIDI / Phép đo và nhận định âm nhạc|Penganalisis audio dan MIDI / Pengukuran dan temuan musikal
+analyzer.audio|Analiziraj zvuk|Phân tích âm thanh|Analisis audio
+analyzer.midi|Analiziraj MIDI|Phân tích MIDI|Analisis MIDI
+analyzer.combined|Analiziraj oba|Phân tích cả hai|Analisis keduanya
+analyzer.external_button|Audio-datoteka…|Tệp âm thanh…|Berkas audio…
+analyzer.report_button|JSON izveštaj…|Báo cáo JSON…|Laporan JSON…
+analyzer.extra_master|Uključi glavni miks|Bao gồm bản trộn tổng|Sertakan campuran master
+analyzer.master_fx|Glavni efekti za svaku odvojenu traku|Hiệu ứng kênh tổng cho từng rãnh riêng|Efek master per stem
+analyzer.pitch|Procena visine jednoglasnog zvuka|Ước tính cao độ đơn âm|Estimasi nada monofonik
+analyzer.register|Podesi opseg nota|Đặt âm vực nốt|Atur rentang not
+analyzer.entire_song|Cela pesma: trake i glavni kanal|Toàn bộ bài hát: các rãnh và kênh tổng|Seluruh lagu: trek dan master
+analyzer.master_only|Samo glavni miks|Chỉ bản trộn tổng|Hanya campuran master
+analyzer.external_scope|Spoljna audio-datoteka|Tệp âm thanh ngoài|Berkas audio eksternal
+analyzer.key_auto|Automatski proceni tonalitet|Tự động ước tính giọng|Perkirakan tonalitas otomatis
+analyzer.minor| Mol| Thứ| Minor
+analyzer.major| Dur| Trưởng| Mayor
+analyzer.quantized|Kvantizovano vreme|Nhịp thời gian đã lượng tử hóa|Waktu terkuantisasi
+analyzer.human|Ljudski ritam|Nhịp thời gian biểu diễn tự nhiên|Waktu permainan manusia
+analyzer.free|Slobodan ritam|Nhịp thời gian tự do|Waktu bebas
+analyzer.tolerance|Tolerancija vremena (tikovi)|Dung sai thời gian (tick)|Toleransi waktu (tick)
+analyzer.midi_range|MIDI donja / gornja granica|MIDI thấp / cao|MIDI rendah / tinggi
+analyzer.all_categories|Sve kategorije|Tất cả danh mục|Semua kategori
+analyzer.level|Nivo|Mức tín hiệu|Level
+analyzer.frequencies|Frekvencije|Tần số|Frekuensi
+analyzer.harmony|Harmonija|Hòa âm|Harmoni
+analyzer.instrument_problems|Problemi sa instrumentima|Vấn đề nhạc cụ|Masalah instrumen
+analyzer.hints|Saveti|Gợi ý|Petunjuk
+analyzer.level_plot|Istorija nivoa|Lịch sử mức tín hiệu|Riwayat level
+analyzer.loudness_plot|Istorija glasnoće|Lịch sử độ lớn âm thanh|Riwayat kenyaringan
+analyzer.spectrum|Frekvencijski spektar|Phổ tần số|Spektrum frekuensi
+analyzer.stereo|Stereo-ravnoteža|Cân bằng stereo|Keseimbangan stereo
+analyzer.track_selection|Izbor traka: Ctrl / Shift|Chọn rãnh: Ctrl / Shift|Pemilihan trek: Ctrl / Shift
+analyzer.ready|Spremno. Izaberite opseg i opcije analize.|Sẵn sàng. Chọn khoảng và tùy chọn phân tích.|Siap. Pilih rentang dan opsi analisis.
+analyzer.not_reliable|nije pouzdano merljivo|không thể đo đáng tin cậy|tidak dapat diukur secara andal
+analyzer.readonly_info|Analiza ne menja note, instrumente, automatizaciju ni parametre miksa. Muzički nalazi su nesigurni predlozi.|Phân tích không thay đổi nốt, nhạc cụ, tự động hóa hoặc tham số trộn. Các nhận định âm nhạc chỉ là gợi ý chưa chắc chắn.|Analisis tidak mengubah not, instrumen, otomatisasi atau parameter campuran. Temuan musikal merupakan saran yang belum pasti.
+fx.add|Dodaj efekat|Thêm hiệu ứng|Tambah efek
+fx.replace|Zameni efekat|Thay hiệu ứng|Ganti efek
+midi_learn.reload|Ponovo učitaj|Nạp lại|Muat ulang
+mixer.layout|Sažeti / prošireni|Thu gọn / mở rộng|Ringkas / diperluas
+common.active|Uključeno|Đã bật|Diaktifkan
+automation.delete_point|Izbriši tačku|Xóa điểm|Hapus titik
+dj.mode|DJ|DJ|DJ
+dj.analyze|Analiziraj|Phân tích|Analisis
+dj.analyzing|Analiziranje BPM…|Đang phân tích BPM…|Menganalisis BPM…
+dj.manual_bpm|Ručno ispravi BPM|Chỉnh BPM thủ công|Koreksi BPM secara manual
+dj.bpm_manual|BPM je ručno podešen|BPM được đặt thủ công|BPM diatur manual
+dj.half_bpm|Prepolovi BPM|Giảm BPM một nửa|Bagi dua BPM
+dj.double_bpm|Udvostruči BPM|Tăng gấp đôi BPM|Gandakan BPM
+dj.tempo|Tempo|Nhịp độ|Tempo
+dj.tempo_mode|Režim tempa/visine tona|Chế độ nhịp độ/cao độ|Mode tempo/nada
+dj.varispeed|Brzina i visina tona|Tốc độ và cao độ|Kecepatan dan nada
+dj.preserve_pitch|Zadrži visinu tona|Giữ nguyên cao độ|Pertahankan nada
+dj.tempo_master|Glavni izvor tempa|Nguồn nhịp độ chính|Master tempo
+dj.sync|Sinhronizuj|Đồng bộ|Sinkronkan
+dj.sync_acquiring|Usklađivanje faze udara…|Đang căn pha phách…|Menyelaraskan fase ketukan…
+dj.grid_here|Ovde|Tại đây|Di sini
+dj.hot_cues|Brze tačke|Điểm đánh dấu nhanh|Titik cue cepat
+dj.hot_cue|Brza tačka {slot}|Điểm nhanh {slot}|Cue cepat {slot}
+dj.loop|Petlja|Vòng lặp|Perulangan
+dj.loop_beats|Dužina petlje (udari)|Độ dài vòng lặp (phách)|Panjang perulangan (ketukan)
+dj.loop_exit|Izađi|Thoát|Keluar
+dj.colour|Boja|Màu|Warna
+dj.rename_cue|Preimenuj brzu tačku|Đổi tên điểm nhanh|Ganti nama cue cepat
+dj.analysis_estimate|Procena: {bpm} BPM · Kvalitet {score}%|Ước tính: {bpm} BPM · Chất lượng {score}%|Estimasi: {bpm} BPM · Kualitas {score}%
+dj.analysis_uncertain|Nesigurno: {bpm} BPM · Kvalitet {score}%|Chưa chắc chắn: {bpm} BPM · Chất lượng {score}%|Belum pasti: {bpm} BPM · Kualitas {score}%
+dj.no_bpm|Nema pouzdanog BPM: analizirajte ili unesite ručno.|Không có BPM đáng tin cậy: phân tích hoặc nhập thủ công.|BPM tidak andal: analisis atau masukkan manual.
+dj.tempo_mode_hint|Promenljiva brzina menja tempo i visinu tona. Zadržavanje visine menja tempo i održava visinu tona što stabilnijom (75–150%).|Đổi tốc độ làm thay đổi nhịp độ và cao độ. Giữ cao độ thay đổi nhịp độ nhưng giữ cao độ ổn định nhất có thể (75–150%).|Varispeed mengubah tempo dan nada. Pertahankan nada mengubah tempo sambil menjaga nada sestabil mungkin (75–150%).
+dj.cache_error|DJ podešavanja nisu mogla da se sačuvaju. Proverite pravo upisa u DJ fasciklu.|Không thể lưu cài đặt DJ. Kiểm tra quyền ghi vào thư mục DJ.|Pengaturan DJ tidak dapat disimpan. Periksa akses tulis ke folder DJ.
+dj.bpm_candidates|Kandidati za tempo/polovinu/dvostruki tempo: {values} BPM. Kvalitet meri periodičnost i ne garantuje muzički ispravan tempo.|Nhịp độ/một nửa/gấp đôi đề xuất: {values} BPM. Chất lượng đo tính tuần hoàn, không đảm bảo nhịp độ đúng về âm nhạc.|Kandidat tempo/setengah/ganda: {values} BPM. Kualitas mengukur periodisitas dan tidak menjamin tempo yang benar secara musikal.
+dj.tempo_limits|Zadržavanje visine: tempo 75–150%, izlaz 8–192 kHz. Proverite BPM i vrednosti deka.|Giữ cao độ: nhịp độ 75–150%, đầu ra 8–192 kHz. Kiểm tra BPM và giá trị bàn phát.|Pertahankan nada: tempo 75–150%, keluaran 8–192 kHz. Periksa BPM dan nilai dek.
+dj.sync_hint|Ovaj dek prati BPM i fazu udara izabranog glavnog izvora tempa. Potrebna je ispravna, stalna mreža udara.|Bàn phát này theo BPM và pha phách của nguồn nhịp độ chính đã chọn. Cần lưới phách đều và chính xác.|Dek ini mengikuti BPM dan fase ketukan master tempo terpilih. Diperlukan kisi ketukan konstan yang benar.
+dj.grid_earlier|Pomeri mrežu udara 10 ms ranije|Dịch lưới phách sớm hơn 10 ms|Geser kisi ketukan 10 ms lebih awal
+dj.grid_later|Pomeri mrežu udara 10 ms kasnije|Dịch lưới phách muộn hơn 10 ms|Geser kisi ketukan 10 ms lebih lambat
+dj.first_beat_here|Postavi trenutnu poziciju deka kao prvi udar|Đặt vị trí bàn phát hiện tại làm phách đầu|Tetapkan posisi dek saat ini sebagai ketukan pertama
+dj.grid_origin|Prvi udar: {seconds} s|Phách đầu: {seconds} s|Ketukan pertama: {seconds} s
+dj.cue_empty_hint|Kliknite da postavite brzu tačku na trenutnu poziciju. Desni klik otvara meni tačke.|Nhấp để đặt điểm nhanh tại vị trí hiện tại. Nhấp phải để mở trình đơn điểm.|Klik untuk membuat cue cepat pada posisi saat ini. Klik kanan untuk menu cue.
+dj.cue_menu_hint|Kliknite za reprodukciju od tačke. Desnim klikom postavite, izbrišite, preimenujte ili obojite tačku.|Nhấp để phát từ điểm. Nhấp phải để đặt, xóa, đổi tên hoặc đổi màu.|Klik untuk memutar cue. Klik kanan untuk menetapkan, menghapus, mengganti nama atau warna.
+dj.cue_set_here|Postavi tačku ovde|Đặt điểm tại đây|Tetapkan cue di sini
+dj.loop_in_hint|Postavi početak petlje na trenutnu poziciju deka|Đặt đầu vòng lặp tại vị trí bàn phát hiện tại|Tetapkan awal perulangan pada posisi dek saat ini
+dj.loop_out_hint|Postavi kraj petlje i uključi petlju|Đặt cuối vòng lặp và bật lặp|Tetapkan akhir perulangan dan aktifkan
+dj.invalid_parameter|Ova radnja nije dostupna sa trenutnim vrednostima deka.|Thao tác không khả dụng với giá trị bàn phát hiện tại.|Tindakan ini tidak tersedia dengan nilai dek saat ini.
+dj.state_changed|Stanje deka je promenjeno. Ponovo otvorite radnju.|Trạng thái bàn phát đã thay đổi. Mở lại thao tác.|Status dek berubah. Buka tindakan lagi.
+dj.deck|Dek {deck}|Bàn phát {deck}|Dek {deck}
+dj.load|Učitaj numeru…|Nạp bài nhạc…|Muat trek…
+dj.load_dialog|Učitaj zvuk u dek {deck}|Nạp âm thanh vào bàn phát {deck}|Muat audio ke dek {deck}
+dj.load_hint|Učitaj WAV, FLAC ili MP3 datoteku|Nạp tệp WAV, FLAC hoặc MP3|Muat berkas WAV, FLAC atau MP3
+dj.no_track|Nijedna numera nije učitana|Chưa nạp bài nhạc|Tidak ada trek dimuat
+dj.pause|Pauza|Tạm dừng|Jeda
+dj.gain|Pojačanje|Độ khuếch đại|Penguatan
+dj.low|Niski|Trầm|Rendah
+dj.mid|Srednji|Trung|Tengah
+dj.high|Visoki|Cao|Tinggi
+dj.kill|Potpuno utišaj|Tắt hoàn toàn|Bisukan sepenuhnya
+dj.zoom|Vremenski prozor|Khung thời gian|Jendela waktu
+dj.overview|Pregled talasnog oblika|Tổng quan dạng sóng|Ikhtisar bentuk gelombang
+dj.running_waveform|Pokretni talasni oblik|Dạng sóng cuộn|Bentuk gelombang bergulir
+dj.waveform_loading|Izračunavanje talasnog oblika u pozadini…|Đang tính dạng sóng trong nền…|Menghitung bentuk gelombang di latar belakang…
+dj.waveform_waiting|Talasni oblik još nije dostupan|Chưa có dạng sóng|Bentuk gelombang belum tersedia
+dj.loading|Priprema numere…|Đang chuẩn bị bài nhạc…|Menyiapkan trek…
+dj.load_failed|Audio-datoteka nije mogla da se učita ili dekodira.|Không thể nạp hoặc giải mã tệp âm thanh.|Berkas audio tidak dapat dimuat atau didekodekan.
+dj.underrun|Otkriveno pražnjenje bafera — proverite audio-performanse.|Phát hiện thiếu bộ đệm — kiểm tra hiệu năng âm thanh.|Penyangga kehabisan data — periksa kinerja audio.
+dj.crossfader|Unakrsni fejder A ↔ B|Cần trộn chéo A ↔ B|Crossfader A ↔ B
+dj.master|Glavna jačina|Âm lượng tổng|Volume master
+dj.curve|Kriva unakrsnog fejdera|Đường cong cần trộn chéo|Kurva crossfader
+dj.equal_power|Jednaka snaga|Công suất bằng nhau|Daya setara
+audio.multi_outputs|{count} izlaza (DJ glavni + preslušavanje)|{count} đầu ra (DJ tổng + nghe trước)|{count} keluaran (master DJ + dengar awal)
+dj.preparing_audio|Priprema zvuka…|Đang chuẩn bị âm thanh…|Menyiapkan audio…
+dj.return_daw|Vrati se u DAW|Quay về DAW|Kembali ke DAW
+dj.transport_hint|Dva nezavisna deka. DAW kursor ostaje nepromenjen. Kliknite na talasni oblik za skok.|Hai bàn phát độc lập. Đầu phát DAW không thay đổi. Nhấp dạng sóng để chuyển vị trí.|Dua dek mandiri. Kursor DAW tidak berubah. Klik bentuk gelombang untuk berpindah posisi.
+dj.stop_recording_first|Zaustavite DAW snimanje pre ulaska u DJ režim.|Dừng ghi trong DAW trước khi vào chế độ DJ.|Hentikan perekaman DAW sebelum masuk mode DJ.
+dj.library|Muzička biblioteka|Thư viện nhạc|Pustaka musik
+dj.add_folder|Dodaj fasciklu…|Thêm thư mục…|Tambah folder…
+dj.load_a|Učitaj u dek A|Nạp vào bàn phát A|Muat ke dek A
+dj.load_b|Učitaj u dek B|Nạp vào bàn phát B|Muat ke dek B
+dj.duration|Trajanje|Thời lượng|Durasi
+dj.key|Tonalitet (oznaka *)|Giọng (thẻ *)|Tonalitas (tag *)
+dj.library_scanning|Skeniranje · {count} numera|Đang quét · {count} bài|Memindai · {count} trek
+dj.library_count|{count} numera · * neproverena oznaka|{count} bài · * thẻ chưa xác minh|{count} trek · * tag belum diverifikasi
+dj.library_partial|{count} numera · nepotpun indeks|{count} bài · chỉ mục chưa đầy đủ|{count} trek · indeks belum lengkap
+dj.filter|Filter|Bộ lọc|Filter
+dj.delay|Eho|Độ trễ|Delay
+dj.reverb|Reverberacija|Âm vang|Reverb
+dj.fx|Efekti deka|Hiệu ứng bàn phát|Efek dek
+dj.fx_pause_required|Pauzirajte oba deka da biste izmenili lanac efekata.|Tạm dừng cả hai bàn phát để đổi chuỗi hiệu ứng.|Jeda kedua dek untuk mengubah rantai efek.
+dj.fx_failed|Efekat nije dostupan — proverite dodelu i kašnjenje.|Hiệu ứng không khả dụng — kiểm tra gán và độ trễ.|Efek tidak tersedia — periksa penetapan dan latensi.
+dj.fx_preparing|Priprema efekata…|Đang chuẩn bị hiệu ứng…|Menyiapkan efek…
+dj.fx_latency|Kompenzacija kašnjenja: {frames} uzoraka · do 64 kontrole po efektu|Bù độ trễ: {frames} mẫu · tối đa 64 điều khiển mỗi hiệu ứng|Kompensasi latensi: {frames} sampel · hingga 64 kontrol per efek
+dj.routing|Izlazi / MIDI|Đầu ra / MIDI|Keluaran / MIDI
+dj.master_outputs|Glavni izlazi|Đầu ra tổng|Keluaran master
+dj.cue_outputs|Izlazi za slušalice|Đầu ra tai nghe|Keluaran headphone
+dj.unavailable|Nije dostupno|Không khả dụng|Tidak tersedia
+dj.midi_omni|Svi MIDI kanali|Tất cả kênh MIDI|Semua kanal MIDI
+dj.midi_cc|MIDI CC unakrsnog fejdera · -1 isključuje|MIDI CC cần trộn chéo · -1 để tắt|MIDI CC crossfader · -1 menonaktifkan
+dj.midi_reverse|Obrni smer|Đảo chiều|Balik arah
+dj.routing_invalid|Izaberite različite dostupne stereo-parove.|Chọn các cặp stereo khả dụng khác nhau.|Pilih pasangan stereo tersedia yang berbeda.
+dj.device_required|Pokrenite audio-uređaj: Podešavanja → Audio.|Khởi động thiết bị âm thanh: Cài đặt → Âm thanh.|Jalankan perangkat audio: Pengaturan → Audio.
+dj.cue_stereo_limit|Nezavisno preslušavanje zahteva bar četiri aktivna izlaza.|Nghe trước độc lập cần ít nhất bốn đầu ra hoạt động.|Cue mandiri memerlukan setidaknya empat keluaran aktif.
+dj.routing_fallback|Glavni par nije dostupan: koristi se prvi par.|Cặp tổng không khả dụng: dùng cặp đầu tiên.|Pasangan master tidak tersedia: menggunakan pasangan pertama.
+dj.routing_ready|Glavni miks i preslušavanje koriste odvojene izlaze.|Bản trộn tổng và nghe trước dùng đầu ra riêng.|Master dan cue menggunakan keluaran terpisah.
+dj.phones|Slušalice|Tai nghe|Headphone
+dj.prelisten|Preslušavanje|Nghe trước|Dengar awal
+dj.cue|Tačka preslušavanja|Điểm nghe trước|Cue
+dj.loop_in|IN|IN|IN
+dj.loop_out|OUT|OUT|OUT
+dj.session|DJ sesija|Phiên DJ|Sesi DJ
+dj.record_mix|Snimi miks…|Ghi bản trộn…|Rekam campuran…
+dj.export_mix|Izvezi miks…|Xuất bản trộn…|Ekspor campuran…
+dj.record_status|Snimanje: {seconds} s · upisano {frames} uzoraka|Đang ghi: {seconds} s · đã ghi {frames} mẫu|Merekam: {seconds} s · {frames} sampel ditulis
+dj.job_running|Radnja nad datotekom: {percent} %|Thao tác tệp: {percent} %|Operasi berkas: {percent} %
+dj.job_failed|DJ radnja nad datotekom nije uspela. Proverite putanju, dozvole i pauzirane dekove.|Thao tác tệp DJ thất bại. Kiểm tra đường dẫn, quyền và các bàn phát đã tạm dừng.|Operasi berkas DJ gagal. Periksa jalur, izin dan dek yang dijeda.
+dj.session_replace|Odbaciti nesačuvana DJ podešavanja i učitati izabranu sesiju?|Bỏ cài đặt DJ chưa lưu và nạp phiên đã chọn?|Buang pengaturan DJ yang belum disimpan dan muat sesi terpilih?
+dj.session_pause|Pauzirajte oba deka radi čuvanja ili učitavanja.|Tạm dừng cả hai bàn phát để lưu hoặc nạp.|Jeda kedua dek untuk menyimpan atau memuat.
+dj.fx_param_cutoff|Granična frekvencija|Tần số cắt|Frekuensi potong
+dj.fx_param_highpass|Visokopropusni (0 = niskopropusni)|Thông cao (0 = thông thấp)|Lolos tinggi (0 = lolos rendah)
+dj.fx_param_mix|Udeo obrađenog signala|Tỷ lệ tín hiệu hiệu ứng|Campuran efek
+dj.fx_param_time|Vreme eha|Thời gian trễ|Waktu delay
+dj.fx_param_feedback|Povratna sprega|Hồi tiếp|Umpan balik
+dj.fx_param_room|Veličina prostorije|Kích thước phòng|Ukuran ruangan
+dj.fx_param_damping|Prigušenje|Độ giảm âm|Peredaman
+dj.audio_settings|Zvuk…|Âm thanh…|Audio…
+dj.record_failed|Snimanje je završeno sa greškom. Proverite WAV i audio-uređaj.|Ghi kết thúc với lỗi. Kiểm tra WAV và thiết bị âm thanh.|Perekaman berakhir dengan kesalahan. Periksa WAV dan perangkat audio.
+dj.close_unsaved|DJ sesija ima nesačuvana podešavanja. Odbaciti i zatvoriti?|Phiên DJ có cài đặt chưa lưu. Bỏ và đóng?|Sesi DJ memiliki pengaturan belum disimpan. Buang dan tutup?
+dj.discard_close|Odbaci i zatvori|Bỏ và đóng|Buang dan tutup
+dj.bpm|BPM|BPM|BPM
+dj4.resize|Promeni veličinu panela (tasteri sa strelicama)|Đổi kích thước khung (phím mũi tên)|Ubah ukuran panel (tombol panah)
+dj4.layout|DJ raspored|Bố cục DJ|Tata letak DJ
+dj4.performance|Izvođenje|Biểu diễn|Permainan
+dj4.library|Biblioteka|Thư viện|Pustaka
+dj4.mix|Miks|Bản trộn|Campuran
+dj4.clipping|Klipovanje|Quá mức tín hiệu|Kliping
+dj4.headroom|Rezerva nivoa|Khoảng dự trữ mức|Ruang cadangan level
+dj4.playlists|Plejliste|Danh sách phát|Daftar putar
+dj4.rating|Ocena|Đánh giá|Peringkat
+dj4.path|Putanja datoteke|Đường dẫn tệp|Jalur berkas
+dj4.analysis|Stanje analize|Trạng thái phân tích|Status analisis
+dj4.filter|Filter analize|Bộ lọc phân tích|Filter analisis
+dj4.all|Sve numere|Tất cả bài nhạc|Semua trek
+dj4.analyzed|Analizirano|Đã phân tích|Dianalisis
+dj4.uncertain|Nesigurno / na čekanju|Chưa chắc chắn / đang chờ|Belum pasti / tertunda
+dj4.new|Nova plejlista|Danh sách phát mới|Daftar putar baru
+dj4.automix|Automatsko miksovanje|Trộn tự động|Pencampuran otomatis
+dj4.preparation|Priprema|Chuẩn bị|Persiapan
+dj4.history|Istorija|Lịch sử|Riwayat
+dj4.collection|Zbirka numera|Bộ sưu tập bài nhạc|Koleksi trek
+dj4.add_to|Dodaj u…|Thêm vào…|Tambahkan ke…
+dj4.up|Pomeri nagore|Di chuyển lên|Geser ke atas
+dj4.down|Pomeri nadole|Di chuyển xuống|Geser ke bawah
+dj4.copy|{name} – kopija|{name} – bản sao|{name} – salinan
+dj4.edit_failed|Izmena se ne može primeniti|Không thể áp dụng chỉnh sửa|Suntingan tidak dapat diterapkan
+dj4.start|Pokreni automatsko miksovanje|Bắt đầu trộn tự động|Mulai pencampuran otomatis
+dj4.stop|Zaustavi automatsko miksovanje|Dừng trộn tự động|Hentikan pencampuran otomatis
+dj4.resume|Nastavi|Tiếp tục|Lanjutkan
+dj4.skip|Preskoči na sledeću|Bỏ qua sang bài tiếp|Lewati ke berikutnya
+dj4.takeover|Preuzmi kontrolu|Tiếp quản|Ambil alih
+dj4.profile|Profil prelaza|Cấu hình chuyển đoạn|Profil transisi
+dj4.length|Dužina prelaza|Độ dài chuyển đoạn|Panjang transisi
+dj4.simple_fade|Jednostavan prelaz jačine|Chuyển âm lượng đơn giản|Fade sederhana
+dj4.beatmatch|Usklađivanje udara|Khớp phách|Pencocokan ketukan
+dj4.outro_intro|Završetak → uvod|Kết → dạo đầu|Outro → intro
+dj4.loop_transition|Prelaz sa petljom|Chuyển đoạn bằng vòng lặp|Transisi perulangan
+dj4.energy_transition|Prelaz po energiji|Chuyển đoạn theo năng lượng|Transisi energi
+dj4.beats|{count} udara|{count} phách|{count} ketukan
+dj4.seconds|Sekunde|Giây|Detik
+dj4.match_tempo|Uskladi tempo|Khớp nhịp độ|Cocokkan tempo
+dj4.match_energy|Uskladi energiju|Khớp năng lượng|Cocokkan energi
+dj4.preview_limit|Nezavisan pregled miksa nije dostupan|Không có nghe thử bản trộn độc lập|Pratinjau campuran mandiri tidak tersedia
+dj4.stopped|Automatsko miksovanje je isključeno|Trộn tự động đã tắt|Pencampuran otomatis nonaktif
+dj4.running|Reprodukcija|Đang phát|Sedang diputar
+dj4.preloading|Predučitavanje sledeće numere|Đang nạp trước bài tiếp theo|Memuat awal trek berikutnya
+dj4.armed|Prelaz je spreman|Chuyển đoạn sẵn sàng|Transisi siap
+dj4.transitioning|Prelaz je u toku|Đang chuyển đoạn|Sedang bertransisi
+dj4.paused|Automatsko miksovanje je pauzirano|Trộn tự động đang tạm dừng|Pencampuran otomatis dijeda
+dj4.complete|Plejlista je završena|Danh sách phát hoàn tất|Daftar putar selesai
+dj4.failed|Automatsko miksovanje zahteva pažnju|Trộn tự động cần kiểm tra|Pencampuran otomatis perlu perhatian
+dj4.now_next|Sada: {current} / Sledeće: {next}|Hiện tại: {current} / Tiếp: {next}|Kini: {current} / Berikut: {next}
+dj4.plan|Miks na {point} s / {seconds} s / pouzdanost {confidence}% / {progress}%|Trộn tại {point} s / {seconds} s / độ tin cậy {confidence}% / {progress}%|Campur pada {point} s / {seconds} s / keyakinan {confidence}% / {progress}%
+dj4.fallback|Bezbedan standardni prelaz|Chuyển âm lượng chuẩn an toàn|Fade standar aman
+dj4.manual_priority|Ručne kontrole imaju prednost|Điều khiển thủ công được ưu tiên|Kontrol manual diprioritaskan
+dj4.deck_occupied|Dek se ručno koristi|Bàn phát đang được dùng thủ công|Dek digunakan secara manual
+dj4.filter_slot|Granična frekvencija prvog aktivnog filter-inserta; dodajte filter u efekte|Tần số cắt của bộ lọc chèn đầu tiên đang bật; thêm bộ lọc trong FX|Frekuensi potong sisipan filter aktif pertama; tambahkan filter di FX
+dj4.jump_back|Nazad 4 udara|Lùi 4 phách|Mundur 4 ketukan
+dj4.jump_forward|Napred 4 udara|Tiến 4 phách|Maju 4 ketukan
+dj4.select_next|Reprodukuj sledeću|Phát bài tiếp theo|Putar berikutnya
+dj4.fallback_analysis|Pouzdana audio-analiza nije dostupna|Không có phân tích âm thanh đáng tin cậy|Analisis audio andal tidak tersedia
+dj4.fallback_grid|Nesigurna mreža udara|Lưới phách chưa chắc chắn|Kisi ketukan belum pasti
+dj4.fallback_tempo|Razlika u tempu je prevelika|Chênh lệch nhịp độ quá lớn|Perbedaan tempo terlalu besar
+dj4.fallback_short|Kratka numera ili je tačka miksa već dostignuta|Bài nhạc ngắn hoặc đã đến điểm trộn|Trek pendek atau titik campur sudah tercapai
+dj4.fallback_audio|Sinhronizacija, petlja ili rastezanje nisu bezbedno pripremljeni|Đồng bộ, vòng lặp hoặc kéo giãn chưa được chuẩn bị an toàn|Sinkronisasi, perulangan atau peregangan belum disiapkan dengan aman
+dj4.track_ended|Numera je završena|Bài nhạc đã kết thúc|Trek berakhir
+dj4.bpm_difference|Razlika u BPM {bpm}|Chênh lệch BPM {bpm}|Perbedaan BPM {bpm}
+dj4.automix_headroom|Rezerva nivoa automatskog miksovanja|Khoảng dự trữ mức trộn tự động|Ruang cadangan pencampuran otomatis
+view.arranger_only|Aranžer|Trình phối|Pengaransemen
+view.mixer_only|Mikser|Bộ trộn|Mixer
+view.combined|Aranžer i mikser|Trình phối và bộ trộn|Pengaransemen dan mixer
+view.channel_width|Širina kanala|Độ rộng kênh|Lebar kanal
+view.save_failed|Prikaz je aktivan; podešavanje nije moglo da se sačuva.|Đã áp dụng hiển thị; không thể lưu tùy chọn.|Tampilan aktif; preferensi tidak dapat disimpan.
+piano.audition_options|Radnje preslušavanja…|Thao tác nghe thử…|Tindakan dengar coba…
+piano.audition_velocity|Jačina udara za preslušavanje|Lực đánh nghe thử|Kekuatan pukulan dengar coba
+piano.vertical_zoom|Visina reda note; Alt + točkić miša|Chiều cao hàng nốt; Alt + con lăn chuột|Tinggi baris not; Alt + roda mouse
+piano.audition_create|Pri pravljenju|Khi tạo|Saat dibuat
+piano.audition_move|Pri pomeranju|Khi di chuyển|Saat dipindahkan
+piano.audition_select|Pri izboru|Khi chọn|Saat dipilih
+piano.audition_unavailable|Preslušavanje nije dostupno: proverite zvuk i instrument.|Không thể nghe thử: kiểm tra âm thanh và nhạc cụ.|Dengar coba tidak tersedia: periksa audio dan instrumen.
+piano.audition_sustain|Preslušavanje: najpre otpustite sustain.|Nghe thử: nhả pedal ngân trước.|Dengar coba: lepaskan sustain terlebih dahulu.
+piano.audition_occupied|Preslušavanje: ova nota se već reprodukuje.|Nghe thử: nốt này đang phát.|Dengar coba: not ini sudah berbunyi.
+piano.audition_muted|Preslušavanje: traka je utišana preko mute/solo.|Nghe thử: rãnh bị tắt tiếng bởi mute/solo.|Dengar coba: trek dibisukan oleh bisu/solo.
+sf.editor|SoundFont editor|Trình sửa SoundFont|Editor SoundFont
+sf.editor_menu|SoundFont editor…|Trình sửa SoundFont…|Editor SoundFont…
+sf.export|Izvezi SF2…|Xuất SF2…|Ekspor SF2…
+sf.inspect|Pregledaj SF2…|Kiểm tra SF2…|Periksa SF2…
+sf.return_editing|Vrati se na uređivanje|Quay về chỉnh sửa|Kembali menyunting
+sf.prepare_preview|Pripremi preslušavanje|Chuẩn bị nghe thử|Siapkan pratinjau
+sf.midi_preview|MIDI u SoundFont preslušavanje|MIDI tới nghe thử SoundFont|MIDI ke pratinjau SoundFont
+sf.zones_tab|Instrumenti i zone|Nhạc cụ và vùng|Instrumen dan zona
+sf.presets_tab|Predlošci|Thiết lập sẵn|Preset
+sf.inspection_tab|Pregled SF2|Kiểm tra SF2|Pemeriksaan SF2
+sf.sample|Uzorak|Mẫu âm|Sampel
+sf.preset|Predložak|Thiết lập sẵn|Preset
+sf.bank|Banka (0–128)|Bộ âm (0–128)|Bank (0–128)
+sf.program|MIDI program (0–127)|Chương trình MIDI (0–127)|Program MIDI (0–127)
+sf.root|Osnovna dirka (MIDI)|Phím gốc (MIDI)|Tuts dasar (MIDI)
+sf.coarse|Štimovanje (polustepeni)|Chỉnh cao độ (bán cung)|Penyeteman (semiton)
+sf.fine|Fino štimovanje (centi)|Tinh chỉnh cao độ (cent)|Penyeteman halus (cent)
+sf.gain|Pojačanje (dB)|Độ khuếch đại (dB)|Penguatan (dB)
+sf.sample_start|Početak uzorka|Đầu mẫu âm|Awal sampel
+sf.sample_end|Kraj uzorka|Cuối mẫu âm|Akhir sampel
+sf.loop_start|Početak petlje|Đầu vòng lặp|Awal perulangan
+sf.loop_end|Kraj petlje|Cuối vòng lặp|Akhir perulangan
+sf.env_delay|Odlaganje (ms)|Độ trễ (ms)|Tunda (ms)
+sf.env_attack|Napad (ms)|Thời gian tăng âm (ms)|Serangan (ms)
+sf.env_hold|Zadržavanje (ms)|Giữ (ms)|Tahan (ms)
+sf.env_decay|Opadanje (ms)|Thời gian giảm âm (ms)|Peluruhan (ms)
+sf.env_sustain|Slabljenje održavanja (dB)|Suy giảm mức ngân (dB)|Redaman sustain (dB)
+sf.env_release|Otpuštanje (ms)|Thời gian nhả âm (ms)|Pelepasan (ms)
+sf.loop|Režim petlje|Chế độ lặp|Mode perulangan
+sf.loop_continuous|Neprekidno|Liên tục|Terus-menerus
+sf.loop_release|Do otpuštanja dirke|Đến khi nhả phím|Hingga tuts dilepas
+sf.generators|Dodatni SF2 generatori (broj=vrednost; …)|Bộ tạo SF2 bổ sung (số=giá trị; …)|Generator SF2 tambahan (nomor=nilai; …)
+sf.generator_help|SF2 parametri u izvornim jedinicama, npr. filter 8=12000; rezonanca 9=40. Nevažeće ili ponovljene stavke se odbijaju.|Tham số SF2 theo đơn vị gốc, ví dụ bộ lọc 8=12000; cộng hưởng 9=40. Từ chối mục không hợp lệ hoặc trùng lặp.|Parameter SF2 dalam satuan asli, misalnya filter 8=12000; resonansi 9=40. Entri tidak valid atau duplikat ditolak.
+sf.invalid_generator|Nevažeći generator: koristite broj=vrednost;.|Bộ tạo không hợp lệ: dùng số=giá trị;.|Generator tidak valid: gunakan nomor=nilai;.
+sf.import_samples|Uvezi uzorke…|Nhập mẫu âm…|Impor sampel…
+sf.no_sample|Nema dostupnog uzorka|Không có mẫu âm khả dụng|Tidak ada sampel tersedia
+sf.embedded_sample|PCM je ugrađen; original ostaje nepromenjen.|PCM được nhúng; giữ nguyên bản gốc.|PCM disematkan; sumber asli tidak berubah.
+sf.preset_help|Izaberite više instrumenata uz Ctrl-klik i primenite. MIDI programi počinju od nule. Banka 128 je GM banka udaraljki. Svaki predložak zahteva jedinstven par banka/program.|Chọn nhiều nhạc cụ bằng Ctrl-nhấp rồi áp dụng. Chương trình MIDI đếm từ số không. Bộ âm 128 là bộ gõ GM. Mỗi thiết lập cần cặp bộ âm/chương trình duy nhất.|Pilih beberapa instrumen dengan Ctrl-klik lalu terapkan. Program MIDI dimulai dari nol. Bank 128 adalah bank perkusi GM. Setiap preset memerlukan pasangan bank/program unik.
+sf.assignment_help|Ctrl-klik: izaberite više instrumenata za ovaj predložak.|Ctrl-nhấp: chọn nhiều nhạc cụ cho thiết lập này.|Ctrl-klik: pilih beberapa instrumen untuk preset ini.
+sf.unsaved|Projekat uređivanja SoundFont banke ima nesačuvane izmene.|Dự án sửa SoundFont có thay đổi chưa lưu.|Proyek penyuntingan SoundFont memiliki perubahan belum disimpan.
+sf.discard|Odbaci izmene|Bỏ thay đổi|Buang perubahan
+sf.changed_again|Editor je u međuvremenu promenjen. Pokušajte ponovo.|Trình sửa đã thay đổi trong lúc chờ. Vui lòng thử lại.|Editor berubah sementara itu. Silakan coba lagi.
+sf.read_only|Pregled SF2: samo čitanje|Kiểm tra SF2: chỉ đọc|Pemeriksaan SF2: hanya baca
+sf.working|Priprema SoundFont banke…|Đang chuẩn bị SoundFont…|Menyiapkan SoundFont…
+sf.preview_ready|SoundFont preslušavanje je spremno|Nghe thử SoundFont sẵn sàng|Pratinjau SoundFont siap
+sf.editing|Projekat uređivanja SoundFont banke|Dự án sửa SoundFont|Proyek penyuntingan SoundFont
+sf.error|Obaveštenje|Thông báo|Pemberitahuan
+sf.close_unsaved|Projekat uređivanja SoundFont banke nije sačuvan. Otkažite da biste se vratili i sačuvali u editoru ili odbacite izmene pri zatvaranju.|Dự án sửa SoundFont chưa được lưu. Hủy để quay lại lưu trong trình sửa SoundFont hoặc bỏ thay đổi khi đóng.|Proyek penyuntingan SoundFont belum disimpan. Batalkan untuk kembali dan menyimpan di editor SoundFont, atau buang perubahannya saat menutup.
+sf.confirm_replace|Ova izlazna datoteka postoji. Izričito je zameniti?|Tệp đầu ra này đã tồn tại. Xác nhận thay thế?|Berkas keluaran ini sudah ada. Ganti secara eksplisit?
+sf.purge_samples|Ukloni nekorišćene uzorke|Xóa mẫu âm không dùng|Hapus sampel yang tidak digunakan
+parts.add|Dodaj deonicu|Thêm phần|Tambah bagian
+parts.name|Naziv deonice pratnje|Tên phần đệm|Nama bagian pengiring
+parts.role|Uloga harmonije i transpozicije|Vai trò hòa âm và chuyển giọng|Peran harmoni dan transposisi
+parts.drums|Bubnjevi / udaraljke|Trống / bộ gõ|Drum / perkusi
+parts.bass|Bas|Âm trầm|Bas
+parts.chord|Akordska pratnja|Đệm hợp âm|Pengiring akor
+parts.pad|Podloga / održavanje|Âm nền / ngân|Pad / sustain
+parts.phrase|Fraza / arpeđo|Câu nhạc / hợp âm rải|Frasa / arpeggio
+parts.melodic|Melodijska pratnja|Đệm giai điệu|Pengiring melodi
+parts.applied|Izmena deonice je primenjena.|Đã áp dụng thay đổi phần nhạc.|Perubahan bagian diterapkan.
+dj5.meter_title|PFL · Vrh uzorka / RMS · dBFS|PFL · Đỉnh mẫu / RMS · dBFS|PFL · Puncak sampel / RMS · dBFS
+dj5.meter_hint|Posle pojačanja, EQ i efekata, pre fejdera. RMS: 300 ms. Zadržavanje vrha: 1,5 s. Crveno: preopterećenje. Klik poništava vrh i klipovanje.|Sau khuếch đại, EQ và FX, trước cần âm lượng. RMS: 300 ms. Giữ đỉnh: 1,5 s. Đỏ: quá tải. Nhấp để đặt lại đỉnh và quá mức.|Setelah penguatan, EQ dan FX, sebelum fader. RMS: 300 ms. Penahan puncak: 1,5 s. Merah: kelebihan beban. Klik untuk mengatur ulang penahan dan kliping.
+dj5.open_playlist|Otvori plejlistu…|Mở danh sách phát…|Buka daftar putar…
+dj5.save_playlist|Sačuvaj plejlistu|Lưu danh sách phát|Simpan daftar putar
+dj5.save_playlist_as|Sačuvaj plejlistu kao…|Lưu danh sách phát thành…|Simpan daftar putar sebagai…
+dj5.use_queue|Koristi plejlistu kao red|Dùng danh sách phát làm hàng đợi|Gunakan daftar putar sebagai antrean
+dj5.start_playlist|Pokreni plejlistu|Bắt đầu danh sách phát|Mulai daftar putar
+dj5.use_queue_hint|Kopira celu izabranu plejlistu redom u novi red automatskog miksovanja. Plejlista se čuva.|Sao chép toàn bộ danh sách phát đã chọn theo thứ tự vào hàng đợi trộn tự động mới. Giữ nguyên danh sách phát.|Menyalin seluruh daftar putar terpilih secara berurutan ke antrean pencampuran otomatis baru. Daftar putar dipertahankan.
+dj5.start_playlist_hint|Kopira celu plejlistu u red i pokreće automatsko miksovanje. Potrebni su bar dva naslova, aktivan audio-uređaj i dostupni dekovi.|Sao chép toàn bộ danh sách phát vào hàng đợi và bắt đầu trộn tự động. Cần ít nhất hai bài, thiết bị âm thanh hoạt động và bàn phát khả dụng.|Menyalin seluruh daftar putar ke antrean dan memulai pencampuran otomatis. Memerlukan sedikitnya dua judul, perangkat audio aktif dan dek tersedia.
+dj5.start_queue_hint|Pokreće red automatskog miksovanja. Najpre upotrebite „Koristi plejlistu kao red“.|Bắt đầu hàng đợi trộn tự động. Trước tiên dùng “Dùng danh sách phát làm hàng đợi”.|Memulai antrean pencampuran otomatis. Gunakan dahulu “Gunakan daftar putar sebagai antrean”.
+dj5.empty_queue|Automatsko miksovanje ne može da počne: red je prazan. Kopirajte plejlistu ili dodajte naslove.|Không thể bắt đầu trộn tự động: hàng đợi trống. Sao chép danh sách phát hoặc thêm bài.|Pencampuran otomatis tidak dapat dimulai: antrean kosong. Salin daftar putar atau tambahkan judul.
+dj5.audio_not_ready|Automatsko miksovanje ne može da počne: nijedan audio-izlaz nije aktivan. Pokrenite audio-pogon.|Không thể bắt đầu trộn tự động: không có thiết bị đầu ra âm thanh hoạt động. Khởi động bộ máy âm thanh.|Pencampuran otomatis tidak dapat dimulai: tidak ada perangkat keluaran audio aktif. Jalankan mesin audio.
+dj5.dj_mode_required|Automatsko miksovanje ne može da počne: najpre uključite DJ režim.|Không thể bắt đầu trộn tự động: bật chế độ DJ trước.|Pencampuran otomatis tidak dapat dimulai: aktifkan mode DJ terlebih dahulu.
+dj5.effects_not_ready|Automatsko miksovanje još ne može da počne: pripremaju se efekti deka. Sačekajte kratko i pokušajte ponovo.|Chưa thể bắt đầu trộn tự động: đang chuẩn bị hiệu ứng bàn phát. Chờ một chút rồi thử lại.|Pencampuran otomatis belum dapat dimulai: efek dek sedang disiapkan. Tunggu sebentar lalu coba lagi.
+dj5.already_running|Automatsko miksovanje već radi. Zaustavite ga pre novog pokretanja.|Trộn tự động đang chạy. Dừng trước khi bắt đầu lần mới.|Pencampuran otomatis sudah berjalan. Hentikan sebelum memulai lagi.
+dj5.closing|Automatsko miksovanje se zatvara. Novo pokretanje trenutno nije moguće.|Trộn tự động đang đóng. Chưa thể bắt đầu lần mới.|Pencampuran otomatis sedang ditutup. Proses baru belum dapat dimulai.
+dj5.loading|Dek se još učitava. Sačekajte kraj pripreme.|Một bàn phát vẫn đang nạp. Chờ chuẩn bị hoàn tất.|Sebuah dek masih dimuat. Tunggu hingga persiapan selesai.
+dj5.path_denied|Potrebna fascikla sa datotekama nije odobrena. Proverite dozvole pristupa.|Thư mục tệp cần thiết chưa được cho phép. Kiểm tra quyền truy cập.|Folder berkas yang diperlukan belum diizinkan. Periksa izin akses.
+dj5.load_failed|Naslov nije mogao da se učita. Proverite putanju, dostupnost i audio-format.|Không thể nạp một bài. Kiểm tra đường dẫn, tính khả dụng và định dạng âm thanh.|Sebuah judul tidak dapat dimuat. Periksa jalur, ketersediaan dan format audio.
+dj5.queue_changed|Red je promenjen. Zaustavite automatsko miksovanje i ponovo ga pokrenite sa željenim redosledom.|Hàng đợi đã thay đổi. Dừng trộn tự động rồi bắt đầu lại theo thứ tự mong muốn.|Antrean berubah. Hentikan pencampuran otomatis lalu mulai ulang dengan urutan yang diinginkan.
+dj5.streaming_stall|Dovod zvuka je zastao. Proverite izvor i audio-uređaj, pa ponovo pokrenite.|Luồng âm thanh bị đình trệ. Kiểm tra nguồn và thiết bị âm thanh rồi khởi động lại.|Pengiriman audio tersendat. Periksa sumber dan perangkat audio, lalu mulai ulang.
+dj5.playlist_select|Najpre izaberite plejlistu.|Trước tiên hãy chọn danh sách phát.|Pilih daftar putar terlebih dahulu.
+dj5.playlist_short|Automatsko miksovanje plejliste zahteva bar dva naslova. Dodajte još naslova.|Trộn tự động danh sách phát cần ít nhất hai bài. Thêm bài khác.|Pencampuran otomatis daftar putar memerlukan sedikitnya dua judul. Tambahkan judul lagi.
+dj5.queue_busy|Zaustavite aktivno ili pauzirano automatsko miksovanje pre zamene reda.|Dừng trộn tự động đang chạy hoặc tạm dừng trước khi thay hàng đợi.|Hentikan pencampuran otomatis yang berjalan atau dijeda sebelum mengganti antreannya.
+dj5.queued|Cela plejlista je redom kopirana u red.|Đã sao chép toàn bộ danh sách phát theo thứ tự vào hàng đợi.|Seluruh daftar putar disalin secara berurutan ke antrean.
+dj5.playlist_started|Plejlista je kopirana; zatraženo pokretanje automatskog miksovanja.|Đã sao chép danh sách phát; đã yêu cầu bắt đầu trộn tự động.|Daftar putar disalin; permintaan mulai pencampuran otomatis dikirim.
+dj5.playlist_saved|Datoteka plejliste je sačuvana.|Đã lưu tệp danh sách phát.|Berkas daftar putar disimpan.
+dj5.playlist_opened|Datoteka plejliste je otvorena. Dekovi i reprodukcija ostaju pod vašom kontrolom.|Đã mở tệp danh sách phát. Bạn vẫn kiểm soát bàn phát và việc phát.|Berkas daftar putar dibuka. Dek dan pemutaran tetap di bawah kendali Anda.
+dj5.unsaved_playlist|Plejlista nema putanju datoteke|Danh sách phát chưa có đường dẫn tệp|Daftar putar tidak memiliki jalur berkas
+dj5.playlist_working|Obrada datoteke plejliste…|Đang xử lý tệp danh sách phát…|Memproses berkas daftar putar…
+dj5.playlist_read|Datoteka plejliste se ne može pročitati. Proverite putanju i pristup.|Không thể đọc tệp danh sách phát. Kiểm tra đường dẫn và quyền truy cập.|Berkas daftar putar tidak dapat dibaca. Periksa jalur dan akses.
+dj5.playlist_invalid|Datoteka plejliste je nevažeća ili oštećena. Trenutna plejlista se zadržava.|Tệp danh sách phát không hợp lệ hoặc bị hỏng. Giữ nguyên danh sách phát hiện tại.|Berkas daftar putar tidak valid atau rusak. Daftar putar saat ini dipertahankan.
+dj5.playlist_version|Ova verzija datoteke plejliste nije podržana.|Phiên bản tệp danh sách phát này không được hỗ trợ.|Versi berkas daftar putar ini tidak didukung.
+dj5.playlist_exists|Izlaz postoji. Izričito potvrdite zamenu ili izaberite drugi naziv.|Đầu ra đã tồn tại. Xác nhận thay thế hoặc chọn tên khác.|Keluaran sudah ada. Konfirmasikan penggantian secara eksplisit atau pilih nama lain.
+dj5.playlist_external_change|Sačuvana datoteka je promenjena van programa OpenDAW. Upotrebite Sačuvaj kao sa drugim nazivom.|Tệp đã lưu bị thay đổi bên ngoài OpenDAW. Dùng Lưu thành với tên khác.|Berkas tersimpan berubah di luar OpenDAW. Gunakan Simpan sebagai dengan nama lain.
+dj5.playlist_changed|DJ podaci su promenjeni tokom zahteva za datoteku. Proverite izbor i pokušajte ponovo.|Dữ liệu DJ thay đổi trong lúc yêu cầu tệp. Kiểm tra lựa chọn rồi thử lại.|Data DJ berubah selama permintaan berkas. Periksa pilihan lalu coba lagi.
+dj5.playlist_no_path|Najpre upotrebite Sačuvaj kao za ovu plejlistu.|Trước tiên dùng Lưu thành cho danh sách phát này.|Gunakan Simpan sebagai untuk daftar putar ini terlebih dahulu.
+dj5.playlist_limit|Dostignuto je ograničenje plejlista ili naslova. Plejlista može imati do 64 naslova.|Đã đạt giới hạn danh sách phát hoặc bài. Mỗi danh sách chứa tối đa 64 bài.|Batas daftar putar atau judul tercapai. Daftar putar dapat memuat hingga 64 judul.
+dj5.playlist_path|Izlazna fascikla ili putanja nije dostupna. Izaberite postojeću upisivu fasciklu.|Thư mục hoặc đường dẫn đầu ra không khả dụng. Chọn thư mục hiện có và ghi được.|Folder atau jalur keluaran tidak tersedia. Pilih folder yang ada dan dapat ditulisi.
+dj5.playlist_source|Izlaz se koristi kao audio-izvor i neće biti prepisan.|Đầu ra đang được tham chiếu làm nguồn âm thanh và sẽ không bị ghi đè.|Keluaran dirujuk sebagai sumber audio dan tidak akan ditimpa.
+dj5.cancelled|Zahtev za datoteku plejliste je otkazan.|Đã hủy yêu cầu tệp danh sách phát.|Permintaan berkas daftar putar dibatalkan.
+dj5.operation_failed|Zahtev nije mogao da se završi. Proverite putanju datoteke i trenutno DJ stanje.|Không thể hoàn tất yêu cầu. Kiểm tra đường dẫn tệp và trạng thái DJ hiện tại.|Permintaan tidak dapat diselesaikan. Periksa jalur berkas dan status DJ saat ini.
+dj5.queue_count|Red: {count} naslova|Hàng đợi: {count} bài|Antrean: {count} judul
+dj5.device_unavailable|Automatsko miksovanje je pauzirano: audio-izlaz više nije dostupan. Proverite uređaj i ponovo pokrenite.|Trộn tự động tạm dừng: đầu ra âm thanh không còn khả dụng. Kiểm tra thiết bị rồi khởi động lại.|Pencampuran otomatis dijeda: keluaran audio tidak lagi tersedia. Periksa perangkat dan mulai ulang.
+dj5.streaming_recovery|Trenutni izvor je prekinut. Automatsko miksovanje prelazi na sledeći baferovani naslov.|Nguồn hiện tại bị gián đoạn. Trộn tự động đang chuyển dần sang bài tiếp theo trong bộ đệm.|Sumber saat ini terputus. Pencampuran otomatis beralih perlahan ke judul berikutnya yang sudah disangga.
+dj5.transition_failed|Prelaz nije mogao da se pripremi ili pokrene. Proverite dekove i granice naslova, pa ponovo pokrenite automatsko miksovanje.|Không thể chuẩn bị hoặc bắt đầu chuyển đoạn. Kiểm tra bàn phát và ranh giới bài rồi khởi động lại trộn tự động.|Transisi tidak dapat disiapkan atau dimulai. Periksa dek dan batas judul, lalu mulai ulang pencampuran otomatis.
+cluster.pairing.own|Ovaj host|Máy này|Host ini
+cluster.pairing.other|Dodaj drugi host · LAN IP hosta · nezavisno potvrđen SHA-256|Thêm máy khác · IP LAN máy · SHA-256 được xác nhận độc lập|Tambah host lain · IP LAN host · SHA-256 dikonfirmasi mandiri
+cluster.pairing.connected|Povezani hostovi / izmereno stanje mreže|Các máy đã kết nối / trạng thái mạng đo được|Host terhubung / status jaringan terukur
+cluster.pairing.address|LAN IP hosta|IP LAN máy|IP LAN host
+cluster.pairing.independentHash|SHA-256 otisak koji je korisnik nezavisno potvrdio|Dấu vân tay SHA-256 do người dùng xác nhận độc lập|Sidik jari SHA-256 yang dikonfirmasi pengguna secara mandiri
+cluster.pairing.jsonHint|Javna JSON kartica za uparivanje drugog hosta|Thẻ ghép đôi JSON công khai của máy kia|Kartu pemasangan JSON publik host lain
+cluster.pairing.copyHash|Kopiraj SHA-256|Sao chép SHA-256|Salin SHA-256
+cluster.pairing.copyJson|Kopiraj JSON za uparivanje|Sao chép JSON ghép đôi|Salin JSON pemasangan
+cluster.pairing.pasteJson|Nalepi JSON|Dán JSON|Tempel JSON
+cluster.pairing.open|Otvori datoteku za uparivanje …|Mở tệp ghép đôi …|Buka berkas pemasangan …
+cluster.pairing.verify|Proveri sertifikat|Xác minh chứng chỉ|Verifikasi sertifikat
+cluster.pairing.trust|Veruj hostu …|Tin cậy máy …|Percayai host …
+cluster.pairing.independent|Uporedio sam SHA-256 preko nezavisnog, pouzdanog kanala.|Tôi đã so sánh SHA-256 qua kênh độc lập, đáng tin cậy.|Saya telah membandingkan SHA-256 melalui saluran mandiri yang tepercaya.
+cluster.pairing.warning|JSON i SHA-256 iz istog prenosa nisu nezavisan dokaz. Uporedite SHA-256 direktno na drugom hostu ili preko odvojenog pouzdanog kanala. Uvoz ne daje poverenje.|JSON và SHA-256 từ cùng lượt truyền không phải bằng chứng độc lập. So sánh SHA-256 trực tiếp trên máy kia hoặc qua kênh tin cậy riêng. Nhập không cấp quyền tin cậy.|JSON dan SHA-256 dari transfer yang sama bukan bukti mandiri. Bandingkan SHA-256 langsung di host lain atau melalui saluran tepercaya terpisah. Impor tidak memberikan kepercayaan.
+cluster.pairing.checked|Sertifikat je proveren. Potvrdite nezavisno poređenje SHA-256, pa ukažite poverenje hostu.|Đã xác minh chứng chỉ. Xác nhận so sánh SHA-256 độc lập rồi tin cậy máy.|Sertifikat diverifikasi. Konfirmasikan perbandingan SHA-256 mandiri, lalu percayai host.
+cluster.pairing.tooLarge|Podaci za uparivanje premašuju ograničenje od 12.288 UTF-8 bajtova.|Dữ liệu ghép đôi vượt giới hạn 12.288 byte UTF-8.|Data pemasangan melebihi batas 12.288 byte UTF-8.
+cluster.pairing.invalidJson|Nevažeći JSON. Izaberite javnu UTF-8 karticu za uparivanje.|JSON không hợp lệ. Chọn thẻ ghép đôi UTF-8 công khai.|JSON tidak valid. Pilih kartu pemasangan UTF-8 publik.
+cluster.pairing.invalidVersion|Nepodržana verzija formata uparivanja.|Phiên bản định dạng ghép đôi không được hỗ trợ.|Versi format pemasangan tidak didukung.
+cluster.pairing.invalidRole|Pogrešna uloga hosta. Glavnom hostu su potrebni podaci radnika; radniku podaci glavnog hosta.|Vai trò máy không đúng. Máy chủ cần dữ liệu máy phụ; máy phụ cần dữ liệu máy chủ.|Peran host salah. Master memerlukan data worker; worker memerlukan data master.
+cluster.pairing.publicOnly|Dozvoljena su samo javna polja za uparivanje i javni sertifikat. Ne uvozite privatne ključeve ni nepoznata polja.|Chỉ cho phép trường ghép đôi công khai và chứng chỉ công khai. Không nhập khóa riêng hoặc trường không xác định.|Hanya bidang pemasangan publik dan sertifikat publik yang diizinkan. Jangan impor kunci privat atau bidang tidak dikenal.
+cluster.pairing.invalidCertificate|Sertifikat, identifikator čvora ili SHA-256 je nevažeći ili se ne podudara. Ponovo kopirajte javnu karticu na drugom hostu.|Chứng chỉ, ID nút hoặc SHA-256 không hợp lệ hoặc không khớp. Sao chép lại thẻ công khai trên máy kia.|Sertifikat, ID simpul atau SHA-256 tidak valid atau tidak cocok. Salin ulang kartu publik di host lain.
+cluster.pairing.confirmIndependent|Najpre izričito potvrdite nezavisno poređenje SHA-256.|Trước tiên xác nhận rõ ràng việc so sánh SHA-256 độc lập.|Konfirmasikan perbandingan SHA-256 mandiri secara eksplisit terlebih dahulu.
+cluster.pairing.hashMismatch|Nezavisno potvrđen SHA-256 se ne podudara sa sertifikatom.|SHA-256 được xác nhận độc lập không khớp chứng chỉ.|SHA-256 yang dikonfirmasi mandiri tidak cocok dengan sertifikat.
+cluster.pairing.invalidAddress|Unesite tačnu privatnu LAN IPv4 adresu hosta.|Nhập đúng địa chỉ IPv4 LAN riêng của máy.|Masukkan alamat IPv4 LAN privat host yang tepat.
+cluster.pairing.self|Ovaj identifikator čvora se ne može dodati kao drugi host.|Không thể thêm ID nút này làm máy khác.|ID simpul ini tidak dapat ditambahkan sebagai host lain.
+cluster.pairing.duplicate|Host je već uparen, IP adresa je ponovljena ili je dostignuto ograničenje hostova.|Máy đã ghép đôi, địa chỉ IP trùng lặp hoặc đã đạt giới hạn máy.|Host sudah dipasangkan, alamat IP duplikat, atau batas host tercapai.
+cluster.pairing.trustTitle|Lokalno potvrdi poverenje hostu|Xác nhận tin cậy máy tại chỗ|Konfirmasikan kepercayaan host secara lokal
+cluster.pairing.trustAction|Veruj|Tin cậy|Percayai
+cluster.pairing.changed|Podaci za uparivanje, uloga ili dozvole su promenjeni. Ponovo proverite i potvrdite.|Dữ liệu ghép đôi, vai trò hoặc quyền đã thay đổi. Xác minh và xác nhận lại.|Data pemasangan, peran atau izin berubah. Verifikasi dan konfirmasikan lagi.
+cluster.pairing.trusted|Host je sačuvan posle lokalne potvrde. Vezu omogućite odvojeno.|Đã lưu máy sau xác nhận tại chỗ. Bật kết nối riêng.|Host disimpan setelah konfirmasi lokal. Aktifkan koneksi secara terpisah.
+cluster.pairing.notReady|Trenutni javni sertifikat hosta nije spreman ili je nevažeći.|Chứng chỉ công khai hiện tại của máy chưa sẵn sàng hoặc không hợp lệ.|Sertifikat publik host saat ini belum siap atau tidak valid.
+cluster.pairing.hashCopied|SHA-256 je kopiran.|Đã sao chép SHA-256.|SHA-256 disalin.
+cluster.pairing.jsonCopied|Javni JSON za uparivanje je kopiran.|Đã sao chép JSON ghép đôi công khai.|JSON pemasangan publik disalin.
+cluster.pairing.invalidHash|SHA-256 posle uklanjanja okolnih razmaka mora imati tačno 64 heksadecimalna znaka.|SHA-256 phải có đúng 64 ký tự thập lục phân sau khi bỏ khoảng trắng hai đầu.|SHA-256 harus berisi tepat 64 karakter heksadesimal setelah spasi tepi dihapus.
+cluster.pairing.hashPasted|SHA-256 je nalepljen. Nezavisno poređenje je i dalje potrebno.|Đã dán SHA-256. Vẫn cần so sánh độc lập.|SHA-256 ditempel. Perbandingan mandiri tetap diperlukan.
+cluster.pairing.preview|Pregled: {name} · ID čvora: {id} · Uloga: {role} · OS: {os}\nOtisak sertifikata izračunat iz JSON-a:\n{hash}\nNeproveren predlog adrese: {address}|Xem trước: {name} · ID nút: {id} · Vai trò: {role} · HĐH: {os}\nDấu vân tay chứng chỉ tính từ JSON:\n{hash}\nĐịa chỉ đề xuất chưa xác minh: {address}|Pratinjau: {name} · ID simpul: {id} · Peran: {role} · OS: {os}\nSidik jari sertifikat dihitung dari JSON:\n{hash}\nSaran alamat belum diverifikasi: {address}
+cluster.pairing.fileError|Nije moguće otvoriti javnu lokalnu .json datoteku za čitanje.|Không thể mở tệp .json công khai tại máy để đọc.|Berkas .json publik lokal tidak dapat dibuka untuk dibaca.
+cluster.pairing.clipboardError|Ostava je prazna ili nedostupna. Pokušajte ponovo ili koristite datoteku za uparivanje.|Bộ nhớ tạm trống hoặc không khả dụng. Thử lại hoặc dùng tệp ghép đôi.|Papan klip kosong atau tidak tersedia. Coba lagi atau gunakan berkas pemasangan.
+cluster.pairing.pairingTab|Uparivanje|Ghép đôi|Pemasangan
+cluster.pairing.operationsTab|Hostovi i poslovi|Máy và tác vụ|Host dan tugas
+cluster.multi.allow|Dodaj izabrani IP u listu dozvoljenih …|Thêm IP đã chọn vào danh sách cho phép …|Tambahkan IP terpilih ke daftar izin …
+cluster.multi.allowTitle|Lokalno dozvoli tačan IP drugog hosta|Cho phép đúng IP máy ngang hàng tại chỗ|Izinkan IP rekan yang tepat secara lokal
+cluster.multi.allowMessage|Dodajte samo ovaj neposredno dostupan privatni IP kao /32. Ovo ne menja pravila zaštitnog zida i ne omogućava host.|Chỉ thêm IP riêng có thể tới trực tiếp này dưới dạng /32. Không đổi quy tắc tường lửa và không bật máy.|Tambahkan hanya IP privat yang dapat dijangkau langsung ini sebagai /32. Ini tidak mengubah aturan firewall dan tidak mengaktifkan host.
+cluster.multi.allowAction|Dozvoli ovaj IP|Cho phép IP này|Izinkan IP ini
+cluster.multi.allowDenied|Potreban je neposredno dostupan privatni LAN IP i slobodno mesto u listi dozvoljenih.|Cần IP LAN riêng có thể tới trực tiếp và chỗ trống trong danh sách cho phép.|Diperlukan IP LAN privat yang dapat dijangkau langsung dan ruang dalam daftar izin.
+cluster.multi.stale|Konfiguracija je promenjena ili je ažuriranje na čekanju. Pregledajte trenutno stanje i pokušajte ponovo.|Cấu hình đã thay đổi hoặc đang chờ cập nhật. Kiểm tra trạng thái hiện tại rồi thử lại.|Konfigurasi berubah atau pembaruan tertunda. Tinjau status saat ini lalu coba lagi.
+cluster.multi.queued|Provera i atomska primena izmene.|Đang xác thực và áp dụng thay đổi nguyên tử.|Memvalidasi dan menerapkan perubahan secara atomik.
+cluster.multi.trustedBlocked|Host je sačuvan; IP još nije dozvoljen. Lokalno dozvolite tačan IP u odeljku Hostovi i poslovi.|Đã lưu máy; IP chưa được cho phép. Cho phép đúng IP tại mục Máy và tác vụ.|Host disimpan; IP belum diizinkan. Izinkan IP yang tepat secara lokal di Host dan tugas.
+cluster.multi.restartNotice|Izmene drugog hosta čuvaju ostale TLS sesije. Globalne izmene mreže mogu ponovo pokrenuti sesije.|Sửa máy ngang hàng giữ các phiên TLS khác. Sửa mạng toàn cục có thể khởi động lại phiên.|Perubahan rekan mempertahankan sesi TLS lain. Perubahan jaringan global dapat memulai ulang sesi.
+cluster.multi.notAllowed|IP blokiran listom dozvoljenih ili direktnom LAN rutom|IP bị chặn bởi danh sách cho phép hoặc tuyến LAN trực tiếp|IP diblokir daftar izin atau rute LAN langsung
+cluster.multi.selectPeer|Izaberite povezanog, kompatibilnog radnika.|Chọn máy phụ đã kết nối và tương thích.|Pilih worker terhubung yang kompatibel.
+cluster.pairing.save|Sačuvaj datoteku za uparivanje …|Lưu tệp ghép đôi …|Simpan berkas pemasangan …
+cluster.pairing.saved|Javna datoteka za uparivanje je sačuvana: {path}|Đã lưu tệp ghép đôi công khai: {path}|Berkas pemasangan publik disimpan: {path}
+cluster.pairing.saveError|Datoteka za uparivanje se ne može bezbedno sačuvati. Izaberite upisivu fasciklu i .json datoteku; postojeće datoteke zahtevaju potvrdu prepisivanja.|Không thể lưu tệp ghép đôi an toàn. Chọn thư mục ghi được và tệp .json; tệp hiện có cần xác nhận ghi đè.|Berkas pemasangan tidak dapat disimpan dengan aman. Pilih folder dapat ditulisi dan berkas .json; berkas yang ada memerlukan konfirmasi penimpaan.
+cluster.pairing.overwriteTitle|Zameniti datoteku za uparivanje?|Thay tệp ghép đôi?|Ganti berkas pemasangan?
+cluster.pairing.overwriteMessage|Datoteka „{name}“ već postoji. Zameniti je trenutnom javnom karticom za uparivanje?|Tệp “{name}” đã tồn tại. Thay bằng thẻ ghép đôi công khai hiện tại?|Berkas “{name}” sudah ada. Ganti dengan kartu pemasangan publik saat ini?
+cluster.pairing.overwrite|Zameni|Thay thế|Ganti
+cluster.pairing.exportChanged|Potvrđena uloga hosta ili javna kartica za uparivanje je promenjena. Ponovo otvorite dijalog za čuvanje.|Vai trò máy đã xác nhận hoặc thẻ ghép đôi công khai đã thay đổi. Mở lại hộp thoại lưu.|Peran host terkonfirmasi atau kartu pemasangan publik berubah. Buka dialog simpan lagi.
+cluster.arranger.add|+ Klaster|+ Cụm máy|+ Klaster
+cluster.arranger.host|Traka klaster-hosta|Rãnh máy cụm|Trek host klaster
+cluster.arranger.selectWorker|Izaberi radnika|Chọn máy phụ|Pilih worker
+cluster.arranger.automatic|Izaberi automatski|Chọn tự động|Pilih otomatis
+cluster.arranger.local|Izvršavaj lokalno|Chạy tại máy|Jalankan lokal
+cluster.arranger.worker|Radnik|Máy phụ|Worker
+cluster.arranger.connected|Povezano|Đã kết nối|Terhubung
+cluster.arranger.offline|Van mreže|Ngoại tuyến|Luring
+cluster.arranger.unavailable|Radnik nije dostupan. Sačuvana dodela se čuva. Izaberite drugog radnika ili izričito pokrenite lokalno.|Máy phụ không khả dụng. Giữ nguyên gán đã lưu. Chọn máy phụ khác hoặc xác nhận chạy tại máy.|Worker tidak tersedia. Penetapan tersimpan dipertahankan. Pilih worker lain atau jalankan lokal secara eksplisit.
+cluster.arranger.analysis|Vanmrežna analiza izvorne datoteke|Phân tích ngoại tuyến tệp nguồn|Analisis luring berkas sumber
+cluster.arranger.analysisLocal|Analiziraj izvornu datoteku lokalno|Phân tích tệp nguồn tại máy|Analisis berkas sumber secara lokal
+cluster.arranger.render|Renderuj sačuvani projekat van mreže …|Kết xuất ngoại tuyến dự án đã lưu …|Render proyek tersimpan secara luring …
+cluster.arranger.jobs|Stanje posla|Trạng thái tác vụ|Status tugas
+cluster.arranger.details|Otvori hostove i poslove|Mở Máy và tác vụ|Buka Host dan tugas
+cluster.arranger.link|Izaberi klaster-host za vanmrežne zadatke …|Chọn máy cụm cho tác vụ ngoại tuyến …|Pilih host klaster untuk tugas luring …
+cluster.arranger.noHost|Nema dodele hosta – lokalno|Chưa gán máy – tại máy|Tidak ada penetapan host – lokal
+cluster.arranger.noJobs|Još nema vanmrežnih poslova. Desni klik prikazuje sve poslove.|Chưa có tác vụ ngoại tuyến. Nhấp phải để xem tất cả tác vụ.|Belum ada tugas luring. Klik kanan untuk memeriksa semua tugas.
+cluster.arranger.masterOnly|Vanmrežne poslove može poslati samo lokalni glavni host ili samostalni režim.|Chỉ máy chủ tại chỗ hoặc chế độ độc lập mới gửi được tác vụ ngoại tuyến.|Tugas luring hanya dapat dikirim oleh master lokal atau dalam mode mandiri.
+cluster.arranger.stale|Traka hosta više ne pripada trenutnom projektu.|Rãnh máy không còn thuộc dự án hiện tại.|Trek host tidak lagi menjadi bagian proyek saat ini.
+cluster.arranger.rejected|C2 posao je odbijen. Proverite radnika, ulogu, resurse ili red.|Tác vụ C2 bị từ chối. Kiểm tra máy phụ, vai trò, tài nguyên hoặc hàng đợi.|Tugas C2 ditolak. Periksa worker, peran, sumber daya atau antrean.
+cluster.arranger.validated|C2 rezultat je proveren. Analiza obuhvata celu izvornu datoteku; klip i original ostaju nepromenjeni.|Đã xác thực kết quả C2. Phân tích bao gồm toàn bộ tệp nguồn; đoạn và bản gốc không thay đổi.|Hasil C2 divalidasi. Analisis mencakup seluruh berkas sumber; klip dan sumber asli tidak berubah.
+cluster.arranger.staleResult|Istorijski rezultat: klip je izmenjen ili uklonjen nakon slanja. Nema automatske primene.|Kết quả lịch sử: đoạn đã đổi hoặc bị xóa sau khi gửi. Không tự động áp dụng.|Hasil historis: klip berubah atau dihapus setelah pengiriman. Tidak diterapkan otomatis.
+cluster.arranger.stateQueued|Na čekanju|Trong hàng đợi|Dalam antrean
+cluster.arranger.statePreparing|Priprema|Đang chuẩn bị|Menyiapkan
+cluster.arranger.stateTransferring|Prenos|Đang truyền|Mentransfer
+cluster.arranger.stateRunning|Izvršavanje|Đang chạy|Berjalan
+cluster.arranger.stateFailed|Neuspešno|Thất bại|Gagal
+cluster.arranger.stateWorkerLost|Veza sa radnikom je izgubljena|Mất máy phụ|Worker terputus
+cluster.arranger.capabilitiesPending|Čekaju se mogućnosti|Đang chờ khả năng|Kapabilitas tertunda
+cluster.arranger.authenticated|Identitet potvrđen|Đã xác thực|Terautentikasi
+cluster.arranger.syncReady|Sinhronizacija je spremna|Đồng bộ sẵn sàng|Sinkronisasi siap
+cluster.arranger.incompatible|Nekompatibilna obrada|Xử lý không tương thích|Komputasi tidak kompatibel
+cluster.sync.masterTrack|Glavna traka klastera|Rãnh chủ cụm|Trek master klaster
+cluster.sync.workerTrack|Glavna traka radnika|Rãnh tổng máy phụ|Trek master worker
+cluster.sync.hostSubmix|Podmiks hosta|Bản trộn phụ của máy|Submix host
+cluster.sync.offer|Ponudi glavnu traku hosta za povezivanje|Đề nghị liên kết rãnh tổng của máy|Tawarkan trek master host untuk ditautkan
+cluster.sync.accept|Poveži ponuđenu glavnu traku hosta…|Liên kết rãnh tổng máy được đề nghị…|Tautkan trek master host yang ditawarkan…
+cluster.sync.acceptWarning|Koristi parametre glavnog hosta; prethodno stanje zadrži lokalno.|Dùng tham số máy chủ; giữ trạng thái trước tại máy.|Gunakan parameter master; pertahankan status sebelumnya secara lokal.
+cluster.sync.newSubmix|Napravi novu glavnu traku radnika|Tạo rãnh tổng máy phụ mới|Buat trek master worker baru
+cluster.sync.detach|Razveži parametre (zadrži podatke)|Bỏ liên kết tham số (giữ dữ liệu)|Lepaskan tautan parameter (simpan data)
+cluster.sync.automation|Otvori traku automatizacije|Mở làn tự động hóa|Buka lajur otomatisasi
+cluster.sync.collapse|Skupi podređene trake|Thu gọn rãnh con|Ciutkan trek anak
+cluster.sync.colour|Boja trake|Màu rãnh|Warna trek
+cluster.sync.fader|Zajednički nivo: 0 dB = 1; pojačanje se primenjuje na podmiks radnika.|Mức dùng chung: 0 dB = 1; độ khuếch đại áp dụng ở bản trộn phụ máy phụ.|Level bersama: 0 dB = 1; penguatan diterapkan pada submix worker.
+cluster.sync.synchronized|Jačina i automatizacija su sinhronizovane|Âm lượng và tự động hóa đã đồng bộ|Volume dan otomatisasi disinkronkan
+cluster.sync.syncing|Sinhronizovanje|Đang đồng bộ|Menyinkronkan
+cluster.sync.conflict|Sukob sinhronizacije – lokalni nacrt je sačuvan|Xung đột đồng bộ – giữ bản nháp tại máy|Konflik sinkronisasi – draf lokal dipertahankan
+cluster.sync.offline|Radnik je odvezan – podaci su sačuvani|Máy phụ mất kết nối – giữ dữ liệu|Worker terputus – data dipertahankan
+cluster.sync.inactive|Veza parametara nije aktivna|Liên kết tham số chưa hoạt động|Tautan parameter tidak aktif
+cluster.sync.unavailable|Radnik nije dostupan ili ne podržava ovu vezu|Máy phụ không khả dụng hoặc không hỗ trợ liên kết này|Worker tidak tersedia atau tidak mendukung tautan ini
+cluster.sync.missingCapability|Povezani host ne podržava potrebnu mogućnost Live/Render.|Máy ngang hàng đã kết nối không hỗ trợ khả năng Live/Render cần thiết.|Rekan terhubung tidak mendukung kapabilitas Live/Render yang diperlukan.
+cluster.sync.bindingUnconfirmed|Ovo povezivanje trake još nije potvrđeno. Postojeća veza se sinhronizuje; nova veza mora biti prihvaćena na radniku.|Liên kết rãnh này chưa được xác nhận. Đang đồng bộ liên kết hiện có; liên kết mới phải được chấp nhận trên máy phụ.|Pengikatan trek ini belum dikonfirmasi. Pengikatan yang ada sedang disinkronkan; pengikatan baru harus diterima di worker.
+cluster.sync.incompatibleRevision|Glavni host i radnik koriste različite revizije audio-pogona. Pokrenite isti izdati build na oba računara.|Máy chủ và máy phụ dùng bản sửa đổi bộ máy âm thanh khác nhau. Chạy cùng bản dựng phát hành trên cả hai máy.|Master dan worker memakai revisi mesin audio berbeda. Jalankan build rilis yang sama di kedua komputer.
+cluster.sync.audioStartFailed|Veza je važeća, ali audio-obrada radnika nije mogla da počne. Proverite dodatke i audio-izvore radnika, pa ponovo pokrenite Live.|Liên kết hợp lệ nhưng xử lý âm thanh máy phụ không thể bắt đầu. Kiểm tra trình cắm và nguồn âm thanh máy phụ rồi bắt đầu Live lại.|Pengikatan valid, tetapi pemrosesan audio worker tidak dapat dimulai. Periksa plugin dan sumber audio worker, lalu mulai Live lagi.
+cluster.sync.stale|Veza je promenjena – izaberite ponovo|Liên kết đã đổi – chọn lại|Tautan berubah – pilih lagi
+cluster.sync.busy|Lokalno upravljanje je aktivno – sinhronizacija čeka|Đang thao tác điều khiển tại máy – đồng bộ chờ|Gerakan kontrol lokal aktif – sinkronisasi menunggu
+cluster.sync.invalid|Nevažeća veza parametara je odbijena|Từ chối liên kết tham số không hợp lệ|Tautan parameter tidak valid ditolak
+cluster.sync.identity|Sačuvani identitet hosta se ne podudara|Danh tính máy đã lưu không khớp|Identitas host tersimpan tidak cocok
+cluster.sync.role|Nije dostupno za ovu ulogu hosta|Không khả dụng cho vai trò máy này|Tidak tersedia untuk peran host ini
+cluster.sync.limit|Dostignuto ograničenje istovremenih veza hostova|Đã đạt giới hạn liên kết máy đồng thời|Batas tautan host serentak tercapai
+cluster.sync.conflictStorage|Sukob se ne može sačuvati – prepisivanje je blokirano|Không thể giữ xung đột – chặn ghi đè|Konflik tidak dapat dipertahankan – penimpaan diblokir
+cluster.sync.versionLimit|Dostignuto ograničenje verzije – napravite novu vezu|Đã đạt giới hạn phiên bản – tạo liên kết mới|Batas versi tercapai – buat tautan baru
+cluster.sync.liveUnavailable|Live režim još nije dostupan|Chưa có chế độ Live|Mode Live belum tersedia
+cluster.sync.renderMode|Render režim / van mreže|Chế độ kết xuất / ngoại tuyến|Mode render / luring
+cluster.sync.renderStale|Render je zastareo|Kết xuất đã cũ|Render kedaluwarsa
+cluster.sync.combinedTrack|Kombinovana MIDI/audio-traka|Rãnh MIDI/âm thanh kết hợp|Trek MIDI/audio gabungan
+cluster.sync.rangeHint|Dvoklik: tačka · Prevlačenje: vreme/vrednost · Shift-prevlačenje: opseg · Ctrl/Cmd+C/X/V: kopiraj/iseci/nalepi|Nhấp đúp: điểm · Kéo: thời gian/giá trị · Shift-kéo: khoảng · Ctrl/Cmd+C/X/V: sao chép/cắt/dán|Klik ganda: titik · Seret: waktu/nilai · Shift-seret: rentang · Ctrl/Cmd+C/X/V: salin/potong/tempel
+cluster.playback.live|Uživo|Trực tiếp|Langsung
+cluster.playback.render|Renderuj|Kết xuất|Render
+cluster.playback.mode|Reprodukcija klastera|Phát cụm máy|Pemutaran klaster
+cluster.playback.midi|MIDI – dvoklik otvara klavirski editor|MIDI – nhấp đúp mở piano roll|MIDI – klik ganda membuka piano roll
+cluster.playback.audio|Zvuk|Âm thanh|Audio
+cluster.playback.rendering|Renderovanje {progress}%|Đang kết xuất {progress}%|Merender {progress}%
+cluster.playback.buffer|Bafer uživo {milliseconds} ms|Bộ đệm trực tiếp {milliseconds} ms|Penyangga langsung {milliseconds} ms
+cluster.playback.unavailable|Klaster-reprodukcija još nije dostupna za ovu vezu.|Chưa có phát cụm máy cho kết nối này.|Pemutaran klaster belum tersedia untuk koneksi ini.
+cluster.playback.failed|Obrada nije uspela – postojeći zvuk je sačuvan.|Xử lý thất bại – giữ âm thanh hiện có.|Pemrosesan gagal – audio yang ada dipertahankan.
+cluster.pairing.remoteFields|LAN IP udaljenog hosta / SHA-256 iz sertifikata (nije nezavisan dokaz)|IP LAN máy từ xa / SHA-256 từ chứng chỉ (không phải bằng chứng độc lập)|IP LAN host jarak jauh / SHA-256 dari sertifikat (bukan bukti mandiri)
+cluster.pairing.computedHash|SHA-256 otisak izračunat iz sertifikata|Dấu vân tay SHA-256 tính từ chứng chỉ|Sidik jari SHA-256 dihitung dari sertifikat
+cluster.pairing.selectInterface|Pre izvoza izaberite dostupan fizički LAN interfejs sa njegovom trenutnom IPv4 adresom.|Chọn giao diện LAN vật lý khả dụng có địa chỉ IPv4 hiện tại trước khi xuất.|Pilih antarmuka LAN fisik tersedia dengan alamat IPv4 saat ini sebelum mengekspor.
+cluster.pairing.noRoute|Ne postoji direktna ruta do ovog IP-a preko lokalnog fizičkog LAN interfejsa. Proverite IP drugog hosta i lokalnu mrežu.|Không có tuyến trực tiếp tới IP máy ngang hàng qua giao diện LAN vật lý tại máy. Kiểm tra IP máy kia và mạng cục bộ.|Tidak ada rute langsung ke IP rekan ini melalui antarmuka LAN fisik lokal. Periksa IP rekan dan jaringan lokal.
+cluster.pairing.invalidCidrs|Postojeća stavka IP/CIDR drugog hosta je nevažeća. Ispravite je pre uvoza; postojeće stavke se čuvaju.|Mục IP/CIDR máy ngang hàng hiện có không hợp lệ. Sửa trước khi nhập; giữ các mục hiện có.|Entri IP/CIDR rekan yang ada tidak valid. Perbaiki sebelum mengimpor; entri yang ada dipertahankan.
+cluster.pairing.cidrLimit|Lista IP/CIDR drugog hosta je puna. Potreban predlog /32 se ne može dodati; postojeće stavke se čuvaju.|Danh sách IP/CIDR máy ngang hàng đã đầy. Không thể thêm đề xuất /32 cần thiết; giữ các mục hiện có.|Daftar IP/CIDR rekan penuh. Saran /32 yang diperlukan tidak dapat ditambahkan; entri yang ada dipertahankan.
+mcp.session_heading|AI / MCP – dozvole važe za ovu sesiju aplikacije|AI / MCP – quyền áp dụng cho phiên ứng dụng này|AI / MCP – izin berlaku untuk sesi aplikasi ini
+mcp.destructive|Dozvoli brisanje / odbacivanje / prepisivanje|Cho phép xóa / bỏ / ghi đè|Izinkan penghapusan / pembuangan / penimpaan
+mcp.add_directory|Dodaj fasciklu...|Thêm thư mục...|Tambah folder...
+mcp.external_hint|Projekti mogu učitati sačuvane instrumente/dodatke. Nova odredišta datoteka moraju biti u izabranoj fascikli. Nema komandi ljuske.|Dự án có thể nạp nhạc cụ/trình cắm đã lưu. Đích tệp mới phải nằm trong thư mục đã chọn. Không có lệnh shell.|Proyek dapat memuat instrumen/plugin tersimpan. Tujuan berkas baru harus di dalam folder terpilih. Tidak ada perintah shell.
+mcp.destructive_hint|Dozvola za destruktivne MCP radnje, uključujući odbacivanje nesačuvanih projekata i prepisivanje postojećih datoteka.|Quyền cho thao tác MCP phá hủy, gồm bỏ dự án chưa lưu và ghi đè tệp hiện có.|Izin untuk tindakan MCP destruktif, termasuk membuang proyek belum disimpan dan menimpa berkas yang ada.
+mcp.choose_directory|Odobri fasciklu za spoljni pristup projektnim i MIDI datotekama|Cho phép thư mục để truy cập tệp dự án và MIDI từ bên ngoài|Izinkan folder untuk akses berkas proyek dan MIDI eksternal
+mcp.unix_listening|Lokalni Unix soket osluškuje samo ovog korisnika.\n|Socket Unix cục bộ chỉ lắng nghe người dùng này.\n|Soket Unix lokal hanya mendengarkan pengguna ini.\n
+mcp.windows_listening|Lokalna imenovana cev osluškuje ovog Windows korisnika.\n|Ống có tên cục bộ lắng nghe người dùng Windows này.\n|Pipa bernama lokal mendengarkan pengguna Windows ini.\n
+mcp.lifecycle_hint|AI klijent pokreće MCP server; nema stalnog nadzornog procesa.\nKlijenti = nedavno aktivne lokalne instance servera, a ne tvrdnja o živoj vezi.\nIzmene dozvola opozivaju pravo upisa i stare epohe zahteva.\n|Máy khách AI khởi động máy chủ MCP; không có trình giám sát thường trực.\nMáy khách = các phiên bản máy chủ cục bộ hoạt động gần đây, không khẳng định kết nối đang sống.\nĐổi quyền thu hồi quyền ghi và các epoch yêu cầu cũ.\n|Klien AI memulai server MCP; tidak ada pemantau proses permanen.\nKlien = instans server lokal yang baru aktif, bukan klaim koneksi langsung.\nPerubahan izin mencabut hak tulis dan epoch permintaan lama.\n
+remote.instances_heading|Instance na izabranom hostu · parametri, automatizacija i predlošci stanja|Các phiên bản trên máy đã chọn · tham số, tự động hóa và thiết lập trạng thái|Instans di host terpilih · parameter, otomatisasi dan preset status
+remote.preset_name|Naziv predloška stanja|Tên thiết lập trạng thái|Nama preset status
+remote.editor_hint|Otvara izvorni prozor dodatka na ciljnom hostu. Udaljena slika/unos zahtevaju izričitu dozvolu tamo. Koristite kontrole parametara za nepodržane prikazivače.|Mở cửa sổ trình cắm gốc trên máy đích. Hình ảnh/đầu vào từ xa cần quyền rõ ràng tại đó. Dùng điều khiển tham số cho bộ dựng không được hỗ trợ.|Membuka jendela plugin asli di host tujuan. Gambar/masukan jarak jauh memerlukan izin eksplisit di sana. Gunakan kontrol parameter untuk perender tidak didukung.
+remote.stale_revision|Revizija hosta/pesme je zastarela. Osvežite povratne informacije.|Bản sửa đổi máy/bài hát đã cũ. Làm mới phản hồi.|Revisi host/lagu kedaluwarsa. Segarkan umpan balik.
+remote.parameter_available| · Kontrole parametara ostaju dostupne| · Vẫn có điều khiển tham số| · Kontrol parameter tetap tersedia
+remote.draft_revision|Udaljena revizija je promenjena. Nacrt je zadržan ovde; Ponovo učitaj ga izričito odbacuje.|Bản sửa đổi từ xa đã đổi. Giữ bản nháp tại đây; Nạp lại sẽ chủ động bỏ bản nháp.|Revisi jarak jauh berubah. Draf dipertahankan di sini; Muat ulang secara eksplisit membuangnya.
+remote.draft_import|Host je promenjen tokom uvoza. Nacrt je zadržan; Ponovo učitaj ga odbacuje.|Máy đã đổi trong lúc nhập. Giữ bản nháp; Nạp lại sẽ bỏ bản nháp.|Host berubah selama impor. Draf dipertahankan; Muat ulang membuangnya.
+remote.offline_readonly|Van mreže – samo čitanje|Ngoại tuyến – chỉ đọc|Luring – hanya baca
+remote.wait_approval|Čekanje hosta / odobrenja|Đang chờ máy / phê duyệt|Menunggu host / persetujuan
+cluster.song.open_master|Otvori klaster-projekat na glavnom hostu|Mở dự án cụm trên máy chủ|Buka proyek klaster di master
+cluster.song.open|Otvori klaster-pesmu|Mở bài hát cụm|Buka lagu klaster
+cluster.song.close|Zatvori klaster-pesmu|Đóng bài hát cụm|Tutup lagu klaster
+cluster.song.unsaved|Postoje nesačuvane izmene. Svi sledeći učesnici projekta prelaze zajedno:|Có thay đổi chưa lưu. Tất cả bên tham gia dự án sau đây chuyển cùng nhau:|Ada perubahan belum disimpan. Semua peserta proyek berikut beralih bersama:
+cluster.song.discard_continue|Odbaci izmene i nastavi|Bỏ thay đổi và tiếp tục|Buang perubahan dan lanjutkan
+cluster.song.confirm_discard|Potvrdi odbacivanje za sve učesnike|Xác nhận bỏ cho tất cả bên tham gia|Konfirmasikan pembuangan untuk semua peserta
+cluster.binding.auto_confirm|Automatski uz potvrdu|Tự động có xác nhận|Otomatis dengan konfirmasi
+cluster.binding.assignment_hint|Sačuvane dodele pripadaju pesmi. Nova povezivanja zahtevaju izbor; poverenje ostaje odvojeno.|Gán đã lưu thuộc bài hát. Kết nối mới cần lựa chọn; tin cậy vẫn tách biệt.|Penetapan tersimpan milik lagu. Pengikatan baru memerlukan pilihan; kepercayaan tetap terpisah.
+cluster.binding.choose|Izaberi dodelu|Chọn gán|Pilih penetapan
+cluster.binding.confirm|Potvrdi dodelu|Xác nhận gán|Konfirmasikan penetapan
+cluster.binding.stale|Pesma je promenjena tokom izbora. Ponovo izaberite povezivanje.|Bài hát đã đổi trong lúc chọn. Chọn lại liên kết.|Lagu berubah saat memilih. Pilih pengikatan lagi.
+cluster.remote.auto_trusted|Automatski za pouzdane hostove|Tự động cho máy tin cậy|Otomatis untuk host tepercaya
+cluster.remote.auto_confirm|Automatski uz potvrdu za nove dodatke|Tự động có xác nhận cho trình cắm mới|Otomatis dengan konfirmasi untuk plugin baru
+cluster.remote.auto_open|Automatski otvori udaljeni prozor|Tự động mở cửa sổ từ xa|Buka jendela jarak jauh otomatis
+cluster.home.choose_host|GLAVNI HOST – Izaberite host|MÁY CHỦ – Chọn máy|MASTER – Pilih host
+cluster.home.no_hosts|Nema dostupnih odobrenih klaster-hostova|Không có máy cụm được cấp quyền khả dụng|Tidak ada host klaster berizin yang tersedia
+plugins.termination_unconfirmed|Završetak procesa nije potvrđen|Chưa xác nhận kết thúc tiến trình|Penghentian proses belum dikonfirmasi
+plugins.cancel_confirming|Otkazivanje zatraženo – potvrđivanje završetka|Đã yêu cầu hủy – đang xác nhận kết thúc|Pembatalan diminta – mengonfirmasi penghentian
+plugins.independent_operations|Skeniranje i učitavanje dodataka su nezavisne radnje.|Quét và nạp trình cắm là thao tác độc lập.|Pemindaian dan pemuatan plugin adalah operasi mandiri.
+hotfix.automation.toggle|Prikaži/sakrij automatizaciju ispod ove trake|Hiện/ẩn tự động hóa bên dưới rãnh này|Tampilkan/sembunyikan otomatisasi di bawah trek ini
+hotfix.binding.allow|Dozvoli izabranom glavnom hostu da pravi automatske veze|Cho phép máy chủ đã chọn tạo liên kết tự động|Izinkan master terpilih membuat pengikatan otomatis
+hotfix.binding.revoke|Opozovi sve dozvole automatskog povezivanja|Thu hồi mọi quyền liên kết tự động|Cabut semua izin pengikatan otomatis
+cluster.sync.automaticBindingPermissionRequired|Automatsko povezivanje nije odobreno: dozvolite lokalno na radniku|Chưa cho phép liên kết tự động: cấp quyền tại máy phụ|Pengikatan otomatis tidak diizinkan: izinkan secara lokal di worker
+hotfix.mcp.read|Samo čitanje|Chỉ đọc|Hanya baca
+hotfix.mcp.confirm|Potvrdi svaki upis|Xác nhận từng lần ghi|Konfirmasikan setiap penulisan
+hotfix.mcp.groups|Odobri grupe radnji po sesiji klijenta|Cấp quyền nhóm thao tác theo phiên máy khách|Izinkan grup tindakan per sesi klien
+hotfix.mcp.tracks|Trake / transport|Rãnh / điều khiển phát|Trek / transport
+hotfix.mcp.midi|MIDI / klipovi|MIDI / đoạn|MIDI / klip
+hotfix.mcp.mixer|Mikser / automatizacija|Bộ trộn / tự động hóa|Mixer / otomatisasi
+hotfix.mcp.instruments|Instrumenti / dodaci|Nhạc cụ / trình cắm|Instrumen / plugin
+hotfix.mcp.cluster|Klaster|Cụm máy|Klaster
+hotfix.mcp.files|Projekti / datoteke|Dự án / tệp|Proyek / berkas
+hotfix.mcp.grant|Odobri označene grupe za izabranu sesiju|Cấp quyền nhóm đã đánh dấu cho phiên đã chọn|Izinkan grup yang dicentang untuk sesi terpilih
+hotfix.mcp.approve|Dozvoli izabranu radnju jednom (60 sekundi)|Cho phép thao tác đã chọn một lần (60 giây)|Izinkan tindakan terpilih sekali (60 detik)
+hotfix.mcp.reject|Odbij izabranu radnju|Từ chối thao tác đã chọn|Tolak tindakan terpilih
+hotfix.mcp.transport_read|MCP veza: samo čitanje|Kết nối MCP: chỉ đọc|Koneksi MCP: hanya baca
+hotfix.mcp.transport_write|MCP veza: potrebno DAW odobrenje|Kết nối MCP: cần cấp quyền DAW|Koneksi MCP: memerlukan izin DAW
+hotfix.host.change| · Promeni host| · Đổi máy| · Ganti host
+hotfix.binding.offline|Van mreže: sačuvana veza je zadržana|Ngoại tuyến: giữ liên kết đã lưu|Luring: pengikatan tersimpan dipertahankan
+hotfix.binding.pending|Host je izabran: povezivanje na čekanju|Đã chọn máy: chờ liên kết|Host dipilih: pengikatan tertunda
+hotfix.binding.none|Host je izabran: nema radničke magistrale|Đã chọn máy: không có bus máy phụ|Host dipilih: tidak ada bus worker
+hotfix.binding.authorized|Nove automatske veze su lokalno odobrene|Đã cấp quyền liên kết tự động mới tại máy|Pengikatan otomatis baru diizinkan lokal
+hotfix.automation.master|Glavna automatizacija|Tự động hóa kênh tổng|Otomatisasi master
+cluster.sync.manualBindingRequired|Povezivanje čeka: ručno prihvatite na radniku|Chờ liên kết: chấp nhận thủ công trên máy phụ|Pengikatan tertunda: terima manual di worker
+hotfix.mcp.session_authorized|Grupe upisa su odobrene|Đã cấp quyền nhóm ghi|Grup tulis diizinkan
+hotfix.mcp.session_denied|Nema odobrenih grupa upisa|Chưa cấp quyền nhóm ghi|Tidak ada grup tulis diizinkan
+hotfix.mcp.mode_label|DAW režim: |Chế độ DAW: |Mode DAW: 
+hotfix.binding.unauthorized|Host nije odobren za pristup klasteru|Máy chưa được cấp quyền truy cập cụm|Host tidak diizinkan mengakses klaster
+cluster.sync.duplicate|Sukob veze: proverite na radniku|Liên kết xung đột: kiểm tra trên máy phụ|Konflik pengikatan: tinjau di worker
+h2.mcp.full|Dozvoli potpunu kontrolu preko MCP-a|Cho phép điều khiển hoàn toàn qua MCP|Izinkan kontrol penuh melalui MCP
+h2.mcp.automatic|Poveži automatski pri pokretanju|Tự động kết nối khi khởi động|Hubungkan otomatis saat mulai
+h2.mcp.bindings|Automatski obnovi prethodno odobrene veze klastera|Tự động khôi phục liên kết cụm đã cấp quyền trước đây|Pulihkan pengikatan klaster yang telah diizinkan secara otomatis
+h2.mcp.save|Sačuvaj dozvole|Lưu quyền|Simpan izin
+h2.mcp.revoke|Opozovi sačuvane i trenutne dozvole|Thu hồi quyền đã lưu và hiện tại|Cabut izin tersimpan dan saat ini
+h2.mcp.identity_hint|Trajne dozvole važe za proverene programe ovog korisnika operativnog sistema. Izmenjene programske datoteke zahtevaju novo odobrenje. Dozvole hosta vezane su za TLS identitet.|Quyền lâu dài áp dụng cho chương trình đã xác minh của người dùng hệ điều hành này. Tệp chương trình thay đổi cần cấp quyền lại. Quyền máy gắn với danh tính TLS.|Izin persisten berlaku untuk program terverifikasi milik pengguna sistem operasi ini. Berkas program berubah memerlukan izin baru. Izin host terikat pada identitas TLS.
+h2.mcp.select_peer|Izaberi upareni glavni host ili radnika|Chọn máy chủ hoặc máy phụ đã ghép đôi|Pilih master atau worker yang dipasangkan
+h2.mcp.enable_first|Najpre uključite potpunu kontrolu i izaberite grupe dozvola.|Trước tiên bật điều khiển hoàn toàn và chọn nhóm quyền.|Aktifkan kontrol penuh dan pilih grup izin terlebih dahulu.
+h2.mcp.saved|Dozvole su trajno sačuvane.|Đã lưu quyền lâu dài.|Izin disimpan secara persisten.
+h2.mcp.save_failed|Nije sačuvano: izaberite proverenog klijenta sa pravom upisa ili uparenog hosta.|Chưa lưu: chọn máy khách ghi được đã xác minh hoặc máy đã ghép đôi.|Tidak disimpan: pilih klien terverifikasi yang dapat menulis atau host yang dipasangkan.
+h2.mcp.revoked|Trenutne i sačuvane dozvole su opozvane. Kontrola klastera je prekinuta; automatsko povezivanje je isključeno.|Đã thu hồi quyền hiện tại và đã lưu. Ngắt điều khiển cụm; tắt kết nối tự động.|Izin saat ini dan tersimpan dicabut. Kontrol klaster diputus; koneksi otomatis dinonaktifkan.
+h2.mcp.revoke_failed|Trenutne dozvole su opozvane; trajno čuvanje nije uspelo. Pokušajte ponovo pre ponovnog pokretanja.|Đã thu hồi quyền hiện tại; lưu lâu dài thất bại. Thử lại trước khi khởi động lại.|Izin saat ini dicabut; penyimpanan persisten gagal. Coba lagi sebelum memulai ulang.
+h2.mcp.verified|Identitet programa je proveren|Đã xác minh danh tính chương trình|Identitas program diverifikasi
+h2.mcp.unverified|Dozvola samo za sesiju|Chỉ cấp quyền cho phiên|Izin hanya untuk sesi
+h2.mcp.summary|Sačuvano: {clients} klijenata, {peers} hostova|Đã lưu: {clients} máy khách, {peers} máy|Tersimpan: {clients} klien, {peers} host
+h2.mcp.offline|Nije povezano|Đã ngắt kết nối|Terputus
+h2.mcp.authenticated|TLS identitet je potvrđen|Đã xác thực danh tính TLS|Identitas TLS terautentikasi
+h2.mcp.not_authenticated|Identitet nije potvrđen|Chưa xác thực|Belum terautentikasi
+h2.mcp.heading|AI / MCP – dozvole sesije i sačuvane dozvole|AI / MCP – cấp quyền phiên và quyền đã lưu|AI / MCP – izin sesi dan izin tersimpan
+h2.mcp.persistent_scope|Obnovi sačuvane dozvole pri ponovnom pokretanju|Khôi phục quyền đã lưu khi khởi động lại|Pulihkan izin tersimpan saat mulai ulang
+h2.mcp.session_scope|Samo ova sesija aplikacije; trajne dozvole još nisu sačuvane|Chỉ phiên ứng dụng này; chưa lưu quyền lâu dài|Hanya sesi aplikasi ini; belum ada izin persisten tersimpan
+h2.mcp.synchronized|Sinhronizovano|Đã đồng bộ|Disinkronkan
+h2.mcp.coupled|Povezano sa klasterom|Đã liên kết cụm|Terikat ke klaster
+h2.mcp.not_coupled|Još nema klaster-veze|Chưa có liên kết cụm|Belum ada pengikatan klaster
+h2.mcp.owner_status|Vlasnik je potvrdio: mrežni prolaz {version}, grupe dozvola {groups}|Chủ sở hữu xác nhận: cổng trung gian {version}, nhóm quyền {groups}|Pemilik mengonfirmasi: gateway {version}, grup izin {groups}
+h2.mcp.worker_groups|Odobrite svih pet muzičkih grupa za vezu radnika. Dozvole datoteka ostaju odvojene.|Cấp cả năm nhóm âm nhạc cho liên kết máy phụ. Quyền tệp vẫn tách biệt.|Izinkan kelima grup musikal untuk pengikatan worker. Izin berkas tetap terpisah.
+h3.mcp.instrument_edit|Uredi instrumente i SoundFont banke|Sửa nhạc cụ và SoundFont|Sunting instrumen dan SoundFont
+h3.mcp.instrument_edit_hint|Izričito sačuvajte za izabranog klijenta ili hosta. Dozvoljava katalogizovane instrumente i predloške, uključujući zamenu. Putanje, instalacije i brisanja zadržavaju odvojenu zaštitu.|Lưu rõ ràng cho máy khách hoặc máy đã chọn. Cho phép nhạc cụ và thiết lập trong danh mục, kể cả thay thế. Đường dẫn, cài đặt và xóa vẫn có bảo vệ riêng.|Simpan secara eksplisit untuk klien atau host terpilih. Mengizinkan instrumen dan preset dalam katalog termasuk penggantian. Jalur berkas, pemasangan dan penghapusan tetap dilindungi terpisah.
+h3.arranger.empty|Ovaj prikaz nema trake. Dodajte audio ili MIDI traku.|Chế độ xem này không có rãnh. Thêm rãnh âm thanh hoặc MIDI.|Tampilan ini tidak berisi trek. Tambahkan trek audio atau MIDI.
+h3.remote.empty|Ovaj radnik nema trake u potvrđenom stanju projekta. Početni prikaz pokazuje glavni aranžman; traka klaster-hosta je odvojena veza.|Máy phụ này không có rãnh trong trạng thái dự án đã xác nhận. Trang chủ hiển thị bản phối máy chủ; rãnh máy cụm là liên kết riêng.|Worker ini tidak memiliki trek dalam status proyek terkonfirmasi. Beranda menampilkan aransemen master; trek host klaster adalah pengikatan terpisah.
+h3.remote.waiting|Stanje radnika se učitava ili nije potvrđeno. Proverite vezu i dozvole iznad.|Trạng thái máy phụ đang nạp hoặc chưa xác nhận. Kiểm tra kết nối và quyền phía trên.|Status worker dimuat atau belum dikonfirmasi. Periksa koneksi dan status izin di atas.
+h3.remote.scope|Prikaz radnika: potvrđeno stanje projekta ovog hosta. Početni prikaz: lokalni glavni aranžman. Traka klaster-hosta: projekcija potvrđene veze u glavnom hostu.|Chế độ xem máy phụ: trạng thái dự án đã xác nhận của máy này. Trang chủ: bản phối máy chủ tại chỗ. Rãnh máy cụm: hiển thị liên kết đã xác nhận trên máy chủ.|Tampilan worker: status proyek terkonfirmasi host ini. Beranda: aransemen master lokal. Trek host klaster: proyeksi pengikatan terkonfirmasi di master.
+language.search|Pretraži jezike po nazivu ili oznaci|Tìm ngôn ngữ theo tên hoặc mã|Cari bahasa menurut nama atau kode lokal
+language.none|Nema odgovarajućeg jezika|Không có ngôn ngữ phù hợp|Tidak ada bahasa yang cocok
+language.count|{count} instaliranih jezika|{count} ngôn ngữ đã cài|{count} bahasa terpasang
+language.local|Jezik prikaza je lokalan za ovu instalaciju, uključujući udaljene prikaze.|Ngôn ngữ hiển thị chỉ áp dụng cho bản cài này, kể cả chế độ xem từ xa.|Bahasa tampilan bersifat lokal untuk instalasi ini, termasuk tampilan jarak jauh.
+about.title|O programu OpenDAW|Giới thiệu OpenDAW|Tentang OpenDAW
+about.subtitle|Distribuirana digitalna audio-radna stanica|Trạm làm việc âm thanh kỹ thuật số phân tán|Stasiun kerja audio digital terdistribusi
+about.version|Verzija proizvoda|Phiên bản sản phẩm|Versi produk
+about.build|Razvojni build|Bản dựng phát triển|Build pengembangan
+about.build_unspecified|Nije navedeno u ovom buildu|Bản dựng này không cung cấp|Tidak diberikan oleh build ini
+about.platform|Platforma|Nền tảng|Platform
+about.languages|Dostupni jezici|Ngôn ngữ khả dụng|Bahasa tersedia
+about.features|Stvarajte, aranžirajte i povezujte|Sáng tạo, phối nhạc và kết nối|Ciptakan, aransemen dan hubungkan
+about.audio_midi|Audio i MIDI produkcija sa aranžerom i klavirskim editorom|Sản xuất âm thanh và MIDI với trình phối và piano roll|Produksi audio dan MIDI dengan pengaransemen dan piano roll
+about.mixer|Mikser, automatizacija traka i glavna automatizacija|Bộ trộn, tự động hóa rãnh và kênh tổng|Mixer, otomatisasi trek dan otomatisasi master
+about.instruments|VST3 instrumenti i efekti; SF2/SF3 SoundFont banke|Nhạc cụ và hiệu ứng VST3; SoundFont SF2/SF3|Instrumen dan efek VST3; SoundFont SF2/SF3
+about.cluster|Distribuirana obrada na Windows, Linux i macOS hostovima|Xử lý phân tán trên các máy Windows, Linux và macOS|Pemrosesan terdistribusi di host Windows, Linux dan macOS
+about.remote|Dvosmerna daljinska kontrola uz izričite dozvole ciljnog hosta|Điều khiển từ xa hai chiều với quyền rõ ràng của máy đích|Kontrol jarak jauh dua arah dengan izin eksplisit host tujuan
+about.transport|MCP interfejs, metronom, transport i centrirano praćenje kursora reprodukcije|Giao diện MCP, máy đếm nhịp, điều khiển phát và theo dõi đầu phát ở giữa|Antarmuka MCP, metronom, transport dan pelacakan kursor pemutaran di tengah
+about.license_title|Licence i zahvalnice|Giấy phép và lời ghi nhận|Lisensi dan penghargaan
+about.license|JUCE: AGPLv3 ili komercijalni uslovi. Licence komponenti ne menjaju licencu celog projekta. Pogledajte priložene datoteke licenci.|JUCE: AGPLv3 hoặc điều khoản thương mại. Giấy phép thành phần không cấp lại giấy phép cho toàn bộ dự án. Xem các tệp giấy phép đi kèm.|JUCE: AGPLv3 atau ketentuan komersial. Lisensi komponen tidak melisensikan ulang seluruh proyek. Lihat berkas lisensi yang disertakan.
+about.third_party|JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont, stb_vorbis i Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis i FLAC (BSD); LAME (LGPL). Potpune napomene dolaze uz paket.|JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont, stb_vorbis và Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis và FLAC (BSD); LAME (LGPL). Thông báo đầy đủ đi kèm gói.|JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont, stb_vorbis dan Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis dan FLAC (BSD); LAME (LGPL). Pemberitahuan lengkap disertakan dalam paket.
+about.copy|Kopiraj verziju i dijagnostiku|Sao chép phiên bản và chẩn đoán|Salin versi dan diagnostik
+about.copied|Verzija i dijagnostika su kopirane.|Đã sao chép phiên bản và chẩn đoán.|Versi dan diagnostik disalin.
+about.privacy|Dijagnostika sadrži samo podatke o buildu, platformi i jeziku.|Chẩn đoán chỉ chứa thông tin bản dựng, nền tảng và ngôn ngữ.|Diagnostik hanya berisi informasi build, platform dan bahasa.
+transport.metronome|Metronom|Máy đếm nhịp|Metronom
+transport.click_owner|Klik: ciljni host|Tiếng nhịp: máy đích|Klik: host tujuan
+transport.click_muted|Klik: utišan|Tiếng nhịp: tắt|Klik: dibisukan
+transport.click_hint|Reprodukuj klik na audio-izlazu ovog ciljnog hosta. Bez mrežnog klika ili izvoza. Ostale hostove utišajte odvojeno.|Phát tiếng nhịp tại đầu ra âm thanh của máy đích này. Không truyền tiếng nhịp qua mạng hoặc xuất tệp. Tắt tiếng các máy khác riêng.|Putar klik di keluaran audio host tujuan ini. Tanpa klik jaringan atau ekspor. Bisukan host lain secara terpisah.
+transport.follow_on|Praćenje uključeno|Bật theo dõi|Ikuti aktif
+transport.follow_off|Praćenje isključeno|Tắt theo dõi|Ikuti nonaktif
+transport.follow_resume|Nastavi praćenje|Tiếp tục theo dõi|Lanjutkan pelacakan
+transport.follow_hint|Centriraj kursor reprodukcije. Ručna navigacija pauzira praćenje; nastavite ovde.|Đặt đầu phát ở giữa. Điều hướng thủ công tạm dừng theo dõi; tiếp tục tại đây.|Pusatkan kursor pemutaran. Navigasi manual menjeda pelacakan; lanjutkan di sini.
+transport.tempo|TEMPO|NHỊP ĐỘ|TEMPO
+transport.tempo_title|Tempo projekta|Nhịp độ dự án|Tempo proyek
+transport.tempo_map|Mapa tempa je aktivna na kursoru; osnovni tempo je zaključan. Pogledajte MIDI podatke o pesmi.|Bản đồ nhịp độ đang hoạt động tại đầu phát; khóa nhịp độ cơ sở. Xem thông tin MIDI bài hát.|Peta tempo aktif pada kursor; tempo dasar dikunci. Lihat informasi MIDI lagu.
+transport.tempo_base|Osnovni tempo projekta; nema aktivne mape tempa|Nhịp độ cơ sở dự án; không có bản đồ nhịp độ hoạt động|Tempo dasar proyek; tidak ada peta tempo aktif
+transport.numerator|Brojilac mere|Tử số chỉ nhịp|Pembilang tanda birama
+transport.denominator|Imenilac mere|Mẫu số chỉ nhịp|Penyebut tanda birama
+transport.loop_toggle|Uključi ili isključi petlju|Bật hoặc tắt vòng lặp|Aktifkan atau nonaktifkan perulangan
+transport.set_in|IN = pozicija|IN = vị trí|IN = posisi
+transport.set_out|OUT = pozicija|OUT = vị trí|OUT = posisi
+transport.region_hint|IN/OUT i skok koriste Takt:Udar:Tik, sa 960 PPQ.|IN/OUT và chuyển vị trí dùng Ô nhịp:Phách:Tick với 960 PPQ.|IN/OUT dan perpindahan memakai Birama:Ketukan:Tick, dengan 960 PPQ.
+transport.bbt|Takt:Udar:Tik|Ô nhịp:Phách:Tick|Birama:Ketukan:Tick
+transport.display_format|Format prikaza vremena|Định dạng hiển thị thời gian|Format tampilan waktu
+transport.engine_closed|Audio-pogon je zatvoren|Bộ máy âm thanh đã đóng|Mesin audio ditutup
+transport.pending|Komanda na čekanju|Lệnh đang chờ|Perintah tertunda
+transport.conflict|Sukob|Xung đột|Konflik
+transport.resynchronizing|Ponovna sinhronizacija|Đang đồng bộ lại|Menyinkronkan ulang
+remote.arrangement|Aranžman|Bản phối|Aransemen
+remote.readonly|Ovaj udaljeni prikaz je samo za čitanje.|Chế độ xem từ xa này chỉ đọc.|Tampilan jarak jauh ini hanya baca.
+menu.language_more|Pretraži sve jezike…|Tìm trong tất cả ngôn ngữ…|Cari semua bahasa…
+view.groups|Grupe|Nhóm|Grup
+view.session|Sesija / scene|Phiên / cảnh|Sesi / adegan
+track.add_submix|Napravi podmiks-grupu|Tạo nhóm trộn phụ|Buat grup submix

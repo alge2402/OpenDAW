@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "ru-RU",
+  "nativeName": "Русский",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Файл"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Править"
+    },
+    {
+      "key": "menu.view",
+      "text": "Просмотр"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Треки"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Клипы"
+    },
+    {
+      "key": "menu.options",
+      "text": "Опции"
+    },
+    {
+      "key": "menu.help",
+      "text": "Помощь"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Режим"
+    },
+    {
+      "key": "language.title",
+      "text": "Язык"
+    },
+    {
+      "key": "language.settings",
+      "text": "Настройки/Язык…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Язык применяется немедленно и сохраняется для этого пользователя."
+    },
+    {
+      "key": "language.saved",
+      "text": "Язык сохранен."
+    },
+    {
+      "key": "language.error",
+      "text": "Язык активен; предпочтение не удалось сохранить."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} сообщений {total}"
+    },
+    {
+      "key": "common.open",
+      "text": "Открыть…"
+    },
+    {
+      "key": "common.save",
+      "text": "Сохранить"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Сохранить как…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Отмена"
+    },
+    {
+      "key": "common.close",
+      "text": "Закрыть"
+    },
+    {
+      "key": "common.apply",
+      "text": "Применить"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Обновить"
+    },
+    {
+      "key": "common.undo",
+      "text": "Отменить"
+    },
+    {
+      "key": "common.redo",
+      "text": "Повторить"
+    },
+    {
+      "key": "common.delete",
+      "text": "Удалить"
+    },
+    {
+      "key": "common.add",
+      "text": "Добавить"
+    },
+    {
+      "key": "common.remove",
+      "text": "Удалить"
+    },
+    {
+      "key": "common.copy",
+      "text": "Копировать"
+    },
+    {
+      "key": "common.paste",
+      "text": "Вставить"
+    },
+    {
+      "key": "common.rename",
+      "text": "Переименование"
+    },
+    {
+      "key": "common.name",
+      "text": "Имя"
+    },
+    {
+      "key": "common.title",
+      "text": "Название"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Включено"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Выключено"
+    },
+    {
+      "key": "common.none",
+      "text": "(нет)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Автоматический"
+    },
+    {
+      "key": "common.start",
+      "text": "Старт"
+    },
+    {
+      "key": "common.stop",
+      "text": "Стоп"
+    },
+    {
+      "key": "common.reset",
+      "text": "Сброс"
+    },
+    {
+      "key": "common.settings",
+      "text": "Настройки"
+    },
+    {
+      "key": "common.preview",
+      "text": "Предварительный просмотр"
+    },
+    {
+      "key": "common.load",
+      "text": "Загрузка"
+    },
+    {
+      "key": "common.import",
+      "text": "Импорт"
+    },
+    {
+      "key": "common.export",
+      "text": "Экспорт"
+    },
+    {
+      "key": "file.new",
+      "text": "Новая песня Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Открыть… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Сохранить Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Импортировать MIDI-файл…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Экспорт SMF типа 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Экспорт SMF типа 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Информация о песне…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Экспорт аудио…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Отменить Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Повторить Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Следовать за курсором воспроизведения"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Следовать за курсором воспроизведения (пауза – возобновление)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Далее: правое поле"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Шоу-микшер"
+    },
+    {
+      "key": "view.compact",
+      "text": "Компактный миксер"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Расширенный микшер"
+    },
+    {
+      "key": "view.automation",
+      "text": "Редактировать автоматизацию отслеживания…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Рабочая область"
+    },
+    {
+      "key": "view.classic",
+      "text": "Классический"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Включение воспроизведения аранжировщика"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Остановка клипов сеанса"
+    },
+    {
+      "key": "view.master",
+      "text": "Мастер-трек в аранжировщике"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Виден миксер"
+    },
+    {
+      "key": "view.piano",
+      "text": "Открытый рояль"
+    },
+    {
+      "key": "view.back",
+      "text": "Переключиться в рабочую область"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Создать аудиодорожку"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Создать MIDI-трек"
+    },
+    {
+      "key": "track.rename",
+      "text": "Редактировать название трека"
+    },
+    {
+      "key": "track.delete",
+      "text": "Удалить трек"
+    },
+    {
+      "key": "clip.add",
+      "text": "Создать MIDI-клип"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Копирование клипа"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Копирование клипа Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Удаление клипа"
+    },
+    {
+      "key": "clip.left",
+      "text": "Переместиться на одну долю влево"
+    },
+    {
+      "key": "clip.right",
+      "text": "Переместиться на одну долю вправо"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Укоротить одну долю"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Удлинить одну долю"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Сделать экземпляр образца независимым"
+    },
+    {
+      "key": "clip.link",
+      "text": "Ссылка на шаблон"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Выбрать все заметки"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Выбрать все заметки Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Копирование примечаний Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Вставить примечания Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Удалить заметки"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Квантизация примечаний Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Транспонирование нот вверх на один полутон"
+    },
+    {
+      "key": "piano.down",
+      "text": "Транспонирование нот вниз на один полутон"
+    },
+    {
+      "key": "midi.information",
+      "text": "Информация о MIDI-песне…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Маркеры песен…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Импортировать аудиофайл…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Запись звука (планируется)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Инструменты/SoundFonts…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Редактирование основных эффектов вставки"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "Браузер VST3/Сканирование/Инструменты…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Аудиоустройства…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI/MCP и подготовка кластера…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Диагностика системы…"
+    },
+    {
+      "key": "help.about",
+      "text": "Об OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Редактировать…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(нет слотов)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Вставки (метаданные)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ/посылы: запланировано"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Установите громкость на 0 дБ."
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Автоматизация в аранжировщике"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Редактирование вставки метаданных"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Сброс клипа/удержания пика"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Цвет трека"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: громкость"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "Обучение MIDI: панорамирование"
+    },
+    {
+      "key": "audio.output",
+      "text": "Аудиовыход"
+    },
+    {
+      "key": "audio.input",
+      "text": "Аудиовход"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Выходные каналы"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Входные каналы"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Частота дискретизации (Гц)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Буфер (образцы)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Запуск двигателя"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Остановка двигателя"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Выкл. (Нет ввода)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Клавиатура/DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Нет аппаратного MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "Не удалось открыть MIDI-порт. Выберите музыкальный порт вместо порта DAW."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Остановлено"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Аккорд: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Игра аккомпанемента"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Синхронный запуск готов"
+    },
+    {
+      "key": "style.editor",
+      "text": "Редактор стилей…"
+    },
+    {
+      "key": "style.root",
+      "text": "Корень"
+    },
+    {
+      "key": "style.third",
+      "text": "Третий"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Пятый"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Седьмой"
+    },
+    {
+      "key": "style.octave",
+      "text": "Октава"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Хроматический"
+    },
+    {
+      "key": "style.bar",
+      "text": "Бар"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Собственная часть"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Шаблон скопирован"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Шаблон изменен"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Предварительный просмотр начался"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Проект изменен: закройте и снова откройте редактор."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Ожидание звукового движка/графика. Проверьте настройки звука; Стоп отменяется."
+    },
+    {
+      "key": "export.title",
+      "text": "Экспорт аудио – мастер-микс/стемы"
+    },
+    {
+      "key": "export.song",
+      "text": "Вся песня"
+    },
+    {
+      "key": "export.between",
+      "text": "Между входом и выходом"
+    },
+    {
+      "key": "export.range",
+      "text": "Диапазон экспорта"
+    },
+    {
+      "key": "export.scope",
+      "text": "Область экспорта"
+    },
+    {
+      "key": "export.master",
+      "text": "Мастер-микс"
+    },
+    {
+      "key": "export.stems",
+      "text": "Отдельные гусеницы (стержни)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Хвост дополнительного эффекта (секунды)"
+    },
+    {
+      "key": "export.flac",
+      "text": "Сжатие FLAC"
+    },
+    {
+      "key": "export.format",
+      "text": "Аудиоформат"
+    },
+    {
+      "key": "export.channels",
+      "text": "Экспорт каналов"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (отсутствует кодировщик)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Все треки"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Выбранные треки"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Выбор направляющей штока"
+    },
+    {
+      "key": "export.processing",
+      "text": "Обработка ствола"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Расширение файла не соответствует формату экспорта."
+    },
+    {
+      "key": "export.exists",
+      "text": "Пункт назначения существует. Выберите новое имя файла или папки."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Подготовка к экспорту…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Нет названия песни"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Сначала выберите хотя бы одну направляющую выноса."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Художник"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Альбом"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Жанр"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Год"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Комментарий"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Композитор"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Авторские права"
+    },
+    {
+      "key": "transport.play",
+      "text": "Воспроизвести"
+    },
+    {
+      "key": "transport.record",
+      "text": "Запись"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Предыдущий маркер"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Следующий маркер"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Добавить маркер"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Неверный вход/выход: такт: такт: тик"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Громкость"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Пан"
+    },
+    {
+      "key": "automation.read",
+      "text": "Читать"
+    },
+    {
+      "key": "automation.write",
+      "text": "Запись"
+    },
+    {
+      "key": "automation.off",
+      "text": "Выкл."
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Обход"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Пусто"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Вверх"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Вниз"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Открыть редактор"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Сканирование"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Поиск"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Инструмент"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Поставщик"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Статус"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Путь"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Ошибка"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Отмена сканирования"
+    },
+    {
+      "key": "common.new",
+      "text": "Новый"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Дубликат"
+    },
+    {
+      "key": "common.all",
+      "text": "Все"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Копировать"
+    },
+    {
+      "key": "common.description",
+      "text": "Описание"
+    },
+    {
+      "key": "common.category",
+      "text": "Категория"
+    },
+    {
+      "key": "common.author",
+      "text": "Автор"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Зона включена"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Зона"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Удаление зоны"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Изучение разделения"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Зона охраны"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Обновление MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Самая низкая нота (включительно)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Высшая нота (включительно)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Полутона"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Минимальная скорость"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Максимальная скорость"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Фиксированная скорость"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Вход 0=Все"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Выход 0 = совпадение входа"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Разделение MIDI-ноты"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Кривая скорости"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Линейный"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Мягкий"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Жесткий"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Исправлено"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Имя зоны"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Зоны инструментов (до четырех)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Удержание последнего аккорда"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Остановка при выпуске"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Начните со вступления"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Запуск синхронизации при включении"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Загрузить стиль"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Файл стиля…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Новые треки аккомпанемента"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Темп стиля"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Рекордная производительность"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Остановить запись"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Фиксация MIDI-клипов"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Отменить дубль"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Редактировать стиль…"
+    },
+    {
+      "key": "style.name",
+      "text": "Название стиля"
+    },
+    {
+      "key": "style.section",
+      "text": "Раздел"
+    },
+    {
+      "key": "style.part",
+      "text": "Партия аккомпанемента"
+    },
+    {
+      "key": "style.bars",
+      "text": "Бары"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI-канал"
+    },
+    {
+      "key": "style.register",
+      "text": "Регистрация"
+    },
+    {
+      "key": "style.low",
+      "text": "Самая низкая нота"
+    },
+    {
+      "key": "style.high",
+      "text": "Высшая нота"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Целевой объем"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Целевое панорамирование"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Целевой инструмент"
+    },
+    {
+      "key": "style.transition",
+      "text": "Переход"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Следующий раздел"
+    },
+    {
+      "key": "style.grid",
+      "text": "Сетка"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Тестовый аккорд"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Примечание Скорость"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Регистр октав"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Хроматические 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Изменение сетки"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Гармоническая роль"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Часть включена"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Явное разрешение хроматических нот"
+    },
+    {
+      "key": "style.listen",
+      "text": "Прослушивание"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Применить темп стиля"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Автоматический (главный/конечный)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Повторить раздел"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Клавиатура > Редактор стилей"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Формат стиля"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Бар"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Редактировать метаданные…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Выбор обложки…"
+    },
+    {
+      "key": "export.start",
+      "text": "Экспорт аудио…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Отменить экспорт"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Рендеринг практически в реальном времени (совместимость плагинов)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Применить отключение звука/соло проекта"
+    },
+    {
+      "key": "export.dry",
+      "text": "Сухой: инструмент/клип, без дорожки или основной обработки"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Вставки треков, микшер и автоматизация; Нет мастера (по умолчанию)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Обработка дорожек и мастер-процессов для каждого стебля"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Исполнитель альбома"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Дата/год"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Номер трека"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Номер диска"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Выберите обложку…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Снять крышку"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Список маркеров"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Выбор = Регион"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Предварительные настройки моего инструмента"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Полностью пересканировать все"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Только избранное"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Как инструмент"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Плагин включен"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Сканировать по умолчанию + сохраненные папки"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Папка…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Путь сканирования"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Повторное сканирование записи"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Избранное"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Загрузить/назначить"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Открыть редактор"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Сохранить состояние"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Информация о песне"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – экспорт аудио"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Аудиоустройства"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW — Диагностика системы"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Переименование"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Удалить трек"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Копировать"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Удаление клипа"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Аудиовход"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Название трека"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Рука MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Канал"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Привязка"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Кол."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Зажим + планка"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Дорожки контроллера"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll – Редактор MIDI-нот"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Вставить"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Удалить"
+    },
+    {
+      "key": "style.double",
+      "text": "Двойной шаблон"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Квантование"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Настройка сопоставления барабанов"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Показать Drum Lane"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Импорт MIDI-клипа"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Примечание к источнику (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Целевая нота в Drum VSTi, -1 = Выкл."
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Воспроизвести"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Запись"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Метр"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Плагин автоматизации"
+    },
+    {
+      "key": "automation.values",
+      "text": "Установленные значения"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Все типы"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Инструменты"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Эффекты"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "На этом канале нет плагина"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Выбор параметра"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Найти плагин: имя/поставщик/категория"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Пользовательская папка VST3 или отдельный файл .vst3"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Проверка подписи"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Использовать кэш"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Пропущено"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Проверка плагина"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Сохранить реестр"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Подтверждение завершения сканирования"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Завершено"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Отменено"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Готово"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Подготовка запроса"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Изолированная предполетная проверка"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 инициализация в очереди"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Создание и инициализация плагина"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Добавить в аудиографику"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Завершено: опубликован аудиографик"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Инициализация окна (синхронно)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Окно готово"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Ошибка инициализации окна"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Инициализация окна отменена"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Низкий диапазон хорд"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Верхний диапазон аккордов"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI-канал (0 = все)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Громкость аккомпанемента"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Темп песни"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Инструменты/SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "Редактор стилей OpenDAW"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Сохранить песню OpenDAW"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Открыть песню OpenDAW"
+    },
+    {
+      "key": "export.headings",
+      "text": "Диапазон/объем экспорта"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Имя слота"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Идентификатор (метаданные)"
+    },
+    {
+      "key": "error.none",
+      "text": "ОК"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Темп должен находиться в диапазоне от 20 до 400 ударов в минуту."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Не более 64 команд в пакете."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Буфер результатов слишком мал."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Имя: 1–128 байт UTF-8, без управляющих символов."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Счетчик: числитель 1–32; знаменатель 1, 2, 4, 8, 16 или 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Неизвестный тип трека."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Трек не найден."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Клип не найден."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI-клипам требуется MIDI-трек."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Неверная музыкальная позиция."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Длина клипа должна быть положительной и соответствовать временной шкале."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Превышен предел размера проекта."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Идентификаторы объектов больше недоступны."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Ничего нельзя отменить."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Ничего переделывать не нужно."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Неверная страница: 1–128 записей; смещение должно быть действительным."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Песня изменена. Обновите и повторите попытку."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Не удалось прочитать или записать файл проекта."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Неверный или несовместимый проект OpenDAW."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Неподдерживаемая версия формата проекта."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Недостаточно памяти; команда не была применена."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Неожиданный сбой команды."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Громкость: 0–2, панорама: -1–1, приглушение/соло: 0 или 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Неверный параметр автоматизации, время или значение."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "На этом этапе точка автоматизации уже существует."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Точка автоматизации не найдена."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Слот метаданных эффекта не найден."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Неверное примечание: проверьте высоту, время, длину, скорость и канал."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Заметка не найдена в этом клипе."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Идентификатор заметки встречается в пакете более одного раза."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Сетка квантования выходит за пределы допустимого диапазона."
+    },
+    {
+      "key": "error.busy",
+      "text": "Очередь аудиозаданий заполнена."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Для импорта аудио требуется звуковая дорожка."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Не удалось декодировать аудиофайл."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Служба аудиоустройства недоступна."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Недопустимое MIDI-событие."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI-событие не найдено."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Повторяющийся идентификатор MIDI-события в пакетном режиме."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Неверная карта темпа или метра."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Поврежденный MIDI-файл."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Неподдерживаемый вариант MIDI-файла."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Целевое значение PPQ округляет примечание до нулевой длины."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Шаблон не найден."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Группа не найдена."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Звуковой слот не найден."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Экземпляр шаблона не найден."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Образец/звук по-прежнему упоминается. Сначала удалите ссылки."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Неверная конфигурация шаблона или назначение звука."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Дублирование этапа в атомарном пакете."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "Ссылка на SoundFont не найдена."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont используется. Явная выгрузка с синусоидальным возвратом."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Неверный инструмент или предустановка."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Сцена не найдена."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Неверная сцена, назначение дорожки или квантование."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Запуск отклонен: очередь заполнена или версия устарела."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Недопустимое описание или назначение VST3."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Слот для плагина не найден."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Поддерживаются только основные моно/стерео шины."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Параметр плагина требует стабильного идентификатора и значения от 0 до 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Плагин отсутствует, не готов или хост недоступен."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Состояние плагина слишком велико или повреждено."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Неверный или неподдерживаемый файл SF2/SF3. Существующий инструмент сохраняется."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "Размер SoundFont превышает 2 ГиБ минус 1 байт. Используйте несколько небольших банков."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Неверный идентификатор предустановки."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Предварительная настройка инструмента не найдена."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Операция отменена."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "Идентификатор класса VST3 не соответствует."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Предустановка сэмплера повреждена или недействительна."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Неизвестная ошибка."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Просмотр библиотеки стилей"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Нет MIDI-клипа"
+    },
+    {
+      "key": "style.chord",
+      "text": "Аккорд"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Инструменты"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Анализатор аудио и MIDI…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Анализатор аудио и MIDI/измерения и музыкальные результаты"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Анализ аудио"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Анализ MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Анализ обоих"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Аудиофайл…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "Отчет JSON…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Включить мастер-микс"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Мастер-эффекты для каждого стебля"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Оценка монофонического тона"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Установка диапазона нот"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Вся песня: треки + мастер"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Только мастер-микс"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Внешний аудиофайл"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Автоматическая оценка ключа"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Незначительный"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Майор"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Квантование времени"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Человеческое время"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Свободное время"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Допуск по времени (такты)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI низкий/высокий"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Все категории"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Уровень"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Частоты"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Гармония"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Проблемы с прибором"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Подсказки"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "История уровней"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "История громкости"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Частотный спектр"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Стереобаланс"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Выбор трека: Ctrl/Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Готово. Выберите диапазон анализа и параметры."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "невозможно надежно измерить"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Анализ не изменяет ноты, инструменты, параметры автоматизации или микса. Музыкальные находки представляют собой неопределенные предположения."
+    },
+    {
+      "key": "fx.add",
+      "text": "Добавить эффекты"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Заменить FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Применить"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Перезагрузить"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Компактный/расширенный"
+    },
+    {
+      "key": "common.active",
+      "text": "Включено"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Удалить точку"
+    },
+    {
+      "key": "dj.mode",
+      "text": "Диджей"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Анализ"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Анализ BPM…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Исправьте BPM вручную."
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM устанавливается вручную"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Уменьшить вдвое темп в минуту"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Двойной темп в минуту"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Темп"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Режим темпа/питча"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Скорость + шаг"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Сохранить шаг"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Мастер темпа"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Синхронизация"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Выравнивание фазы удара…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Здесь"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Метки быстрого доступа"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Метка быстрого доступа {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Петля"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Длина цикла (долей)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Выход"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Квантование"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Цвет"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Переименование метки быстрого доступа"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Оценка: {bpm} BPM · Качество {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Неопределенно: {bpm} BPM · Качество {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Нет надежного BPM: анализируйте или вводите вручную."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed меняет темп и высоту тона. Сохраняйте высоту изменения темпа, сохраняя при этом высоту звука как можно более стабильной (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "Не удалось сохранить настройки DJ. Проверьте доступ на запись к папке DJ."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Кандидаты в темпе/половине/двойном темпе: {values} BPM. Качество измеряет периодичность и не гарантирует музыкально правильного темпа."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Сохранение высоты тона: темп 75–150%, выход 8–192 кГц. Проверьте значения BPM и колоды."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Эта колода соответствует BPM и фазе ударов выбранного мастера темпа. Требуется правильная постоянная сетка ударов."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Переместить сетку ударов на 10 мс раньше."
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Переместить сетку ударов на 10 мс позже."
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Установить текущую позицию деки в качестве первой доли."
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Первый бит: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Нажмите, чтобы установить метку быстрого доступа в текущей позиции. Щелкните правой кнопкой мыши для вызова меню вызова."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Нажмите, чтобы воспроизвести реплику. Щелкните правой кнопкой мыши, чтобы установить, удалить, переименовать или раскрасить его."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Установите сигнал здесь"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Установить начало цикла в текущей позиции деки."
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Установка конца цикла и включение цикла"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Это действие недоступно при текущих значениях колоды."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Изменилось состояние колоды. Откройте действие еще раз."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Дека {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Загрузить трек…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Загрузка звука в деку {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Загрузите файл WAV, FLAC или MP3."
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Трек не загружен"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Пауза"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Усиление"
+    },
+    {
+      "key": "dj.low",
+      "text": "Низкий"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Средний"
+    },
+    {
+      "key": "dj.high",
+      "text": "Высокий"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Убить"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Временное окно"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Обзор формы сигнала"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Прокрутка сигнала"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Вычисление сигнала в фоновом режиме…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Форма волны пока недоступна"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Подготовка трека…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Аудиофайл не удалось загрузить или декодировать."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Обнаружено опустошение буфера — проверьте качество звука."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Кроссфейдер A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Основной том"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Кривая кроссфейдера"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Линейный"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Равная мощность"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "Выходы {count} (DJ мастер + предварительное прослушивание)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Подготовка аудио…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Возврат в DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Две независимые деки. Указатель воспроизведения DAW остается неизменным. Щелкните форму волны для поиска."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Остановите запись DAW перед входом в режим DJ."
+    },
+    {
+      "key": "dj.library",
+      "text": "Музыкальная библиотека"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Добавить папку…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Загрузка в деку A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Загрузка в деку B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Продолжительность"
+    },
+    {
+      "key": "dj.key",
+      "text": "Ключ (тег *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Сканирование · Треки {count}"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "Треки {count} · * непроверенный тег"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "Треки {count} · неполный индекс"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Фильтр"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Задержка"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Реверберация"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Эффекты колоды"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Приостановите обе деки, чтобы изменить цепочку эффектов."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Эффект недоступен — проверьте назначение и задержку."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Подготовка эффектов…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Компенсация задержки: сэмплы {frames} · до 64 элементов управления на эффект"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Выходы/MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Главные выходы"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Выходы для наушников"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Недоступно"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Все MIDI-каналы"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Кроссфейдер MIDI CC · -1 отключает"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Обратное направление"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Выберите отдельные доступные стереопары."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Запускаем аудиоустройство: Настройки → Аудио."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Для независимого сигнала требуется как минимум четыре активных выхода."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Главная пара недоступна: используется первая пара."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Мастер и сигнал используют отдельные выходы."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Наушники"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Предварительное прослушивание"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Кий"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "ВХ"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "ВЫХОД"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ-сессия"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Запись микса…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Экспортный микс…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Запись: {seconds} s · Записаны образцы {frames}"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Операция с файлом: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "Не удалось выполнить операцию DJ-файла. Проверьте путь, разрешения и приостановленные колоды."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Отменить несохраненные настройки DJ и загрузить выбранную сессию?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Приостановите обе деки для сохранения или загрузки."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Обрезка"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Фильтр верхних частот (0 = фильтр нижних частот)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Мокрая смесь"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Время задержки"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Обратная связь"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Размер комнаты"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Демпфирование"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Аудио…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Запись завершилась с ошибкой. Проверьте WAV и аудиоустройство."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ-сеанс имеет несохраненные настройки. Выбросить и закрыть?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Сбросить и закрыть"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "БПМ"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Панель изменения размера (клавиши со стрелками)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "Макет DJ"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Производительность"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Библиотека"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Микс"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Обрезка"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Высота над уровнем моря"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Плейлисты"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Год"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Рейтинг"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Комментарий"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Путь к файлу"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Состояние анализа"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Фильтр анализа"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Все треки"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Проанализировано"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Неопределенно/ожидает решения"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Новый плейлист"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Дубликат"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Автомикс"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Подготовка"
+    },
+    {
+      "key": "dj4.history",
+      "text": "История"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Коллекция треков"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Добавить в…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Вверх"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Переместиться вниз"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – копирование"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Невозможно применить изменения"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Запустить автомикширование"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Остановить автомикширование"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Резюме"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Пропустить дальше"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Возьмите на себя управление"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Профиль перехода"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Длина перехода"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Простое затухание"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Битматч"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Аутро → вступление"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Циклический переход"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Энергетический переход"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} бьется"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Секунды"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Темп матча"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Энергия матча"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Независимый предварительный просмотр микса недоступен"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Автомикширование отключено"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Игра"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Предварительная загрузка следующего трека"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Переход готов"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Переход"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Автоматическое микширование приостановлено"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Плейлист завершен"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix требует внимания"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Сейчас: {current} / Далее: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Смешайте при {point} s / {seconds} s / достоверность {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Безопасное стандартное затухание"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Ручное управление имеет приоритет."
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Палуба занята вручную"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Отключение первой активной фильтрующей вставки; добавить фильтр в FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Назад на 4 доли"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "На 4 удара вперёд"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Играть дальше"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Надежный аудиоанализ недоступен."
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Неопределенная сетка ударов"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Слишком большая разница в темпе."
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Короткий трек или точка микширования уже достигнута"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Синхронизация, зацикливание или растяжение не подготовлены должным образом."
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Трек завершен"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "Разница BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Запас автомикса"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Аранжировщик"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Миксер"
+    },
+    {
+      "key": "view.combined",
+      "text": "Аранжировщик + Микшер"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Ширина канала"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Просмотр активен; предпочтение не удалось сохранить."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Прослушивание"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Действия по прослушиванию…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Скорость прослушивания"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Обратите внимание на высоту строки; Альт + колесо мыши"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "При создании"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "При движении"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "При выборе"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Прослушивание недоступно: проверьте звук и инструмент."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Прослушивание: сначала выпустите сустейн."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Прослушивание: эта нота уже звучит."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Прослушивание: трек отключен при отключении звука/соло."
+    },
+    {
+      "key": "sf.editor",
+      "text": "Редактор SoundFont"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "Редактор SoundFont…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Экспортировать SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Осмотрите SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Вернуться к редактированию"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Подготовка предварительного просмотра"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "Предварительный просмотр MIDI в SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Приборы и зоны"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Пресеты"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "Проверка SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Инструмент"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Образец"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Предустановка"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Банк (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI-программа (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Корневая клавиша (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Настройка (полутона)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Точная настройка (центы)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Усиление (дБ)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Пример запуска"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Конец образца"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Начало цикла"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Конец цикла"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Задержка (мс)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Атака (мс)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Удержание (мс)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Затухание (мс)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Устойчивое затухание (дБ)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Релиз (мс)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Режим петли"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Непрерывный"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "До выпуска ключа"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Дополнительные генераторы SF2 (число=значение; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "Параметры SF2 в собственных единицах измерения, например фильтр 8=12000; резонанс 9=40. Недействительные или повторяющиеся записи отклоняются."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Неверный генератор: используйте число=значение;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Импортировать образцы…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Нет доступного образца"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "Встроенный PCM; оригинал остается неизменным."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Выберите несколько инструментов, удерживая клавишу Ctrl, и примените. MIDI-программы начинаются с нуля. Банк 128 — это банк перкуссии GM. Для каждого пресета требуется уникальная пара банк/программа."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Удерживая клавишу Ctrl: выберите несколько инструментов для этого пресета."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "В проекте редактирования SoundFont есть несохраненные изменения."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Отменить изменения"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Тем временем изменился редактор. Пожалуйста, попробуйте еще раз."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "Проверка SF2: только чтение"
+    },
+    {
+      "key": "sf.working",
+      "text": "Подготовка SoundFont…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "Предварительная версия SoundFont готова"
+    },
+    {
+      "key": "sf.editing",
+      "text": "Проект редактирования SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "Уведомление"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "Проект редактирования SoundFont не сохранен. Отмените, чтобы вернуться и сохранить изменения в редакторе SoundFont или отменить изменения при закрытии."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Сбросить и закрыть"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Этот выходной файл существует. Заменить его явно?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Удаление неиспользуемых образцов."
+    },
+    {
+      "key": "parts.add",
+      "text": "Добавить деталь"
+    },
+    {
+      "key": "parts.up",
+      "text": "Вверх"
+    },
+    {
+      "key": "parts.down",
+      "text": "Переместиться вниз"
+    },
+    {
+      "key": "parts.name",
+      "text": "Название партии аккомпанемента"
+    },
+    {
+      "key": "parts.role",
+      "text": "Роль гармонии и транспозиции"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Барабаны/перкуссия"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Бас"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Аккордовый аккомпанемент"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Пэд/сустейн"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Фраза/арпеджио"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Мелодическое сопровождение"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Применено изменение детали."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Пик выборки / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "После усиления, эквалайзера и эффектов, перед фейдерами. Среднеквадратичное значение: 300 мс. Пиковое удержание: 1,5 с. Красный: перегрузка. Нажмите, чтобы сбросить удержание и клип."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Открыть плейлист…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Сохранить плейлист"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Сохранить плейлист как…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Использовать плейлист в качестве очереди"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Запустить плейлист"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Копирует весь выбранный список воспроизведения в новую очередь автоматического микширования. Плейлист сохраняется."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Копирует весь список воспроизведения в очередь и запускает Automix. Требуется как минимум две игры, активное аудиоустройство и доступные деки."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Запускает очередь автоматического микширования. Сначала используйте «Использовать список воспроизведения как очередь», чтобы скопировать список воспроизведения."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Невозможно запустить автомикс: очередь пуста. Скопируйте плейлист или добавьте заголовки."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Невозможно запустить Automix: ни одно устройство вывода звука не активно. Запустите звуковой движок."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Невозможно запустить автомикс: сначала включите режим DJ."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Автомикс пока не может запуститься: идет подготовка эффектов колоды. Подождите немного и повторите попытку."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix уже запущен. Остановитесь перед началом нового пробега."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix закрывается. Новый запуск сейчас не может начаться."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Колода все еще загружается. Подождите, пока подготовка закончится."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Требуемая папка с файлами не одобрена. Проверьте права доступа."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Не удалось загрузить заголовок. Проверьте его путь, доступность и аудиоформат."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Очередь изменилась. Остановите автомикс и перезапустите его с желаемым порядком."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Доставка звука остановлена. Проверьте источник и аудиоустройство, затем перезагрузите компьютер."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Сначала выберите список воспроизведения."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Для автоматического смешивания плейлистов требуется как минимум два заголовка. Добавьте больше заголовков."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Остановите работающий или приостановленный автомикс перед заменой его очереди."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Весь плейлист копировался в очередь по порядку."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Список воспроизведения скопирован; Запрошен запуск автомикса."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Файл списка воспроизведения сохранен."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Открыт файл списка воспроизведения. Деки и воспроизведение остаются под вашим контролем."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "В списке воспроизведения нет пути к файлу"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Обработка файла списка воспроизведения…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Невозможно прочитать файл списка воспроизведения. Проверьте путь и доступ."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Файл списка воспроизведения недействителен или поврежден. Текущий список воспроизведения сохраняется."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Эта версия файла списка воспроизведения не поддерживается."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Вывод существует. Подтвердите замену явно или выберите другое имя."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Сохраненный файл был изменен за пределами OpenDAW. Используйте «Сохранить как» с другим именем."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "Данные DJ изменились во время запроса файла. Проверьте выбор и повторите попытку."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Сначала используйте «Сохранить как» для этого плейлиста."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Достигнут предел списка воспроизведения или названия. Список воспроизведения может содержать до 64 заголовков."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Выходная папка или путь недоступны. Выберите существующую папку, доступную для записи."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Выход считается источником звука и не будет перезаписан."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Запрос файла списка воспроизведения отменен."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Не удалось завершить запрос. Проверьте путь к файлу и текущее состояние DJ."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Очередь: заголовки {count}"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Автоматическое микширование приостановлено: вывод звука больше не доступен. Проверьте устройство и перезагрузите его."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Источник тока был прерван. Автомикс плавно переходит к буферизованному следующему заголовку."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Не удалось подготовить или запустить переход. Проверьте колоды и границы титулов, затем перезапустите Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Этот хост"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Добавить еще один хост | IP-адрес локальной сети хоста | независимо подтвержденный SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Подключенные хосты/измеренное состояние сети"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "IP-адрес хоста в локальной сети"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "Отпечаток пальца SHA-256, подтвержденный пользователем независимо"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Открытая карта сопряжения JSON другого хоста"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Копирование SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Копирование JSON сопряжения"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Вставить"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Вставить JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Открыть файл сопряжения…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Проверка сертификата"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Доверительный хост…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Я сравнивал SHA-256 через независимый, доверенный канал."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON и SHA-256 из одной и той же передачи не являются независимым доказательством. Сравните SHA-256 напрямую на другом хосте или через отдельный доверенный канал. Импорт не вызывает доверия."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Сертификат проверен. Подтвердите независимое сравнение SHA-256, а затем доверьтесь хосту."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Данные сопряжения превышают ограничение в 12 288 байт UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Неверный JSON. Выберите общедоступную сопряженную карту UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Неподдерживаемая версия формата сопряжения."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Неверная роль хоста. Мастеру требуются рабочие данные; работнику требуются основные данные."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Разрешены только общедоступные поля сопряжения и общедоступный сертификат. Не импортируйте закрытые ключи или неизвестные поля."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Сертификат, идентификатор узла или SHA-256 недействителен или не совпадает. Скопируйте общедоступную карту сопряжения еще раз на другом хосте."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Сначала явно подтвердите независимое сравнение SHA-256."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Независимо подтверждено, что SHA-256 не соответствует сертификату."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Введите точный IPv4-адрес частного хоста в локальной сети."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Этот идентификатор узла нельзя добавить в качестве другого хоста."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Хост уже сопряжен, дублирующийся IP-адрес или достигнут лимит хостов."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Подтвердите доверие хоста локально"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Доверие"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Отмена"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Изменены данные сопряжения, роль или разрешения. Проверьте и подтвердите еще раз."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Хост сохранен после локального подтверждения. Включите подключение отдельно."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Текущий общедоступный сертификат хоста не готов или недействителен."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 скопирован."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "JSON общедоступного соединения скопирован."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "После обрезки SHA-256 должен содержать ровно 64 шестнадцатеричных символа."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "Вставлен SHA-256. Независимое сравнение по-прежнему необходимо."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Предварительный просмотр: {name} | Идентификатор узла: {id} | Роль: {role} | ОС: {os}\nОтпечаток сертификата, рассчитанный на основе JSON:\n{hash}\nНепроверенный адрес: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Не удалось открыть общедоступный локальный файл .json для чтения."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Буфер обмена пуст или недоступен. Попробуйте еще раз или используйте файл сопряжения."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Сопряжение"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Хосты и задания"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Добавить выбранный IP-адрес в белый список…"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Разрешить точный IP-адрес узла локально"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Добавьте только этот прямой доступный частный IP-адрес как /32. Это не меняет правило брандмауэра и не включает хост."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Разрешить этот IP-адрес"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Требуется прямой доступ к IP-адресу частной локальной сети и комната в белом списке."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Конфигурация изменена или ожидается обновление. Просмотрите текущее состояние и повторите попытку."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Проверка и атомарное применение изменения."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Хост сохранен; IP пока не разрешен. Разрешите точный IP-адрес локально в разделе «Хосты и задания»."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "При редактировании одноранговых узлов другие сеансы TLS сохраняются. Изменения в глобальной сети могут привести к перезапуску сеансов."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP-адрес заблокирован белым списком или прямым маршрутом локальной сети."
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Выберите подключенного совместимого работника."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Сохранить файл сопряжения…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Общедоступный файл сопряжения сохранен: {path}."
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Не удалось безопасно сохранить файл сопряжения. Выберите папку, доступную для записи, и файл .json; существующие файлы требуют подтверждения перезаписи."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Заменить файл сопряжения?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Файл «{name}» уже существует. Заменить ее текущей общедоступной картой сопряжения?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Заменить"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Подтвержденная роль хоста или общедоступная карта сопряжения были изменены. Откройте диалоговое окно сохранения еще раз."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Кластер"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Отслеживание узла кластера"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Выбор работника"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Выбирать автоматически"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Запуск локально"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Рабочий"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Подключено"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Не в сети"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Рабочий недоступен. Сохраненное задание сохраняется. Выберите другого работника или запустите его явно локально."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Автономный анализ исходного файла"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Локальный анализ исходного файла"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Отрисовка сохраненного проекта в автономном режиме…"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Статус задания"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Открытие хостов и заданий"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Выбор хоста кластера для автономных задач…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Нет назначения хоста – локальный"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Автономных вакансий пока нет. Щелкните правой кнопкой мыши, чтобы просмотреть все задания."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Ошибка"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Закрыть"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Автономные задания могут отправляться только локальным мастером или в автономном режиме."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Хост-трек больше не принадлежит текущему проекту."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "Задание C2 отклонено. Проверьте работника, роль, ресурсы или очередь."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "Результат C2 подтвержден. Анализ охватывает весь исходный файл; клип и оригинал остаются без изменений."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Исторический результат: клип был изменен или удален с момента отправки. Нет автоматического применения."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "В очереди"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Подготовка"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Перенос"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Работает"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Завершено"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Ошибка"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Отменено"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Потерялся рабочий"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Ожидаемые возможности"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Аутентификация"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Синхронизация готова"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Вычислительная несовместимость"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Основная дорожка кластера"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Основная дорожка рабочего"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Хост-субмикс"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Предложить мастер-трек хоста для связывания"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Ссылка на предлагаемую мастер-трек хоста…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Использовать основные параметры; сохранить предыдущее состояние локально."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Создание новой основной дорожки работника."
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Отключить параметры (сохранить данные)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Открытая полоса автоматизации"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Свернуть дочерние треки"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Цвет трека"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Общий уровень: 0 дБ = 1; усиление применяется к рабочему субмиксу."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Синхронизация громкости и автоматизации"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Синхронизация"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Конфликт синхронизации – сохранен локальный черновик"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Работник отключен – данные сохранены"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Ссылка на параметр неактивна"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Worker недоступен или не поддерживает эту ссылку"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Подключенный одноранговый узел не поддерживает необходимые возможности Live/Render."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Привязка этой дорожки еще не подтверждена. Существующая привязка синхронизируется; новая привязка должна быть принята на работнике."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Мастер и работник используют разные версии звукового движка. Запустите одну и ту же сборку выпуска на обоих компьютерах."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Привязка действительна, но не удалось запустить рабочую обработку звука. Проверьте рабочие плагины и источники звука, затем снова запустите Live."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Ссылка изменена – выберите еще раз"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Жест локального управления активен – синхронизация ожидает"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Неверная ссылка на параметр отклонена"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Сохраненный идентификатор хоста не соответствует"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Недоступно для этой роли хоста"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Достигнут предел одновременных ссылок на хосты"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Невозможно сохранить конфликт – перезапись заблокирована"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Достигнут предел версии – создайте новую ссылку"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Режим реального времени пока недоступен"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Режим рендеринга/оффлайн"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Рендер устарел"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Комбинированная MIDI/аудио дорожка"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Двойной щелчок: точка · Перетаскивание: время/значение · Перетаскивание с нажатой клавишей Shift: диапазон · Ctrl/Cmd+C/X/V: копирование/вырезание/вставка"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Выкл."
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Живой"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Рендеринг"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Воспроизведение кластера"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – двойной щелчок открывает пианино"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Аудио"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Рендер устарел"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Рендеринг {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Живой буфер {milliseconds} мс"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Воспроизведение кластера пока недоступно для этого подключения."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Ошибка обработки: существующий звук сохраняется."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "LAN-IP удалённого хоста / SHA-256 из сертификата (не независимое подтверждение)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "Отпечаток SHA-256, вычисленный из сертификата"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Перед экспортом выберите доступный физический интерфейс локальной сети с его текущим адресом IPv4."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "No direct route to this peer IP exists through a local physical LAN interface. Проверьте IP-адрес узла и локальную сеть."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Существующая запись Peer-IP/CIDR недействительна. Исправьте это перед импортом; существующие записи сохраняются."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Список Peer-IP/CIDR заполнен. Требуемое предложение /32 не может быть добавлено; существующие записи сохраняются."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "ИИ / MCP — разрешения действуют для этого сеанса приложения"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Разрешить удаление / отмену изменений / перезапись"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Добавить папку..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projects can load their saved instruments/plugins. New file destinations must be inside the selected folder. Никаких команд оболочки."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Разрешение на разрушительные действия MCP, включая отмену несохранённых проектов и перезапись существующих файлов."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Разрешить папку для внешнего доступа к файлам проектов и MIDI"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "The local Unix socket listens only for this user."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "The local named pipe listens for this Windows user."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "Клиент AI запускает сервер MCP; нет постоянного монитора процессов. \nClients = недавно активные экземпляры локального сервера, а не заявленное активное соединение. \nРазрешения изменения отменяют аренду записи и старые эпохи запросов."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Обратная связь"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Экземпляры на выбранном хосте | Параметры, автоматизация и предустановки состояний"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Имя предустановки состояния"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Opens the native plugin window on the target host. Удаленные изображения/ввод требуют явного разрешения. Используйте элементы управления параметрами для неподдерживаемых средств визуализации."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Версия хоста/песни устарела. Обновить отзыв."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Элементы управления параметрами остаются доступными"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Изменена удаленная версия. Черновик сохранен здесь; Reload явно отбрасывает его."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Во время импорта изменился хост. Проект сохранен; Перезагрузка сбрасывает его."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Не в сети – только чтение"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Ожидание хоста/одобрения"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Открытый проект кластера на главном сервере"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Песня открытого кластера"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Закрыть кластерную песню"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Есть несохраненные изменения. Все следующие участники проекта переключаются вместе:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Отменить изменения и продолжить"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Подтвердить отмену для всех участников"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Автоматически с подтверждением"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Сохраненные назначения принадлежат песне. Новые муфты требуют подбора; доверие остается отдельным."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Выбор назначения"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Подтвердить назначение"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Песня изменилась во время выбора. Снова выберите муфту."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Автоматически для доверенных хостов"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Автоматически с подтверждением для новых плагинов"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Автоматическое открытие удаленного окна"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER – Выбор хоста"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Нет доступных авторизованных хостов кластера"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Завершение процесса не подтверждено"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Запрошена отмена – подтверждение прекращения"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Сканирование и загрузка плагина являются независимыми операциями."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Показать/скрыть автоматизацию под этим треком"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Разрешить выбранному мастеру создавать автоматические привязки"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Отменить все разрешения на автоматическую привязку"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Автоматическая привязка не авторизована: разрешить локально на рабочем месте"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Только чтение"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Подтверждайте каждую запись"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Авторизация групп действий для каждого клиентского сеанса"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Гусеницы/транспорт"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI/клипы"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Миксер/автоматизация"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Инструменты/плагины"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Кластер"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Проекты/файлы"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Авторизовать проверенные группы для выбранного сеанса"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Разрешить выбранное действие один раз (60 секунд)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Отклонить выбранное действие"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "Соединение MCP: только чтение"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "Соединение MCP: требуется авторизация DAW"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Сменить хост"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Автономный режим: сохраненная привязка сохраняется."
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Выбран хост: ожидается привязка"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Выбран хост: нет рабочей шины"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Новые автоматические привязки, авторизованные локально."
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Основная автоматизация"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Ожидание привязки: принять вручную на рабочем месте"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Разрешены группы записи"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Не разрешены группы записи."
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "Режим DAW:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Хост не авторизован для доступа к кластеру"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Конфликт привязки: проверка рабочего процесса"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Разрешить полный контроль через MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Автоматическое подключение при запуске"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Автоматическое восстановление ранее авторизованных привязок кластера."
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Разрешения на сохранение"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Отменить сохраненные и текущие разрешения"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Постоянные разрешения применяются к проверенным программам этого пользователя операционной системы. Измененные программные файлы требуют нового разрешения. Разрешения хоста привязаны к идентификатору TLS."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Выбор сопряженного ведущего или рабочего устройства"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Сначала включите полный доступ и выберите группы разрешений."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Разрешения сохраняются постоянно."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Не сохранено: выберите проверенный клиент с возможностью записи или сопряженный хост."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Текущие и сохраненные разрешения отозваны. Управление кластером отключено; автоматическое подключение отключено."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Текущие разрешения отозваны; постоянное сохранение не удалось. Повторите попытку перед перезапуском."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Идентичность программы подтверждена"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Только разрешение сеанса"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Сохранено: клиенты {clients}, хосты {peers}."
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Подключено"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Отключено"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "Идентификация TLS подтверждена"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Не проверена подлинность"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI/MCP – предоставление сеансов и сохранение разрешений"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Восстановление сохраненных грантов при перезагрузке"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Только для этого сеанса приложения; постоянные гранты пока не сохранены"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Синхронизировано"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Привязка к кластеру"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Пока нет привязки к кластеру"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Владелец подтвержден: шлюз {version}, группы разрешений {groups}."
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Дайте всем пяти музыкальным группам рабочую привязку. Права доступа к файлам остаются отдельными."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Редактирование инструментов и SoundFonts"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Сохраните явно для выбранного клиента или хоста. Позволяет каталогизировать инструменты и пресеты, включая замену. Пути файловой системы, установки и удаления сохраняют отдельную защиту."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "В этом представлении нет треков. Добавьте аудио- или MIDI-дорожку."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "У этого рабочего процесса нет треков в подтвержденном состоянии проекта. Дом показывает основную аранжировку; трек хоста кластера — это отдельная привязка."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Рабочее состояние загружается или не подтверждено. Проверьте состояние подключения и разрешений выше."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Рабочее представление: подтверждено состояние проекта этого хоста. Главная: аранжировка местного мастера. Трек хоста кластера: проекция подтвержденной привязки в мастере."
+    },
+    {
+      "key": "language.search",
+      "text": "Поиск языков по названию или локали"
+    },
+    {
+      "key": "language.none",
+      "text": "Нет подходящего языка"
+    },
+    {
+      "key": "language.count",
+      "text": "Установленные языки {count}"
+    },
+    {
+      "key": "language.local",
+      "text": "Язык отображения является локальным для данной установки, включая удаленный просмотр."
+    },
+    {
+      "key": "about.title",
+      "text": "Об OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Распределенная рабочая станция цифрового аудио"
+    },
+    {
+      "key": "about.version",
+      "text": "Версия продукта"
+    },
+    {
+      "key": "about.build",
+      "text": "Разработка сборки"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Не входит в эту сборку"
+    },
+    {
+      "key": "about.platform",
+      "text": "Платформа"
+    },
+    {
+      "key": "about.languages",
+      "text": "Доступные языки"
+    },
+    {
+      "key": "about.features",
+      "text": "Создавайте, упорядочивайте и подключайте"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Производство аудио и MIDI с помощью аранжировщика и пианино."
+    },
+    {
+      "key": "about.mixer",
+      "text": "Микшер, автоматизация треков и мастер-автоматизация"
+    },
+    {
+      "key": "about.instruments",
+      "text": "Инструменты и эффекты VST3; Звуковые шрифты SF2/SF3"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Распределенная обработка на хостах Windows, Linux и macOS."
+    },
+    {
+      "key": "about.remote",
+      "text": "Двунаправленное удаленное управление с явными разрешениями целевого хоста"
+    },
+    {
+      "key": "about.transport",
+      "text": "Интерфейс MCP, метроном, транспорт и центрированный указатель воспроизведения следуют ниже."
+    },
+    {
+      "key": "about.license_title",
+      "text": "Лицензии и подтверждения"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 или коммерческие условия. Лицензии на компоненты не распространяются на весь проект. См. прилагаемые файлы лицензий."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Полные уведомления прилагаются к пакету."
+    },
+    {
+      "key": "about.copy",
+      "text": "Копирование версии и диагностики"
+    },
+    {
+      "key": "about.copied",
+      "text": "Версия и диагностика скопированы."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Диагностика содержит только информацию о сборке, платформе и языке."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Метроном"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Нажмите: целевой хост"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Щелчок: звук отключен"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Воспроизведите щелчок на аудиовыходе этого целевого хоста. Нет сетевого щелчка или экспорта. Отключайте звук других хостов отдельно."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Слежение включено"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Слежение выключено"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Возобновить слежение"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Отцентрируйте курсор воспроизведения. Далее следуют паузы в ручной навигации; резюме здесь."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "ТЕМП"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Темп проекта"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Карта темпа активна в точке воспроизведения; базовый темп заблокирован. См. информацию о MIDI-песнях."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Базовый темп проекта; нет активной карты темпа"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Числитель тактового размера"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Знаменатель тактового размера"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Петля"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Включение или отключение контура"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = положение"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "ВЫХ = положение"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT и поиск используйте Bar:Beat:Tick, с 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Секунды"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Панель: Доля: Тик"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Формат отображения времени"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Игра"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Остановлено"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Аудиосистема закрыта"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Синхронизировано"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Ожидается команда"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Не в сети"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Конфликт"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Ресинхронизация"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Перезагрузить"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Расположение"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Инструменты"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Это удаленное представление доступно только для чтения."
+    },
+    {
+      "key": "menu.language",
+      "text": "Язык"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Искать на всех языках…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Группы"
+    },
+    {
+      "key": "view.session",
+      "text": "Сессия/сцены"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Создать группу субмиксов"
+    },
+    {
+      "key": "signal.menu",
+      "text": "Диагностика MIDI/аудиосигнала"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Автономная копия. Данные MIDI и назначения инструментов не изменяются."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Только чтение|Редактирование музыки|Продакшн|Настраиваемый"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Создавать новые файлы в разрешённых папках"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Перезаписывать существующие файлы проекта"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Отозвать выбранного клиента"
+    },
+    {
+      "key": "signal.stages",
+      "text": "Вход MIDI|Инструмент загружен|Пресет действителен|MIDI обработан|Звук инструмента|Звук микшера|Звук мастера|Аудиоустройство"
+    },
+    {
+      "key": "help.manual",
+      "text": "Руководство пользователя"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Руководство пользователя не найдено.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Не удалось открыть руководство в приложении по умолчанию.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Руководство на немецком отсутствует. Открыта английская версия.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Тайм-аут неактивности сеанса MCP (мин.)"
+    }
+  ]
+}

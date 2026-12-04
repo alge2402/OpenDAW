@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "it-IT",
+  "nativeName": "Italiano",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "File"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Modifica"
+    },
+    {
+      "key": "menu.view",
+      "text": "Visualizza"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Tracce"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Clip"
+    },
+    {
+      "key": "menu.options",
+      "text": "Opzioni"
+    },
+    {
+      "key": "menu.help",
+      "text": "Aiuto"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Modalità"
+    },
+    {
+      "key": "language.title",
+      "text": "Lingua"
+    },
+    {
+      "key": "language.settings",
+      "text": "Impostazioni / Lingua…"
+    },
+    {
+      "key": "language.hint",
+      "text": "La lingua si applica subito e viene salvata per questo utente."
+    },
+    {
+      "key": "language.saved",
+      "text": "Lingua salvata."
+    },
+    {
+      "key": "language.error",
+      "text": "Lingua attiva; impossibile salvare la preferenza."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} testi su {total}"
+    },
+    {
+      "key": "common.open",
+      "text": "Apri…"
+    },
+    {
+      "key": "common.save",
+      "text": "Salva"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Salva con nome…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Annulla"
+    },
+    {
+      "key": "common.close",
+      "text": "Chiudi"
+    },
+    {
+      "key": "common.apply",
+      "text": "Applica"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Aggiorna"
+    },
+    {
+      "key": "common.undo",
+      "text": "Annulla"
+    },
+    {
+      "key": "common.redo",
+      "text": "Ripristina"
+    },
+    {
+      "key": "common.delete",
+      "text": "Elimina"
+    },
+    {
+      "key": "common.add",
+      "text": "Aggiungi"
+    },
+    {
+      "key": "common.remove",
+      "text": "Rimuovi"
+    },
+    {
+      "key": "common.copy",
+      "text": "Copia"
+    },
+    {
+      "key": "common.paste",
+      "text": "Incolla"
+    },
+    {
+      "key": "common.rename",
+      "text": "Rinomina"
+    },
+    {
+      "key": "common.name",
+      "text": "Nome"
+    },
+    {
+      "key": "common.title",
+      "text": "Titolo"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Attivo"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Disattivo"
+    },
+    {
+      "key": "common.none",
+      "text": "(nessuno)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automatico"
+    },
+    {
+      "key": "common.start",
+      "text": "Avvia"
+    },
+    {
+      "key": "common.stop",
+      "text": "Ferma"
+    },
+    {
+      "key": "common.reset",
+      "text": "Reimposta"
+    },
+    {
+      "key": "common.settings",
+      "text": "Impostazioni"
+    },
+    {
+      "key": "common.preview",
+      "text": "Anteprima"
+    },
+    {
+      "key": "common.load",
+      "text": "Carica"
+    },
+    {
+      "key": "common.import",
+      "text": "Importa"
+    },
+    {
+      "key": "common.export",
+      "text": "Esporta"
+    },
+    {
+      "key": "file.new",
+      "text": "Nuovo brano  Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Apri…  Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Salva  Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Importa file MIDI…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Esporta SMF tipo 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Esporta SMF tipo 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Informazioni sul brano…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Esporta audio…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Annulla  Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Ripristina  Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Segui cursore di riproduzione"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Segui riproduzione (in pausa – riprendi)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Inseguimento: margine destro"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Mostra mixer"
+    },
+    {
+      "key": "view.compact",
+      "text": "Mixer compatto"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Mixer esteso"
+    },
+    {
+      "key": "view.automation",
+      "text": "Modifica automazione traccia…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Area di lavoro"
+    },
+    {
+      "key": "view.classic",
+      "text": "Classico"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Attiva riproduzione arrangiamento"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Ferma clip della sessione"
+    },
+    {
+      "key": "view.master",
+      "text": "Traccia master nell’arranger"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Mixer visibile"
+    },
+    {
+      "key": "view.piano",
+      "text": "Apri piano roll"
+    },
+    {
+      "key": "view.back",
+      "text": "Torna all’area di lavoro"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Crea traccia audio"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Crea traccia MIDI"
+    },
+    {
+      "key": "track.rename",
+      "text": "Modifica nome traccia"
+    },
+    {
+      "key": "track.delete",
+      "text": "Elimina traccia"
+    },
+    {
+      "key": "clip.add",
+      "text": "Crea clip MIDI"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Copia clip"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Copia clip  Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Elimina clip"
+    },
+    {
+      "key": "clip.left",
+      "text": "Sposta a sinistra di un battito"
+    },
+    {
+      "key": "clip.right",
+      "text": "Sposta a destra di un battito"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Accorcia di un battito"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Allunga di un battito"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Rendi indipendente l’istanza del pattern"
+    },
+    {
+      "key": "clip.link",
+      "text": "Collega al pattern"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Seleziona tutte le note"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Seleziona tutte le note  Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Copia note  Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Incolla note  Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Elimina note  Canc"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Quantizza note  Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Alza note di un semitono"
+    },
+    {
+      "key": "piano.down",
+      "text": "Abbassa note di un semitono"
+    },
+    {
+      "key": "midi.information",
+      "text": "Informazioni MIDI del brano…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Marcatori del brano…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Importa file audio…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Registra audio (previsto)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Strumenti / SoundFont…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Modifica effetti insert master"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "Browser VST3 / Scansione / Strumenti…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Dispositivi audio…"
+    },
+    {
+      "key": "options.ai",
+      "text": "IA / MCP e preparazione cluster…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Diagnostica di sistema…"
+    },
+    {
+      "key": "help.about",
+      "text": "Informazioni su OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Modifica…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(nessuno slot)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Insert (metadati)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Mandate: previsti"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Volume a 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automazione nell’arranger"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Modifica metadati insert"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Reimposta clipping / picco"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Colore traccia"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: volume"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI Learn: panorama"
+    },
+    {
+      "key": "audio.output",
+      "text": "Uscita audio"
+    },
+    {
+      "key": "audio.input",
+      "text": "Ingresso audio"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Canali di uscita"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Canali di ingresso"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Frequenza di campionamento (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Buffer (campioni)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Avvia motore"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Ferma motore"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Disattivo (nessun ingresso)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Tastiera / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Nessun MIDI hardware"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "Impossibile aprire la porta MIDI. Scegli la porta musicale anziché la porta DAW."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Fermo"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Accordo: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Accompagnamento in riproduzione"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Avvio sincronizzato pronto"
+    },
+    {
+      "key": "style.editor",
+      "text": "Editor di stili…"
+    },
+    {
+      "key": "style.root",
+      "text": "Fondamentale"
+    },
+    {
+      "key": "style.third",
+      "text": "Terza"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Quinta"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Settima"
+    },
+    {
+      "key": "style.octave",
+      "text": "Ottava"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Cromatico"
+    },
+    {
+      "key": "style.bar",
+      "text": "Battuta"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Parte propria"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Pattern copiato"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Pattern modificato"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Anteprima avviata"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Progetto cambiato: chiudi e riapri l’editor."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "In attesa del motore/grafo audio. Controlla le impostazioni; Ferma annulla."
+    },
+    {
+      "key": "export.title",
+      "text": "Esportazione audio – Mix master / Tracce separate"
+    },
+    {
+      "key": "export.song",
+      "text": "Intero brano"
+    },
+    {
+      "key": "export.between",
+      "text": "Tra IN e OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Intervallo di esportazione"
+    },
+    {
+      "key": "export.scope",
+      "text": "Contenuto esportazione"
+    },
+    {
+      "key": "export.master",
+      "text": "Mix master"
+    },
+    {
+      "key": "export.stems",
+      "text": "Tracce separate (stem)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Coda effetti aggiuntiva (secondi)"
+    },
+    {
+      "key": "export.flac",
+      "text": "Compressione FLAC"
+    },
+    {
+      "key": "export.format",
+      "text": "Formato audio"
+    },
+    {
+      "key": "export.channels",
+      "text": "Canali di esportazione"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (encoder mancante)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Tutte le tracce"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Tracce selezionate"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Selezione tracce stem"
+    },
+    {
+      "key": "export.processing",
+      "text": "Elaborazione stem"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "L’estensione non corrisponde al formato di esportazione."
+    },
+    {
+      "key": "export.exists",
+      "text": "La destinazione esiste. Scegli un altro nome di file o cartella."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Preparazione esportazione…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Nessun titolo del brano"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Seleziona prima almeno una traccia stem."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Artista"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Genere"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Anno"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Commento"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Compositore"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Copyright"
+    },
+    {
+      "key": "transport.play",
+      "text": "Riproduci"
+    },
+    {
+      "key": "transport.record",
+      "text": "Registra"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Marcatore precedente"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Marcatore successivo"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Aggiungi marcatore"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "IN/OUT non valido: battuta:beat:tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Volume"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Panorama"
+    },
+    {
+      "key": "automation.read",
+      "text": "Lettura"
+    },
+    {
+      "key": "automation.write",
+      "text": "Scrittura"
+    },
+    {
+      "key": "automation.off",
+      "text": "Disattiva"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Bypass"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Vuoto"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Sposta su"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Sposta giù"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Apri editor"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Scansiona"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Cerca"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Strumento"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Produttore"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Stato"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Percorso"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Errore"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Annulla scansione"
+    },
+    {
+      "key": "common.new",
+      "text": "Nuovo"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Duplica"
+    },
+    {
+      "key": "common.all",
+      "text": "Tutti"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Copia"
+    },
+    {
+      "key": "common.description",
+      "text": "Descrizione"
+    },
+    {
+      "key": "common.category",
+      "text": "Categoria"
+    },
+    {
+      "key": "common.author",
+      "text": "Autore"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zona attiva"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Zona"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Rimuovi zona"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Apprendi divisione"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Arma zona"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Aggiorna MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Nota più bassa (inclusa)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Nota più alta (inclusa)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Semitoni"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Velocity minima"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Velocity massima"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Velocity fissa"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Ingresso 0=tutti"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Uscita 0=come ingresso"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Nota MIDI di divisione"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Curva di velocity"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Lineare"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Morbida"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Dura"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Fissa"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Nome zona"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Zone strumento (massimo quattro)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Mantieni ultimo accordo"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Ferma al rilascio"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Avvia con intro"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Avvio sincronizzato all’attivazione"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Carica stile"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "File di stile…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Nuove tracce accompagnamento"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Tempo dello stile"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Registra esecuzione"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Ferma registrazione"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Trasferisci nei clip MIDI"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Scarta take"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Modifica stile…"
+    },
+    {
+      "key": "style.name",
+      "text": "Nome stile"
+    },
+    {
+      "key": "style.section",
+      "text": "Sezione"
+    },
+    {
+      "key": "style.part",
+      "text": "Parte accompagnamento"
+    },
+    {
+      "key": "style.bars",
+      "text": "Battute"
+    },
+    {
+      "key": "style.channel",
+      "text": "Canale MIDI"
+    },
+    {
+      "key": "style.register",
+      "text": "Registro"
+    },
+    {
+      "key": "style.low",
+      "text": "Nota più bassa"
+    },
+    {
+      "key": "style.high",
+      "text": "Nota più alta"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Volume destinazione"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Panorama destinazione"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Strumento destinazione"
+    },
+    {
+      "key": "style.transition",
+      "text": "Transizione"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Sezione successiva"
+    },
+    {
+      "key": "style.grid",
+      "text": "Griglia"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Accordo di prova"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Velocity nota"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Registro d’ottava"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Cromatismo 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Griglia cambi"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Ruolo armonico"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Parte attiva"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Consenti esplicitamente note cromatiche"
+    },
+    {
+      "key": "style.listen",
+      "text": "Ascolta"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Applica tempo dello stile"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automatico (Main / Fine)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Ripeti sezione"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Tastiera > Editor di stili"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Formato stile "
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Battuta "
+    },
+    {
+      "key": "export.metadata",
+      "text": "Modifica metadati…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Seleziona copertina…"
+    },
+    {
+      "key": "export.start",
+      "text": "Esporta audio…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Annulla esportazione"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Rendering quasi in tempo reale (compatibilità plugin)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Applica Mute/Solo del progetto"
+    },
+    {
+      "key": "export.dry",
+      "text": "Dry: strumento/clip, senza elaborazione traccia o master"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Insert traccia, mixer e automazione; senza master (predefinito)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Elaborazione traccia e master per stem"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Artista dell’album"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Data / Anno"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Numero traccia"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Numero disco"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Scegli copertina…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Rimuovi copertina"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Elenco marcatori"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Selezione = regione"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "I miei preset strumento"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Ripeti scansione completa"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Solo preferiti"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Come strumento"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Plugin attivo"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Scansiona cartelle predefinite e salvate"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Cartella…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Scansiona percorso"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Ricontrolla voce"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Preferito"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Carica / Assegna"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Apri editor"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Salva stato"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Informazioni sul brano"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Esporta audio"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Dispositivi audio"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Diagnostica di sistema"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Rinomina"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Elimina traccia"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Copia"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Elimina clip"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Ingresso audio"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Nome traccia"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Arma MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Canale"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Aggancio"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Quant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Clip + battuta"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Corsie controller"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano roll – Editor note MIDI"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Incolla"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Elimina"
+    },
+    {
+      "key": "style.double",
+      "text": "Raddoppia pattern"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Quantizza"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Imposta mappa batteria"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Mostra corsia batteria"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Importa clip MIDI"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Nota sorgente (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Nota destinazione nel VSTi batteria, -1 = disattivo"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Riproduci"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Registra"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Metro"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Automazione plugin"
+    },
+    {
+      "key": "automation.values",
+      "text": "Imposta valori"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Tutti i tipi"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Strumenti"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Effetti"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Nessun plugin su questo canale"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Seleziona parametro"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Cerca plugin: nome / produttore / categoria"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Cartella VST3 personalizzata o file .vst3"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Verifica firma"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Usa cache"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Saltato"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Convalida plugin"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Salva registro"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Conferma fine scansione"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Completato"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Annullato"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Pronto"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Prepara richiesta"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Verifica preliminare isolata"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Inizializzazione in coda"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Crea e inizializza plugin"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Aggiungi al grafo audio"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Completato: grafo audio pubblicato"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Inizializza finestra (sincrono)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Finestra pronta"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Inizializzazione finestra fallita"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Inizializzazione finestra annullata"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Limite inferiore accordi"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Limite superiore accordi"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "Canale MIDI (0=tutti)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Volume accompagnamento"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Tempo del brano"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Strumenti / SoundFont"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW Editor di stili"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Salva brano OpenDAW"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Apri brano OpenDAW"
+    },
+    {
+      "key": "export.headings",
+      "text": "Intervallo / Contenuto esportazione"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Nome slot"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identificativo (metadati)"
+    },
+    {
+      "key": "error.none",
+      "text": "OK"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Il tempo deve essere tra 20 e 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Massimo 64 comandi per batch."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Buffer risultato troppo piccolo."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Nome: 1–128 byte UTF-8, senza caratteri di controllo."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Metro: numeratore 1–32; denominatore 1, 2, 4, 8, 16 o 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Tipo di traccia sconosciuto."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Traccia non trovata."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Clip non trovato."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "I clip MIDI richiedono una traccia MIDI."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Posizione musicale non valida."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "La durata del clip deve essere positiva e rientrare nella timeline."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Limite dimensione progetto superato."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Nessun altro ID oggetto disponibile."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Nulla da annullare."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Nulla da ripristinare."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Pagina non valida: 1–128 voci; offset valido richiesto."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Il brano è cambiato. Aggiorna e riprova."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Impossibile leggere o scrivere il file progetto."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Progetto OpenDAW danneggiato o incoerente."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Versione formato progetto non supportata."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Memoria insufficiente; comando non applicato."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Comando fallito in modo imprevisto."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Volume: 0–2, pan: -1–1, mute/solo: 0 o 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Parametro, tempo o valore automazione non valido."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Esiste già un punto automazione a questo tick."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Punto automazione non trovato."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Slot metadati effetto non trovato."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Nota non valida: controlla altezza, tempo, durata, velocity e canale."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Nota non trovata in questo clip."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Un ID nota è ripetuto nel batch."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Griglia di quantizzazione fuori intervallo."
+    },
+    {
+      "key": "error.busy",
+      "text": "Coda lavori audio piena."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "L’importazione audio richiede una traccia audio."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Impossibile decodificare il file audio."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Servizio dispositivi audio non disponibile."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Evento MIDI non valido."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "Evento MIDI non trovato."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "ID evento MIDI duplicato nel batch."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Mappa tempo o metro non valida."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "File MIDI danneggiato."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Variante file MIDI non supportata."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Il PPQ destinazione arrotonderebbe una nota a durata zero."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Pattern non trovato."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Gruppo non trovato."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Slot suono non trovato."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Istanza pattern non trovata."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Pattern/suono ancora referenziato. Rimuovi prima i riferimenti."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Configurazione pattern o assegnazione suono non valida."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Step duplicato nel batch atomico."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "Riferimento SoundFont non trovato."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont in uso. Scarica esplicitamente con fallback sinusoidale."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Strumento o preset non valido."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Scena non trovata."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Scena, assegnazione traccia o quantizzazione non valida."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Avvio rifiutato: coda piena o revisione obsoleta."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Descrizione o assegnazione VST3 non valida."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Slot plugin non trovato."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Sono supportati solo bus principali mono/stereo."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Il parametro plugin richiede un ID stabile e un valore da 0 a 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Plugin mancante, non pronto o host non disponibile."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Stato plugin troppo grande o danneggiato."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "File SF2/SF3 non valido o non supportato. Strumento attuale mantenuto."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont supera 2 GiB meno 1 byte. Usa più banchi piccoli."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "ID preset non valido."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Preset strumento non trovato."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Operazione annullata."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "L’ID classe VST3 non corrisponde."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Preset sampler danneggiato o non valido."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Errore sconosciuto."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Sfoglia libreria stili"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Nessun clip MIDI"
+    },
+    {
+      "key": "style.chord",
+      "text": "Accordo"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Strumenti"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Analizzatore audio e MIDI…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Analizzatore audio e MIDI / Misure e osservazioni musicali"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analizza audio"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analizza MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analizza insieme"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "File audio…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "Rapporto JSON…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Includi mix master"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Effetti master per stem"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Stima altezza monofonica"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Imposta estensione"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Intero brano: tracce + master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Solo mix master"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "File audio esterno"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Stima tonalità automaticamente"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": " minore"
+    },
+    {
+      "key": "analyzer.major",
+      "text": " maggiore"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Timing quantizzato"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Timing umano"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Timing libero"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Tolleranza timing (tick)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI grave / acuto"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Tutte le categorie"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Livello"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frequenze"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Armonia"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Problemi strumento"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Indicazioni"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Andamento livello"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Andamento loudness"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Spettro frequenze"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Bilanciamento stereo"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Selezione tracce: Ctrl / Maiusc"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Pronto. Seleziona intervallo di analisi e opzioni."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "misura non affidabile"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "L’analisi non cambia note, strumenti, automazione o mix. Le osservazioni musicali comportano incertezza."
+    },
+    {
+      "key": "fx.add",
+      "text": "Aggiungi effetto"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Sostituisci effetto"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Applica"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Ricarica"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Compatto / Esteso"
+    },
+    {
+      "key": "common.active",
+      "text": "Attivo"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Elimina punto"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analizza"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Analisi BPM…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Correggi BPM manualmente"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM impostato manualmente"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Dimezza BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Raddoppia BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Modalità tempo/altezza"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Velocità + altezza"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Altezza fissa"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Master del tempo"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Sync"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Allineamento della fase…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Qui"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Hot Cue"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Hot Cue {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Loop"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Durata (beat)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Esci"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Quantizza"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Colore"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Rinomina Hot Cue"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Stima: {bpm} BPM · Qualità {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Incerto: {bpm} BPM · Qualità {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "BPM non affidabile: analizza o inserisci manualmente."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed cambia tempo e altezza. Altezza fissa cambia il tempo mantenendo l’altezza il più stabile possibile (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "Impossibile salvare le impostazioni DJ. Verifica l’accesso in scrittura alla cartella DJ."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Candidati tempo/metà/doppio: {values} BPM. La qualità misura la periodicità e non garantisce il tempo musicale corretto."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Altezza fissa: tempo 75–150%, uscita 8–192 kHz. Controlla BPM e deck."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Questo deck segue BPM e fase del master selezionato. Serve una griglia costante corretta."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Anticipa la griglia di 10 ms"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Ritarda la griglia di 10 ms"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Imposta la posizione attuale come primo beat"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Primo beat: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Clic per impostare un Hot Cue qui. Clic destro per il menu."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Clic per riprodurre il Cue. Clic destro per impostare, eliminare, rinominare o colorare."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Imposta Cue qui"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Imposta l’inizio del loop alla posizione attuale"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Imposta la fine e attiva il loop"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Questa azione non è possibile con i valori attuali del deck."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Lo stato del deck è cambiato. Riapri l’azione."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Deck {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Carica brano…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Carica audio nel deck {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Carica un file WAV, FLAC o MP3"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Nessun brano caricato"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Pausa"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Guadagno"
+    },
+    {
+      "key": "dj.low",
+      "text": "Bassi"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Medi"
+    },
+    {
+      "key": "dj.high",
+      "text": "Alti"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Escludi"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Finestra temporale"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Panoramica della forma d’onda"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Forma d’onda scorrevole"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Calcolo della forma d’onda in background…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Forma d’onda non ancora disponibile"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Preparazione del brano…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Impossibile caricare o decodificare il file audio."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Rilevato svuotamento del buffer: controllare le prestazioni audio."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Volume master"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Curva del crossfader"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Lineare"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Potenza costante"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} uscite (master DJ + preascolto)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Preparazione audio…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Torna alla DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Due deck indipendenti. Il cursore DAW resta invariato. Fai clic sulla forma d’onda per spostarti."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Ferma la registrazione DAW prima di attivare la modalità DJ."
+    },
+    {
+      "key": "dj.library",
+      "text": "Libreria musicale"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Aggiungi cartella…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Carica nel deck A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Carica nel deck B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Durata"
+    },
+    {
+      "key": "dj.key",
+      "text": "Tonalità (tag *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Ricerca · {count} brani"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} brani · * tag non verificato"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} brani · indice incompleto"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filtro"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Ritardo"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Riverbero"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Effetti del deck"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Metti in pausa entrambi i deck per cambiare gli effetti."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Effetto non disponibile: verifica assegnazione e latenza."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Preparazione effetti…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Compensazione: {frames} campioni · fino a 64 parametri per effetto"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Uscite / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Uscite master"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Uscite cuffie"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Non disponibile"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Tutti i canali MIDI"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "CC MIDI crossfader · -1 disattiva"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Inverti direzione"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Scegli coppie stereo disponibili distinte."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Avvia il dispositivo: Impostazioni → Audio."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Il preascolto indipendente richiede quattro uscite attive."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Coppia master non disponibile: uso della prima coppia."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master e preascolto usano uscite separate."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Cuffie"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Preascolto"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Cue"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "Sessione DJ"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Registra mix…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Esporta mix…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Registrazione: {seconds} s · {frames} campioni scritti"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Operazione file: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "Operazione DJ fallita. Verifica percorso, permessi e deck in pausa."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Scartare le impostazioni DJ non salvate e caricare la sessione scelta?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Metti in pausa entrambi i deck per salvare o caricare."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Frequenza di taglio"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Passa-alto (0 = passa-basso)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Mix effetto"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Tempo di ritardo"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Retroazione"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Dimensione stanza"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Smorzamento"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Audio…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Registrazione terminata con errore. Verifica il WAV e il dispositivo."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "La sessione DJ contiene impostazioni non salvate. Scartare e chiudere?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Scarta e chiudi"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Ridimensiona (frecce)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "Vista DJ"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Performance"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Libreria"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Mix"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Clipping"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Margine di livello"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Playlist"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Anno"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Valutazione"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Commento"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Percorso del file"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Stato analisi"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Filtro analisi"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Tutti i brani"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analizzato"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Incerto / in attesa"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Nuova playlist"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Duplica"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Preparazione"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Cronologia"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Raccolta brani"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Aggiungi a…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Sposta su"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Sposta giù"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – copia"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Modifica impossibile"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Avvia Automix"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Ferma Automix"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Riprendi"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Salta prossimo"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Prendi controllo"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Profilo transizione"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Durata transizione"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Dissolvenza semplice"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Sincronizza battiti"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → intro"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Transizione in loop"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Transizione energia"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} battiti"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Secondi"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Allinea tempo"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Adatta energia"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Anteprima indipendente non disponibile"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automix disattivato"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Riproduzione"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Precaricamento prossimo brano"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Transizione pronta"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Transizione in corso"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automix in pausa"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Playlist completata"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix richiede intervento"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Ora: {current} / Dopo: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Mix a {point} s / {seconds} s / confidenza {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Dissolvenza standard sicura"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Priorità ai controlli manuali"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Deck occupato manualmente"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Taglio del primo filtro attivo; aggiungi un filtro in FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Indietro di 4 battiti"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Avanti di 4 battiti"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Riproduci dopo"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Analisi audio affidabile non disponibile"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Griglia ritmica incerta"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Differenza di tempo eccessiva"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Brano breve o punto di mix raggiunto"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Sync, loop o stretch non preparato"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Brano terminato"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "Differenza BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Margine Automix"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Arranger"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Mixer"
+    },
+    {
+      "key": "view.combined",
+      "text": "Arranger + Mixer"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Larghezza canale"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Vista attiva; impossibile salvare la preferenza."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Preascolto"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Azioni di preascolto…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Velocity di preascolto"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Altezza righe; Alt + rotella"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Alla creazione"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Allo spostamento"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Alla selezione"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Preascolto non disponibile: controllare audio e strumento."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Preascolto: rilasciare il pedale."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Preascolto: questa nota sta già suonando."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Preascolto: traccia muta per mute/solo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "Editor SoundFont"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "Editor SoundFont…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Esporta SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Esamina SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Torna alla modifica"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Prepara anteprima"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI ad anteprima SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Strumenti e zone"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Preset"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "Ispezione SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Strumento"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Campione"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Preset"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Banco (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "Programma MIDI (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Nota base (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Accordatura (semitoni)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Accordatura fine (cent)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Guadagno (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Inizio campione"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Fine campione"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Inizio loop"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Fine loop"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Ritardo (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Attacco (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Mantenimento (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Decadimento (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Attenuazione sustain (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Rilascio (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Modalità loop"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Continuo"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Fino al rilascio"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Altri generatori SF2 (numero=valore; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "Parametri SF2 in unità native, es. filtro 8=12000; risonanza 9=40. Valori non validi o duplicati rifiutati."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Generatore non valido: usare numero=valore;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Importa campioni…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Nessun campione disponibile"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM incorporato; originale invariato."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Selezionare più strumenti con Ctrl-clic e applicare. Programmi MIDI da 0. Banco 128: percussioni GM. Ogni coppia banco/programma deve essere unica."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-clic: selezionare più strumenti per il preset."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "Il progetto SoundFont contiene modifiche non salvate."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Scarta modifiche"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "L’editor è cambiato nel frattempo. Riprovare."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "Ispezione SF2: sola lettura"
+    },
+    {
+      "key": "sf.working",
+      "text": "Preparazione SoundFont…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "Anteprima SoundFont pronta"
+    },
+    {
+      "key": "sf.editing",
+      "text": "Progetto di modifica SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "Avviso"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "Il progetto SoundFont non è salvato. Annullare per tornare e salvarlo nell’editor, oppure scartare le modifiche all’uscita."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Scarta e chiudi"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Questo file esiste. Sostituirlo esplicitamente?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Rimuovi campioni inutilizzati"
+    },
+    {
+      "key": "parts.add",
+      "text": "Aggiungi parte"
+    },
+    {
+      "key": "parts.up",
+      "text": "Sposta su"
+    },
+    {
+      "key": "parts.down",
+      "text": "Sposta giù"
+    },
+    {
+      "key": "parts.name",
+      "text": "Nome della parte"
+    },
+    {
+      "key": "parts.role",
+      "text": "Ruolo armonico e trasposizione"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Batteria / percussioni"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Basso"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Accompagnamento ad accordi"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Pad / sostegno"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Frase / arpeggio"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Accompagnamento melodico"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Modifica della parte applicata."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Picco / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Dopo gain, EQ ed effetti, prima dei fader. RMS: 300 ms. Picco mantenuto: 1,5 s. Rosso: sovraccarico. Fare clic per azzerare."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Apri playlist…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Salva playlist"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Salva playlist con nome…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Playlist come coda"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Avvia playlist"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Copia l’intera playlist in ordine nella coda Automix. La playlist viene conservata."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Copia la playlist nella coda e avvia Automix. Servono due titoli, audio attivo e deck liberi."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Avvia la coda Automix. Copiare prima una playlist nella coda."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix non può avviarsi: la coda è vuota. Copiare una playlist o aggiungere titoli."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix non può avviarsi: nessuna uscita audio attiva. Avviare il motore audio."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix non può avviarsi: attivare la modalità DJ."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix attende la preparazione degli effetti. Attendere e riprovare."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix è già attivo. Arrestarlo prima di riavviare."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix si sta chiudendo. Non può avviarsi ora."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Un deck è ancora in caricamento. Attendere."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Una cartella necessaria non è autorizzata. Verificare i permessi."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Impossibile caricare un titolo. Verificare percorso, disponibilità e formato."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "La coda è cambiata. Arrestare Automix e riavviare nell’ordine desiderato."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Il flusso audio si è interrotto. Verificare sorgente e dispositivo, poi riavviare."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Selezionare prima una playlist."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Automix richiede almeno due titoli. Aggiungerne altri."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Arrestare Automix attivo o in pausa prima di sostituire la coda."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "L’intera playlist è stata copiata nella coda in ordine."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Playlist copiata; avvio Automix richiesto."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "File playlist salvato."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Playlist aperta. Deck e riproduzione restano sotto il proprio controllo."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Playlist senza percorso file"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Elaborazione playlist…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Playlist non leggibile. Verificare percorso e accesso."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "La playlist è invalida o danneggiata. Quella attuale viene conservata."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Questa versione della playlist non è supportata."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Il file esiste. Confermare la sostituzione o scegliere un altro nome."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Il file è cambiato fuori da OpenDAW. Usare Salva con nome e un altro nome."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "I dati DJ sono cambiati durante l’operazione. Verificare la selezione e riprovare."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Usare prima Salva con nome per questa playlist."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Limite raggiunto. Una playlist può contenere fino a 64 titoli."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Cartella o percorso non disponibile. Scegliere una cartella esistente e scrivibile."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Il file è una sorgente audio referenziata e non verrà sovrascritto."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Operazione playlist annullata."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Operazione non completata. Verificare percorso e stato DJ."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Coda: {count} titoli"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix in pausa: uscita audio non disponibile. Verificare il dispositivo e riavviare."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "La sorgente si è interrotta. Automix passa al titolo successivo già preparato."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Impossibile preparare o avviare la transizione. Verificare deck e limiti dei titoli, poi riavviare."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Questo host"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Aggiungi host | IP LAN | SHA-256 confermato separatamente"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Host connessi / stato di rete misurato"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "IP LAN host"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "Impronta SHA-256 confermata separatamente dall’utente"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Scheda pubblica JSON di associazione dell’altro host"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Copia SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Copia JSON di associazione"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Incolla"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Incolla JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Apri file di associazione …"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Verifica certificato"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Considera attendibile l’host …"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Ho confrontato SHA-256 tramite un canale indipendente e affidabile."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON e SHA-256 dello stesso trasferimento non sono una prova indipendente. Confronta SHA-256 sull’altro host o tramite un canale affidabile separato. L’importazione non concede fiducia."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Certificato verificato. Conferma il confronto SHA-256 indipendente, poi autorizza l’host."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "I dati superano il limite di 12.288 byte UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON non valido. Seleziona una scheda pubblica UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Versione del formato di associazione non supportata."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Ruolo errato. Il master richiede dati del worker; il worker quelli del master."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Sono ammessi solo campi pubblici e un certificato pubblico. Nessuna chiave privata o campo sconosciuto."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Certificato, ID nodo o SHA-256 non valido o diverso. Ricopia la scheda sull’altro host."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Conferma prima esplicitamente il confronto SHA-256 indipendente."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Lo SHA-256 confermato separatamente non corrisponde al certificato."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Inserisci l’indirizzo IPv4 LAN privato esatto dell’host."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Il proprio ID nodo non può essere aggiunto come altro host."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Host già associato, IP duplicato o limite raggiunto."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Conferma locale dell’attendibilità"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Autorizza"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Annulla"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Dati, ruolo o permessi modificati. Verifica e conferma di nuovo."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Host salvato dopo conferma locale. Attiva la connessione separatamente."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Il certificato pubblico attuale non è pronto o non è valido."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 copiato."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "JSON pubblico copiato."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 deve contenere esattamente 64 caratteri esadecimali dopo la rimozione degli spazi esterni."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 incollato. È ancora necessario un confronto indipendente."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Anteprima: {name} | ID: {id} | Ruolo: {role} | SO: {os}\nImpronta del certificato calcolata dal JSON:\n{hash}\nIndirizzo suggerito non verificato: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Impossibile aprire in lettura un file pubblico locale .json."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Appunti vuoti o non disponibili. Riprova o usa un file di associazione."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Associazione"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Host e processi"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Aggiungi IP selezionato alla lista consentita …"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Consenti localmente l’IP esatto"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Aggiungi solo questo IP privato direttamente raggiungibile come /32. Il firewall non cambia e l’host non viene attivato."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Consenti questo IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Servono un IP LAN privato direttamente raggiungibile e spazio nella lista."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Configurazione modificata o aggiornamento in corso. Controlla lo stato e riprova."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Convalida e applicazione atomica della modifica."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Host salvato; IP non ancora consentito. Autorizza l’IP esatto in Host e processi."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Le modifiche a un peer conservano le altre sessioni TLS. Quelle globali possono riavviarle."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP bloccato dalla lista o dalla rotta LAN diretta"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Seleziona un worker connesso e compatibile."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Salva file di associazione …"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "File di associazione pubblico salvato: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Impossibile salvare in sicurezza il file di associazione. Scegli una cartella scrivibile e un file .json; conferma la sovrascrittura dei file esistenti."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Sostituire il file di associazione?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Il file «{name}» esiste già. Sostituirlo con la scheda di associazione pubblica attuale?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Sostituisci"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Il ruolo confermato dell’host o la scheda di associazione pubblica è cambiato. Riapri la finestra di salvataggio."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Cluster"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Traccia host del cluster"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Seleziona worker"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Seleziona automaticamente"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Esegui localmente"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Worker"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Connesso"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Worker non disponibile. L’assegnazione salvata viene conservata. Seleziona un altro worker o esegui esplicitamente in locale."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Analisi offline del file sorgente"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Analizza il file sorgente in locale"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Rendering offline di un progetto salvato …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Stato attività"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Apri host e attività"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Scegli host per attività offline …"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Nessun host assegnato – locale"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Nessuna attività offline. Clic destro per visualizzarle tutte."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Errore"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Chiudi"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Le attività offline richiedono il master locale o la modalità autonoma."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "La traccia host non appartiene più al progetto attuale."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "Attività C2 rifiutata. Verifica worker, ruolo, risorse o coda."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "Risultato C2 validato. Analisi del file sorgente completo; clip e originale invariati."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Risultato storico: clip modificato o rimosso dopo l’invio. Nessuna applicazione automatica."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "In coda"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Preparazione"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Trasferimento"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "In esecuzione"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Completata"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Non riuscita"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Annullata"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Connessione worker persa"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Capacit? in attesa"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Autenticato"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Sincronizzazione pronta"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Calcolo incompatibile"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Traccia master del cluster"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Traccia master del worker"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Submix host"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Proponi traccia master da collegare"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Collega una traccia master proposta…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Usa i parametri master; conserva lo stato precedente localmente."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Crea una traccia master del worker"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Scollega i parametri (conserva i dati)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Apri corsia di automazione"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Comprimi le tracce figlie"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Colore traccia"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Livello condiviso: 0 dB = 1; guadagno nel submix del worker."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Volume e automazione sincronizzati"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Sincronizzazione in corso"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Conflitto di sincronizzazione – bozza locale conservata"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Worker disconnesso – dati conservati"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Collegamento parametri inattivo"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Worker non disponibile o collegamento non supportato"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "L’host collegato non supporta la capacità Live/Render richiesta."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Questo collegamento di traccia non è ancora confermato. Un collegamento esistente è in sincronizzazione; uno nuovo deve essere accettato sul nodo di lavoro."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Il master e il nodo di lavoro usano revisioni diverse del motore audio. Avviare la stessa build su entrambi i computer."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Il collegamento è valido, ma l’elaborazione audio del nodo non è partita. Controllare plugin e sorgenti audio del nodo, poi riavviare Live."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Collegamento cambiato – seleziona di nuovo"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Gesto locale attivo – sincronizzazione in attesa"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Collegamento parametri non valido rifiutato"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "L’identità host salvata non corrisponde"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Non disponibile per questo ruolo host"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Limite di collegamenti simultanei raggiunto"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Impossibile conservare il conflitto – sovrascrittura bloccata"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Limite di versione raggiunto – ricrea il collegamento"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Modalità live non ancora disponibile"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Modalità rendering / offline"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Rendering non aggiornato"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Traccia MIDI/audio combinata"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Doppio clic: punto · Trascina: tempo/valore · Maiusc-trascina: intervallo · Ctrl/Cmd+C/X/V: copia/taglia/incolla"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Off"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Live"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Rendering"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Riproduzione cluster"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – doppio clic apre piano roll"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Audio"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Rendering non aggiornato"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Rendering {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Buffer live {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "La riproduzione del cluster non è ancora disponibile per questa connessione."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Elaborazione non riuscita – l’audio esistente viene conservato."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "IP LAN dell’host remoto / SHA-256 dal certificato (non è una prova indipendente)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "Impronta SHA-256 calcolata dal certificato"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Selezionare un’interfaccia LAN fisica disponibile con il suo indirizzo IPv4 attuale prima di esportare."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Non esiste un percorso diretto a questo IP tramite un’interfaccia LAN fisica locale. Controllare l’IP dell’altro host e la rete locale."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Una voce IP/CIDR esistente non è valida. Correggerla prima di importare; le voci esistenti sono conservate."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "L’elenco IP/CIDR è pieno. Non è possibile aggiungere il suggerimento /32 richiesto; le voci esistenti sono conservate."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "IA / MCP: le autorizzazioni valgono per questa sessione dell’applicazione"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Consenti eliminazione / scarto / sovrascrittura"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Aggiungi cartella..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "I progetti possono caricare strumenti/plugin salvati. Le nuove destinazioni devono essere nella cartella scelta. Nessun comando shell."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Autorizzazione per azioni MCP distruttive, incluso scartare progetti non salvati e sovrascrivere file esistenti."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Autorizza una cartella per l’accesso esterno a progetti e file MIDI"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Il socket Unix locale è in ascolto solo per questo utente.\n"
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "La named pipe locale è in ascolto per questo utente Windows.\n"
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "Il client IA avvia il server MCP; non esiste un monitor di processo permanente.\nClient = istanze locali del server attive di recente, non una connessione in tempo reale garantita.\nLe modifiche alle autorizzazioni revocano il permesso di scrittura e le precedenti epoche delle richieste.\n"
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Riscontro"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Istanze sull’host selezionato · parametri, automazione e preset di stato"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Nome del preset di stato"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Apre la finestra nativa del plugin sull’host di destinazione. Immagini/input remoti richiedono lì un’autorizzazione esplicita. Usare i parametri per i renderer non supportati."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "La revisione dell’host/brano è obsoleta. Aggiornare il riscontro."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": " · I controlli dei parametri restano disponibili"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "La revisione remota è cambiata. La bozza è conservata qui; Ricarica la scarta esplicitamente."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "L’host è cambiato durante l’importazione. La bozza è conservata; Ricarica la scarta."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Non in linea — sola lettura"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "In attesa dell’host / autorizzazione"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Apri progetto cluster sul master"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Apri brano cluster"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Chiudi brano cluster"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Ci sono modifiche non salvate. Tutti i seguenti partecipanti cambieranno insieme:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Scarta modifiche e continua"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Conferma lo scarto per tutti i partecipanti"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automatico con conferma"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Le assegnazioni salvate appartengono al brano. I nuovi collegamenti richiedono una selezione; la fiducia resta separata."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Seleziona assegnazione"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Conferma assegnazione"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Il brano è cambiato durante la selezione. Selezionare di nuovo il collegamento."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automatico per host attendibili"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automatico con conferma per nuovi plugin"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Apri automaticamente la finestra remota"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER – Seleziona host"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Nessun host cluster autorizzato disponibile"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Terminazione del processo non confermata"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Annullamento richiesto – conferma della terminazione"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Scansione e caricamento dei plugin sono operazioni indipendenti."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Mostra/nascondi l’automazione sotto questa traccia"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Consenti al master selezionato di creare collegamenti automatici"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Revoca tutte le autorizzazioni di collegamento automatico"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Collegamento automatico non autorizzato: consentirlo localmente sul nodo di lavoro"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Sola lettura"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Conferma ogni scrittura"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Autorizza gruppi di azioni per sessione client"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Tracce / trasporto"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / clip"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Mixer / automazione"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Strumenti / plugin"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Cluster"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Progetti / file"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Autorizza i gruppi selezionati per la sessione scelta"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Consenti l’azione selezionata una volta (60 secondi)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Rifiuta l’azione selezionata"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "Connessione MCP: sola lettura"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "Connessione MCP: autorizzazione DAW richiesta"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": " · Cambia host"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Non in linea: collegamento salvato mantenuto"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Host selezionato: collegamento in attesa"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Host selezionato: nessun bus di lavoro"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Nuovi collegamenti automatici autorizzati localmente"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Automazione del master"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Collegamento in attesa: accettare manualmente sul nodo di lavoro"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Gruppi di scrittura autorizzati"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Nessun gruppo di scrittura autorizzato"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "Modalità DAW: "
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Host non autorizzato all’accesso al cluster"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Collegamento in conflitto: verificare sul nodo di lavoro"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Consenti il controllo completo tramite MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Connetti automaticamente all’avvio"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Ripristina automaticamente i collegamenti cluster già autorizzati"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Salva autorizzazioni"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Revoca autorizzazioni salvate e attuali"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Le autorizzazioni persistenti valgono per i programmi verificati di questo utente del sistema. I file di programma modificati richiedono una nuova autorizzazione. I permessi dell’host sono legati all’identità TLS."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Seleziona master o nodo di lavoro abbinato"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Abilitare prima il controllo completo e selezionare i gruppi di autorizzazione."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Autorizzazioni salvate in modo persistente."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Non salvato: selezionare un client verificato con scrittura o un host abbinato."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Autorizzazioni attuali e salvate revocate. Controllo cluster disconnesso; connessione automatica disabilitata."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Autorizzazioni attuali revocate; salvataggio persistente non riuscito. Riprovare prima del riavvio."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Identità del programma verificata"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Autorizzazione solo per la sessione"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Salvati: {clients} client, {peers} host"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Connesso"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Disconnesso"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "Identità TLS autenticata"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Non autenticato"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "IA / MCP – autorizzazioni di sessione e salvate"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Ripristina autorizzazioni salvate al riavvio"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Solo questa sessione; nessuna autorizzazione persistente ancora salvata"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Sincronizzato"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Collegato al cluster"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Nessun collegamento cluster ancora"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Proprietario confermato: gateway {version}, gruppi di autorizzazione {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Autorizzare tutti e cinque i gruppi musicali per un collegamento al nodo di lavoro. I permessi sui file restano separati."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Modifica strumenti e SoundFont"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Salvare esplicitamente per il client o host selezionato. Consente strumenti e preset catalogati, inclusa la sostituzione. Percorsi, installazioni ed eliminazioni mantengono protezioni separate."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Questa vista non contiene tracce. Aggiungere una traccia audio o MIDI."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Il nodo non ha tracce nello stato confermato del progetto. Home mostra l’arrangiamento del master; una traccia host cluster è un collegamento separato."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Lo stato del nodo è in caricamento o non confermato. Controllare connessione e autorizzazioni in alto."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Vista nodo di lavoro: stato confermato del progetto di questo host. Home: arrangiamento master locale. Traccia host cluster: proiezione di un collegamento confermato sul master."
+    },
+    {
+      "key": "language.search",
+      "text": "Cerca lingue per nome o codice"
+    },
+    {
+      "key": "language.none",
+      "text": "Nessuna lingua corrispondente"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} lingue installate"
+    },
+    {
+      "key": "language.local",
+      "text": "La lingua di visualizzazione è locale a questa installazione, anche nelle viste remote."
+    },
+    {
+      "key": "about.title",
+      "text": "Informazioni su OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Stazione di lavoro audio digitale distribuita"
+    },
+    {
+      "key": "about.version",
+      "text": "Versione del prodotto"
+    },
+    {
+      "key": "about.build",
+      "text": "Build di sviluppo"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Non fornita da questa build"
+    },
+    {
+      "key": "about.platform",
+      "text": "Piattaforma"
+    },
+    {
+      "key": "about.languages",
+      "text": "Lingue disponibili"
+    },
+    {
+      "key": "about.features",
+      "text": "Crea, arrangia e collega"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Produzione audio e MIDI con arrangiatore e piano roll"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mixer, automazione delle tracce e del master"
+    },
+    {
+      "key": "about.instruments",
+      "text": "Strumenti ed effetti VST3; SoundFont SF2/SF3"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Elaborazione distribuita su host Windows, Linux e macOS"
+    },
+    {
+      "key": "about.remote",
+      "text": "Controllo remoto bidirezionale con autorizzazioni esplicite dell’host di destinazione"
+    },
+    {
+      "key": "about.transport",
+      "text": "Interfaccia MCP, metronomo, trasporto e inseguimento centrato del cursore di riproduzione"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Licenze e riconoscimenti"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 o condizioni commerciali. Le licenze dei componenti non modificano la licenza dell’intero progetto. Consultare i file di licenza inclusi."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Le informative complete sono incluse nel pacchetto."
+    },
+    {
+      "key": "about.copy",
+      "text": "Copia versione e diagnostica"
+    },
+    {
+      "key": "about.copied",
+      "text": "Versione e diagnostica copiate."
+    },
+    {
+      "key": "about.privacy",
+      "text": "La diagnostica contiene solo informazioni su build, piattaforma e lingua."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronomo"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Clic: host di destinazione"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Clic: muto"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Riproduci il clic sull’uscita audio di questo host di destinazione. Nessun clic di rete o esportazione. Silenziare gli altri host separatamente."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Inseguimento attivo"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Inseguimento disattivato"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Riprendi inseguimento"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Centra il cursore di riproduzione. La navigazione manuale sospende l’inseguimento; riprenderlo qui."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Tempo del progetto"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Mappa del tempo attiva al cursore; tempo di base bloccato. Consultare le informazioni MIDI del brano."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Tempo di base del progetto; nessuna mappa del tempo attiva"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Numeratore della misura"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Denominatore della misura"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Loop"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Attiva o disattiva il ciclo"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = posizione"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = posizione"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT e i salti usano Misura:Battito:Tick, con 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Secondi"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Misura:Battito:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Formato di visualizzazione del tempo"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Riproduzione"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Fermo"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Motore audio chiuso"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Sincronizzato"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Comando in attesa"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Conflitto"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Risincronizzazione"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Ricarica"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Arrangiamento"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Strumenti"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Questa vista remota è di sola lettura."
+    },
+    {
+      "key": "menu.language",
+      "text": "Lingua"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Cerca in tutte le lingue…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Gruppi"
+    },
+    {
+      "key": "view.session",
+      "text": "Sessione / scene"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Crea gruppo di submix"
+    },
+    {
+      "key": "signal.menu",
+      "text": "Diagnosi del segnale MIDI/audio"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Copia offline. Dati MIDI e assegnazioni degli strumenti invariati."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Sola lettura|Modifica musicale|Produzione|Personalizzato"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Crea file nelle cartelle autorizzate"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Sovrascrivi i file di progetto esistenti"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Revoca il client selezionato"
+    },
+    {
+      "key": "signal.stages",
+      "text": "Ingresso MIDI|Strumento caricato|Preset valido|MIDI elaborato|Audio strumento|Audio mixer|Audio master|Dispositivo audio"
+    },
+    {
+      "key": "help.manual",
+      "text": "Manuale utente"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Il manuale utente non è stato trovato.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Impossibile aprire il manuale con il visualizzatore predefinito.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Il manuale in tedesco non è disponibile. È stata aperta la versione inglese.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Inattività della sessione MCP (min)"
+    }
+  ]
+}

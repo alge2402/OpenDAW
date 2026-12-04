@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "hi-IN",
+  "nativeName": "हिन्दी",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "फ़ाइल"
+    },
+    {
+      "key": "menu.edit",
+      "text": "संपादित करें"
+    },
+    {
+      "key": "menu.view",
+      "text": "देखें"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "ट्रैक"
+    },
+    {
+      "key": "menu.clips",
+      "text": "क्लिप्स"
+    },
+    {
+      "key": "menu.options",
+      "text": "विकल्प"
+    },
+    {
+      "key": "menu.help",
+      "text": "सहायता"
+    },
+    {
+      "key": "menu.mode",
+      "text": "मोड"
+    },
+    {
+      "key": "language.title",
+      "text": "भाषा"
+    },
+    {
+      "key": "language.settings",
+      "text": "सेटिंग्स / भाषा…"
+    },
+    {
+      "key": "language.hint",
+      "text": "भाषा तुरंत लागू होती है और इस उपयोगकर्ता के लिए सहेजी जाती है।"
+    },
+    {
+      "key": "language.saved",
+      "text": "भाषा सहेजी गई."
+    },
+    {
+      "key": "language.error",
+      "text": "भाषा सक्रिय; प्राथमिकता सहेजी नहीं जा सकी."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{total} संदेशों में से {translated}"
+    },
+    {
+      "key": "common.open",
+      "text": "खोलें…"
+    },
+    {
+      "key": "common.save",
+      "text": "सहेजें"
+    },
+    {
+      "key": "common.save_as",
+      "text": "इस रूप में सहेजें..."
+    },
+    {
+      "key": "common.cancel",
+      "text": "रद्द करें"
+    },
+    {
+      "key": "common.close",
+      "text": "बंद करें"
+    },
+    {
+      "key": "common.apply",
+      "text": "आवेदन करें"
+    },
+    {
+      "key": "common.refresh",
+      "text": "ताज़ा करें"
+    },
+    {
+      "key": "common.undo",
+      "text": "पूर्ववत करें"
+    },
+    {
+      "key": "common.redo",
+      "text": "पुनः करें"
+    },
+    {
+      "key": "common.delete",
+      "text": "हटाएं"
+    },
+    {
+      "key": "common.add",
+      "text": "जोड़ें"
+    },
+    {
+      "key": "common.remove",
+      "text": "हटाएं"
+    },
+    {
+      "key": "common.copy",
+      "text": "प्रतिलिपि"
+    },
+    {
+      "key": "common.paste",
+      "text": "पेस्ट करें"
+    },
+    {
+      "key": "common.rename",
+      "text": "नाम बदलें"
+    },
+    {
+      "key": "common.name",
+      "text": "नाम"
+    },
+    {
+      "key": "common.title",
+      "text": "शीर्षक"
+    },
+    {
+      "key": "common.enabled",
+      "text": "चालू"
+    },
+    {
+      "key": "common.disabled",
+      "text": "बंद"
+    },
+    {
+      "key": "common.none",
+      "text": "(कोई नहीं)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "स्वचालित"
+    },
+    {
+      "key": "common.start",
+      "text": "प्रारंभ करें"
+    },
+    {
+      "key": "common.stop",
+      "text": "रोकें"
+    },
+    {
+      "key": "common.reset",
+      "text": "रीसेट करें"
+    },
+    {
+      "key": "common.settings",
+      "text": "सेटिंग्स"
+    },
+    {
+      "key": "common.preview",
+      "text": "पूर्वावलोकन"
+    },
+    {
+      "key": "common.load",
+      "text": "लोड"
+    },
+    {
+      "key": "common.import",
+      "text": "आयात"
+    },
+    {
+      "key": "common.export",
+      "text": "निर्यात"
+    },
+    {
+      "key": "file.new",
+      "text": "नया गाना Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "खोलें... Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Ctrl+S सहेजें"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "MIDI फ़ाइल आयात करें..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "निर्यात एसएमएफ प्रकार 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "निर्यात एसएमएफ प्रकार 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "गाने की जानकारी..."
+    },
+    {
+      "key": "file.export_audio",
+      "text": "ऑडियो निर्यात करें…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Ctrl+Z को पूर्ववत करें"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Ctrl+Y फिर से करें"
+    },
+    {
+      "key": "view.follow",
+      "text": "प्लेबैक कर्सर का अनुसरण करें"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "प्लेहेड का अनुसरण करें (रोका गया - फिर से शुरू करें)"
+    },
+    {
+      "key": "view.margin",
+      "text": "अनुसरण करें: दायां मार्जिन"
+    },
+    {
+      "key": "view.mixer",
+      "text": "मिक्सर दिखाएँ"
+    },
+    {
+      "key": "view.compact",
+      "text": "कॉम्पैक्ट मिक्सर"
+    },
+    {
+      "key": "view.expanded",
+      "text": "विस्तारित मिक्सर"
+    },
+    {
+      "key": "view.automation",
+      "text": "ट्रैक ऑटोमेशन संपादित करें..."
+    },
+    {
+      "key": "view.workspace",
+      "text": "कार्यक्षेत्र"
+    },
+    {
+      "key": "view.classic",
+      "text": "क्लासिक"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "अरेंजर प्लेबैक सक्रिय करें"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "सत्र क्लिप्स रोकें"
+    },
+    {
+      "key": "view.master",
+      "text": "अरेंजर में मास्टर ट्रैक"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "मिक्सर दृश्यमान"
+    },
+    {
+      "key": "view.piano",
+      "text": "पियानो रोल खोलें"
+    },
+    {
+      "key": "view.back",
+      "text": "कार्यस्थान पर स्विच करें"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "ऑडियो ट्रैक बनाएं"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "MIDI ट्रैक बनाएं"
+    },
+    {
+      "key": "track.rename",
+      "text": "ट्रैक का नाम संपादित करें"
+    },
+    {
+      "key": "track.delete",
+      "text": "ट्रैक हटाएं"
+    },
+    {
+      "key": "clip.add",
+      "text": "MIDI क्लिप बनाएं"
+    },
+    {
+      "key": "clip.copy",
+      "text": "क्लिप कॉपी करें"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "कॉपी क्लिप Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "क्लिप हटाएं"
+    },
+    {
+      "key": "clip.left",
+      "text": "बाएँ एक बीट ले जाएँ"
+    },
+    {
+      "key": "clip.right",
+      "text": "दाईं ओर एक बीट ले जाएं"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "एक बीट को छोटा करें"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "एक बीट को लंबा करें"
+    },
+    {
+      "key": "clip.independent",
+      "text": "पैटर्न इंस्टेंस को स्वतंत्र बनाएं"
+    },
+    {
+      "key": "clip.link",
+      "text": "पैटर्न से लिंक करें"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "सभी नोट्स चुनें"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "सभी नोट्स Ctrl+A चुनें"
+    },
+    {
+      "key": "piano.copy",
+      "text": "कॉपी नोट्स Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "नोट्स चिपकाएँ Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "नोट्स हटाएँ Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "क्वांटाइज़ नोट्स Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "नोट्स को एक सेमीटोन में स्थानांतरित करें"
+    },
+    {
+      "key": "piano.down",
+      "text": "नोट्स को एक सेमीटोन में स्थानांतरित करें"
+    },
+    {
+      "key": "midi.information",
+      "text": "मिडी गाने की जानकारी…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "गीत मार्कर..."
+    },
+    {
+      "key": "audio.import",
+      "text": "ऑडियो फ़ाइल आयात करें…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "ऑडियो रिकॉर्ड करें (योजनाबद्ध)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "उपकरण/साउंडफ़ॉन्ट..."
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "मास्टर सम्मिलन प्रभाव संपादित करें"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 ब्राउज़र / स्कैन / उपकरण…"
+    },
+    {
+      "key": "options.audio",
+      "text": "ऑडियो डिवाइस…"
+    },
+    {
+      "key": "options.ai",
+      "text": "एआई/एमसीपी और क्लस्टर तैयारी…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "सिस्टम डायग्नोस्टिक्स…"
+    },
+    {
+      "key": "help.about",
+      "text": "OpenDAW के बारे में…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "संपादित करें..."
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(कोई स्लॉट नहीं)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "सम्मिलन (मेटाडेटा)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ/भेजें: नियोजित"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "वॉल्यूम को 0 dB पर सेट करें"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "अरेंजर में स्वचालन"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "सम्मिलित मेटाडेटा संपादित करें"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "क्लिप / पीक होल्ड रीसेट करें"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "ट्रैक रंग"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "मिडी लर्न: वॉल्यूम"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "मिडी लर्न: पैन"
+    },
+    {
+      "key": "audio.output",
+      "text": "ऑडियो आउटपुट"
+    },
+    {
+      "key": "audio.input",
+      "text": "ऑडियो इनपुट"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "आउटपुट चैनल"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "इनपुट चैनल"
+    },
+    {
+      "key": "audio.rate",
+      "text": "नमूना दर (हर्ट्ज)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "बफ़र (नमूने)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "इंजन प्रारंभ करें"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "इंजन बंद करो"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "बंद (कोई इनपुट नहीं)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "कीबोर्ड/DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "कोई हार्डवेयर MIDI नहीं"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI पोर्ट नहीं खोला जा सका. DAW पोर्ट के बजाय म्यूजिकल पोर्ट का चयन करें।"
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "रुक गया"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "तार: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "संगत वादन"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "सिंक प्रारंभ तैयार"
+    },
+    {
+      "key": "style.editor",
+      "text": "शैली संपादक..."
+    },
+    {
+      "key": "style.root",
+      "text": "जड़"
+    },
+    {
+      "key": "style.third",
+      "text": "तीसरा"
+    },
+    {
+      "key": "style.fifth",
+      "text": "पांचवां"
+    },
+    {
+      "key": "style.seventh",
+      "text": "सातवां"
+    },
+    {
+      "key": "style.octave",
+      "text": "ऑक्टेव"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "रंगीन"
+    },
+    {
+      "key": "style.bar",
+      "text": "बार"
+    },
+    {
+      "key": "style.own_part",
+      "text": "अपना भाग"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "पैटर्न कॉपी किया गया"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "पैटर्न संपादित"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "पूर्वावलोकन प्रारंभ हुआ"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "प्रोजेक्ट बदल गया: संपादक को बंद करें और फिर से खोलें।"
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "ऑडियो इंजन/ग्राफ़ की प्रतीक्षा की जा रही है। ऑडियो सेटिंग्स जांचें; रद्द करना बंद करो."
+    },
+    {
+      "key": "export.title",
+      "text": "ऑडियो निर्यात - मास्टर मिक्स / स्टेम्स"
+    },
+    {
+      "key": "export.song",
+      "text": "संपूर्ण गीत"
+    },
+    {
+      "key": "export.between",
+      "text": "अंदर और बाहर के बीच"
+    },
+    {
+      "key": "export.range",
+      "text": "निर्यात रेंज"
+    },
+    {
+      "key": "export.scope",
+      "text": "निर्यात का दायरा"
+    },
+    {
+      "key": "export.master",
+      "text": "मास्टर मिक्स"
+    },
+    {
+      "key": "export.stems",
+      "text": "अलग ट्रैक (तने)"
+    },
+    {
+      "key": "export.tail",
+      "text": "अतिरिक्त प्रभाव पूंछ (सेकंड)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC संपीड़न"
+    },
+    {
+      "key": "export.format",
+      "text": "ऑडियो प्रारूप"
+    },
+    {
+      "key": "export.channels",
+      "text": "निर्यात चैनल"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "एमपी3 (एनकोडर गुम)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "सभी ट्रैक"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "चयनित ट्रैक"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "स्टेम ट्रैक चयन"
+    },
+    {
+      "key": "export.processing",
+      "text": "तना प्रसंस्करण"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "फ़ाइल एक्सटेंशन निर्यात प्रारूप से मेल नहीं खाता।"
+    },
+    {
+      "key": "export.exists",
+      "text": "गंतव्य मौजूद है। एक नई फ़ाइल या फ़ोल्डर का नाम चुनें."
+    },
+    {
+      "key": "export.preparing",
+      "text": "निर्यात की तैयारी है..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "कोई गीत शीर्षक नहीं"
+    },
+    {
+      "key": "export.select_first",
+      "text": "पहले कम से कम एक स्टेम ट्रैक चुनें।"
+    },
+    {
+      "key": "metadata.artist",
+      "text": "कलाकार"
+    },
+    {
+      "key": "metadata.album",
+      "text": "एल्बम"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "शैली"
+    },
+    {
+      "key": "metadata.year",
+      "text": "वर्ष"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "टिप्पणी करें"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "संगीतकार"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "कॉपीराइट"
+    },
+    {
+      "key": "transport.play",
+      "text": "चलाएँ"
+    },
+    {
+      "key": "transport.record",
+      "text": "रिकॉर्ड करें"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "पिछला मार्कर"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "अगला मार्कर"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "मार्कर जोड़ें"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "अमान्य IN/OUT: बार:बीट:टिक"
+    },
+    {
+      "key": "automation.volume",
+      "text": "वॉल्यूम"
+    },
+    {
+      "key": "automation.pan",
+      "text": "पैन"
+    },
+    {
+      "key": "automation.read",
+      "text": "पढ़ें"
+    },
+    {
+      "key": "automation.write",
+      "text": "लिखें"
+    },
+    {
+      "key": "automation.off",
+      "text": "बंद"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "बाईपास"
+    },
+    {
+      "key": "fx.empty",
+      "text": "खाली"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "ऊपर बढ़ें"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "नीचे जाएँ"
+    },
+    {
+      "key": "fx.editor",
+      "text": "संपादक खोलें"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "स्कैन करें"
+    },
+    {
+      "key": "plugins.search",
+      "text": "खोजें"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "उपकरण"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "विक्रेता"
+    },
+    {
+      "key": "plugins.status",
+      "text": "स्थिति"
+    },
+    {
+      "key": "plugins.path",
+      "text": "पथ"
+    },
+    {
+      "key": "plugins.error",
+      "text": "त्रुटि"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "स्कैन रद्द करें"
+    },
+    {
+      "key": "common.new",
+      "text": "नया"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "डुप्लिकेट"
+    },
+    {
+      "key": "common.all",
+      "text": "सभी"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "प्रतिलिपि"
+    },
+    {
+      "key": "common.description",
+      "text": "विवरण"
+    },
+    {
+      "key": "common.category",
+      "text": "श्रेणी"
+    },
+    {
+      "key": "common.author",
+      "text": "लेखक"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "ज़ोन सक्षम"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ जोन"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "ज़ोन हटाएँ"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "स्प्लिट सीखें"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "आर्म जोन"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "MIDI रिफ्रेश करें"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "न्यूनतम नोट (समावेशी)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "उच्चतम नोट (समावेशी)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "सेमीटोन"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "न्यूनतम वेग"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "अधिकतम वेग"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "निश्चित वेग"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "इनपुट 0=सभी"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "आउटपुट 0=मिलान इनपुट"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "स्प्लिट मिडी नोट"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "वेग वक्र"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "रैखिक"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "मुलायम"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "कठिन"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "ठीक किया गया"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "जोन का नाम"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "उपकरण क्षेत्र (चार तक)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "अंतिम राग पकड़ें"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "रिलीज़ पर रोकें"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "परिचय से प्रारंभ करें"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "सक्षम होने पर सिंक प्रारंभ करें"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "लोड शैली"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "स्टाइल फ़ाइल…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "नए संगत ट्रैक"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "स्टाइल टेम्पो"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "रिकॉर्ड प्रदर्शन"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "रिकॉर्डिंग बंद करें"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "MIDI क्लिप्स के लिए प्रतिबद्ध"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "त्यागें, लें"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "शैली संपादित करें..."
+    },
+    {
+      "key": "style.name",
+      "text": "शैली का नाम"
+    },
+    {
+      "key": "style.section",
+      "text": "अनुभाग"
+    },
+    {
+      "key": "style.part",
+      "text": "संगत भाग"
+    },
+    {
+      "key": "style.bars",
+      "text": "बार्स"
+    },
+    {
+      "key": "style.channel",
+      "text": "मिडी चैनल"
+    },
+    {
+      "key": "style.register",
+      "text": "रजिस्टर करें"
+    },
+    {
+      "key": "style.low",
+      "text": "निम्नतम नोट"
+    },
+    {
+      "key": "style.high",
+      "text": "उच्चतम नोट"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "लक्ष्य मात्रा"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "लक्ष्य पैन"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "लक्ष्य साधन"
+    },
+    {
+      "key": "style.transition",
+      "text": "संक्रमण"
+    },
+    {
+      "key": "style.next_section",
+      "text": "अगला भाग"
+    },
+    {
+      "key": "style.grid",
+      "text": "ग्रिड"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "टेस्ट कॉर्ड"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "नोट वेग"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "ऑक्टेव रजिस्टर"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "रंगीन 0-11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "ग्रिड बदलें"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "हार्मोनिक भूमिका"
+    },
+    {
+      "key": "style.part_active",
+      "text": "भाग सक्षम"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "स्पष्ट रूप से रंगीन नोट्स की अनुमति दें"
+    },
+    {
+      "key": "style.listen",
+      "text": "ऑडिशन"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "स्टाइल टेम्पो लागू करें"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "स्वचालित (मुख्य/अंत)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "अनुभाग दोहराएँ"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "कीबोर्ड > शैली संपादक"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "शैली प्रारूप"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "बार"
+    },
+    {
+      "key": "export.metadata",
+      "text": "मेटाडेटा संपादित करें…"
+    },
+    {
+      "key": "export.cover",
+      "text": "कवर चुनें..."
+    },
+    {
+      "key": "export.start",
+      "text": "ऑडियो निर्यात करें…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "निर्यात रद्द करें"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "वास्तविक समय के करीब प्रस्तुत करें (प्लगइन संगतता)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "प्रोजेक्ट म्यूट/सोलो लागू करें"
+    },
+    {
+      "key": "export.dry",
+      "text": "सूखा: उपकरण/क्लिप, कोई ट्रैक या मास्टर प्रोसेसिंग नहीं"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "ट्रैक इंसर्ट, मिक्सर और ऑटोमेशन; कोई मास्टर नहीं (डिफ़ॉल्ट)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "प्रति स्टेम ट्रैक और मास्टर प्रोसेसिंग"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "एल्बम कलाकार"
+    },
+    {
+      "key": "metadata.date",
+      "text": "दिनांक/वर्ष"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "ट्रैक नंबर"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "डिस्क नंबर"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "कवर चुनें..."
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "कवर हटाएँ"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "मार्कर सूची"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "चयन = क्षेत्र"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "मेरा उपकरण प्रीसेट"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "सभी को पूरी तरह से दोबारा स्कैन करें"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "केवल पसंदीदा"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "साधन के रूप में"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "प्लगइन सक्षम"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "स्कैन डिफ़ॉल्ट + सहेजे गए फ़ोल्डर"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "फ़ोल्डर…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "स्कैन पथ"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "प्रविष्टि पुनः स्कैन करें"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "पसंदीदा"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "लोड/असाइन करें"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "संपादक खोलें"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "राज्य सहेजें"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW - गाने की जानकारी"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW - ऑडियो निर्यात करें"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW - ऑडियो डिवाइस"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW - सिस्टम डायग्नोस्टिक्स"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "नाम बदलें"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "ट्रैक हटाएं"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "प्रतिलिपि"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "क्लिप हटाएं"
+    },
+    {
+      "key": "arranger.input",
+      "text": "ऑडियो इनपुट"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "ट्रैक नाम"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "आर्म मिडी"
+    },
+    {
+      "key": "piano.channel",
+      "text": "चैनल"
+    },
+    {
+      "key": "piano.snap",
+      "text": "स्नैप"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "मात्रा।"
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "क्लिप + बार"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "नियंत्रक लेन"
+    },
+    {
+      "key": "piano.title",
+      "text": "पियानो रोल - मिडी नोट संपादक"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "पेस्ट करें"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "हटाएं"
+    },
+    {
+      "key": "style.double",
+      "text": "दोहरा पैटर्न"
+    },
+    {
+      "key": "style.quantize",
+      "text": "मात्रा निर्धारित करें"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "ड्रम मैपिंग सेट करें"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "ड्रम लेन दिखाएँ"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "MIDI क्लिप आयात करें"
+    },
+    {
+      "key": "style.source_note",
+      "text": "स्रोत नोट (जीएम), 0-127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "ड्रम वीएसटीआई में लक्ष्य नोट, -1 = बंद"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "चलाएँ"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "रिकॉर्ड करें"
+    },
+    {
+      "key": "transport.meter",
+      "text": "मीटर"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "प्लगइन स्वचालन"
+    },
+    {
+      "key": "automation.values",
+      "text": "मान सेट करें"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "सभी प्रकार"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "उपकरण"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "प्रभाव"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "इस चैनल पर कोई प्लगइन नहीं है"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "पैरामीटर चुनें"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "प्लगइन ढूंढें: नाम/विक्रेता/श्रेणी"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "कस्टम VST3 फ़ोल्डर या एकल .vst3 फ़ाइल"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "हस्ताक्षर जांचें"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "कैश का उपयोग करें"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "छोड़ दिया गया"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "प्लगइन मान्य करें"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "रजिस्ट्री सहेजें"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "स्कैन पूर्ण होने की पुष्टि करें"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "पूरा हुआ"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "रद्द किया गया"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "तैयार"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 अनुरोध तैयार करें"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 पृथक प्रीफ्लाइट"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 आरंभीकरण कतारबद्ध"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 प्लगइन बनाएं और प्रारंभ करें"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 ऑडियो ग्राफ़ में जोड़ें"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "पूर्ण: ऑडियो ग्राफ़ प्रकाशित"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "विंडो प्रारंभ करें (सिंक्रोनस)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "विंडो तैयार"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "विंडो आरंभीकरण विफल"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "विंडो आरंभीकरण रद्द किया गया"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "कॉर्ड रेंज कम"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "कॉर्ड रेंज उच्च"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "मिडी चैनल (0=सभी)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "संगत मात्रा"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "गाना टेम्पो"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW - उपकरण/साउंडफ़ॉन्ट"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW शैली संपादक"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "OpenDAW गीत सहेजें"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "OpenDAW गाना खोलें"
+    },
+    {
+      "key": "export.headings",
+      "text": "रेंज/निर्यात दायरा"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "स्लॉट नाम"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "पहचानकर्ता (मेटाडेटा)"
+    },
+    {
+      "key": "error.none",
+      "text": "ठीक है"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "टेंपो 20 से 400 बीपीएम के बीच होना चाहिए।"
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "प्रति बैच अधिकतम 64 कमांड।"
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "परिणाम बफ़र बहुत छोटा है।"
+    },
+    {
+      "key": "error.invalidName",
+      "text": "नाम: 1-128 यूटीएफ-8 बाइट्स, कोई नियंत्रण वर्ण नहीं।"
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "मीटर: अंश 1-32; हर 1, 2, 4, 8, 16 या 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "अज्ञात ट्रैक प्रकार।"
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "ट्रैक नहीं मिला."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "क्लिप नहीं मिली."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI क्लिप के लिए MIDI ट्रैक की आवश्यकता होती है।"
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "अमान्य संगीत स्थिति."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "क्लिप की लंबाई सकारात्मक होनी चाहिए और समयरेखा के अनुरूप होनी चाहिए।"
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "प्रोजेक्ट आकार की सीमा पार हो गई है।"
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "कोई और ऑब्जेक्ट आईडी उपलब्ध नहीं है।"
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "पूर्ववत करने के लिए कुछ भी नहीं।"
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "दोबारा करने के लिए कुछ नहीं।"
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "अमान्य पृष्ठ: 1-128 प्रविष्टियाँ; ऑफसेट वैध होना चाहिए."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "गाना बदल गया। ताज़ा करें और पुनः प्रयास करें."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "प्रोजेक्ट फ़ाइल को पढ़ या लिख ​​नहीं सका।"
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "विकृत या असंगत OpenDAW प्रोजेक्ट।"
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "असमर्थित प्रोजेक्ट प्रारूप संस्करण।"
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "अपर्याप्त स्मृति; आदेश लागू नहीं किया गया."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "कमांड अप्रत्याशित रूप से विफल हो गया।"
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "वॉल्यूम: 0-2, पैन: -1-1, म्यूट/सोलो: 0 या 1।"
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "अमान्य स्वचालन पैरामीटर, समय या मान."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "इस टिक पर एक स्वचालन बिंदु पहले से मौजूद है।"
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "स्वचालन बिंदु नहीं मिला।"
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "प्रभाव मेटाडेटा स्लॉट नहीं मिला।"
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "अमान्य नोट: पिच, समय, लंबाई, वेग और चैनल की जांच करें।"
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "इस क्लिप में नोट नहीं मिला।"
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "एक नोट आईडी बैच में एक से अधिक बार होती है।"
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "वैध सीमा के बाहर परिमाणीकरण ग्रिड।"
+    },
+    {
+      "key": "error.busy",
+      "text": "ऑडियो कार्य कतार भरी हुई है।"
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "ऑडियो आयात के लिए ऑडियो ट्रैक की आवश्यकता होती है।"
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "ऑडियो फ़ाइल को डिकोड नहीं किया जा सका।"
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "ऑडियो डिवाइस सेवा अनुपलब्ध है।"
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "अमान्य MIDI ईवेंट."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI ईवेंट नहीं मिला."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "बैच में डुप्लिकेट MIDI ईवेंट आईडी।"
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "अमान्य टेम्पो या मीटर मानचित्र।"
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "दूषित MIDI फ़ाइल।"
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "असमर्थित MIDI फ़ाइल संस्करण।"
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "लक्ष्य PPQ एक नोट को शून्य लंबाई तक गोल कर देगा।"
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "पैटर्न नहीं मिला."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "समूह नहीं मिला."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "ध्वनि स्लॉट नहीं मिला।"
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "पैटर्न उदाहरण नहीं मिला।"
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "पैटर्न/ध्वनि अभी भी संदर्भित है। पहले संदर्भ हटाएँ."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "अमान्य पैटर्न कॉन्फ़िगरेशन या ध्वनि असाइनमेंट।"
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "परमाणु बैच में डुप्लिकेट चरण।"
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "साउंडफॉन्ट संदर्भ नहीं मिला।"
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "साउंडफ़ॉन्ट उपयोग में है। साइन फ़ॉलबैक के साथ स्पष्ट रूप से अनलोड करें।"
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "अमान्य उपकरण या प्रीसेट।"
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "दृश्य नहीं मिला."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "अमान्य दृश्य, ट्रैक असाइनमेंट या परिमाणीकरण।"
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "लॉन्च अस्वीकृत: कतार पूरी या संशोधन पुराना।"
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "अमान्य VST3 विवरण या असाइनमेंट।"
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "प्लगइन स्लॉट नहीं मिला।"
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "केवल मोनो/स्टीरियो मुख्य बसें समर्थित हैं।"
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "प्लगइन पैरामीटर के लिए एक स्थिर आईडी और 0 से 1 तक मान की आवश्यकता होती है।"
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "प्लगइन गायब है, तैयार नहीं है, या होस्ट अनुपलब्ध है।"
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "प्लगइन स्थिति बहुत बड़ी या भ्रष्ट है।"
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "अमान्य या असमर्थित SF2/SF3 फ़ाइल। मौजूदा उपकरण बरकरार रखा गया है."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "साउंडफ़ॉन्ट 2 GiB माइनस 1 बाइट से अधिक है। कई छोटे बैंकों का उपयोग करें."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "अमान्य प्रीसेट आईडी।"
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "उपकरण प्रीसेट नहीं मिला।"
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "ऑपरेशन रद्द कर दिया गया।"
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 क्लास आईडी मेल नहीं खाती।"
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "सैम्पलर प्रीसेट भ्रष्ट या अमान्य है।"
+    },
+    {
+      "key": "error.unknown",
+      "text": "अज्ञात त्रुटि."
+    },
+    {
+      "key": "style.library_search",
+      "text": "स्टाइल लाइब्रेरी ब्राउज़ करें"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "कोई मिडी क्लिप नहीं"
+    },
+    {
+      "key": "style.chord",
+      "text": "तार"
+    },
+    {
+      "key": "menu.tools",
+      "text": "उपकरण"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "ऑडियो और MIDI विश्लेषक…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "ऑडियो और मिडी विश्लेषक / माप और संगीत संबंधी निष्कर्ष"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "ऑडियो का विश्लेषण करें"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "MIDI का विश्लेषण करें"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "दोनों का विश्लेषण करें"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "ऑडियो फ़ाइल…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON रिपोर्ट..."
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "मास्टर मिक्स शामिल करें"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "प्रति स्टेम मास्टर प्रभाव"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "मोनोफोनिक पिच अनुमान"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "नोट रेंज सेट करें"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "संपूर्ण गीत: ट्रैक + मास्टर"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "केवल मास्टर मिक्स"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "बाहरी ऑडियो फ़ाइल"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "स्वचालित रूप से कुंजी का अनुमान लगाएं"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "लघु"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "मेजर"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "परिमाणित समय"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "मानव समय"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "निःशुल्क समय"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "समय सहनशीलता (टिक्स)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "मिडी निम्न/उच्च"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "सभी श्रेणियाँ"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "स्तर"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "आवृत्तियाँ"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "सद्भाव"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "उपकरण मुद्दे"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "संकेत"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "स्तर का इतिहास"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "प्रबलता का इतिहास"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "फ़्रिक्वेंसी स्पेक्ट्रम"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "स्टीरियो बैलेंस"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "ट्रैक चयन: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "तैयार. विश्लेषण श्रेणी और विकल्प चुनें."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "विश्वसनीय रूप से मापने योग्य नहीं है"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "विश्लेषण नोट्स, उपकरण, स्वचालन या मिश्रण मापदंडों को नहीं बदलता है। संगीत संबंधी निष्कर्ष अनिश्चित सुझाव हैं।"
+    },
+    {
+      "key": "fx.add",
+      "text": "एफएक्स जोड़ें"
+    },
+    {
+      "key": "fx.replace",
+      "text": "एफएक्स बदलें"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "आवेदन करें"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "पुनः लोड करें"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "संक्षिप्त/विस्तारित"
+    },
+    {
+      "key": "common.active",
+      "text": "सक्षम"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "प्वाइंट हटाएं"
+    },
+    {
+      "key": "dj.mode",
+      "text": "डीजे"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "विश्लेषण करें"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "बीपीएम का विश्लेषण किया जा रहा है..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "बीपीएम को मैन्युअल रूप से ठीक करें"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "बीपीएम मैन्युअल रूप से सेट किया गया"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "बीपीएम को आधा करें"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "डबल बीपीएम"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "टेम्पो"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "टेम्पो/पिच मोड"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "गति + पिच"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "पिच को सुरक्षित रखें"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "टेंपो मास्टर"
+    },
+    {
+      "key": "dj.sync",
+      "text": "सिंक"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "बीट चरण को संरेखित करना..."
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "यहाँ"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "गर्म संकेत"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "हॉट क्यू {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "लूप"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "लूप की लंबाई (बीट्स)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "बाहर निकलें"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "मात्रा निर्धारित करें"
+    },
+    {
+      "key": "dj.colour",
+      "text": "रंग"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "हॉट क्यू का नाम बदलें"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "अनुमान: {bpm} BPM · गुणवत्ता {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "अनिश्चित: {bpm} BPM · गुणवत्ता {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "कोई विश्वसनीय बीपीएम नहीं: मैन्युअल रूप से विश्लेषण करें या दर्ज करें।"
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "वैरिस्पीड टेम्पो और पिच बदलता है। पिच को यथासंभव स्थिर (75-150%) रखते हुए पिच परिवर्तन की गति को सुरक्षित रखें।"
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "डीजे सेटिंग्स सहेजी नहीं जा सकीं। डीजे फ़ोल्डर में लिखने की पहुंच जांचें।"
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "टेम्पो/आधे/दोगुने उम्मीदवार: {values} BPM। गुणवत्ता आवधिकता को मापती है और संगीत की दृष्टि से सही गति की गारंटी नहीं देती है।"
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "पिच सुरक्षित रखें: टेम्पो 75-150%, आउटपुट 8-192 किलोहर्ट्ज़। बीपीएम और डेक मूल्यों की जांच करें।"
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "यह डेक चयनित टेम्पो मास्टर के बीपीएम और बीट चरण का अनुसरण करता है। एक सही स्थिरांक बीटग्रिड की आवश्यकता है।"
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "बीटग्रिड को 10 एमएस पहले ले जाएं"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "बीटग्रिड को 10 एमएस बाद में स्थानांतरित करें"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "वर्तमान डेक स्थिति को पहली बीट के रूप में सेट करें"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "पहली बीट: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "वर्तमान स्थिति में हॉट क्यू सेट करने के लिए क्लिक करें। क्यू मेनू के लिए राइट-क्लिक करें।"
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "क्यू चलाने के लिए क्लिक करें। इसे सेट करने, हटाने, नाम बदलने या रंगने के लिए राइट-क्लिक करें।"
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "यहां संकेत सेट करें"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "लूप स्टार्ट को वर्तमान डेक स्थिति पर सेट करें"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "लूप एंड सेट करें और लूप सक्षम करें"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "यह क्रिया वर्तमान डेक मानों के साथ उपलब्ध नहीं है।"
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "डेक स्थिति बदल गई। कार्रवाई फिर से खोलें."
+    },
+    {
+      "key": "dj.deck",
+      "text": "डेक {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "ट्रैक लोड करें..."
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "ऑडियो को डेक {deck} में लोड करें"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "एक WAV, FLAC या MP3 फ़ाइल लोड करें"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "कोई ट्रैक लोड नहीं किया गया"
+    },
+    {
+      "key": "dj.pause",
+      "text": "रुकें"
+    },
+    {
+      "key": "dj.gain",
+      "text": "लाभ"
+    },
+    {
+      "key": "dj.low",
+      "text": "कम"
+    },
+    {
+      "key": "dj.mid",
+      "text": "मध्य"
+    },
+    {
+      "key": "dj.high",
+      "text": "उच्च"
+    },
+    {
+      "key": "dj.kill",
+      "text": "मार डालो"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "समय विंडो"
+    },
+    {
+      "key": "dj.overview",
+      "text": "तरंगरूप सिंहावलोकन"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "स्क्रॉलिंग तरंग"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "पृष्ठभूमि में तरंगरूप की गणना की जा रही है…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "वेवफॉर्म अभी तक उपलब्ध नहीं है"
+    },
+    {
+      "key": "dj.loading",
+      "text": "ट्रैक तैयार किया जा रहा है..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "ऑडियो फ़ाइल लोड या डिकोड नहीं की जा सकी."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "बफ़र अंडररन का पता चला - ऑडियो प्रदर्शन की जाँच करें।"
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "क्रॉसफैडर ए ↔ बी"
+    },
+    {
+      "key": "dj.master",
+      "text": "मास्टर वॉल्यूम"
+    },
+    {
+      "key": "dj.curve",
+      "text": "क्रॉसफैडर वक्र"
+    },
+    {
+      "key": "dj.linear",
+      "text": "रैखिक"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "समान शक्ति"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} आउटपुट (डीजे मास्टर + प्रीलिसन)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "ऑडियो तैयार किया जा रहा है..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "DAW पर लौटें"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "दो स्वतंत्र डेक। DAW प्लेहेड अपरिवर्तित रहता है। खोजने के लिए तरंगरूप पर क्लिक करें।"
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "डीजे मोड में प्रवेश करने से पहले DAW रिकॉर्डिंग बंद करें।"
+    },
+    {
+      "key": "dj.library",
+      "text": "संगीत पुस्तकालय"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "फ़ोल्डर जोड़ें..."
+    },
+    {
+      "key": "dj.load_a",
+      "text": "डेक ए में लोड करें"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "डेक बी में लोड करें"
+    },
+    {
+      "key": "dj.duration",
+      "text": "अवधि"
+    },
+    {
+      "key": "dj.key",
+      "text": "कुंजी (टैग *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "स्कैनिंग · {count} ट्रैक"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} ट्रैक · * असत्यापित टैग"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} ट्रैक · अधूरा सूचकांक"
+    },
+    {
+      "key": "dj.filter",
+      "text": "फ़िल्टर"
+    },
+    {
+      "key": "dj.delay",
+      "text": "विलंब"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "रीवरब"
+    },
+    {
+      "key": "dj.fx",
+      "text": "डेक प्रभाव"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "प्रभाव श्रृंखला को बदलने के लिए दोनों डेक को रोकें।"
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "प्रभाव अनुपलब्ध - असाइनमेंट और विलंबता की जाँच करें।"
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "प्रभाव तैयार किया जा रहा है..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "विलंबता क्षतिपूर्ति: {frames} नमूने · प्रति प्रभाव 64 नियंत्रण तक"
+    },
+    {
+      "key": "dj.routing",
+      "text": "आउटपुट / मिडी"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "मास्टर आउटपुट"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "हेडफ़ोन आउटपुट"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "अनुपलब्ध"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "सभी मिडी चैनल"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "क्रॉसफ़ेडर MIDI CC · -1 अक्षम करता है"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "उल्टी दिशा"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "अलग-अलग उपलब्ध स्टीरियो जोड़े चुनें।"
+    },
+    {
+      "key": "dj.device_required",
+      "text": "ऑडियो डिवाइस प्रारंभ करें: सेटिंग्स → ऑडियो।"
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "स्वतंत्र क्यू को कम से कम चार सक्रिय आउटपुट की आवश्यकता होती है।"
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "मास्टर जोड़ी अनुपलब्ध: पहली जोड़ी का उपयोग कर रहा है।"
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "मास्टर और क्यू अलग-अलग आउटपुट का उपयोग करते हैं।"
+    },
+    {
+      "key": "dj.phones",
+      "text": "हेडफ़ोन"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "पहले से सुनो"
+    },
+    {
+      "key": "dj.cue",
+      "text": "संकेत"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "बाहर"
+    },
+    {
+      "key": "dj.session",
+      "text": "डीजे सत्र"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "रिकॉर्ड मिश्रण…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "निर्यात मिश्रण…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "रिकॉर्डिंग: {seconds} · {frames} नमूने लिखे गए"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "फ़ाइल कार्रवाई: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "डीजे फ़ाइल संचालन विफल रहा। पथ, अनुमतियाँ और रुके हुए डेक की जाँच करें।"
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "सहेजे नहीं गए डीजे सेटिंग्स को हटाएं और चयनित सत्र लोड करें?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "सहेजने या लोड करने के लिए दोनों डेक को रोकें।"
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "कटऑफ"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "हाई-पास (0 = लो-पास)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "गीला मिश्रण"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "विलंब समय"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "प्रतिक्रिया"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "कमरे का आकार"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "भिगोना"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "ऑडियो…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "रिकॉर्डिंग एक त्रुटि के साथ समाप्त हुई। WAV और ऑडियो डिवाइस की जाँच करें।"
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "डीजे सत्र में सहेजी नहीं गई सेटिंग्स हैं। त्यागें और बंद करें?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "त्यागें और बंद करें"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "बीपीएम"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "फलक का आकार बदलें (तीर कुंजी)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "डीजे लेआउट"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "प्रदर्शन"
+    },
+    {
+      "key": "dj4.library",
+      "text": "पुस्तकालय"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "मिक्स"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "क्लिपिंग"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "हेडरूम"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "प्लेलिस्ट"
+    },
+    {
+      "key": "dj4.year",
+      "text": "वर्ष"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "रेटिंग"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "टिप्पणी करें"
+    },
+    {
+      "key": "dj4.path",
+      "text": "फ़ाइल पथ"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "विश्लेषण स्थिति"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "विश्लेषण फ़िल्टर"
+    },
+    {
+      "key": "dj4.all",
+      "text": "सभी ट्रैक"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "विश्लेषण किया गया"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "अनिश्चित/लंबित"
+    },
+    {
+      "key": "dj4.new",
+      "text": "नई प्लेलिस्ट"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "डुप्लिकेट"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "ऑटोमिक्स"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "तैयारी"
+    },
+    {
+      "key": "dj4.history",
+      "text": "इतिहास"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "ट्रैक संग्रह"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "इसमें जोड़ें…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "ऊपर बढ़ें"
+    },
+    {
+      "key": "dj4.down",
+      "text": "नीचे जाएँ"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} - प्रतिलिपि"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "संपादन लागू नहीं किया जा सकता"
+    },
+    {
+      "key": "dj4.start",
+      "text": "ऑटोमिक्स प्रारंभ करें"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "ऑटोमिक्स बंद करो"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "बायोडाटा"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "आगे बढ़ें"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "संभालो"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "संक्रमण प्रोफ़ाइल"
+    },
+    {
+      "key": "dj4.length",
+      "text": "संक्रमण लंबाई"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "साधारण फीका"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "बीटमैच"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "आउट्रो → परिचय"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "लूप संक्रमण"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "ऊर्जा संक्रमण"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} धड़कता है"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "सेकंड"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "मैच टेम्पो"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "मैच ऊर्जा"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "स्वतंत्र मिश्रण पूर्वावलोकन अनुपलब्ध है"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "ऑटोमिक्स बंद"
+    },
+    {
+      "key": "dj4.running",
+      "text": "बजाना"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "अगला ट्रैक प्रीलोड हो रहा है"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "संक्रमण तैयार है"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "संक्रमण हो रहा है"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "ऑटोमिक्स रुका हुआ है"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "प्लेलिस्ट पूर्ण"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "ऑटोमिक्स पर ध्यान देने की जरूरत है"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "अब: {current} / अगला: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "{point} s / {seconds} s / आत्मविश्वास {confidence}% / {progress}% पर मिक्स करें"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "सुरक्षित मानक फीका"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "मैन्युअल नियंत्रण को प्राथमिकता दी जाती है"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "डेक पर मैन्युअल रूप से कब्जा कर लिया गया है"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "पहले सक्रिय फिल्टर इंसर्ट का कटऑफ; FX में एक फ़िल्टर जोड़ें"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "पीछे 4 बीट्स"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "आगे 4 बीट्स"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "अगला खेलें"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "विश्वसनीय ऑडियो विश्लेषण उपलब्ध नहीं है"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "अनिश्चित बीटग्रिड"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "टेम्पो का अंतर बहुत बड़ा है"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "शॉर्ट ट्रैक या मिक्स प्वाइंट पहले ही पहुंच चुका है"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "सिंक, लूप या स्ट्रेच सुरक्षित रूप से तैयार नहीं है"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "ट्रैक समाप्त हो गया"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM अंतर {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "ऑटोमिक्स हेडरूम"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "व्यवस्थाकर्ता"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "मिक्सर"
+    },
+    {
+      "key": "view.combined",
+      "text": "अरेंजर + मिक्सर"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "चैनल की चौड़ाई"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "सक्रिय देखें; प्राथमिकता सहेजी नहीं जा सकी."
+    },
+    {
+      "key": "piano.audition",
+      "text": "ऑडिशन"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "ऑडिशन गतिविधियां…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "ऑडिशन वेलोसिटी"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "नोट पंक्ति की ऊंचाई; Alt + माउस व्हील"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "सृजन पर"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "गतिमान है"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "चयन पर"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "ऑडिशन अनुपलब्ध: ऑडियो और उपकरण की जांच करें।"
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "ऑडिशन: पहले रिलीज जारी।"
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "ऑडिशन: यह नोट पहले से ही बज रहा है।"
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "ऑडिशन: ट्रैक को म्यूट/सोलो द्वारा म्यूट किया गया।"
+    },
+    {
+      "key": "sf.editor",
+      "text": "साउंडफ़ॉन्ट संपादक"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "साउंडफ़ॉन्ट संपादक…"
+    },
+    {
+      "key": "sf.export",
+      "text": "निर्यात SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "SF2 का निरीक्षण करें..."
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "संपादन पर वापस लौटें"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "पूर्वावलोकन तैयार करें"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI से साउंडफ़ॉन्ट पूर्वावलोकन"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "उपकरण और क्षेत्र"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "प्रीसेट"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 निरीक्षण"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "उपकरण"
+    },
+    {
+      "key": "sf.sample",
+      "text": "नमूना"
+    },
+    {
+      "key": "sf.preset",
+      "text": "प्रीसेट"
+    },
+    {
+      "key": "sf.bank",
+      "text": "बैंक (0-128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI प्रोग्राम (0-127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "रूट कुंजी (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "ट्यूनिंग (सेमीटोन्स)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "फ़ाइन ट्यूनिंग (सेंट)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "लाभ (डीबी)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "नमूना प्रारंभ"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "नमूना समाप्त"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "लूप प्रारंभ"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "लूप अंत"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "विलंब (एमएस)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "हमला (एमएस)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "होल्ड करें (एमएस)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "क्षय (एमएस)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "क्षीणन बनाए रखें (डीबी)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "रिलीज (एमएस)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "लूप मोड"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "सतत"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "कुंजी जारी होने तक"
+    },
+    {
+      "key": "sf.generators",
+      "text": "अतिरिक्त SF2 जेनरेटर (संख्या=मूल्य;…)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "देशी इकाइयों में SF2 पैरामीटर, उदा. फ़िल्टर 8=12000; प्रतिध्वनि 9=40. अमान्य या डुप्लिकेट प्रविष्टियाँ अस्वीकार कर दी जाती हैं।"
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "अमान्य जेनरेटर: संख्या=मान का उपयोग करें।"
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "नमूने आयात करें..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "कोई नमूना उपलब्ध नहीं है"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "पीसीएम एम्बेडेड; मूल अपरिवर्तित रहता है."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Ctrl-क्लिक के साथ एकाधिक उपकरण चुनें और लागू करें। MIDI प्रोग्राम शून्य-आधारित हैं। बैंक 128 जीएम पर्कशन बैंक है। प्रत्येक प्रीसेट को एक अद्वितीय बैंक/प्रोग्राम जोड़ी की आवश्यकता होती है।"
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-क्लिक करें: इस प्रीसेट के लिए एकाधिक उपकरणों का चयन करें।"
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "साउंडफ़ॉन्ट संपादन प्रोजेक्ट में सहेजे नहीं गए परिवर्तन हैं।"
+    },
+    {
+      "key": "sf.discard",
+      "text": "परिवर्तन त्यागें"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "इस बीच संपादक बदल गया। कृपया पुन: प्रयास करें।"
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 निरीक्षण: केवल पढ़ने के लिए"
+    },
+    {
+      "key": "sf.working",
+      "text": "साउंडफॉन्ट तैयार किया जा रहा है..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "साउंडफॉन्ट पूर्वावलोकन तैयार है"
+    },
+    {
+      "key": "sf.editing",
+      "text": "साउंडफॉन्ट संपादन परियोजना"
+    },
+    {
+      "key": "sf.error",
+      "text": "सूचना"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "साउंडफ़ॉन्ट संपादन प्रोजेक्ट सहेजा नहीं गया है। वापस लौटने और साउंडफ़ॉन्ट संपादक में सहेजने के लिए रद्द करें, या बंद करते समय इसके परिवर्तनों को छोड़ दें।"
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "त्यागें और बंद करें"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "यह आउटपुट फ़ाइल मौजूद है। इसे स्पष्ट रूप से बदलें?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "अप्रयुक्त नमूने हटाएँ"
+    },
+    {
+      "key": "parts.add",
+      "text": "भाग जोड़ें"
+    },
+    {
+      "key": "parts.up",
+      "text": "ऊपर बढ़ें"
+    },
+    {
+      "key": "parts.down",
+      "text": "नीचे जाएँ"
+    },
+    {
+      "key": "parts.name",
+      "text": "संगत भाग का नाम"
+    },
+    {
+      "key": "parts.role",
+      "text": "सामंजस्य और स्थानान्तरण भूमिका"
+    },
+    {
+      "key": "parts.drums",
+      "text": "ड्रम/टक्कर"
+    },
+    {
+      "key": "parts.bass",
+      "text": "बास"
+    },
+    {
+      "key": "parts.chord",
+      "text": "तार संगत"
+    },
+    {
+      "key": "parts.pad",
+      "text": "पैड/सस्टेन"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "वाक्यांश / आर्पेगियो"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "मधुर संगत"
+    },
+    {
+      "key": "parts.applied",
+      "text": "आंशिक परिवर्तन लागू।"
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "पीएफएल · नमूना शिखर / आरएमएस · डीबीएफएस"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "लाभ के बाद, EQ और FX, फ़ेडर्स से पहले। आरएमएस: 300 एमएस. पीक होल्ड: 1.5 एस. लाल: अधिभार. होल्ड और क्लिप को रीसेट करने के लिए क्लिक करें।"
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "प्लेलिस्ट खोलें…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "प्लेलिस्ट सहेजें"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "प्लेलिस्ट को इस रूप में सहेजें…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "प्लेलिस्ट को कतार के रूप में उपयोग करें"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "प्लेलिस्ट प्रारंभ करें"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "संपूर्ण चयनित प्लेलिस्ट को एक नई ऑटोमिक्स कतार में कॉपी करता है। प्लेलिस्ट संरक्षित है."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "पूरी प्लेलिस्ट को कतार में कॉपी करता है और ऑटोमिक्स शुरू करता है। कम से कम दो शीर्षक, एक सक्रिय ऑडियो डिवाइस और उपलब्ध डेक की आवश्यकता है।"
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "ऑटोमिक्स कतार प्रारंभ करता है। किसी प्लेलिस्ट को कॉपी करने के लिए सबसे पहले \"प्लेलिस्ट को कतार के रूप में उपयोग करें\" का उपयोग करें।"
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "ऑटोमिक्स प्रारंभ नहीं हो सकता: कतार खाली है। किसी प्लेलिस्ट की प्रतिलिपि बनाएँ या शीर्षक जोड़ें।"
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "ऑटोमिक्स प्रारंभ नहीं हो सकता: कोई ऑडियो आउटपुट डिवाइस सक्रिय नहीं है। ऑडियो इंजन प्रारंभ करें."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "ऑटोमिक्स प्रारंभ नहीं हो सकता: पहले डीजे मोड सक्षम करें।"
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "ऑटोमिक्स अभी प्रारंभ नहीं हो सकता: डेक प्रभाव तैयार हो रहे हैं। थोड़ी देर प्रतीक्षा करें और पुनः प्रयास करें।"
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "ऑटोमिक्स पहले से ही चल रहा है। नई दौड़ शुरू करने से पहले रुकें।"
+    },
+    {
+      "key": "dj5.closing",
+      "text": "ऑटोमिक्स बंद हो रहा है। कोई नया रन अभी प्रारंभ नहीं हो सकता."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "एक डेक अभी भी लोड हो रहा है। तैयारी पूरी होने तक प्रतीक्षा करें."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "एक आवश्यक फ़ाइल फ़ोल्डर स्वीकृत नहीं है। पहुंच अनुमतियां जांचें."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "एक शीर्षक लोड नहीं किया जा सका. इसका पथ, उपलब्धता और ऑडियो प्रारूप जांचें।"
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "कतार बदल गई। ऑटोमिक्स बंद करें और वांछित क्रम के साथ पुनः आरंभ करें।"
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "ऑडियो डिलीवरी रुकी हुई है। स्रोत और ऑडियो डिवाइस की जाँच करें, फिर पुनरारंभ करें।"
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "पहले एक प्लेलिस्ट चुनें।"
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "प्लेलिस्ट ऑटोमिक्स को कम से कम दो शीर्षकों की आवश्यकता है। अधिक शीर्षक जोड़ें."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "इसकी कतार को बदलने से पहले चल रहे या रुके हुए ऑटोमिक्स को रोकें।"
+    },
+    {
+      "key": "dj5.queued",
+      "text": "पूरी प्लेलिस्ट को क्रम से कतार में कॉपी किया गया था।"
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "प्लेलिस्ट कॉपी की गई; ऑटोमिक्स प्रारंभ का अनुरोध किया गया."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "प्लेलिस्ट फ़ाइल सहेजी गई।"
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "प्लेलिस्ट फ़ाइल खोली गई। डेक और प्लेबैक आपके नियंत्रण में रहते हैं।"
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "प्लेलिस्ट में कोई फ़ाइल पथ नहीं है"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "प्लेलिस्ट फ़ाइल संसाधित हो रही है…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "प्लेलिस्ट फ़ाइल नहीं पढ़ सकता। पथ और पहुंच की जाँच करें."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "प्लेलिस्ट फ़ाइल अमान्य या क्षतिग्रस्त है। वर्तमान प्लेलिस्ट संरक्षित है."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "यह प्लेलिस्ट फ़ाइल संस्करण असमर्थित है।"
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "आउटपुट मौजूद है। प्रतिस्थापन की स्पष्ट रूप से पुष्टि करें या कोई अन्य नाम चुनें।"
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "सहेजी गई फ़ाइल OpenDAW के बाहर बदल गई। किसी अन्य नाम के साथ इस रूप में सहेजें का उपयोग करें."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "फ़ाइल अनुरोध के दौरान डीजे डेटा बदल गया। चयन की जाँच करें और पुनः प्रयास करें।"
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "पहले इस प्लेलिस्ट के लिए Save As का उपयोग करें।"
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "प्लेलिस्ट या शीर्षक सीमा पूरी हो गई। एक प्लेलिस्ट में अधिकतम 64 शीर्षक हो सकते हैं।"
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "आउटपुट फ़ोल्डर या पथ अनुपलब्ध है। कोई मौजूदा लिखने योग्य फ़ोल्डर चुनें."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "आउटपुट को एक ऑडियो स्रोत के रूप में संदर्भित किया गया है और इसे ओवरराइट नहीं किया जाएगा।"
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "प्लेलिस्ट फ़ाइल अनुरोध रद्द कर दिया गया।"
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "अनुरोध समाप्त नहीं हो सका. फ़ाइल पथ और वर्तमान डीजे स्थिति की जाँच करें।"
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "कतार: {count} शीर्षक"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "ऑटोमिक्स रुका हुआ: ऑडियो आउटपुट अब उपलब्ध नहीं है। डिवाइस की जाँच करें और पुनरारंभ करें।"
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "वर्तमान स्रोत बाधित हो गया था। ऑटोमिक्स बफ़र किए गए अगले शीर्षक की ओर लुप्त हो रहा है।"
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "संक्रमण तैयार या प्रारंभ नहीं किया जा सका. डेक और शीर्षक सीमाओं की जाँच करें, फिर ऑटोमिक्स को पुनरारंभ करें।"
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "यह होस्ट"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "एक और होस्ट जोड़ें | होस्ट लैन आईपी | स्वतंत्र रूप से पुष्टि की गई SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "कनेक्टेड होस्ट/मापी गई नेटवर्क स्थिति"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "होस्ट LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 फ़िंगरप्रिंट की उपयोगकर्ता द्वारा स्वतंत्र रूप से पुष्टि की गई है"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "दूसरे होस्ट का सार्वजनिक JSON पेयरिंग कार्ड"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "कॉपी SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "कॉपी पेयरिंग JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "पेस्ट करें"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "JSON चिपकाएँ"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "पेयरिंग फ़ाइल खोलें..."
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "प्रमाणपत्र सत्यापित करें"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "ट्रस्ट होस्ट…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "मैंने एक स्वतंत्र, विश्वसनीय चैनल के माध्यम से SHA-256 की तुलना की।"
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "एक ही स्थानांतरण से JSON और SHA-256 स्वतंत्र प्रमाण नहीं हैं। SHA-256 की तुलना सीधे दूसरे होस्ट पर या एक अलग विश्वसनीय चैनल के माध्यम से करें। आयात अनुदान पर कोई भरोसा नहीं."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "प्रमाणपत्र सत्यापित। स्वतंत्र SHA-256 तुलना की पुष्टि करें, फिर होस्ट पर भरोसा करें।"
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "पेयरिंग डेटा 12,288 UTF-8 बाइट सीमा से अधिक है।"
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "अमान्य JSON. एक सार्वजनिक UTF-8 पेयरिंग कार्ड चुनें।"
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "असमर्थित युग्मन प्रारूप संस्करण।"
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "ग़लत मेज़बान भूमिका। एक मास्टर को कार्यकर्ता डेटा की आवश्यकता होती है; एक कार्यकर्ता को मास्टर डेटा की आवश्यकता होती है।"
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "केवल सार्वजनिक युग्मन फ़ील्ड और सार्वजनिक प्रमाणपत्र की अनुमति है। निजी कुंजियाँ या अज्ञात फ़ील्ड आयात न करें."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "प्रमाणपत्र, नोड आईडी या SHA-256 अमान्य या बेमेल है। सार्वजनिक पेयरिंग कार्ड को दूसरे होस्ट पर फिर से कॉपी करें।"
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "पहले स्वतंत्र SHA-256 तुलना की स्पष्ट पुष्टि करें।"
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "स्वतंत्र रूप से पुष्टि की गई SHA-256 प्रमाणपत्र से मेल नहीं खाता है।"
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "सटीक निजी होस्ट LAN IPv4 पता दर्ज करें।"
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "इस नोड आईडी को किसी अन्य होस्ट के रूप में नहीं जोड़ा जा सकता है।"
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "होस्ट पहले से ही युग्मित है, डुप्लिकेट आईपी पता या होस्ट सीमा पूरी हो गई है।"
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "स्थानीय स्तर पर होस्ट ट्रस्ट की पुष्टि करें"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "भरोसा"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "रद्द करें"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "युग्मन डेटा, भूमिका या अनुमतियाँ बदल गईं। सत्यापित करें और पुनः पुष्टि करें."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "स्थानीय पुष्टि के बाद होस्ट सहेजा गया। कनेक्शन को अलग से सक्षम करें."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "वर्तमान सार्वजनिक होस्ट प्रमाणपत्र तैयार नहीं है या अमान्य है।"
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 की प्रतिलिपि बनाई गई।"
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "सार्वजनिक युग्मन JSON की प्रतिलिपि बनाई गई।"
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 में ट्रिमिंग के बाद बिल्कुल 64 हेक्साडेसिमल वर्ण होने चाहिए।"
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 चिपकाया गया। स्वतंत्र तुलना की अभी भी आवश्यकता है."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "पूर्वावलोकन: {name} | नोड आईडी: {id} | भूमिका: {role} | ओएस: {os}\n प्रमाणपत्र फ़िंगरप्रिंट की गणना JSON से की गई:\n{hash}\nअसत्यापित पता सुझाव: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "पढ़ने के लिए सार्वजनिक स्थानीय .json फ़ाइल नहीं खोली जा सकी।"
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "क्लिपबोर्ड खाली या अनुपलब्ध है। पुनः प्रयास करें या युग्मन फ़ाइल का उपयोग करें।"
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "जोड़ी बनाना"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "मेज़बान और नौकरियाँ"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "चयनित आईपी को अनुमति सूची में जोड़ें..."
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "स्थानीय स्तर पर सटीक पीयर आईपी की अनुमति दें"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "केवल इस सीधे पहुंच योग्य निजी आईपी को /32 के रूप में जोड़ें। इससे कोई फ़ायरवॉल नियम नहीं बदलता और होस्ट सक्षम नहीं होता."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "इस आईपी को अनुमति दें"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "एक सीधे पहुंच योग्य निजी लैन आईपी और अनुमति सूची में कमरा आवश्यक है।"
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "कॉन्फ़िगरेशन बदल गया है या अद्यतन लंबित है। वर्तमान स्थिति की समीक्षा करें और पुनः प्रयास करें।"
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "परिवर्तन को मान्य करना और परमाणु रूप से लागू करना।"
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "होस्ट सहेजा गया; आईपी ​​की अभी अनुमति नहीं है. होस्ट और जॉब के अंतर्गत स्थानीय रूप से सटीक आईपी की अनुमति दें।"
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "सहकर्मी संपादन अन्य टीएलएस सत्रों को संरक्षित करते हैं। वैश्विक नेटवर्क संपादन सत्र पुनः आरंभ कर सकते हैं।"
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "आईपी को अनुमति सूची या सीधे LAN मार्ग द्वारा अवरुद्ध किया गया है"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "एक कनेक्टेड, संगत कार्यकर्ता का चयन करें।"
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "युग्मन फ़ाइल सहेजें..."
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "सार्वजनिक युग्मन फ़ाइल सहेजी गई: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "युग्मन फ़ाइल को सुरक्षित रूप से सहेजा नहीं जा सका. एक लिखने योग्य फ़ोल्डर और एक .json फ़ाइल चुनें; मौजूदा फ़ाइलों को ओवरराइट पुष्टिकरण की आवश्यकता है।"
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "युग्मन फ़ाइल बदलें?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "फ़ाइल \"{name}\" पहले से मौजूद है। इसे वर्तमान सार्वजनिक पेयरिंग कार्ड से बदलें?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "बदलें"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "पुष्टि की गई होस्ट भूमिका या सार्वजनिक पेयरिंग कार्ड बदल गया है। सेव डायलॉग दोबारा खोलें."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ क्लस्टर"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "क्लस्टर होस्ट ट्रैक"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "कार्यकर्ता का चयन करें"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "स्वचालित रूप से चयन करें"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "स्थानीय रूप से चलाएँ"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "कार्यकर्ता"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "कनेक्टेड"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "ऑफ़लाइन"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "कर्मचारी अनुपलब्ध है। सहेजा गया असाइनमेंट संरक्षित है. किसी अन्य कार्यकर्ता का चयन करें या स्पष्ट रूप से स्थानीय रूप से चलाएँ।"
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "ऑफ़लाइन स्रोत फ़ाइल विश्लेषण"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "स्थानीय स्तर पर स्रोत फ़ाइल का विश्लेषण करें"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "सहेजे गए प्रोजेक्ट को ऑफ़लाइन प्रस्तुत करें..."
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "नौकरी की स्थिति"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "ओपन होस्ट और नौकरियाँ"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "ऑफ़लाइन कार्यों के लिए क्लस्टर होस्ट चुनें..."
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "कोई होस्ट असाइनमेंट नहीं - स्थानीय"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "अभी तक कोई ऑफ़लाइन नौकरी नहीं। सभी नौकरियों का निरीक्षण करने के लिए राइट-क्लिक करें।"
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "त्रुटि"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "बंद करें"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "ऑफ़लाइन नौकरियां केवल स्थानीय मास्टर द्वारा या स्टैंडअलोन मोड में सबमिट की जा सकती हैं।"
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "होस्ट ट्रैक अब वर्तमान प्रोजेक्ट से संबंधित नहीं है।"
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 कार्य अस्वीकृत। कार्यकर्ता, भूमिका, संसाधन या कतार की जाँच करें।"
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 परिणाम मान्य। विश्लेषण संपूर्ण स्रोत फ़ाइल को कवर करता है; क्लिप और मूल अपरिवर्तित रहते हैं।"
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "ऐतिहासिक परिणाम: प्रस्तुत करने के बाद क्लिप बदल गई या हटा दी गई। कोई स्वचालित अनुप्रयोग नहीं."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "कतारबद्ध"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "तैयारी"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "स्थानांतरण"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "चल रहा है"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "पूरा हुआ"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "विफल"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "रद्द किया गया"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "कार्यकर्ता खो गया"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "क्षमताएं लंबित हैं"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "प्रमाणित"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "सिंक्रोनाइज़ेशन तैयार है"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "गणना असंगत"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "क्लस्टर मास्टर ट्रैक"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "वर्कर मास्टर ट्रैक"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "होस्ट सबमिक्स"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "लिंक करने के लिए होस्ट मास्टर ट्रैक ऑफ़र करें"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "प्रस्तावित होस्ट मास्टर ट्रैक को लिंक करें..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "मास्टर पैरामीटर का उपयोग करें; पिछली स्थिति को स्थानीय रूप से बनाए रखें।"
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "एक नया वर्कर मास्टर ट्रैक बनाएं"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "पैरामीटर अनलिंक करें (डेटा रखें)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "ऑटोमेशन लेन खोलें"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "चाइल्ड ट्रैक को संक्षिप्त करें"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "ट्रैक का रंग"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "साझा स्तर: 0 डीबी = 1; लाभ को वर्कर सबमिक्स पर लागू किया जाता है।"
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "वॉल्यूम और ऑटोमेशन समकालिक"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "सिंक्रोनाइज़ हो रहा है"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "सिंक्रोनाइज़ेशन विरोध - स्थानीय ड्राफ्ट बरकरार रखा गया"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "कार्यकर्ता डिस्कनेक्ट हो गया - डेटा बरकरार रखा गया"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "पैरामीटर लिंक निष्क्रिय"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "कार्यकर्ता अनुपलब्ध है या इस लिंक का समर्थन नहीं करता है"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "कनेक्टेड पीयर आवश्यक लाइव/रेंडर क्षमता का समर्थन नहीं करता है।"
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "इस ट्रैक बाइंडिंग की अभी पुष्टि नहीं हुई है। किसी मौजूदा बाइंडिंग को सिंक्रनाइज़ किया जा रहा है; कार्यकर्ता पर एक नया बंधन स्वीकार किया जाना चाहिए।"
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "मास्टर और वर्कर विभिन्न ऑडियो इंजन संशोधनों का उपयोग करते हैं। दोनों कंप्यूटरों पर समान रिलीज़ बिल्ड प्रारंभ करें।"
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "बाइंडिंग वैध है, लेकिन वर्कर ऑडियो प्रोसेसिंग शुरू नहीं हो सकी। वर्कर प्लगइन्स और ऑडियो स्रोतों की जांच करें, फिर लाइव फिर से शुरू करें।"
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "लिंक बदला गया - फिर से चुनें"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "स्थानीय नियंत्रण इशारा सक्रिय - सिंक्रनाइज़ेशन प्रतीक्षा करता है"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "अमान्य पैरामीटर लिंक अस्वीकृत"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "सहेजी गई होस्ट पहचान मेल नहीं खाती"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "इस मेजबान भूमिका के लिए अनुपलब्ध है"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "समवर्ती होस्ट लिंक सीमा पूरी हो गई"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "विरोध कायम नहीं रखा जा सकता - अधिलेखित करना अवरुद्ध है"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "संस्करण की सीमा पूरी हो गई - एक नया लिंक बनाएं"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "लाइव मोड अभी उपलब्ध नहीं है"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "रेंडर मोड/ऑफ़लाइन"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "रेंडर पुराना हो गया है"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "संयुक्त मिडी/ऑडियो ट्रैक"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "डबल-क्लिक करें: बिंदु · खींचें: समय/मान · शिफ्ट-खींचें: रेंज · Ctrl/Cmd+C/X/V: कॉपी/कट/पेस्ट करें"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "बंद"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "लाइव"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "प्रस्तुत करें"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "क्लस्टर प्लेबैक"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI - डबल-क्लिक करने से पियानो रोल खुल जाता है"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "ऑडियो"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "रेंडर पुराना हो गया है"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "{progress}% प्रतिपादन"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "लाइव बफ़र {milliseconds} एमएस"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "इस कनेक्शन के लिए क्लस्टर प्लेबैक अभी तक उपलब्ध नहीं है।"
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "प्रोसेसिंग विफल - मौजूदा ऑडियो बरकरार रखा गया है।"
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "प्रमाणपत्र से रिमोट होस्ट-LAN-IP / SHA-256 (स्वतंत्र प्रमाण नहीं)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "प्रमाणपत्र से SHA-256 फ़िंगरप्रिंट की गणना की गई"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "निर्यात करने से पहले मौजूदा IPv4 पते के साथ एक उपलब्ध भौतिक LAN इंटरफ़ेस का चयन करें।"
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "स्थानीय भौतिक LAN इंटरफ़ेस के माध्यम से इस सहकर्मी IP तक कोई सीधा मार्ग मौजूद नहीं है। सहकर्मी आईपी और स्थानीय नेटवर्क की जाँच करें।"
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "मौजूदा पीयर-आईपी/सीआईडीआर प्रविष्टि अमान्य है। आयात करने से पहले इसे ठीक करें; मौजूदा प्रविष्टियाँ संरक्षित हैं."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "पीयर-आईपी/सीआईडीआर सूची भरी हुई है। आवश्यक /32 सुझाव जोड़ा नहीं जा सकता; मौजूदा प्रविष्टियाँ संरक्षित हैं."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI/MCP - अनुमतियाँ इस ऐप सत्र पर लागू होती हैं"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "हटाने/छोड़ने/ओवरराइटिंग की अनुमति दें"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "फ़ोल्डर जोड़ें..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "प्रोजेक्ट अपने सहेजे गए उपकरण/प्लगइन लोड कर सकते हैं। नई फ़ाइल गंतव्य चयनित फ़ोल्डर के अंदर होने चाहिए। कोई शेल कमांड नहीं."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "विनाशकारी एमसीपी कार्रवाइयों के लिए अनुमति, जिसमें सहेजे न गए प्रोजेक्ट को छोड़ना और मौजूदा फ़ाइलों को ओवरराइट करना शामिल है।"
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "बाहरी प्रोजेक्ट और MIDI फ़ाइल एक्सेस के लिए एक फ़ोल्डर अधिकृत करें"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "स्थानीय यूनिक्स सॉकेट केवल इस उपयोगकर्ता के लिए सुनता है।"
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "स्थानीय नामित पाइप इस Windows उपयोगकर्ता.\n को सुनता है"
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI क्लाइंट MCP सर्वर प्रारंभ करता है; कोई स्थायी प्रक्रिया मॉनिटर नहीं है. \n क्लाइंट = हाल ही में सक्रिय स्थानीय सर्वर इंस्टेंसेस, दावा किया गया लाइव कनेक्शन नहीं। \n अनुमति परिवर्तन लेखन पट्टे और पुराने अनुरोध युगों को रद्द कर देते हैं।"
+    },
+    {
+      "key": "remote.feedback",
+      "text": "प्रतिक्रिया"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "चयनित होस्ट पर उदाहरण | पैरामीटर, स्वचालन और राज्य प्रीसेट"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "राज्य पूर्व निर्धारित नाम"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "लक्ष्य होस्ट पर मूल प्लगइन विंडो खोलता है। दूरस्थ छवियों/इनपुट के लिए वहां स्पष्ट अनुमति की आवश्यकता होती है। असमर्थित रेंडरर्स के लिए पैरामीटर नियंत्रण का उपयोग करें।"
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "होस्ट/गीत पुनरीक्षण पुराना है। प्रतिक्रिया ताज़ा करें."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| पैरामीटर नियंत्रण उपलब्ध रहते हैं"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "रिमोट पुनरीक्षण बदल गया। मसौदा यहां रखा गया है; रीलोड स्पष्ट रूप से इसे त्याग देता है।"
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "आयात के दौरान होस्ट बदल गया। मसौदा बरकरार रखा गया है; पुनः लोड करने से यह छूट जाता है।"
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "ऑफ़लाइन - केवल पढ़ने के लिए"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "होस्ट/अनुमोदन की प्रतीक्षा में"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "मास्टर पर क्लस्टर प्रोजेक्ट खोलें"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "क्लस्टर गीत खोलें"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "क्लस्टर गीत बंद करें"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "सहेजे नहीं गए परिवर्तन हैं। निम्नलिखित सभी प्रोजेक्ट प्रतिभागी एक साथ स्विच करते हैं:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "परिवर्तन त्यागें और जारी रखें"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "सभी प्रतिभागियों को हटाने की पुष्टि करें"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "पुष्टि के साथ स्वचालित"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "सहेजे गए असाइनमेंट गीत से संबंधित हैं। नए कपलिंग के लिए चयन की आवश्यकता होती है; भरोसा अलग रहता है."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "असाइनमेंट चुनें"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "असाइनमेंट की पुष्टि करें"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "चयन के दौरान गाना बदल गया। कपलिंग को फिर से चुनें."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "विश्वसनीय होस्ट के लिए स्वचालित"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "नए प्लगइन्स की पुष्टि के साथ स्वचालित"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "रिमोट विंडो स्वचालित रूप से खोलें"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "मास्टर - होस्ट चुनें"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "कोई अधिकृत क्लस्टर होस्ट उपलब्ध नहीं है"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "प्रक्रिया समाप्ति अपुष्ट"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "रद्दीकरण का अनुरोध - समाप्ति की पुष्टि"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "स्कैनिंग और प्लगइन लोडिंग स्वतंत्र ऑपरेशन हैं।"
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "इस ट्रैक के नीचे स्वचालन दिखाएँ/छिपाएँ"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "चयनित मास्टर को स्वचालित बाइंडिंग बनाने की अनुमति दें"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "सभी स्वचालित बाइंडिंग अनुमतियाँ रद्द करें"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "स्वचालित बाइंडिंग अधिकृत नहीं है: कार्यकर्ता पर स्थानीय रूप से अनुमति दें"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "केवल पढ़ने के लिए"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "प्रत्येक लेखन की पुष्टि करें"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "प्रति ग्राहक सत्र कार्रवाई समूहों को अधिकृत करें"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "ट्रैक/परिवहन"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "मिडी/क्लिप"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "मिक्सर/स्वचालन"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "उपकरण/प्लगइन"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "क्लस्टर"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "प्रोजेक्ट/फ़ाइलें"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "चयनित सत्र के लिए चेक किए गए समूहों को अधिकृत करें"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "चयनित कार्रवाई को एक बार अनुमति दें (60 सेकंड)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "चयनित कार्रवाई को अस्वीकार करें"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "एमसीपी कनेक्शन: केवल पढ़ने के लिए"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP कनेक्शन: DAW प्राधिकरण आवश्यक है"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| होस्ट बदलें"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "ऑफ़लाइन: सहेजी गई बाइंडिंग बरकरार रखी गई"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "होस्ट चयनित: बाइंडिंग लंबित"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "मेज़बान चयनित: कोई श्रमिक बस नहीं"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "नई स्वचालित बाइंडिंग स्थानीय रूप से अधिकृत"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "मास्टर स्वचालन"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "बाइंडिंग लंबित: कार्यकर्ता पर मैन्युअल रूप से स्वीकार करें"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "अधिकृत समूह लिखें"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "कोई लेखन समूह अधिकृत नहीं है"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW मोड:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "होस्ट क्लस्टर एक्सेस के लिए अधिकृत नहीं है"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "परस्पर विरोधी बंधन: कार्यकर्ता पर समीक्षा"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "MCP के माध्यम से पूर्ण नियंत्रण की अनुमति दें"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "स्टार्टअप पर स्वचालित रूप से कनेक्ट करें"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "पहले से अधिकृत क्लस्टर बाइंडिंग को स्वचालित रूप से पुनर्स्थापित करें"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "अनुमतियाँ सहेजें"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "सहेजी गई और वर्तमान अनुमतियाँ रद्द करें"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "इस ऑपरेटिंग-सिस्टम उपयोगकर्ता के सत्यापित कार्यक्रमों पर लगातार अनुदान लागू होता है। परिवर्तित प्रोग्राम फ़ाइलों के लिए नए अनुदान की आवश्यकता होती है। होस्ट अनुमतियाँ टीएलएस पहचान से जुड़ी हैं।"
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "युग्मित मास्टर या वर्कर का चयन करें"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "पूर्ण नियंत्रण सक्षम करें और पहले अनुमति समूहों का चयन करें।"
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "अनुमतियाँ लगातार सहेजी गईं।"
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "सहेजा नहीं गया: एक सत्यापित लिखने योग्य क्लाइंट या युग्मित होस्ट का चयन करें।"
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "वर्तमान और सहेजी गई अनुमतियाँ निरस्त कर दी गईं। क्लस्टर नियंत्रण काट दिया गया; स्वचालित कनेक्शन अक्षम."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "वर्तमान अनुमतियाँ निरस्त कर दी गईं; लगातार सहेजना विफल रहा. पुनः प्रारंभ करने से पहले पुनः प्रयास करें."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "प्रोग्राम पहचान सत्यापित"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "केवल सत्र अनुदान"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "सहेजा गया: {clients} क्लाइंट, {peers} होस्ट"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "कनेक्टेड"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "डिस्कनेक्ट किया गया"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "टीएलएस पहचान प्रमाणित"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "प्रमाणित नहीं"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP - सत्र अनुदान और सहेजी गई अनुमतियाँ"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "पुनरारंभ पर सहेजे गए अनुदान को पुनर्स्थापित करें"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "केवल यह ऐप सत्र; अभी तक कोई सतत अनुदान सहेजा नहीं गया"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "सिंक्रनाइज़"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "क्लस्टर बाउंड"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "अभी तक कोई क्लस्टर बाइंडिंग नहीं है"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "स्वामी ने पुष्टि की: गेटवे {version}, अनुमति समूह {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "कार्यकर्ता बंधन के लिए सभी पांच संगीत समूहों को अनुदान दें। फ़ाइल अनुमतियाँ अलग रहती हैं."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "उपकरण और साउंडफ़ॉन्ट संपादित करें"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "चयनित क्लाइंट या होस्ट के लिए स्पष्ट रूप से सहेजें। प्रतिस्थापन सहित सूचीबद्ध उपकरणों और प्रीसेट की अनुमति देता है। फ़ाइल सिस्टम पथ, इंस्टॉलेशन और विलोपन अलग-अलग सुरक्षा बनाए रखते हैं।"
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "इस दृश्य में कोई ट्रैक नहीं है। एक ऑडियो या MIDI ट्रैक जोड़ें."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "इस कर्मचारी के पास पुष्टि की गई परियोजना स्थिति में कोई ट्रैक नहीं है। घर मास्टर व्यवस्था को दर्शाता है; क्लस्टर होस्ट ट्रैक एक अलग बाइंडिंग है।"
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "कार्यकर्ता स्थिति लोड हो रही है या अपुष्ट है। ऊपर कनेक्शन और अनुमति स्थिति की जाँच करें।"
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "कार्यकर्ता दृश्य: इस होस्ट की पुष्टि की गई परियोजना स्थिति। घर: स्थानीय मास्टर व्यवस्था. क्लस्टर होस्ट ट्रैक: मास्टर में एक पुष्टिकृत बाइंडिंग का प्रक्षेपण।"
+    },
+    {
+      "key": "language.search",
+      "text": "नाम या स्थान के आधार पर भाषाएँ खोजें"
+    },
+    {
+      "key": "language.none",
+      "text": "कोई मेल खाती भाषा नहीं"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} स्थापित भाषाएँ"
+    },
+    {
+      "key": "language.local",
+      "text": "इस इंस्टॉलेशन के लिए डिस्प्ले भाषा स्थानीय है, जिसमें दूरस्थ दृश्य भी शामिल हैं।"
+    },
+    {
+      "key": "about.title",
+      "text": "OpenDAW के बारे में"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "वितरित डिजिटल ऑडियो वर्कस्टेशन"
+    },
+    {
+      "key": "about.version",
+      "text": "उत्पाद संस्करण"
+    },
+    {
+      "key": "about.build",
+      "text": "विकास निर्माण"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "इस बिल्ड द्वारा आपूर्ति नहीं की गई"
+    },
+    {
+      "key": "about.platform",
+      "text": "प्लेटफार्म"
+    },
+    {
+      "key": "about.languages",
+      "text": "उपलब्ध भाषाएँ"
+    },
+    {
+      "key": "about.features",
+      "text": "बनाएं, व्यवस्थित करें और कनेक्ट करें"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "एक अरेंजर और पियानो रोल के साथ ऑडियो और MIDI उत्पादन"
+    },
+    {
+      "key": "about.mixer",
+      "text": "मिक्सर, ट्रैक ऑटोमेशन और मास्टर ऑटोमेशन"
+    },
+    {
+      "key": "about.instruments",
+      "text": "वीएसटी3 उपकरण और प्रभाव; SF2/SF3 साउंडफॉन्ट"
+    },
+    {
+      "key": "about.cluster",
+      "text": "विंडोज़, लिनक्स और मैकओएस होस्ट में वितरित प्रसंस्करण"
+    },
+    {
+      "key": "about.remote",
+      "text": "स्पष्ट लक्ष्य-होस्ट अनुमतियों के साथ द्विदिश रिमोट कंट्रोल"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP इंटरफ़ेस, मेट्रोनोम, ट्रांसपोर्ट और केंद्रित प्लेहेड अनुसरण करते हैं"
+    },
+    {
+      "key": "about.license_title",
+      "text": "लाइसेंस और स्वीकृतियाँ"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 या व्यावसायिक शर्तें। घटक लाइसेंस पूरे प्रोजेक्ट को पुनः लाइसेंस नहीं देते हैं। बंडल की गई लाइसेंस फ़ाइलें देखें."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). पूर्ण सूचनाएँ पैकेज के साथ दी गई हैं।"
+    },
+    {
+      "key": "about.copy",
+      "text": "प्रतिलिपि संस्करण और निदान"
+    },
+    {
+      "key": "about.copied",
+      "text": "संस्करण और डायग्नोस्टिक्स की प्रतिलिपि बनाई गई।"
+    },
+    {
+      "key": "about.privacy",
+      "text": "डायग्नोस्टिक्स में केवल बिल्ड, प्लेटफ़ॉर्म और भाषा की जानकारी होती है।"
+    },
+    {
+      "key": "transport.metronome",
+      "text": "मेट्रोनोम"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "क्लिक करें: लक्ष्य होस्ट"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "क्लिक करें: म्यूट किया गया"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "इस लक्ष्य होस्ट के ऑडियो आउटपुट पर क्लिक चलाएं। कोई नेटवर्क क्लिक या निर्यात नहीं. अन्य होस्ट को अलग से म्यूट करें."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "अनुसरण चालू"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "अनुसरण बंद"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "अनुसरण फिर शुरू करें"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "प्लेहेड को केन्द्र में रखें। मैनुअल नेविगेशन रुक जाता है; यहां फिर से शुरू करें."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "टेम्पो"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "प्रोजेक्ट टेम्पो"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "प्लेहेड पर टेम्पो मानचित्र सक्रिय; बेस टेम्पो लॉक है. MIDI गीत की जानकारी देखें."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "प्रोजेक्ट बेस टेम्पो; कोई सक्रिय टेम्पो मानचित्र नहीं"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "समय हस्ताक्षर अंश"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "समय हस्ताक्षर विभाजक"
+    },
+    {
+      "key": "transport.loop",
+      "text": "लूप"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "लूप को सक्षम या अक्षम करें"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = स्थिति"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "आउट = स्थिति"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "अंदर/बाहर और 960 पीपीक्यू के साथ बार:बीट:टिक का उपयोग करें।"
+    },
+    {
+      "key": "transport.seconds",
+      "text": "सेकंड"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "बार:बीट:टिक"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "समय प्रदर्शन प्रारूप"
+    },
+    {
+      "key": "transport.playing",
+      "text": "बजाना"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "रुक गया"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "ऑडियो इंजन बंद हो गया"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "सिंक्रनाइज़"
+    },
+    {
+      "key": "transport.pending",
+      "text": "आदेश लंबित है"
+    },
+    {
+      "key": "transport.offline",
+      "text": "ऑफ़लाइन"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "संघर्ष"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "पुन:सिंक्रोनाइज़ करना"
+    },
+    {
+      "key": "remote.reload",
+      "text": "पुनः लोड करें"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "व्यवस्था"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "उपकरण"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "यह दूरस्थ दृश्य केवल पढ़ने के लिए है।"
+    },
+    {
+      "key": "menu.language",
+      "text": "भाषा"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "सभी भाषाएँ खोजें..."
+    },
+    {
+      "key": "view.groups",
+      "text": "समूह"
+    },
+    {
+      "key": "view.session",
+      "text": "सत्र/दृश्य"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "सबमिक्स समूह बनाएं"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI/ऑडियो सिग्नल निदान"
+    },
+    {
+      "key": "signal.scope",
+      "text": "ऑफ़लाइन प्रति। MIDI डेटा और वाद्य असाइनमेंट अपरिवर्तित रहते हैं।"
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "केवल पढ़ना|संगीत संपादन|प्रोडक्शन|कस्टम"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "स्वीकृत फ़ोल्डरों में नई फ़ाइलें बनाएँ"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "मौजूदा प्रोजेक्ट फ़ाइलें अधिलेखित करें"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "चयनित क्लाइंट की अनुमति वापस लें"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI इनपुट|वाद्य लोड हुआ|प्रीसेट मान्य|MIDI संसाधित|वाद्य ऑडियो|मिक्सर ऑडियो|मास्टर ऑडियो|ऑडियो उपकरण"
+    },
+    {
+      "key": "help.manual",
+      "text": "उपयोगकर्ता पुस्तिका"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "उपयोगकर्ता पुस्तिका नहीं मिली।\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "डिफ़ॉल्ट व्यूअर में पुस्तिका नहीं खुल सकी।\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "जर्मन पुस्तिका उपलब्ध नहीं है। अंग्रेज़ी पुस्तिका खोली गई।\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP सत्र की निष्क्रियता सीमा (मिनट)"
+    }
+  ]
+}

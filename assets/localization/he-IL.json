@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "he-IL",
+  "nativeName": "עברית",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "קובץ"
+    },
+    {
+      "key": "menu.edit",
+      "text": "ערוך"
+    },
+    {
+      "key": "menu.view",
+      "text": "הצג"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "רצועות"
+    },
+    {
+      "key": "menu.clips",
+      "text": "קליפים"
+    },
+    {
+      "key": "menu.options",
+      "text": "אפשרויות"
+    },
+    {
+      "key": "menu.help",
+      "text": "עזרה"
+    },
+    {
+      "key": "menu.mode",
+      "text": "מצב"
+    },
+    {
+      "key": "language.title",
+      "text": "שפה"
+    },
+    {
+      "key": "language.settings",
+      "text": "הגדרות / שפה..."
+    },
+    {
+      "key": "language.hint",
+      "text": "השפה חלה באופן מיידי ונשמרת עבור משתמש זה."
+    },
+    {
+      "key": "language.saved",
+      "text": "השפה נשמרה."
+    },
+    {
+      "key": "language.error",
+      "text": "שפה פעילה; לא ניתן היה לשמור את ההעדפה."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} של הודעות {total}"
+    },
+    {
+      "key": "common.open",
+      "text": "פתח..."
+    },
+    {
+      "key": "common.save",
+      "text": "שמור"
+    },
+    {
+      "key": "common.save_as",
+      "text": "שמור בשם..."
+    },
+    {
+      "key": "common.cancel",
+      "text": "בטל"
+    },
+    {
+      "key": "common.close",
+      "text": "סגור"
+    },
+    {
+      "key": "common.apply",
+      "text": "החל"
+    },
+    {
+      "key": "common.refresh",
+      "text": "רענן"
+    },
+    {
+      "key": "common.undo",
+      "text": "בטל"
+    },
+    {
+      "key": "common.redo",
+      "text": "בצע מחדש"
+    },
+    {
+      "key": "common.delete",
+      "text": "מחק"
+    },
+    {
+      "key": "common.add",
+      "text": "הוסף"
+    },
+    {
+      "key": "common.remove",
+      "text": "הסר"
+    },
+    {
+      "key": "common.copy",
+      "text": "העתק"
+    },
+    {
+      "key": "common.paste",
+      "text": "הדבק"
+    },
+    {
+      "key": "common.rename",
+      "text": "שנה שם"
+    },
+    {
+      "key": "common.name",
+      "text": "שם"
+    },
+    {
+      "key": "common.title",
+      "text": "כותרת"
+    },
+    {
+      "key": "common.enabled",
+      "text": "פעיל"
+    },
+    {
+      "key": "common.disabled",
+      "text": "כבוי"
+    },
+    {
+      "key": "common.none",
+      "text": "(אין)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "אוטומטי"
+    },
+    {
+      "key": "common.start",
+      "text": "התחל"
+    },
+    {
+      "key": "common.stop",
+      "text": "עצור"
+    },
+    {
+      "key": "common.reset",
+      "text": "איפוס"
+    },
+    {
+      "key": "common.settings",
+      "text": "הגדרות"
+    },
+    {
+      "key": "common.preview",
+      "text": "תצוגה מקדימה"
+    },
+    {
+      "key": "common.load",
+      "text": "טען"
+    },
+    {
+      "key": "common.import",
+      "text": "ייבוא"
+    },
+    {
+      "key": "common.export",
+      "text": "ייצוא"
+    },
+    {
+      "key": "file.new",
+      "text": "שיר חדש Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "פתח... Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "שמור את Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "ייבוא קובץ MIDI..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "ייצוא סוג SMF 0..."
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "ייצוא מסוג SMF 1..."
+    },
+    {
+      "key": "file.metadata",
+      "text": "מידע על שיר..."
+    },
+    {
+      "key": "file.export_audio",
+      "text": "ייצוא אודיו..."
+    },
+    {
+      "key": "edit.undo",
+      "text": "בטל את Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "בצע מחדש את Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "עקוב אחר סמן הנגינה"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "עקוב אחר Playhead (מושהה - המשך)"
+    },
+    {
+      "key": "view.margin",
+      "text": "בצע: שוליים ימניים"
+    },
+    {
+      "key": "view.mixer",
+      "text": "הצג מיקסר"
+    },
+    {
+      "key": "view.compact",
+      "text": "מיקסר קומפקטי"
+    },
+    {
+      "key": "view.expanded",
+      "text": "מיקסר מורחב"
+    },
+    {
+      "key": "view.automation",
+      "text": "ערוך אוטומציה של רצועות..."
+    },
+    {
+      "key": "view.workspace",
+      "text": "סביבת עבודה"
+    },
+    {
+      "key": "view.classic",
+      "text": "קלאסי"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "הפעל את השמעת Arranger"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "קטעי עצירת הפעלה"
+    },
+    {
+      "key": "view.master",
+      "text": "מסלול מאסטר ב-Arranger"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "מיקסר גלוי"
+    },
+    {
+      "key": "view.piano",
+      "text": "גליל פסנתר פתוח"
+    },
+    {
+      "key": "view.back",
+      "text": "עבור אל סביבת העבודה"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "צור רצועת אודיו"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "צור רצועת MIDI"
+    },
+    {
+      "key": "track.rename",
+      "text": "ערוך את שם הרצועה"
+    },
+    {
+      "key": "track.delete",
+      "text": "מחק רצועה"
+    },
+    {
+      "key": "clip.add",
+      "text": "צור קליפ MIDI"
+    },
+    {
+      "key": "clip.copy",
+      "text": "העתק קליפ"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "העתק קליפ Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "מחק קליפ"
+    },
+    {
+      "key": "clip.left",
+      "text": "העבר פעימה אחת שמאלה"
+    },
+    {
+      "key": "clip.right",
+      "text": "הזז ימינה פעימה אחת"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "קצר פעימה אחת"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "הארך פעימה אחת"
+    },
+    {
+      "key": "clip.independent",
+      "text": "הפוך את מופע התבנית לבלתי תלוי"
+    },
+    {
+      "key": "clip.link",
+      "text": "קישור לתבנית"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "בחר את כל ההערות"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "בחר את כל ההערות Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "העתק הערות Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "הדבק הערות Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "מחק הערות Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Quantize Notes Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "העלה תווים בחצי טון"
+    },
+    {
+      "key": "piano.down",
+      "text": "העבר תווים למטה בחצי טון אחד"
+    },
+    {
+      "key": "midi.information",
+      "text": "מידע על שיר MIDI..."
+    },
+    {
+      "key": "midi.markers",
+      "text": "סמני שירים..."
+    },
+    {
+      "key": "audio.import",
+      "text": "ייבוא קובץ אודיו..."
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "הקלטת אודיו (מתוכנן)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "כלים / SoundFonts..."
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "ערוך אפקטי הוספת ראשי"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "דפדפן VST3 / סריקה / מכשירים..."
+    },
+    {
+      "key": "options.audio",
+      "text": "התקני שמע..."
+    },
+    {
+      "key": "options.ai",
+      "text": "הכנת AI / MCP ואשכולות..."
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "אבחון מערכת..."
+    },
+    {
+      "key": "help.about",
+      "text": "אודות OpenDAW..."
+    },
+    {
+      "key": "mixer.edit",
+      "text": "ערוך..."
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(ללא חריצים)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "הוספות (מטא נתונים)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / שולח: מתוכנן"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "הגדר את עוצמת הקול ל-0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "אוטומציה ב-Arranger"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "ערוך הוסף מטא נתונים"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "אפס קליפ / החזקה בשיא"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "צבע מסלול"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: עוצמת קול"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI Learn: פאן"
+    },
+    {
+      "key": "audio.output",
+      "text": "פלט שמע"
+    },
+    {
+      "key": "audio.input",
+      "text": "כניסת שמע"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "ערוצי פלט"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "ערוצי קלט"
+    },
+    {
+      "key": "audio.rate",
+      "text": "קצב דגימה (הרץ)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "מאגר (דוגמאות)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "הפעל מנוע"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "עצור מנוע"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "כבוי (ללא קלט)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "מקלדת / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "ללא חומרה MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "לא ניתן היה לפתוח את יציאת MIDI. בחר את היציאה המוזיקלית במקום את יציאת ה-DAW."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "נעצר"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "אקורד: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "נגינה בליווי"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "תחילת הסנכרון מוכן"
+    },
+    {
+      "key": "style.editor",
+      "text": "עורך סגנונות..."
+    },
+    {
+      "key": "style.root",
+      "text": "שורש"
+    },
+    {
+      "key": "style.third",
+      "text": "שלישי"
+    },
+    {
+      "key": "style.fifth",
+      "text": "חמישי"
+    },
+    {
+      "key": "style.seventh",
+      "text": "שביעית"
+    },
+    {
+      "key": "style.octave",
+      "text": "אוקטבה"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "כרומטי"
+    },
+    {
+      "key": "style.bar",
+      "text": "בר"
+    },
+    {
+      "key": "style.own_part",
+      "text": "חלק משלו"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "התבנית הועתקה"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "תבנית ערוכה"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "תצוגה מקדימה התחילה"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "הפרויקט השתנה: סגור ופתח מחדש את העורך."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "ממתין למנוע אודיו/גרף. בדוק את הגדרות השמע; עצור ביטולים."
+    },
+    {
+      "key": "export.title",
+      "text": "ייצוא אודיו - מאסטר מיקס / גבעולים"
+    },
+    {
+      "key": "export.song",
+      "text": "השיר כולו"
+    },
+    {
+      "key": "export.between",
+      "text": "בין IN ל-OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "טווח ייצוא"
+    },
+    {
+      "key": "export.scope",
+      "text": "היקף ייצוא"
+    },
+    {
+      "key": "export.master",
+      "text": "מאסטר מיקס"
+    },
+    {
+      "key": "export.stems",
+      "text": "רצועות נפרדות (גבעולים)"
+    },
+    {
+      "key": "export.tail",
+      "text": "זנב אפקט נוסף (שניות)"
+    },
+    {
+      "key": "export.flac",
+      "text": "דחיסה של FLAC"
+    },
+    {
+      "key": "export.format",
+      "text": "פורמט שמע"
+    },
+    {
+      "key": "export.channels",
+      "text": "ערוצי ייצוא"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (מקודד חסר)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "כל הרצועות"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "רצועות נבחרות"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "בחירת מסלול גזע"
+    },
+    {
+      "key": "export.processing",
+      "text": "עיבוד גזע"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "סיומת הקובץ אינה תואמת לפורמט הייצוא."
+    },
+    {
+      "key": "export.exists",
+      "text": "היעד קיים. בחר שם קובץ או תיקיה חדשים."
+    },
+    {
+      "key": "export.preparing",
+      "text": "מכין ייצוא..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "אין שם שיר"
+    },
+    {
+      "key": "export.select_first",
+      "text": "תחילה בחר מסלול גזע אחד לפחות."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "אמן"
+    },
+    {
+      "key": "metadata.album",
+      "text": "אלבום"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "ז'אנר"
+    },
+    {
+      "key": "metadata.year",
+      "text": "שנה"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "הערה"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "מלחין"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "זכויות יוצרים"
+    },
+    {
+      "key": "transport.play",
+      "text": "נגן"
+    },
+    {
+      "key": "transport.record",
+      "text": "הקלט"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "סמן קודם"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "סמן הבא"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "הוסף סמן"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "IN/OUT לא חוקי: Bar:Beat:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "כרך"
+    },
+    {
+      "key": "automation.pan",
+      "text": "פאן"
+    },
+    {
+      "key": "automation.read",
+      "text": "קרא"
+    },
+    {
+      "key": "automation.write",
+      "text": "כתוב"
+    },
+    {
+      "key": "automation.off",
+      "text": "כבוי"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "עוקף"
+    },
+    {
+      "key": "fx.empty",
+      "text": "ריק"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "זוז למעלה"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "זז למטה"
+    },
+    {
+      "key": "fx.editor",
+      "text": "פתח את העורך"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "סריקה"
+    },
+    {
+      "key": "plugins.search",
+      "text": "חפש"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "מכשיר"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "ספק"
+    },
+    {
+      "key": "plugins.status",
+      "text": "סטטוס"
+    },
+    {
+      "key": "plugins.path",
+      "text": "נתיב"
+    },
+    {
+      "key": "plugins.error",
+      "text": "שגיאה"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "בטל סריקה"
+    },
+    {
+      "key": "common.new",
+      "text": "חדש"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "שכפול"
+    },
+    {
+      "key": "common.all",
+      "text": "הכל"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "העתק"
+    },
+    {
+      "key": "common.description",
+      "text": "תיאור"
+    },
+    {
+      "key": "common.category",
+      "text": "קטגוריה"
+    },
+    {
+      "key": "common.author",
+      "text": "מחבר"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "אזור מופעל"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ אזור"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "הסר אזור"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "למד פיצול"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "אזור זרוע"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "רענון MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "הערה הנמוכה ביותר (כולל)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "הערה הגבוהה ביותר (כולל)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "חצי טונים"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "מהירות מינימלית"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "מהירות מרבית"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "מהירות קבועה"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "קלט 0=הכל"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "פלט 0=התאמה לקלט"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "הערה MIDI מפוצלת"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "עקומת מהירות"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "ליניארי"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "רך"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "קשה"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "תוקן"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "שם אזור"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "אזורי מכשירים (עד ארבעה)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "החזק אקורד אחרון"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "עצור בשחרור"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "התחל עם הקדמה"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "התחל סנכרון כאשר מופעל"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "סגנון הטעינה"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "קובץ סגנון..."
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "רצועות ליווי חדשות"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "סגנון טמפו"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "ביצוע שיא"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "הפסק את ההקלטה"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "התחייב לקליפס MIDI"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "זרוק קח"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "ערוך סגנון..."
+    },
+    {
+      "key": "style.name",
+      "text": "שם סגנון"
+    },
+    {
+      "key": "style.section",
+      "text": "סעיף"
+    },
+    {
+      "key": "style.part",
+      "text": "חלק ליווי"
+    },
+    {
+      "key": "style.bars",
+      "text": "סורגים"
+    },
+    {
+      "key": "style.channel",
+      "text": "ערוץ MIDI"
+    },
+    {
+      "key": "style.register",
+      "text": "הרשמה"
+    },
+    {
+      "key": "style.low",
+      "text": "הערה הנמוכה ביותר"
+    },
+    {
+      "key": "style.high",
+      "text": "הערה הגבוהה ביותר"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "נפח יעד"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "מחבת יעד"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "מכשיר מטרה"
+    },
+    {
+      "key": "style.transition",
+      "text": "מעבר"
+    },
+    {
+      "key": "style.next_section",
+      "text": "הסעיף הבא"
+    },
+    {
+      "key": "style.grid",
+      "text": "רשת"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "אקורד בדיקה"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "הערה למהירות"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "אוקטבה רישום"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "כרומטי 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "שנה רשת"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "תפקיד הרמוני"
+    },
+    {
+      "key": "style.part_active",
+      "text": "חלק מופעל"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "אפשר במפורש הערות כרומטיות"
+    },
+    {
+      "key": "style.listen",
+      "text": "אודישן"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "החל סגנון טמפו"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "אוטומטי (ראשי / סוף)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "חזור על סעיף"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "מקלדת > עורך סגנונות"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "פורמט סגנון"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "בר"
+    },
+    {
+      "key": "export.metadata",
+      "text": "ערוך מטא נתונים..."
+    },
+    {
+      "key": "export.cover",
+      "text": "בחר כריכה..."
+    },
+    {
+      "key": "export.start",
+      "text": "ייצוא אודיו..."
+    },
+    {
+      "key": "export.cancel",
+      "text": "בטל ייצוא"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "עיבוד כמעט בזמן אמת (תאימות פלאגין)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "החל Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "יבש: מכשיר/קליפ, ללא מסלול או עיבוד מאסטר"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "הוספת מסלולים, מיקסר ואוטומציה; אין מאסטר (ברירת מחדל)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "עיבוד מסלול ואב לפי גזע"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "אמן האלבום"
+    },
+    {
+      "key": "metadata.date",
+      "text": "תאריך / שנה"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "מספר רצועה"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "מספר דיסק"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "בחר כריכה..."
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "הסר את הכיסוי"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "רשימת סמנים"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "בחירה = אזור"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "הגדרות המכשיר שלי מראש"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "סרוק הכל מחדש"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "מועדפים בלבד"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "כמכשיר"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "תוסף מופעל"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "ברירת מחדל לסריקה + תיקיות שמורות"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "תיקיה..."
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "נתיב סריקה"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "סרוק את הערך מחדש"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "מועדף"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "טען / הקצה"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "פתח את העורך"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "שמור מצב"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW - מידע על שירים"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW - ייצוא אודיו"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – התקני שמע"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW - אבחון מערכת"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "שנה שם"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "מחק רצועה"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "העתק"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "מחק קליפ"
+    },
+    {
+      "key": "arranger.input",
+      "text": "כניסת שמע"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "שם הרצועה"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "זרוע MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "ערוץ"
+    },
+    {
+      "key": "piano.snap",
+      "text": "הצמד"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "כימות"
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "קליפ + פס"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "נתיבי בקר"
+    },
+    {
+      "key": "piano.title",
+      "text": "פסנתר רול - עורך תווים MIDI"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "הדבק"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "מחק"
+    },
+    {
+      "key": "style.double",
+      "text": "תבנית כפולה"
+    },
+    {
+      "key": "style.quantize",
+      "text": "לכימות"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "הגדר מיפוי תופים"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "הצג נתיב תופים"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "ייבוא קליפ MIDI"
+    },
+    {
+      "key": "style.source_note",
+      "text": "הערת מקור (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "תו יעד בתוף VSTi, -1 = כבוי"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "נגן"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "הקלט"
+    },
+    {
+      "key": "transport.meter",
+      "text": "מד"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "פלאגין אוטומציה"
+    },
+    {
+      "key": "automation.values",
+      "text": "הגדר ערכים"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "כל הסוגים"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "מכשירים"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "אפקטים"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "אין תוסף בערוץ הזה"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "בחר פרמטר"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "מצא פלאגין: שם / ספק / קטגוריה"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "תיקיית VST3 מותאמת אישית או קובץ .vst3 יחיד"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "בדוק חתימה"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "השתמש במטמון"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "דילג"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "אימות פלאגין"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "שמור את הרישום"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "אשר את השלמת הסריקה"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "הושלם"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "בוטלה"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "מוכן"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 הכן בקשה"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 טיסה מוקדמת מבודדת"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 אתחול בתור"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 צור ואתחל תוסף"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 הוסף לגרף אודיו"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "הושלם: גרף אודיו פורסם"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "אתחול חלון (סינכרוני)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "חלון מוכן"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "אתחול החלון נכשל"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "אתחול החלון בוטל"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "טווח אקורד נמוך"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "טווח אקורד גבוה"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "ערוץ MIDI (0=הכל)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "נפח ליווי"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "קצב השיר"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW - כלי נגינה / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "עורך סגנון OpenDAW"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "שמור שיר של OpenDAW"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "פתח את שיר OpenDAW"
+    },
+    {
+      "key": "export.headings",
+      "text": "טווח / היקף ייצוא"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "שם חריץ"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "מזהה (מטא נתונים)"
+    },
+    {
+      "key": "error.none",
+      "text": "בסדר"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "הקצב חייב להיות בין 20 ל-400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "לכל היותר 64 פקודות לכל אצווה."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "מאגר תוצאות קטן מדי."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "שם: 1–128 בתים UTF-8, ללא תווי בקרה."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "מד: מונה 1–32; מכנה 1, 2, 4, 8, 16 או 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "סוג רצועה לא ידוע."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "הרצועה לא נמצאה."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "קליפ לא נמצא."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "קטעי MIDI דורשים רצועת MIDI."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "עמדה מוזיקלית לא חוקית."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "אורך הקליפ חייב להיות חיובי ולהתאים לציר הזמן."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "חרגת ממגבלת גודל הפרויקט."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "אין עוד מזהי אובייקט זמינים."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "אין מה לבטל."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "אין מה לעשות מחדש."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "עמוד לא חוקי: 1–128 ערכים; קיזוז חייב להיות תקף."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "השיר השתנה. רענן ונסה שוב."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "לא ניתן היה לקרוא או לכתוב את קובץ הפרויקט."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "פרויקט OpenDAW שגוי או לא עקבי."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "גרסת פורמט פרויקט לא נתמכת."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "זיכרון לא מספיק; הפקודה לא הושמה."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "הפקודה נכשלה באופן בלתי צפוי."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "נפח: 0–2, פאן: -1–1, השתקה/סולו: 0 או 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "פרמטר, זמן או ערך אוטומציה לא חוקיים."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "נקודת אוטומציה כבר קיימת בסימון זה."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "נקודת אוטומציה לא נמצאה."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "חריץ מטא נתונים של אפקט לא נמצא."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "הערה לא חוקית: בדוק גובה, זמן, אורך, מהירות וערוץ."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "הערה לא נמצאה בקליפ הזה."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "מזהה הערה מופיע יותר מפעם אחת באצווה."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "רשת קוונטיזציה מחוץ לטווח החוקי."
+    },
+    {
+      "key": "error.busy",
+      "text": "תור עבודת האודיו מלא."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "ייבוא ​​אודיו דורש רצועת אודיו."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "לא ניתן לפענח קובץ אודיו."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "שירות התקני שמע אינו זמין."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "אירוע MIDI לא חוקי."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "אירוע MIDI לא נמצא."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "שכפל מזהה אירוע MIDI באצווה."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "מפת קצב או מטר לא חוקית."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "קובץ MIDI פגום."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "גרסת קובץ MIDI לא נתמכת."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "יעד PPQ יעגל את השטר לאפס באורך."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "התבנית לא נמצאה."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "הקבוצה לא נמצאה."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "לא נמצא חריץ קול."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "מופע התבנית לא נמצא."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "עדיין יש התייחסות לתבנית/צליל. הסר תחילה הפניות."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "תצורת דפוס או הקצאת צליל לא חוקיים."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "שכפל שלב באצווה אטומית."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "הפניה ל-SoundFont לא נמצאה."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont נמצא בשימוש. פרוק במפורש עם סינוס ירידה."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "מכשיר או הגדרה לא חוקית."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "הסצנה לא נמצאה."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "סצנה, הקצאת רצועה או קוונטיזציה לא חוקית."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "ההשקה נדחתה: תור מלא או גרסה מיושן."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "תיאור או הקצאה לא חוקיים של VST3."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "חריץ פלאגין לא נמצא."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "רק אוטובוסים ראשיים מונו/סטריאו נתמכים."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "פרמטר תוסף דורש מזהה יציב וערך מ-0 עד 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "תוסף חסר, אינו מוכן, או שהמארח אינו זמין."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "מצב הפלאגין גדול מדי או פגום."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "קובץ SF2/SF3 לא חוקי או לא נתמך. הכלי הקיים נשמר."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont חורג מ-2 GiB מינוס בייט אחד. השתמש במספר בנקים קטנים יותר."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "מזהה מוגדר מראש לא חוקי."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "לא נמצאה הגדרה מראש של המכשיר."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "הפעולה בוטלה."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "מזהה מחלקה VST3 אינו תואם."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "הגדרת הדגימה מראש פגומה או לא חוקית."
+    },
+    {
+      "key": "error.unknown",
+      "text": "שגיאה לא ידועה."
+    },
+    {
+      "key": "style.library_search",
+      "text": "עיין בספריית סגנונות"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "אין קליפ MIDI"
+    },
+    {
+      "key": "style.chord",
+      "text": "אקורד"
+    },
+    {
+      "key": "menu.tools",
+      "text": "כלים"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "מנתח אודיו ו-MIDI..."
+    },
+    {
+      "key": "analyzer.title",
+      "text": "מנתח אודיו ו-MIDI / מדידות וממצאים מוזיקליים"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "ניתוח אודיו"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "נתח MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "נתח את שניהם"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "קובץ שמע..."
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "דוח JSON..."
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "כלול מאסטר מיקס"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "אפקטים מאסטר לכל גזע"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "הערכת גובה מונופוניים"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "הגדר את טווח הערות"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "השיר כולו: רצועות + מאסטר"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "מאסטר מיקס בלבד"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "קובץ שמע חיצוני"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "מפתח הערכה באופן אוטומטי"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "קטין"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "רב סרן"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "תזמון כמותי"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "תזמון אנושי"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "תזמון חופשי"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "סובלנות לתזמון (טיקים)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI נמוך / גבוה"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "כל הקטגוריות"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "רמה"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "תדרים"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "הרמוניה"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "בעיות מכשירים"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "רמזים"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "היסטוריית רמות"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "היסטוריית קולניות"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "ספקטרום תדר"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "איזון סטריאו"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "בחירת מסלול: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "מוכן. בחר את טווח הניתוח והאפשרויות."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "לא ניתן למדידה מהימנה"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "ניתוח אינו משנה הערות, מכשירים, אוטומציה או פרמטרים של מיקס. ממצאים מוזיקליים הם הצעות לא ודאיות."
+    },
+    {
+      "key": "fx.add",
+      "text": "הוסף FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "החלף FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "החל"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "טען מחדש"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "קומפקטי / מורחב"
+    },
+    {
+      "key": "common.active",
+      "text": "מופעל"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "מחק נקודה"
+    },
+    {
+      "key": "dj.mode",
+      "text": "תקליטן"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "ניתוח"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "מנתח BPM..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "תקן BPM באופן ידני"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM מוגדר ידנית"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "חצי BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "BPM כפול"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "טמפו"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "מצב טמפו/גובה גובה"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "מהירות + גובה גובה"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "שימור גובה הצליל"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "מאסטר טמפו"
+    },
+    {
+      "key": "dj.sync",
+      "text": "סנכרון"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "שלב יישור פעימה..."
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "הנה"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "סימנים חמים"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "רמז חם {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "לולאה"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "אורך לולאה (פעימות)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "יציאה"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "לכימות"
+    },
+    {
+      "key": "dj.colour",
+      "text": "צבע"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "שנה את שם ה-hot cue"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "הערכה: {bpm} BPM · איכות {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "לא בטוח: {bpm} BPM · איכות {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "אין BPM אמין: נתח או הזן ידנית."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed משנה את הקצב והגובה. שמור על קצב שינויי הגובה תוך שמירה על קצב הגובה יציב ככל האפשר (75-150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "לא ניתן היה לשמור את הגדרות DJ. בדוק גישת כתיבה לתיקיית DJ."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "טמפו/חצי/כפול מועמדים: {values} BPM. איכות מודדת מחזוריות ואינה מבטיחה את הקצב המוזיקלי הנכון."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "שמירה על גובה הצליל: קצב 75–150%, פלט 8–192 קילו-הרץ. בדוק את ערכי ה-BPM והסיפון."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "חפיסה זו עוקבת אחר שלב ה-BPM והקצב של מאסטר הטמפו שנבחר. נדרשת רשת קצב קבועה נכונה."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "הזז את beatgrid 10 אלפיות השנייה קודם לכן"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "הזז את beatgrid 10 אלפיות השנייה מאוחר יותר"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "הגדר את מיקום הסיפון הנוכחי בתור הפעימה הראשונה"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "פעימה ראשונה: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "לחץ כדי להגדיר רמז חם במיקום הנוכחי. לחץ לחיצה ימנית עבור תפריט הרמז."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "לחץ כדי להשמיע את הרמז. לחץ לחיצה ימנית כדי להגדיר, למחוק, לשנות את שמו או לצבוע אותו."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "הגדירו את הנקודה כאן"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "הגדר את התחלת הלולאה במיקום הסיפון הנוכחי"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "הגדר את סוף הלולאה והפעל את הלולאה"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "פעולה זו אינה זמינה עם ערכי החפיסה הנוכחיים."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "מצב הסיפון השתנה. פתח את הפעולה שוב."
+    },
+    {
+      "key": "dj.deck",
+      "text": "סיפון {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "טען רצועה..."
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "טען אודיו לתוך Deck {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "טען קובץ WAV, FLAC או MP3"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "לא נטען רצועה"
+    },
+    {
+      "key": "dj.pause",
+      "text": "הפסקה"
+    },
+    {
+      "key": "dj.gain",
+      "text": "רווח"
+    },
+    {
+      "key": "dj.low",
+      "text": "נמוך"
+    },
+    {
+      "key": "dj.mid",
+      "text": "אמצע"
+    },
+    {
+      "key": "dj.high",
+      "text": "גבוה"
+    },
+    {
+      "key": "dj.kill",
+      "text": "להרוג"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "חלון זמן"
+    },
+    {
+      "key": "dj.overview",
+      "text": "סקירת צורת גל"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "צורת גל גלילה"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "מחשב צורת גל ברקע..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "צורת גל עדיין לא זמינה"
+    },
+    {
+      "key": "dj.loading",
+      "text": "מכין מסלול..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "לא ניתן היה לטעון או לפענח קובץ שמע."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "זוהתה תת-רצף מאגר - בדוק את ביצועי השמע."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "קרוספיידר A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "נפח מאסטר"
+    },
+    {
+      "key": "dj.curve",
+      "text": "עקומת Crossfader"
+    },
+    {
+      "key": "dj.linear",
+      "text": "ליניארי"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "כוח שווה"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "יציאות {count} (מאסטר DJ + האזנה מוקדמת)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "מכין אודיו..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "חזור ל-DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "שני חפיסות עצמאיות. ראש המשחק של DAW נשאר ללא שינוי. לחץ על צורת גל כדי לחפש."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "עצור את הקלטת ה-DAW לפני כניסה למצב DJ."
+    },
+    {
+      "key": "dj.library",
+      "text": "ספריית מוזיקה"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "הוסף תיקיה..."
+    },
+    {
+      "key": "dj.load_a",
+      "text": "טען לתוך סיפון A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "טען לתוך סיפון B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "משך"
+    },
+    {
+      "key": "dj.key",
+      "text": "מפתח (תג *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "סריקה · רצועות {count}"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} רצועות · * תג לא מאומת"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} רצועות · אינדקס לא שלם"
+    },
+    {
+      "key": "dj.filter",
+      "text": "מסנן"
+    },
+    {
+      "key": "dj.delay",
+      "text": "עיכוב"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "ריוורב"
+    },
+    {
+      "key": "dj.fx",
+      "text": "אפקטים של סיפון"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "השהה את שתי החפיסות כדי לשנות את שרשרת האפקט."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "האפקט אינו זמין - בדוק הקצאה והשהייה."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "מכין אפקטים..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "פיצוי חביון: דגימות {frames} · עד 64 בקרות לכל אפקט"
+    },
+    {
+      "key": "dj.routing",
+      "text": "יציאות / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "יציאות מאסטר"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "יציאות אוזניות"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "לא זמין"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "כל ערוצי ה-MIDI"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 משבית"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "הפוך כיוון"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "בחר זוגות סטריאו זמינים ברורים."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "הפעל את התקן השמע: הגדרות ← שמע."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "רמז עצמאי צריך לפחות ארבע יציאות פעילות."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "זוג מאסטר אינו זמין: משתמש בזוג הראשון."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "מאסטר ו-cue משתמשים בפלטים נפרדים."
+    },
+    {
+      "key": "dj.phones",
+      "text": "אוזניות"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "האזנה מוקדמת"
+    },
+    {
+      "key": "dj.cue",
+      "text": "רמז"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "סשן DJ"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "מיקס תקליטים..."
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "תערובת ייצוא..."
+    },
+    {
+      "key": "dj.record_status",
+      "text": "הקלטה: {seconds} s · דוגמאות {frames} נכתבו"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "פעולת קובץ: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "פעולת קובץ DJ נכשלה. בדוק נתיב, הרשאות וחפיסות מושהות."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "למחוק הגדרות DJ שלא נשמרו ולטעון את הסשן שנבחר?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "השהה את שתי החפיסות כדי לשמור או לטעון."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "חתך"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "מעבר גבוה (0 = מעבר נמוך)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "תערובת רטובה"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "זמן השהיה"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "משוב"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "גודל החדר"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "שיכוך"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "אודיו..."
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "ההקלטה הסתיימה בשגיאה. בדוק את ה-WAV והתקן השמע."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "להפעלת DJ יש הגדרות שלא נשמרו. לזרוק ולסגור?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "זרוק וסגור"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "שינוי גודל חלונית (מקשי חיצים)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "פריסת DJ"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "ביצועים"
+    },
+    {
+      "key": "dj4.library",
+      "text": "ספרייה"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "מערבבים"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "גזירה"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "מרווח ראש"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "רשימות השמעה"
+    },
+    {
+      "key": "dj4.year",
+      "text": "שנה"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "דירוג"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "הערה"
+    },
+    {
+      "key": "dj4.path",
+      "text": "נתיב קובץ"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "מצב ניתוח"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "מסנן ניתוח"
+    },
+    {
+      "key": "dj4.all",
+      "text": "כל הרצועות"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "נותח"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "לא בטוח / בהמתנה"
+    },
+    {
+      "key": "dj4.new",
+      "text": "רשימת השמעה חדשה"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "שכפול"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "מיקס אוטומטי"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "הכנה"
+    },
+    {
+      "key": "dj4.history",
+      "text": "היסטוריה"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "אוסף מסלולים"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "הוסף ל..."
+    },
+    {
+      "key": "dj4.up",
+      "text": "זוז למעלה"
+    },
+    {
+      "key": "dj4.down",
+      "text": "זז למטה"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – העתקה"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "לא ניתן להחיל עריכה"
+    },
+    {
+      "key": "dj4.start",
+      "text": "התחל אוטומיקס"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "הפסק את האוטומיקס"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "קורות חיים"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "דלג על הבא"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "השתלט"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "פרופיל מעבר"
+    },
+    {
+      "key": "dj4.length",
+      "text": "אורך המעבר"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "דהייה פשוטה"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "התאמת פעימות"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → מבוא"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "מעבר לולאה"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "מעבר אנרגיה"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} פעימות"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "שניות"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "התאמת קצב"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "התאם אנרגיה"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "תצוגה מקדימה של מיקס עצמאי אינה זמינה"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "מיקס אוטומטי כבוי"
+    },
+    {
+      "key": "dj4.running",
+      "text": "מנגן"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "טוען מראש את הרצועה הבאה"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "המעבר מוכן"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "מעבר"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "המיקס האוטומטי הושהה"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "רשימת השמעה הושלמה"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "אוטומיקס זקוק לתשומת לב"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "עכשיו: {current} / הבא: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "ערבוב ב-{point} s / {seconds} s / ביטחון {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "דהייה סטנדרטית בטוחה"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "לפקדים ידניים יש עדיפות"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "הסיפון תפוס באופן ידני"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "ניתוק של הוספת המסנן הפעיל הראשון; הוסף מסנן ב-FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "אחורה 4 פעימות"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "קדימה 4 פעימות"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "הפעל הבא"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "ניתוח שמע אמין אינו זמין"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "גריד ביט לא ודאי"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "הפרש הטמפו גדול מדי"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "המסלול הקצר או נקודת המיקס כבר הגיעו"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "סנכרון, לולאה או מתיחה לא מוכנים בצורה בטוחה"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "המסלול הסתיים"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "הבדל BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "מרווח ראש אוטומטי"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "מסדר"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "מיקסר"
+    },
+    {
+      "key": "view.combined",
+      "text": "מעבד + מיקסר"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "רוחב ערוץ"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "תצוגה פעילה; לא ניתן היה לשמור את ההעדפה."
+    },
+    {
+      "key": "piano.audition",
+      "text": "אודישן"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "פעולות אודישן..."
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "מהירות אודישן"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "שימו לב לגובה השורה; Alt + גלגל עכבר"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "על הבריאה"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "על תנועה"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "על בחירה"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "אודישן לא זמין: בדוק אודיו ומכשיר."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "אודישן: שחרר קודם את sustain."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "אודישן: התו הזה כבר מתנגן."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "אודישן: הרצועה הושתקה על ידי השתקה/סולו."
+    },
+    {
+      "key": "sf.editor",
+      "text": "עורך SoundFont"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "עורך SoundFont..."
+    },
+    {
+      "key": "sf.export",
+      "text": "ייצוא SF2..."
+    },
+    {
+      "key": "sf.inspect",
+      "text": "בדוק את SF2..."
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "חזור לעריכה"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "הכן תצוגה מקדימה"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "תצוגה מקדימה של MIDI ל-SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "מכשירים ואזורים"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "הגדרות קבועות מראש"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "בדיקת SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "מכשיר"
+    },
+    {
+      "key": "sf.sample",
+      "text": "דוגמה"
+    },
+    {
+      "key": "sf.preset",
+      "text": "מוגדר מראש"
+    },
+    {
+      "key": "sf.bank",
+      "text": "בנק (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "תוכנית MIDI (0-127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "מפתח שורש (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "כוונון (חצי טונים)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "כוונון עדין (סנט)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "רווח (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "התחלה לדוגמה"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "סוף דוגמה"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "תחילת לולאה"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "סוף לולאה"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "השהיה (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "התקפה (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "החזקה (מילישניות)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "דעיכה (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "הנחתה מתמשכת (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "שחרור (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "מצב לולאה"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "מתמשך"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "עד שחרור המפתח"
+    },
+    {
+      "key": "sf.generators",
+      "text": "מחוללי SF2 נוספים (מספר=ערך; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "פרמטרים של SF2 ביחידות מקוריות, למשל. מסנן 8=12000; תהודה 9=40. ערכים לא חוקיים או כפולים נדחים."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "מחולל לא חוקי: השתמש במספר=ערך;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "יבוא דוגמאות..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "אין מדגם זמין"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM מוטבע; המקורי נשאר ללא שינוי."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "בחר מספר מכשירים עם Ctrl-לחץ והחל. תוכניות MIDI מבוססות על אפס. בנק 128 הוא בנק כלי ההקשה של GM. כל הגדרה מראש צריכה זוג בנק/תוכנית ייחודי."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "לחיצה על Ctrl: בחר מספר מכשירים עבור הגדרה מראש זו."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "פרויקט העריכה של SoundFont מכיל שינויים שלא נשמרו."
+    },
+    {
+      "key": "sf.discard",
+      "text": "בטל שינויים"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "העורך השתנה בינתיים. אנא נסה שוב."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "בדיקת SF2: לקריאה בלבד"
+    },
+    {
+      "key": "sf.working",
+      "text": "מכין את SoundFont..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "תצוגה מקדימה של SoundFont מוכנה"
+    },
+    {
+      "key": "sf.editing",
+      "text": "פרוייקט עריכת SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "הודעה"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "פרויקט העריכה של SoundFont לא נשמר. בטל כדי לחזור ולשמור בעורך SoundFont, או בטל את השינויים שלו בעת הסגירה."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "זרוק וסגור"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "קובץ הפלט הזה קיים. להחליף אותו במפורש?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "הסר דגימות שאינן בשימוש"
+    },
+    {
+      "key": "parts.add",
+      "text": "הוסף חלק"
+    },
+    {
+      "key": "parts.up",
+      "text": "זוז למעלה"
+    },
+    {
+      "key": "parts.down",
+      "text": "זז למטה"
+    },
+    {
+      "key": "parts.name",
+      "text": "שם חלק הליווי"
+    },
+    {
+      "key": "parts.role",
+      "text": "תפקיד הרמוניה וטרנספוזיציה"
+    },
+    {
+      "key": "parts.drums",
+      "text": "תופים / כלי הקשה"
+    },
+    {
+      "key": "parts.bass",
+      "text": "בס"
+    },
+    {
+      "key": "parts.chord",
+      "text": "ליווי אקורד"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Pad / Sustain"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "ביטוי / ארפג'יו"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "ליווי מלודי"
+    },
+    {
+      "key": "parts.applied",
+      "text": "החל שינוי חלק."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · שיא מדגם / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "לאחר גיינס, EQ ו-FX, לפני פיידרים. RMS: 300 אלפיות השנייה. שיא החזקה: 1.5 שניות. אדום: עומס יתר. לחץ כדי לאפס החזקה וקליפס."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "פתח רשימת השמעה..."
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "שמור רשימת השמעה"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "שמור רשימת השמעה בשם..."
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "השתמש ברשימת השמעה כתור"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "התחל רשימת השמעה"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "מעתיק את כל רשימת ההשמעה שנבחרה לתור אוטומטי חדש. רשימת ההשמעה נשמרת."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "מעתיק את כל רשימת ההשמעה לתור ומתחיל Automix. דורש לפחות שני כותרים, התקן שמע פעיל וחפיסות זמינות."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "מפעיל את תור המיקס האוטומטי. השתמש תחילה ב\"השתמש ברשימת השמעה כתור\" כדי להעתיק רשימת השמעה."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "מיקס אוטומטי לא יכול להתחיל: התור ריק. העתק רשימת השמעה או הוסף כותרות."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "המיקס האוטומטי לא יכול להתחיל: אין התקן פלט שמע פעיל. הפעל את מנוע השמע."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "מיקס אוטומטי לא יכול להתחיל: הפעל תחילה את מצב DJ."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "האוטומיקס עדיין לא יכול להתחיל: אפקטי הסיפון מתכוננים. המתן קצר ונסה שוב."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix כבר פועל. עצור לפני תחילת ריצה חדשה."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix נסגר. ריצה חדשה לא יכולה להתחיל כעת."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "סיפון עדיין נטען. המתן עד לסיום ההכנה."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "תיקיית קבצים נדרשת אינה מאושרת. בדוק את הרשאות הגישה."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "לא ניתן לטעון כותרת. בדוק את הנתיב, הזמינות ופורמט האודיו שלו."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "התור השתנה. עצור את Automix והפעל מחדש לפי הסדר הרצוי."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "אספקת השמע נתקעה. בדוק את המקור והתקן השמע, ולאחר מכן הפעל מחדש."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "תחילה בחר רשימת השמעה."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "רשימת השמעה אוטומטית צריכה לפחות שני כותרים. הוסף עוד כותרות."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "עצור את ההפעלה או השהיית Automix לפני החלפת התור שלו."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "כל הפלייליסט הועתק לתור לפי הסדר."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "רשימת השמעה הועתקה; התחלת מיקס אוטומטי מבוקשת."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "קובץ רשימת השמעה נשמר."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "קובץ רשימת השמעה נפתח. חפיסות והשמעה נשארים בשליטתך."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "לפלייליסט אין נתיב לקובץ"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "מעבד קובץ פלייליסט..."
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "לא ניתן לקרוא קובץ רשימת השמעה. בדוק את הנתיב והגישה."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "קובץ הפלייליסט לא חוקי או פגום. רשימת ההשמעה הנוכחית נשמרת."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "גרסת קובץ פלייליסט זו אינה נתמכת."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "הפלט קיים. אשר את ההחלפה במפורש או בחר שם אחר."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "הקובץ השמור השתנה מחוץ ל-OpenDAW. השתמש בשמירה בשם בשם אחר."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "נתוני DJ השתנו במהלך בקשת הקובץ. בדוק את הבחירה ונסה שוב."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "השתמש תחילה בשמירה בשם עבור רשימת השמעה זו."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "הגעת למגבלת הפלייליסט או הכותרות. רשימת השמעה יכולה להכיל עד 64 כותרים."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "תיקיית פלט או נתיב אינם זמינים. בחר תיקייה קיימת לכתיבה."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "ההתייחסות לפלט כמקור שמע ולא ידרוס."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "בקשת קובץ רשימת השמעה בוטלה."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "הבקשה לא הצליחה לסיים. בדוק את נתיב הקובץ ואת מצב ה-DJ הנוכחי."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "תור: כותרות {count}"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "המיקס האוטומטי מושהה: פלט השמע אינו זמין עוד. בדוק את המכשיר והפעל מחדש."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "המקור הנוכחי הופסק. Automix דועך לכותר הבא המאוחסן."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "לא ניתן היה להכין או להתחיל את המעבר. בדוק את החפיסות ואת גבולות הכותרות, ואז הפעל מחדש את Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "המארח הזה"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "הוסף מארח נוסף | מארח LAN IP | אושר באופן עצמאי SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "מארחים מחוברים / מצב רשת נמדד"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "LAN IP מארח"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "טביעת אצבע SHA-256 מאושרת באופן עצמאי על ידי המשתמש"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "כרטיס התאמה JSON ציבורי של המארח השני"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "העתק SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "העתקת צימוד JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "הדבק"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "הדבק JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "פתח קובץ התאמה..."
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "אמת אישור"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "מארח אמון..."
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "השוויתי את SHA-256 דרך ערוץ עצמאי ומהימן."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON ו-SHA-256 מאותה העברה אינם הוכחה עצמאית. השווה את SHA-256 ישירות על המארח השני או דרך ערוץ מהימן נפרד. יבוא לא נותן אמון."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "אישור מאומת. אשר את ההשוואה העצמאית SHA-256, ולאחר מכן סמוך על המארח."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "נתוני צימוד חורגים ממגבלת ה-12,288 בתים של UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON לא חוקי. בחר כרטיס זיווג ציבורי מסוג UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "גרסת פורמט צימוד לא נתמכת."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "תפקיד מארח שגוי. מאסטר דורש נתוני עובד; עובד דורש נתוני אב."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "רק שדות זיווג ציבוריים ותעודה ציבורית מותרים. אין לייבא מפתחות פרטיים או שדות לא ידועים."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "האישור, מזהה הצומת או SHA-256 אינם חוקיים או אינם תואמים. העתק שוב את כרטיס ההתאמה הציבורי על המארח השני."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "אשר תחילה במפורש את ההשוואה העצמאית של SHA-256."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "SHA-256 שאושר באופן עצמאי אינו תואם לאישור."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "הזן את כתובת ה-LAN IPv4 של המארח הפרטי המדויק."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "לא ניתן להוסיף את מזהה הצומת הזה כמארח אחר."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "המארח כבר מזווג, כתובת IP כפולה או מגבלת מארח הגיעו."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "אשר את אמון המארח באופן מקומי"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "אמון"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "בטל"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "נתוני צימוד, תפקיד או הרשאות השתנו. אמת ואשר שוב."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "המארח נשמר לאחר אישור מקומי. אפשר את החיבור בנפרד."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "אישור המארח הציבורי הנוכחי אינו מוכן או אינו חוקי."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 הועתק."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "התאמה ציבורית JSON הועתק."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 חייב להכיל בדיוק 64 תווים הקסדצימליים לאחר חיתוך."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 הודבק. עדיין נדרשת השוואה עצמאית."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "תצוגה מקדימה: {name} | מזהה צומת: {id} | תפקיד: {role} | מערכת הפעלה: {os}\n טביעת אצבע של אישור מחושבת מ-JSON:\n{hash}\n הצעת כתובת לא מאומתת: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "לא ניתן היה לפתוח קובץ json מקומי ציבורי לקריאה."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "הלוח ריק או לא זמין. נסה שוב או השתמש בקובץ התאמה."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "זיווג"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "מארחים ועבודות"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "הוסף את ה-IP שנבחר לרשימת ההיתרים..."
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "אפשר IP עמית מדויק באופן מקומי"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "הוסף רק את ה-IP הפרטי הזה שניתן להגיע אליו ישירות בתור /32. זה לא משנה כלל חומת אש ואינו מאפשר את המארח."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "אפשר את ה-IP הזה"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "נדרשים כתובת LAN פרטית הנגישה ישירות וחדר ברשימת ההיתרים."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "התצורה שונתה או עדכון בהמתנה. סקור את המצב הנוכחי ונסה שוב."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "אימות ויישום אטומי של השינוי."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "המארח נשמר; עדיין אסור להשתמש ב-IP. אפשר את ה-IP המדויק באופן מקומי תחת מארחים ומשרות."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "עריכות עמיתים משמרות הפעלות TLS אחרות. עריכות רשת גלובליות עשויות להפעיל מחדש הפעלות."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP חסום על ידי רשימת ההיתרים או נתיב LAN ישיר"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "בחר עובד מחובר ותואם."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "שמור קובץ התאמה..."
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "נשמר קובץ הצימוד הציבורי: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "לא ניתן לשמור בבטחה את קובץ ההתאמה. בחר תיקיה לכתיבה וקובץ ‎.json; קבצים קיימים דורשים אישור החלפה."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "להחליף קובץ התאמה?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "הקובץ \"{name}\" כבר קיים. להחליף אותו בכרטיס ההתאמה הציבורי הנוכחי?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "החלף"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "תפקיד המארח שאושר או כרטיס ההתאמה הציבורי השתנה. פתח שוב את תיבת הדו-שיח 'שמירה'."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ אשכול"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "מסלול מארח אשכול"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "בחר עובד"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "בחר אוטומטית"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "הפעל באופן מקומי"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "עובד"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "מחובר"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "לא מקוון"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "עובד לא זמין. ההקצאה שנשמרה נשמרת. בחר עובד אחר או הפעל באופן מקומי באופן מפורש."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "ניתוח קבצי מקור לא מקוון"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "נתח קובץ מקור באופן מקומי"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "עיבוד פרויקט נשמר במצב לא מקוון..."
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "מצב תפקיד"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "מארחים ועבודות פתוחות"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "בחר מארח אשכול למשימות לא מקוונות..."
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "אין הקצאת מארח - מקומי"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "עדיין אין משרות לא מקוונות. לחץ לחיצה ימנית כדי לבדוק את כל העבודות."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "שגיאה"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "סגור"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "משרות לא מקוונות ניתן להגיש רק על ידי המאסטר המקומי או במצב עצמאי."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "המסלול המארח כבר לא שייך לפרויקט הנוכחי."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "עבודת C2 נדחתה. בדוק עובד, תפקיד, משאבים או תור."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "תוצאת C2 אומתה. ניתוח מכסה את קובץ המקור המלא; הקליפ והמקור נשארים ללא שינוי."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "תוצאה היסטורית: הקליפ השתנה או הוסר מאז ההגשה. אין אפליקציה אוטומטית."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "בתור"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "הכנה"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "העברה"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "פועל"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "הושלם"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "נכשל"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "בוטלה"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "עובד אבוד"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "היכולות בהמתנה"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "מאומת"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "הסנכרון מוכן"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "מחשוב אינו תואם"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "מסלול מאסטר אשכול"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "מסלול אמן עובדים"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "תת-תערובת מארח"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "הצע מסלול מאסטר מארח לקישור"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "קישור מסלול מאסטר מארח מוצע..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "השתמש בפרמטרים מאסטר; לשמור על המצב הקודם באופן מקומי."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "צור מסלול עובד חדש"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "ביטול קישור של פרמטרים (שמור נתונים)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "נתיב אוטומציה פתוח"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "כווץ רצועות ילדים"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "צבע המסלול"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "רמה משותפת: 0 dB = 1; הרווח מוחל בתת-תערובת העובד."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "נפח ואוטומציה מסונכרנים"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "סנכרון"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "התנגשות סנכרון - הטיוטה המקומית נשמרה"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "עובד מנותק - הנתונים נשמרו"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "קישור פרמטר לא פעיל"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "העובד אינו זמין או אינו תומך בקישור זה"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "העמית המחובר לא תומך ביכולת ה-Live/Render הנדרשת."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "קשירת רצועה זו אינה מאושרת עדיין. כריכה קיימת עוברת סנכרון; יש לקבל כריכה חדשה על העובד."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "מאסטר ועובד משתמשים בגרסאות שונות של מנוע שמע. התחל את אותה מהדורה build בשני המחשבים."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "הקישור חוקי, אך לא ניתן היה להתחיל בעיבוד אודיו של עובד. בדוק את התוספים ומקורות השמע של העובדים, ואז הפעל שוב את Live."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "הקישור השתנה - בחר שוב"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "מחוות שליטה מקומית פעילה - סנכרון ממתין"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "קישור פרמטר לא חוקי נדחה"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "זהות המארח השמורה אינה תואמת"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "לא זמין עבור תפקיד מארח זה"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "הגעת למגבלה של קישורי מארח במקביל"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "לא ניתן לשמור על קונפליקט - החלפה חסומה"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "הגעת למגבלת הגרסה - צור קישור חדש"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "מצב חי עדיין לא זמין"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "מצב עיבוד / לא מקוון"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "עיבוד לא מעודכן"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "רצועת MIDI/שמע משולבת"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "לחיצה כפולה: הצבע · גרירה: זמן/ערך · גרירה Shift: טווח · Ctrl/Cmd+C/X/V: העתק/גזור/הדבק"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "כבוי"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "בשידור חי"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "עיבוד"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "השמעת אשכול"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – לחיצה כפולה פותחת גליל פסנתר"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "אודיו"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "עיבוד לא מעודכן"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "עיבוד {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "חיץ חי {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "הפעלת אשכולות עדיין אינה זמינה עבור חיבור זה."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "העיבוד נכשל - השמע הקיים נשמר."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "מארח מרוחק-LAN-IP / SHA-256 מאישור (לא הוכחה עצמאית)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "טביעת אצבע SHA-256 מחושבת מאישור"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "בחר ממשק LAN פיזי זמין עם כתובת ה-IPv4 הנוכחית שלו לפני הייצוא."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "אין מסלול ישיר ל-IP של עמית זה דרך ממשק LAN פיזי מקומי. בדוק את ה-IP של העמיתים והרשת המקומית."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "ערך Peer-IP/CIDR קיים אינו חוקי. תקן את זה לפני הייבוא; הערכים הקיימים נשמרים."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "רשימת Peer-IP/CIDR מלאה. לא ניתן להוסיף את ההצעה /32 הנדרשת; הערכים הקיימים נשמרים."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP - ההרשאות חלות על הפעלת אפליקציה זו"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "אפשר מחיקה / השלכה / החלפה"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "הוסף תיקיה..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "פרויקטים יכולים לטעון את המכשירים/תוספים השמורים שלהם. יעדי קבצים חדשים חייבים להיות בתוך התיקיה שנבחרה. אין פקודות מעטפת."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "הרשאה לפעולות MCP הרסניות, כולל השלכת פרויקטים שלא נשמרו והחלפת קבצים קיימים."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "אישור תיקיה לגישה לפרויקט חיצוני ולקבצי MIDI"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "שקע ה-Unix המקומי מאזין רק עבור משתמש זה."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "הצינור עם השם המקומי מאזין עבור משתמש Windows זה."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "לקוח AI מתחיל את שרת ה-MCP; אין ניטור תהליכים קבוע.\nClients = מופעי שרת מקומיים פעילים לאחרונה, לא חיבור חי שנטען. \nשינויים בהרשאות מבטלים את חוזה החכירה והבקשה הישנה."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "משוב"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "מופעים במארח שנבחר | פרמטרים, אוטומציה והגדרות מוגדרות מראש של מצבים"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "שם מוגדר מראש"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "פותח את חלון הפלאגין המקורי במארח היעד. תמונות/קלט מרחוק דורשים אישור מפורש שם. השתמש בפקדי פרמטרים עבור renderers שאינם נתמכים."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "עדכון מארח/שיר מיושן. רענן משוב."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| בקרות פרמטר נשארות זמינות"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "גרסה מרחוק השתנתה. הטיוטה נשמרת כאן; טעינה מחדש מבטלת את זה במפורש."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "המארח השתנה במהלך הייבוא. הטיוטה נשמרת; טען מחדש משליך אותו."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "לא מקוון - לקריאה בלבד"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "ממתין למארח/אישור"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "פרויקט אשכול פתוח על המאסטר"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "שיר אשכול פתוח"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "שיר אשכול סגור"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "ישנם שינויים שלא נשמרו. כל משתתפי הפרויקט הבאים מתחלפים יחד:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "בטל שינויים והמשך"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "אשר את ההדחה עבור כל המשתתפים"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "אוטומטי עם אישור"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "מטלות שמורות שייכות לשיר. צימודים חדשים דורשים בחירה; אמון נשאר נפרד."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "בחר מטלה"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "אשר הקצאה"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "השיר השתנה במהלך הבחירה. בחר שוב את הצימוד."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "אוטומטי עבור מארחים מהימנים"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "אוטומטי עם אישור עבור תוספים חדשים"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "פתח חלון מרחוק באופן אוטומטי"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - בחר מארח"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "אין מארחי אשכול מורשים זמינים"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "סיום תהליך לא אושר"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "התבקש ביטול - אישור סיום"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "סריקה וטעינת תוספים הן פעולות עצמאיות."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "הצג/הסתיר אוטומציה מתחת לרצועה זו"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "אפשר למאסטר שנבחר ליצור כריכות אוטומטיות"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "בטל את כל הרשאות הכריכה האוטומטיות"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "כריכה אוטומטית לא מורשית: אפשר מקומית על עובד"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "לקריאה בלבד"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "אשר כל כתיבה"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "אישור קבוצות פעולה לכל מפגש לקוח"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "מסילות / הובלה"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / קליפים"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "מיקסר / אוטומציה"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "מכשירים / תוספים"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "אשכול"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "פרויקטים / קבצים"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "אשר קבוצות מסומנות עבור ההפעלה שנבחרה"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "אפשר לפעולה שנבחרה פעם אחת (60 שניות)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "דחה את הפעולה שנבחרה"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "חיבור MCP: לקריאה בלבד"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "חיבור MCP: נדרש הרשאת DAW"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| שנה מארח"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "לא מקוון: כריכה שמורה נשמרה"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "מארח נבחר: מחייב בהמתנה"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "מארח נבחר: אין אוטובוס עובדים"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "כריכות אוטומטיות חדשות מאושרות באופן מקומי"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "אוטומציה מאסטר"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "מחייב בהמתנה: קבל ידנית על עובד"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "קבוצות מורשות לכתוב"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "אין קבוצות כתיבה מורשות"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "מצב DAW:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "המארח אינו מורשה לגישה לאשכול"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "כריכה סותרת: ביקורת על העובד"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "אפשר שליטה מלאה באמצעות MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "התחבר אוטומטית בעת האתחול"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "שחזור אוטומטי של כריכות אשכול שאושרו בעבר"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "שמור הרשאות"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "בטל הרשאות שמורות ונוכחיות"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "מענקים מתמשכים חלים על תוכניות מאומתות של משתמש זה במערכת ההפעלה. קבצי תוכנית שהשתנו דורשים מענק חדש. הרשאות המארח קשורות לזהות ה-TLS."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "בחר מאסטר או עובד מוצמד"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "אפשר שליטה מלאה ובחר תחילה קבוצות הרשאות."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "ההרשאות נשמרו באופן קבוע."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "לא נשמר: בחר לקוח מאומת שניתן לכתיבה או מארח מזווג."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "הרשאות נוכחיות ושמורה בוטלו. בקרת אשכול מנותקת; חיבור אוטומטי מושבת."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "ההרשאות הנוכחיות בוטלו; שמירה מתמשכת נכשלה. נסה שוב לפני הפעלה מחדש."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "זהות התוכנית אומתה"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "מענק מושב בלבד"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "נשמר: לקוחות {clients}, מארחי {peers}"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "מחובר"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "מנותק"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "זהות TLS מאומתת"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "לא מאומת"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP - מענקי הפעלה והרשאות שמורות"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "שחזר מענקים שמורים בעת הפעלה מחדש"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "הפעלת אפליקציה זו בלבד; עדיין לא נשמרו מענקים מתמשכים"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "מסונכרן"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "קשור לאשכול"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "עדיין אין כריכת אשכולות"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "הבעלים אושר: שער {version}, קבוצות הרשאות {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "הענק את כל חמש הקבוצות המוזיקליות עבור כריכת פועל. הרשאות הקובץ נשארות נפרדות."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "עריכת כלים וגופני סאונד"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "שמור במפורש עבור הלקוח או המארח שנבחרו. מאפשר מכשירים מקוטלגים והגדרות קבועות מראש כולל החלפה. נתיבים, התקנות ומחיקות של מערכת הקבצים שומרים על הגנה נפרדת."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "תצוגה זו אינה מכילה רצועות. הוסף רצועת שמע או MIDI."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "לעובד הזה אין מסלולים במצב הפרויקט המאושר. הבית מציג את הסידור הראשי; מסלול מארח אשכול הוא כריכה נפרדת."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "מצב העובד נטען או לא אושר. בדוק את מצב החיבור וההרשאה למעלה."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "תצוגת עובד: מצב פרויקט מאושר של מארח זה. בית: סידור מאסטר מקומי. מסלול מארח אשכול: הקרנה של כריכה מאושרת במאסטר."
+    },
+    {
+      "key": "language.search",
+      "text": "חפש שפות לפי שם או מיקום"
+    },
+    {
+      "key": "language.none",
+      "text": "אין שפה תואמת"
+    },
+    {
+      "key": "language.count",
+      "text": "שפות מותקנות {count}"
+    },
+    {
+      "key": "language.local",
+      "text": "שפת התצוגה היא מקומית להתקנה זו, כולל תצוגות מרוחקות."
+    },
+    {
+      "key": "about.title",
+      "text": "אודות OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "תחנת עבודה דיגיטלית מבוזרת"
+    },
+    {
+      "key": "about.version",
+      "text": "גרסת המוצר"
+    },
+    {
+      "key": "about.build",
+      "text": "בניית פיתוח"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "לא מסופק מהמבנה הזה"
+    },
+    {
+      "key": "about.platform",
+      "text": "פלטפורמה"
+    },
+    {
+      "key": "about.languages",
+      "text": "שפות זמינות"
+    },
+    {
+      "key": "about.features",
+      "text": "צור, סדר והתחבר"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "הפקת אודיו ו-MIDI עם מעבד ורול פסנתר"
+    },
+    {
+      "key": "about.mixer",
+      "text": "מיקסר, אוטומציה של מסלול ואוטומציה מאסטר"
+    },
+    {
+      "key": "about.instruments",
+      "text": "מכשירים ואפקטים VST3; SF2/SF3 SoundFonts"
+    },
+    {
+      "key": "about.cluster",
+      "text": "עיבוד מבוזר בין מארחי Windows, Linux ו-macOS"
+    },
+    {
+      "key": "about.remote",
+      "text": "שלט רחוק דו-כיווני עם הרשאות מפורשות של מארח יעד"
+    },
+    {
+      "key": "about.transport",
+      "text": "ממשק MCP, מטרונום, תחבורה וראש משחק ממורכז עוקבים אחריהם"
+    },
+    {
+      "key": "about.license_title",
+      "text": "רישיונות ותודות"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 או תנאים מסחריים. רישיונות רכיבים אינם מעניקים רישיון מחדש לפרויקט כולו. ראה את קבצי הרישיונות המצורפים."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). ההודעות המלאות מצורפות לחבילה."
+    },
+    {
+      "key": "about.copy",
+      "text": "העתקת גרסה ואבחון"
+    },
+    {
+      "key": "about.copied",
+      "text": "הועתקו גרסה ואבחון."
+    },
+    {
+      "key": "about.privacy",
+      "text": "אבחון מכיל מידע על מבנה, פלטפורמה ושפה בלבד."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "מטרונום"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "לחץ: מארח יעד"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "לחץ: מושתק"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "הפעל את הקליק בפלט האודיו של מארח היעד הזה. אין לחיצה או ייצוא ברשת. השתק מארחים אחרים בנפרד."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "מעקב פעיל"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "מעקב כבוי"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "המשך מעקב"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "מרכז את ראש המשחק. עוקבות אחר הפסקות ניווט ידניות; לחדש כאן."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "קצב הפרויקט"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "מפת טמפו פעילה בראש המשחק; קצב הבסיס נעול. ראה מידע על שיר MIDI."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "קצב בסיס פרויקט; אין מפת טמפו פעילה"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "מונה חתימות זמן"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "מכנה חתימת זמן"
+    },
+    {
+      "key": "transport.loop",
+      "text": "לולאה"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "הפעל או השבת לולאה"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = מיקום"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = מיקום"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT וחיפוש השתמש ב-Bar:Beat:Tick, עם 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "שניות"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "תיבה:פעימה:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "פורמט תצוגת זמן"
+    },
+    {
+      "key": "transport.playing",
+      "text": "מנגן"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "נעצר"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "מנוע אודיו סגור"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "מסונכרן"
+    },
+    {
+      "key": "transport.pending",
+      "text": "הפקודה בהמתנה"
+    },
+    {
+      "key": "transport.offline",
+      "text": "לא מקוון"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "קונפליקט"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "סנכרון מחדש"
+    },
+    {
+      "key": "remote.reload",
+      "text": "טען מחדש"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "הסדר"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "מכשירים"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "תצוגה מרחוק זו היא לקריאה בלבד."
+    },
+    {
+      "key": "menu.language",
+      "text": "שפה"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "חפש בכל השפות..."
+    },
+    {
+      "key": "view.groups",
+      "text": "קבוצות"
+    },
+    {
+      "key": "view.session",
+      "text": "סשן / סצנות"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "צור קבוצת תת-מיקס"
+    },
+    {
+      "key": "signal.menu",
+      "text": "אבחון אות MIDI ושמע"
+    },
+    {
+      "key": "signal.scope",
+      "text": "עותק לא מקוון. נתוני MIDI ושיוכי כלים אינם משתנים."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "קריאה בלבד|עריכת מוזיקה|הפקה|מותאם אישית"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "יצירת קבצים חדשים בתיקיות מאושרות"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "דריסת קובצי פרויקט קיימים"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "ביטול הרשאות הלקוח שנבחר"
+    },
+    {
+      "key": "signal.stages",
+      "text": "קלט MIDI|כלי נטען|הגדרה תקינה|MIDI עובד|שמע כלי|שמע מיקסר|שמע מאסטר|התקן שמע"
+    },
+    {
+      "key": "help.manual",
+      "text": "מדריך למשתמש"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "המדריך למשתמש לא נמצא.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "לא ניתן לפתוח את המדריך ביישום ברירת המחדל.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "המדריך בגרמנית חסר. המדריך באנגלית נפתח.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "זמן חוסר פעילות של הפעלת MCP (דקות)"
+    }
+  ]
+}

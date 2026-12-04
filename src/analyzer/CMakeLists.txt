@@ -1,0 +1,8 @@
+add_library(opendaw_audio_analysis STATIC AudioAnalysis.cpp)
+target_include_directories(opendaw_audio_analysis PUBLIC include ${PROJECT_SOURCE_DIR}/src/engine/include PRIVATE ../engine)
+target_link_libraries(opendaw_audio_analysis PUBLIC opendaw_model opendaw_instruments juce::juce_core PRIVATE opendaw_sample_formats)
+target_compile_definitions(opendaw_audio_analysis PUBLIC JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0 NOMINMAX=1)
+add_library(opendaw_analyzer STATIC MidiAnalysis.cpp AnalysisService.cpp AnalysisReport.cpp SignalReport.cpp)
+target_include_directories(opendaw_analyzer PUBLIC include PRIVATE ../engine)
+target_link_libraries(opendaw_analyzer PUBLIC opendaw_engine opendaw_audio_analysis juce::juce_core PRIVATE opendaw_sample_formats)
+target_compile_definitions(opendaw_analyzer PUBLIC JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0 NOMINMAX=1)

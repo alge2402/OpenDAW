@@ -1,0 +1,10 @@
+{
+  "name": "LAME",
+  "version": "4.0",
+  "source": "https://github.com/enzo1982/lame/releases/tag/RELEASE__4_0",
+  "archive_sha256": "2e1b562d915b1fb36b14437cd6739837ee9df2e550920312c6da00616ad4a4b3",
+  "directory": "lame-RELEASE__4_0",
+  "distribution": "Encoder library only; mpglib and frontend excluded",
+  "commit": "5a2d347159f9e6e441ee436407949e122ae802dc",
+  "upstream_files": 375
+}

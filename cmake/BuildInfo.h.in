@@ -1,0 +1,24 @@
+#pragma once
+namespace opendaw::build
+{
+inline constexpr const char* productVersion = "@OPENDAW_PRODUCT_VERSION@";
+inline constexpr const char* developmentBuild = "@OPENDAW_DEVELOPMENT_BUILD@";
+#if defined(_WIN32)
+inline constexpr const char* operatingSystem = "Windows";
+#elif defined(__APPLE__)
+inline constexpr const char* operatingSystem = "macOS";
+#elif defined(__linux__)
+inline constexpr const char* operatingSystem = "Linux";
+#else
+inline constexpr const char* operatingSystem = "Unknown";
+#endif
+#if defined(_M_ARM64) || defined(__aarch64__)
+inline constexpr const char* architecture = "arm64";
+#elif defined(_M_X64) || defined(__x86_64__)
+inline constexpr const char* architecture = "x64";
+#elif defined(_M_IX86) || defined(__i386__)
+inline constexpr const char* architecture = "x86";
+#else
+inline constexpr const char* architecture = "Unknown";
+#endif
+}

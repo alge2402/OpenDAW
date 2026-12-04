@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "zh-CN",
+  "nativeName": "简体中文",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "文件"
+    },
+    {
+      "key": "menu.edit",
+      "text": "编辑"
+    },
+    {
+      "key": "menu.view",
+      "text": "查看"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "曲目"
+    },
+    {
+      "key": "menu.clips",
+      "text": "剪辑"
+    },
+    {
+      "key": "menu.options",
+      "text": "选项"
+    },
+    {
+      "key": "menu.help",
+      "text": "帮助"
+    },
+    {
+      "key": "menu.mode",
+      "text": "模式"
+    },
+    {
+      "key": "language.title",
+      "text": "语言"
+    },
+    {
+      "key": "language.settings",
+      "text": "设置/语言..."
+    },
+    {
+      "key": "language.hint",
+      "text": "该语言立即应用并为该用户保存。"
+    },
+    {
+      "key": "language.saved",
+      "text": "语言已保存。"
+    },
+    {
+      "key": "language.error",
+      "text": "语言活跃；无法保存首选项。"
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} 的 {total} 消息"
+    },
+    {
+      "key": "common.open",
+      "text": "打开…"
+    },
+    {
+      "key": "common.save",
+      "text": "保存"
+    },
+    {
+      "key": "common.save_as",
+      "text": "另存为..."
+    },
+    {
+      "key": "common.cancel",
+      "text": "取消"
+    },
+    {
+      "key": "common.close",
+      "text": "关闭"
+    },
+    {
+      "key": "common.apply",
+      "text": "申请"
+    },
+    {
+      "key": "common.refresh",
+      "text": "刷新"
+    },
+    {
+      "key": "common.undo",
+      "text": "撤消"
+    },
+    {
+      "key": "common.redo",
+      "text": "重做"
+    },
+    {
+      "key": "common.delete",
+      "text": "删除"
+    },
+    {
+      "key": "common.add",
+      "text": "添加"
+    },
+    {
+      "key": "common.remove",
+      "text": "删除"
+    },
+    {
+      "key": "common.copy",
+      "text": "复制"
+    },
+    {
+      "key": "common.paste",
+      "text": "粘贴"
+    },
+    {
+      "key": "common.rename",
+      "text": "重命名"
+    },
+    {
+      "key": "common.name",
+      "text": "姓名"
+    },
+    {
+      "key": "common.title",
+      "text": "标题"
+    },
+    {
+      "key": "common.enabled",
+      "text": "开启"
+    },
+    {
+      "key": "common.disabled",
+      "text": "关闭"
+    },
+    {
+      "key": "common.none",
+      "text": "（无）"
+    },
+    {
+      "key": "common.automatic",
+      "text": "自动"
+    },
+    {
+      "key": "common.start",
+      "text": "开始"
+    },
+    {
+      "key": "common.stop",
+      "text": "停止"
+    },
+    {
+      "key": "common.reset",
+      "text": "重置"
+    },
+    {
+      "key": "common.settings",
+      "text": "设置"
+    },
+    {
+      "key": "common.preview",
+      "text": "预览"
+    },
+    {
+      "key": "common.load",
+      "text": "负载"
+    },
+    {
+      "key": "common.import",
+      "text": "导入"
+    },
+    {
+      "key": "common.export",
+      "text": "导出"
+    },
+    {
+      "key": "file.new",
+      "text": "新歌Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "打开…Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "保存 Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "导入 MIDI 文件..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "导出 SMF 类型 0..."
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "导出 SMF 类型 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "歌曲信息..."
+    },
+    {
+      "key": "file.export_audio",
+      "text": "导出音频..."
+    },
+    {
+      "key": "edit.undo",
+      "text": "撤消 Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "重做 Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "跟随播放指针"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "跟随播放头（暂停 - 恢复）"
+    },
+    {
+      "key": "view.margin",
+      "text": "跟随：右边距"
+    },
+    {
+      "key": "view.mixer",
+      "text": "表演混音器"
+    },
+    {
+      "key": "view.compact",
+      "text": "紧凑型搅拌机"
+    },
+    {
+      "key": "view.expanded",
+      "text": "扩展混合器"
+    },
+    {
+      "key": "view.automation",
+      "text": "编辑轨道自动化..."
+    },
+    {
+      "key": "view.workspace",
+      "text": "工作区"
+    },
+    {
+      "key": "view.classic",
+      "text": "经典"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "激活编曲播放"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "停止会话剪辑"
+    },
+    {
+      "key": "view.master",
+      "text": "编曲器中的主音轨"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "混合器可见"
+    },
+    {
+      "key": "view.piano",
+      "text": "打开钢琴卷帘"
+    },
+    {
+      "key": "view.back",
+      "text": "切换到工作区"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "创建音轨"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "创建 MIDI 轨道"
+    },
+    {
+      "key": "track.rename",
+      "text": "编辑曲目名称"
+    },
+    {
+      "key": "track.delete",
+      "text": "删除曲目"
+    },
+    {
+      "key": "clip.add",
+      "text": "创建 MIDI 剪辑"
+    },
+    {
+      "key": "clip.copy",
+      "text": "复制剪辑"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "复制剪辑 Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "删除剪辑"
+    },
+    {
+      "key": "clip.left",
+      "text": "向左移动一拍"
+    },
+    {
+      "key": "clip.right",
+      "text": "向右移动一拍"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "缩短一拍"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "延长一拍"
+    },
+    {
+      "key": "clip.independent",
+      "text": "使模式实例独立"
+    },
+    {
+      "key": "clip.link",
+      "text": "模式链接"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "选择所有笔记"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "选择所有注释 Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "复制注释Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "粘贴注释 Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "删除注释 Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "量化音符 Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "将音符调高一个半音"
+    },
+    {
+      "key": "piano.down",
+      "text": "将音符向下移调一个半音"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI 歌曲信息..."
+    },
+    {
+      "key": "midi.markers",
+      "text": "歌曲标记..."
+    },
+    {
+      "key": "audio.import",
+      "text": "导入音频文件..."
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "录制音频（计划中）"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "乐器/SoundFonts..."
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "编辑主插入效果"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 浏览器/扫描/仪器..."
+    },
+    {
+      "key": "options.audio",
+      "text": "音频设备..."
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP 和集群准备..."
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "系统诊断..."
+    },
+    {
+      "key": "help.about",
+      "text": "关于 OpenDAW..."
+    },
+    {
+      "key": "mixer.edit",
+      "text": "编辑..."
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "（无插槽）"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "插入（元数据）"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ/发送：计划中"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "将音量设置为 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "编曲器中的自动化"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "编辑插入元数据"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "重置剪辑/峰值保持"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "轨道颜色"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI 学习：音量"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI 学习：平移"
+    },
+    {
+      "key": "audio.output",
+      "text": "音频输出"
+    },
+    {
+      "key": "audio.input",
+      "text": "音频输入"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "输出通道"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "输入通道"
+    },
+    {
+      "key": "audio.rate",
+      "text": "采样率 (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "缓冲区（样本）"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "启动发动机"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "停止发动机"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "关闭（无输入）"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "键盘/DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "无硬件 MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "无法打开 MIDI 端口。选择音乐端口而不是 DAW 端口。"
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "已停止"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "和弦：--"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "伴奏演奏"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "同步开始就绪"
+    },
+    {
+      "key": "style.editor",
+      "text": "风格编辑器..."
+    },
+    {
+      "key": "style.root",
+      "text": "根"
+    },
+    {
+      "key": "style.third",
+      "text": "第三"
+    },
+    {
+      "key": "style.fifth",
+      "text": "第五"
+    },
+    {
+      "key": "style.seventh",
+      "text": "第七"
+    },
+    {
+      "key": "style.octave",
+      "text": "八度"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "半音阶"
+    },
+    {
+      "key": "style.bar",
+      "text": "酒吧"
+    },
+    {
+      "key": "style.own_part",
+      "text": "自己的部分"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "图案已复制"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "图案已编辑"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "预览开始"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "项目已更改：关闭并重新打开编辑器。"
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "正在等待音频引擎/图表。检查音频设置；停止取消。"
+    },
+    {
+      "key": "export.title",
+      "text": "音频导出 – Master Mix / Stems"
+    },
+    {
+      "key": "export.song",
+      "text": "整首歌曲"
+    },
+    {
+      "key": "export.between",
+      "text": "输入和输出之间"
+    },
+    {
+      "key": "export.range",
+      "text": "出口范围"
+    },
+    {
+      "key": "export.scope",
+      "text": "导出范围"
+    },
+    {
+      "key": "export.master",
+      "text": "预混液"
+    },
+    {
+      "key": "export.stems",
+      "text": "单独的轨道（主干）"
+    },
+    {
+      "key": "export.tail",
+      "text": "附加效果尾部（秒）"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC 压缩"
+    },
+    {
+      "key": "export.format",
+      "text": "音频格式"
+    },
+    {
+      "key": "export.channels",
+      "text": "导出渠道"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3（编码器丢失）"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "所有曲目"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "选定曲目"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "阀杆轨迹选择"
+    },
+    {
+      "key": "export.processing",
+      "text": "茎处理"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "文件扩展名与导出格式不匹配。"
+    },
+    {
+      "key": "export.exists",
+      "text": "目的地存在。选择新文件或文件夹名称。"
+    },
+    {
+      "key": "export.preparing",
+      "text": "正在准备导出..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "无歌曲名称"
+    },
+    {
+      "key": "export.select_first",
+      "text": "首先选择至少一个主干轨道。"
+    },
+    {
+      "key": "metadata.artist",
+      "text": "艺术家"
+    },
+    {
+      "key": "metadata.album",
+      "text": "专辑"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "类型"
+    },
+    {
+      "key": "metadata.year",
+      "text": "年份"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "评论"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "作曲家"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "版权所有"
+    },
+    {
+      "key": "transport.play",
+      "text": "播放"
+    },
+    {
+      "key": "transport.record",
+      "text": "录音"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "上一个标记"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "下一个标记"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "添加标记"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "无效输入/输出：小节：节拍：滴答声"
+    },
+    {
+      "key": "automation.volume",
+      "text": "音量"
+    },
+    {
+      "key": "automation.pan",
+      "text": "潘"
+    },
+    {
+      "key": "automation.read",
+      "text": "阅读"
+    },
+    {
+      "key": "automation.write",
+      "text": "写"
+    },
+    {
+      "key": "automation.off",
+      "text": "关闭"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "绕过"
+    },
+    {
+      "key": "fx.empty",
+      "text": "空"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "向上移动"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "下移"
+    },
+    {
+      "key": "fx.editor",
+      "text": "打开编辑器"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "扫描"
+    },
+    {
+      "key": "plugins.search",
+      "text": "搜索"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "仪器"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "供应商"
+    },
+    {
+      "key": "plugins.status",
+      "text": "状态"
+    },
+    {
+      "key": "plugins.path",
+      "text": "路径"
+    },
+    {
+      "key": "plugins.error",
+      "text": "错误"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "取消扫描"
+    },
+    {
+      "key": "common.new",
+      "text": "新"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "重复"
+    },
+    {
+      "key": "common.all",
+      "text": "全部"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "复制"
+    },
+    {
+      "key": "common.description",
+      "text": "说明"
+    },
+    {
+      "key": "common.category",
+      "text": "类别"
+    },
+    {
+      "key": "common.author",
+      "text": "作者"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "区域已启用"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ 区域"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "删除区域"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "学习拆分"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "手臂区"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "刷新 MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "最低音符（含）"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "最高音（含）"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "半音"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "最小速度"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "最大速度"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "固定速度"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "输入 0=全部"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "输出 0=匹配输入"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "分割 MIDI 音符"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "速度曲线"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "线性"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "软"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "硬"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "已修复"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "区域名称"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "仪器区（最多四个）"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "保持最后一个和弦"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "释放时停止"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "从简介开始"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "启用时同步开始"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "加载样式"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "样式文件..."
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "新伴奏曲目"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "风格节奏"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "记录性能"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "停止录制"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "提交 MIDI 剪辑"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "放弃拍摄"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "编辑样式..."
+    },
+    {
+      "key": "style.name",
+      "text": "风格名称"
+    },
+    {
+      "key": "style.section",
+      "text": "部分"
+    },
+    {
+      "key": "style.part",
+      "text": "伴奏部分"
+    },
+    {
+      "key": "style.bars",
+      "text": "酒吧"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI 通道"
+    },
+    {
+      "key": "style.register",
+      "text": "注册"
+    },
+    {
+      "key": "style.low",
+      "text": "最低音符"
+    },
+    {
+      "key": "style.high",
+      "text": "最高音符"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "目标体积"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "目标平移"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "目标仪器"
+    },
+    {
+      "key": "style.transition",
+      "text": "过渡"
+    },
+    {
+      "key": "style.next_section",
+      "text": "下一节"
+    },
+    {
+      "key": "style.grid",
+      "text": "网格"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "测试和弦"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "音符速度"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "倍频寄存器"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "半音阶 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "更改网格"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "谐波作用"
+    },
+    {
+      "key": "style.part_active",
+      "text": "部分已启用"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "明确允许半音阶音符"
+    },
+    {
+      "key": "style.listen",
+      "text": "试镜"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "应用风格节奏"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "自动（主要/结束）"
+    },
+    {
+      "key": "style.repeat",
+      "text": "重复部分"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "键盘 > 风格编辑器"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "风格格式"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "酒吧"
+    },
+    {
+      "key": "export.metadata",
+      "text": "编辑元数据..."
+    },
+    {
+      "key": "export.cover",
+      "text": "选择封面..."
+    },
+    {
+      "key": "export.start",
+      "text": "导出音频..."
+    },
+    {
+      "key": "export.cancel",
+      "text": "取消导出"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "近实时渲染（插件兼容性）"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "应用项目静音/独奏"
+    },
+    {
+      "key": "export.dry",
+      "text": "干：乐器/剪辑，无轨道或母带处理"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "轨道插入、混音器和自动化；无主控（默认）"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "每个 Stem 的轨道和母带处理"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "专辑艺术家"
+    },
+    {
+      "key": "metadata.date",
+      "text": "日期/年份"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "曲目编号"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "光盘编号"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "选择封面..."
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "取下盖子"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "标记列表"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "选择 = 区域"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "我的乐器预设"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "完全重新扫描全部"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "仅限收藏夹"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "作为仪器"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "插件已启用"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "扫描默认 + 保存的文件夹"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "文件夹..."
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "扫描路径"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "重新扫描条目"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "最喜欢的"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "加载/分配"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "打开编辑器"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "保存状态"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – 歌曲信息"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – 导出音频"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – 音频设备"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – 系统诊断"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "重命名"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "删除曲目"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "复制"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "删除剪辑"
+    },
+    {
+      "key": "arranger.input",
+      "text": "音频输入"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "曲目名称"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "手臂 MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "频道"
+    },
+    {
+      "key": "piano.snap",
+      "text": "快照"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "定量。"
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "夹子 + 条"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "控制器通道"
+    },
+    {
+      "key": "piano.title",
+      "text": "钢琴卷帘 – MIDI 音符编辑器"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "粘贴"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "删除"
+    },
+    {
+      "key": "style.double",
+      "text": "双图案"
+    },
+    {
+      "key": "style.quantize",
+      "text": "量化"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "设置鼓映射"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "表演鼓巷"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "导入 MIDI 剪辑"
+    },
+    {
+      "key": "style.source_note",
+      "text": "源注释 (GM)，0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "鼓 VSTi 中的目标音符，-1 = 关闭"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "播放"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "录音"
+    },
+    {
+      "key": "transport.meter",
+      "text": "仪表"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "插件自动化"
+    },
+    {
+      "key": "automation.values",
+      "text": "设定值"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "所有类型"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "仪器"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "效果"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "该频道没有插件"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "选择参数"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "查找插件：名称/供应商/类别"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "自定义 VST3 文件夹或单个 .vst3 文件"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "检查签名"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "使用缓存"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "已跳过"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "验证插件"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "保存注册表"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "确认扫描完成"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "已完成"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "已取消"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "准备好"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 准备请求"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 隔离预检"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 初始化已排队"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 创建并初始化插件"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 添加到音频图"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "已完成：音频图已发布"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "初始化窗口（同步）"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "窗口就绪"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "窗口初始化失败"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "窗口初始化已取消"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "和弦范围低"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "和弦范围高"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI 通道（0=全部）"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "伴奏音量"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "歌曲节奏"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – 乐器/SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW 风格编辑器"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "保存 OpenDAW 歌曲"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "打开 OpenDAW 歌曲"
+    },
+    {
+      "key": "export.headings",
+      "text": "范围/导出范围"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "插槽名称"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "标识符（元数据）"
+    },
+    {
+      "key": "error.none",
+      "text": "好的"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "节奏必须介于 20 到 400 BPM 之间。"
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "每批最多 64 个命令。"
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "结果缓冲区太小。"
+    },
+    {
+      "key": "error.invalidName",
+      "text": "名称：1–128 UTF-8 字节，无控制字符。"
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "米：分子 1–32；分母 1、2、4、8、16 或 32。"
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "未知轨道类型。"
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "未找到曲目。"
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "找不到剪辑。"
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI 剪辑需要 MIDI 轨道。"
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "无效的音乐位置。"
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "剪辑长度必须为正并适合时间线。"
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "超出项目大小限制。"
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "没有更多可用的对象 ID。"
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "没有什么可撤消的。"
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "无需重做。"
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "无效页：1–128 条；偏移量必须有效。"
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "歌曲已更改。刷新并重试。"
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "无法读取或写入项目文件。"
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "OpenDAW 项目格式错误或不一致。"
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "项目格式版本不受支持。"
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "内存不足；未应用命令。"
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "命令意外失败。"
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "音量：0–2，平移：-1–1，静音/独奏：0 或 1。"
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "自动化参数、时间或值无效。"
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "此时已存在自动化点。"
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "未找到自动化点。"
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "未找到效果元数据槽。"
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "无效注释：检查音高、时间、长度、速度和通道。"
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "在此剪辑中未找到注释。"
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "注释 ID 在批次中出现多次。"
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "量化网格超出有效范围。"
+    },
+    {
+      "key": "error.busy",
+      "text": "音频作业队列已满。"
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "音频导入需要音轨。"
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "音频文件无法解码。"
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "音频设备服务不可用。"
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "MIDI 事件无效。"
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "未找到 MIDI 事件。"
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "批量重复 MIDI 事件 ID。"
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "速度或节拍图无效。"
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "MIDI 文件损坏。"
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "不受支持的 MIDI 文件变体。"
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "目标 PPQ 会将音符四舍五入为零长度。"
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "未找到模式。"
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "找不到组。"
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "未找到声音插槽。"
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "未找到模式实例。"
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "图案/声音仍然被引用。首先删除引用。"
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "模式配置或声音分配无效。"
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "原子批处理中的重复步骤。"
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "未找到 SoundFont 参考。"
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont 正在使用中。使用正弦回退显式卸载。"
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "仪器或预设无效。"
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "未找到场景。"
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "场景、轨道分配或量化无效。"
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "启动被拒绝：队列已满或修订版本过时。"
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "VST3 描述或分配无效。"
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "未找到插件插槽。"
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "仅支持单声道/立体声主总线。"
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "插件参数需要稳定的 ID 和 0 到 1 之间的值。"
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "插件丢失、未准备好或主机不可用。"
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "插件状态太大或损坏。"
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "SF2/SF3 文件无效或不受支持。保留现有仪器。"
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont 超过 2 GiB 减去 1 字节。使用几家较小的银行。"
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "预设 ID 无效。"
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "未找到仪器预设。"
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "操作已取消。"
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 类 ID 不匹配。"
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "采样器预设已损坏或无效。"
+    },
+    {
+      "key": "error.unknown",
+      "text": "未知错误。"
+    },
+    {
+      "key": "style.library_search",
+      "text": "浏览样式库"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "无 MIDI 剪辑"
+    },
+    {
+      "key": "style.chord",
+      "text": "和弦"
+    },
+    {
+      "key": "menu.tools",
+      "text": "工具"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "音频和 MIDI 分析器..."
+    },
+    {
+      "key": "analyzer.title",
+      "text": "音频和 MIDI 分析仪/测量和音乐发现"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "分析音频"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "分析 MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "分析两者"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "音频文件..."
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON 报告..."
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "包括预混音"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "每个茎的主效果"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "单声道音高估计"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "设置音符范围"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "整首歌曲：曲目+母带"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "仅预混液"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "外部音频文件"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "自动估计密钥"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "轻微"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "专业"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "量化时序"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "人类计时"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "自由时间"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "时序容差（刻度）"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI 低/高"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "所有类别"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "等级"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "频率"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "和谐"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "仪器问题"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "提示"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "关卡历史记录"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "响度历史记录"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "频谱"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "立体声平衡"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "轨道选择：Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "准备好了。选择分析范围和选项。"
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "无法可靠测量"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "分析不会更改音符、乐器、自动化或混音参数。音乐发现是不确定的建议。"
+    },
+    {
+      "key": "fx.add",
+      "text": "添加FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "更换FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "申请"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "重新加载"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "紧凑/扩展"
+    },
+    {
+      "key": "common.active",
+      "text": "已启用"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "删除点"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "分析"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "分析 BPM..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "手动更正 BPM"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "手动设置 BPM"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "BPM 减半"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "双 BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "节奏"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "速度/音高模式"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "速度+音调"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "保留间距"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "节奏大师"
+    },
+    {
+      "key": "dj.sync",
+      "text": "同步"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "对齐节拍相位…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "这里"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "热提示"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "热指示 {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "循环"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "循环长度（节拍）"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "退出"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "量化"
+    },
+    {
+      "key": "dj.colour",
+      "text": "颜色"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "重命名热指示"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "估计：{bpm} BPM · 质量 {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "不确定：{bpm} BPM · 质量 {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "没有可靠的 BPM：分析或手动输入。"
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed 改变速度和音高。保持音调变化节奏，同时保持音调尽可能稳定 (75–150%)。"
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "无法保存 DJ 设置。检查 DJ 文件夹的写入权限。"
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "节奏/半/双候选：{values} BPM。质量衡量的是周期性，并不能保证音乐上正确的节奏。"
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "保留音高：速度 75–150%，输出 8–192 kHz。检查 BPM 和牌组值。"
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "该套牌遵循所选节奏大师的 BPM 和节拍阶段。需要正确的恒定节拍网格。"
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "将beatgrid 提前 10 毫秒"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "10 毫秒后移动beatgrid"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "将当前卡座位置设置为第一节拍"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "第一拍：{seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "单击可在当前位置设置热指示。右键单击提示菜单。"
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "单击以播放提示。右键单击可对其进行设置、删除、重命名或着色。"
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "在此设置提示"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "设置循环从当前卡座位置开始"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "设置循环结束并启用循环"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "当前牌组值无法执行此操作。"
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "甲板状态发生变化。再次打开动作。"
+    },
+    {
+      "key": "dj.deck",
+      "text": "甲板 {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "加载轨道..."
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "将音频加载到 Deck {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "加载 WAV、FLAC 或 MP3 文件"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "未加载曲目"
+    },
+    {
+      "key": "dj.pause",
+      "text": "暂停"
+    },
+    {
+      "key": "dj.gain",
+      "text": "增益"
+    },
+    {
+      "key": "dj.low",
+      "text": "低"
+    },
+    {
+      "key": "dj.mid",
+      "text": "中"
+    },
+    {
+      "key": "dj.high",
+      "text": "高"
+    },
+    {
+      "key": "dj.kill",
+      "text": "杀"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "时间窗口"
+    },
+    {
+      "key": "dj.overview",
+      "text": "波形概述"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "滚动波形"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "正在后台计算波形..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "波形尚不可用"
+    },
+    {
+      "key": "dj.loading",
+      "text": "正在准备曲目..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "音频文件无法加载或解码。"
+    },
+    {
+      "key": "dj.underrun",
+      "text": "检测到缓冲区欠载 — 检查音频性能。"
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "交叉渐变器 A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "主音量"
+    },
+    {
+      "key": "dj.curve",
+      "text": "交叉推子曲线"
+    },
+    {
+      "key": "dj.linear",
+      "text": "线性"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "等功率"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} 输出（DJ 主控 + 预听）"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "正在准备音频..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "返回 DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "两个独立的牌组。 DAW 播放头保持不变。单击要查找的波形。"
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "进入 DJ 模式之前停止 DAW 录音。"
+    },
+    {
+      "key": "dj.library",
+      "text": "音乐库"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "添加文件夹..."
+    },
+    {
+      "key": "dj.load_a",
+      "text": "装入甲板 A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "装入甲板 B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "持续时间"
+    },
+    {
+      "key": "dj.key",
+      "text": "钥匙（标签 *）"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "扫描·{count} 曲目"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} 轨迹 · * 未经验证的标签"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} 曲目 · 索引不完整"
+    },
+    {
+      "key": "dj.filter",
+      "text": "过滤器"
+    },
+    {
+      "key": "dj.delay",
+      "text": "延迟"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "混响"
+    },
+    {
+      "key": "dj.fx",
+      "text": "甲板效果"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "暂停两副牌以更改效果链。"
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "效果不可用 — 检查分配和延迟。"
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "正在准备效果..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "延迟补偿：{frames} 样本 · 每个效果最多 64 个控制"
+    },
+    {
+      "key": "dj.routing",
+      "text": "输出/MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "主输出"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "耳机输出"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "不可用"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "所有 MIDI 通道"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 禁用"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "反向"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "选择不同的可用立体声对。"
+    },
+    {
+      "key": "dj.device_required",
+      "text": "启动音频设备：设置→音频。"
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "独立提示需要至少四个活动输出。"
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "主对不可用：使用第一对。"
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "主控和提示使用单独的输出。"
+    },
+    {
+      "key": "dj.phones",
+      "text": "耳机"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "预听"
+    },
+    {
+      "key": "dj.cue",
+      "text": "提示"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "在"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "输出"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ 会议"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "录制混音…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "出口组合..."
+    },
+    {
+      "key": "dj.record_status",
+      "text": "录音：{seconds} s · {frames} 样本写入"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "文件操作：{percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ 文件操作失败。检查路径、权限和暂停的牌组。"
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "放弃未保存的 DJ 设置并加载选定的会话？"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "暂停两个牌组以保存或加载。"
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "截止"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "高通（0 = 低通）"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "湿混"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "延迟时间"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "反馈"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "房间面积"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "阻尼"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "音频..."
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "记录因错误而结束。检查 WAV 和音频设备。"
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ 会话有未保存的设置。丢弃并关闭？"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "丢弃并关闭"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "业务流程管理"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "调整窗格大小（箭头键）"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ 布局"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "性能"
+    },
+    {
+      "key": "dj4.library",
+      "text": "图书馆"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "混合"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "剪辑"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "净空"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "播放列表"
+    },
+    {
+      "key": "dj4.year",
+      "text": "年份"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "评级"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "评论"
+    },
+    {
+      "key": "dj4.path",
+      "text": "文件路径"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "分析状态"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "分析过滤器"
+    },
+    {
+      "key": "dj4.all",
+      "text": "所有曲目"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "已分析"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "不确定/待定"
+    },
+    {
+      "key": "dj4.new",
+      "text": "新播放列表"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "重复"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "自动混音"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "准备"
+    },
+    {
+      "key": "dj4.history",
+      "text": "历史"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "曲目收藏"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "添加到..."
+    },
+    {
+      "key": "dj4.up",
+      "text": "向上移动"
+    },
+    {
+      "key": "dj4.down",
+      "text": "下移"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – 副本"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "无法应用编辑"
+    },
+    {
+      "key": "dj4.start",
+      "text": "启动自动混音"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "停止自动混音"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "简历"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "跳过下一个"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "接管"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "过渡配置文件"
+    },
+    {
+      "key": "dj4.length",
+      "text": "过渡长度"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "简单的淡入淡出"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "节奏比赛"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "尾奏 → 简介"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "循环转换"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "能源转型"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} 节拍"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "秒"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "比赛节奏"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "匹配能量"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "独立混音预览不可用"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "自动混音关闭"
+    },
+    {
+      "key": "dj4.running",
+      "text": "播放"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "预加载下一首曲目"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "过渡准备就绪"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "转变"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "自动混音已暂停"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "播放列表完成"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "自动混音需要注意"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "现在：{current} / 下一个：{next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "以 {point} s / {seconds} s / 置信度 {confidence}% / {progress}% 混合"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "安全标准淡入淡出"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "手动控制优先"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "手动占用甲板"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "第一有源滤芯的截止；在 FX 中添加过滤器"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "后 4 拍"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "前进4拍"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "播放下一个"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "可靠的音频分析不可用"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "不确定的beatgrid"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "节奏差异太大"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "已达到短轨道或混合点"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "同步、循环或拉伸未安全准备"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "曲目结束"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM 差异 {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "自动混音余量"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "编曲者"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "搅拌机"
+    },
+    {
+      "key": "view.combined",
+      "text": "编曲+混音"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "通道宽度"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "查看活动；无法保存首选项。"
+    },
+    {
+      "key": "piano.audition",
+      "text": "试镜"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "试镜行动..."
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "试镜速度"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "注意行高； Alt+鼠标滚轮"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "关于创作"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "运动中"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "关于选择"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "试镜不可用：检查音频和乐器。"
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "试听：首先释放延音。"
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "试听：此音符已在播放。"
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "试听：轨道被静音/独奏静音。"
+    },
+    {
+      "key": "sf.editor",
+      "text": "声音字体编辑器"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont 编辑器..."
+    },
+    {
+      "key": "sf.export",
+      "text": "出口SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "检查 SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "返回编辑"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "准备预览"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI 到 SoundFont 预览"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "仪器和区域"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "预设"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2检查"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "仪器"
+    },
+    {
+      "key": "sf.sample",
+      "text": "样本"
+    },
+    {
+      "key": "sf.preset",
+      "text": "预设"
+    },
+    {
+      "key": "sf.bank",
+      "text": "银行 (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI 程序 (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "根键（MIDI）"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "调音（半音）"
+    },
+    {
+      "key": "sf.fine",
+      "text": "微调（分）"
+    },
+    {
+      "key": "sf.gain",
+      "text": "增益（分贝）"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "示例开始"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "样品结束"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "循环开始"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "循环结束"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "延迟（毫秒）"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "攻击（毫秒）"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "保持（毫秒）"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "衰减（毫秒）"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "维持衰减 (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "释放（毫秒）"
+    },
+    {
+      "key": "sf.loop",
+      "text": "循环模式"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "连续"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "直到按键释放"
+    },
+    {
+      "key": "sf.generators",
+      "text": "附加 SF2 发生器（数量=值；……）"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "采用本机单位的 SF2 参数，例如过滤器8=12000；共振9=40。无效或重复的条目将被拒绝。"
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "生成器无效：使用 number=value;。"
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "导入样品..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "无可用样品"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "嵌入PCM；原件保持不变。"
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "按住 Ctrl 键并单击选择多个乐器并应用。 MIDI 程序是从零开始的。 Bank 128 是 GM 打击乐库。每个预设都需要一个独特的库/程序对。"
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "按住 Ctrl 键单击：为此预设选择多个乐器。"
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "SoundFont 编辑项目有未保存的更改。"
+    },
+    {
+      "key": "sf.discard",
+      "text": "放弃更改"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "编辑同时换了。请再试一次。"
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 检查：只读"
+    },
+    {
+      "key": "sf.working",
+      "text": "正在准备 SoundFont..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont 预览就绪"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont 编辑项目"
+    },
+    {
+      "key": "sf.error",
+      "text": "通知"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "SoundFont 编辑项目未保存。取消返回并保存在 SoundFont 编辑器中，或在关闭时放弃其更改。"
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "丢弃并关闭"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "此输出文件存在。明确替换它？"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "删除未使用的样本"
+    },
+    {
+      "key": "parts.add",
+      "text": "添加部分"
+    },
+    {
+      "key": "parts.up",
+      "text": "向上移动"
+    },
+    {
+      "key": "parts.down",
+      "text": "下移"
+    },
+    {
+      "key": "parts.name",
+      "text": "伴奏声部名称"
+    },
+    {
+      "key": "parts.role",
+      "text": "和声与换位作用"
+    },
+    {
+      "key": "parts.drums",
+      "text": "鼓/打击乐"
+    },
+    {
+      "key": "parts.bass",
+      "text": "低音"
+    },
+    {
+      "key": "parts.chord",
+      "text": "和弦伴奏"
+    },
+    {
+      "key": "parts.pad",
+      "text": "垫/延音"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "乐句/琶音"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "旋律伴奏"
+    },
+    {
+      "key": "parts.applied",
+      "text": "应用了零件变更。"
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL·采样峰值/RMS·dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "增益、EQ 和 FX 之后，推子之前。有效值：300 毫秒。峰值保持：1.5 秒。红色：过载。单击可重置保持和剪辑。"
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "打开播放列表..."
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "保存播放列表"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "将播放列表另存为..."
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "使用播放列表作为队列"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "开始播放列表"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "将整个选定的播放列表复制到新的自动混音队列。播放列表被保留。"
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "将整个播放列表复制到队列并启动自动混音。需要至少两个标题、一个活动音频设备和可用的卡座。"
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "启动自动混音队列。首先使用“使用播放列表作为队列”来复制播放列表。"
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "自动混音无法启动：队列为空。复制播放列表或添加标题。"
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "自动混音无法启动：没有音频输出设备处于活动状态。启动音频引擎。"
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "自动混音无法启动：首先启用 DJ 模式。"
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "自动混音尚未启动：甲板效果正在准备。稍等片刻，然后重试。"
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "自动混音已在运行。在开始新的运行之前停止。"
+    },
+    {
+      "key": "dj5.closing",
+      "text": "自动混音正在关闭。现在无法开始新的运行。"
+    },
+    {
+      "key": "dj5.loading",
+      "text": "一副牌仍在加载中。等待准备完成。"
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "所需的文件夹未获批准。检查访问权限。"
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "无法加载标题。检查其路径、可用性和音频格式。"
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "队列已更改。停止自动混音并以所需的顺序重新启动。"
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "音频传输停止。检查源和音频设备，然后重新启动。"
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "首先选择一个播放列表。"
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "播放列表自动混音需要至少两个标题。添加更多标题。"
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "在替换其队列之前停止正在运行或暂停的自动混音。"
+    },
+    {
+      "key": "dj5.queued",
+      "text": "整个播放列表已按顺序复制到队列中。"
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "播放列表已复制；已请求自动混音启动。"
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "播放列表文件已保存。"
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "播放列表文件已打开。转盘和播放仍由您控制。"
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "播放列表没有文件路径"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "正在处理播放列表文件..."
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "无法读取播放列表文件。检查路径和访问。"
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "播放列表文件无效或已损坏。当前播放列表将被保留。"
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "不支持此播放列表文件版本。"
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "输出存在。明确确认替换或选择其他名称。"
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "保存的文件在 OpenDAW 外部发生更改。使用另存为名称。"
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ 数据在文件请求期间发生更改。检查选择并重试。"
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "首先对此播放列表使用“另存为”。"
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "达到播放列表或标题限制。一个播放列表最多可以包含 64 个标题。"
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "输出文件夹或路径不可用。选择现有的可写文件夹。"
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "输出被引用为音频源并且不会被覆盖。"
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "播放列表文件请求已取消。"
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "请求无法完成。检查文件路径和当前 DJ 状态。"
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "队列：{count} 标题"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "自动混音已暂停：音频输出不再可用。检查设备并重新启动。"
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "电流源被中断。自动混音正在淡入缓冲的下一个标题。"
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "无法准备或开始转换。检查转盘和标题边界，然后重新启动自动混音。"
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "本主机"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "添加另一台主机 |主机局域网IP |独立确认的 SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "连接的主机/测量的网络状态"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "主机 LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "用户独立确认的SHA-256指纹"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "对方主机的公共JSON配对卡"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "复制 SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "复制配对 JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "粘贴"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "粘贴 JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "打开配对文件..."
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "验证证书"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "信任主机..."
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "我通过独立、可信的渠道比较了 SHA-256。"
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "来自同一传输的 JSON 和 SHA-256 不是独立的证明。直接在其他主机上或通过单独的可信通道比较 SHA-256。进口不给予信任。"
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "证书已验证。确认独立的 SHA-256 比较，然后信任主机。"
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "配对数据超出 12,288 UTF-8 字节限制。"
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON 无效。选择公共 UTF-8 配对卡。"
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "不支持的配对格式版本。"
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "主机角色错误。 master需要worker数据；工人需要主数据。"
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "仅允许公共配对字段和公共证书。不要导入私钥或未知字段。"
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "证书、节点 ID 或 SHA-256 无效或不匹配。在另一台主机上再次复制公共配对卡。"
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "首先明确确认独立 SHA-256 比较。"
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "独立确认 SHA-256 与证书不匹配。"
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "输入准确的专用主机 LAN IPv4 地址。"
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "该节点 ID 无法添加为其他主机。"
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "主机已配对、IP 地址重复或达到主机限制。"
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "确认本地主机信任"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "信任"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "取消"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "配对数据、角色或权限已更改。再次验证并确认。"
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "本地确认后主机已保存。单独启用连接。"
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "当前公共主机证书尚未准备好或无效。"
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 已复制。"
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "已复制公共配对 JSON。"
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "修剪后，SHA-256 必须恰好包含 64 个十六进制字符。"
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 已粘贴。仍然需要独立比较。"
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "预览：{name} |节点 ID：{id} |角色：{role} |操作系统：{os}\n根据 JSON 计算的证书指纹：\n{hash}\n未验证的地址建议：{address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "无法打开公共本地 .json 文件进行读取。"
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "剪贴板为空或不可用。再试一次或使用配对文件。"
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "配对"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "主机和作业"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "将选定的 IP 添加到白名单..."
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "允许本地精确的对等 IP"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "仅添加此可直接访问的私有 IP 作为 /32。这不会更改防火墙规则，也不会启用主机。"
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "允许该 IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "需要可直接访问的专用 LAN IP 和白名单中的房间。"
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "配置已更改或更新待定。查看当前状态并重试。"
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "验证并自动应用更改。"
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "主机已保存；目前还不允许IP。在主机和作业下允许本地的确切 IP。"
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "对等编辑会保留其他 TLS 会话。全局网络编辑可能会重新启动会话。"
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP 被白名单或直接 LAN 路由阻止"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "选择已连接、兼容的工作人员。"
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "保存配对文件..."
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "已保存公共配对文件：{path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "无法安全保存配对文件。选择一个可写文件夹和一个.json文件；现有文件需要覆盖确认。"
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "替换配对文件？"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "文件“{name}”已存在。换成现在的公共配对卡？"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "更换"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "已确认的主机角色或公共配对卡已更改。再次打开保存对话框。"
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ 集群"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "集群主机跟踪"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "选择工人"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "自动选择"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "本地运行"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "工人"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "已连接"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "离线"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "工作人员不可用。已保存的分配将被保留。选择另一个工作人员或显式在本地运行。"
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "离线源文件分析"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "本地分析源文件"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "离线渲染保存的项目..."
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "工作状态"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "打开主机和作业"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "为离线任务选择集群主机..."
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "无主机分配 – 本地"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "尚无离线作业。右键单击可检查所有作业。"
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "错误"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "关闭"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "离线作业只能由本地主站或独立模式提交。"
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "宿主轨道不再属于当前项目。"
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 作业被拒绝。检查工作人员、角色、资源或队列。"
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 结果已验证。分析覆盖完整的源文件；剪辑和原始保持不变。"
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "历史结果：剪辑自提交后已更改或被删除。没有自动申请。"
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "已排队"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "准备"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "转移"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "跑步"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "已完成"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "失败"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "已取消"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "工人失踪"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "功能待定"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "已验证"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "同步就绪"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "计算不兼容"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "集群主轨道"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "工人主轨道"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "主机子混音"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "提供主机主轨链接"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "链接提供的主机主音轨..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "使用主参数；本地保留之前的状态。"
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "创建新的工人主轨道"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "取消链接参数（保留数据）"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "开放自动化通道"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "折叠子轨道"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "轨道颜色"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "共享电平：0 dB = 1；增益应用于工作子混合。"
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "音量和自动化同步"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "正在同步"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "同步冲突 – 保留本地草稿"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "工作人员已断开连接 – 数据保留"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "参数链接无效"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "工作人员不可用或不支持此链接"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "连接的对等点不支持所需的实时/渲染功能。"
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "该曲目绑定尚未确认。正在同步现有绑定；工人必须接受新的绑定。"
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Master 和 Worker 使用不同的音频引擎修订版。在两台计算机上启动相同的版本。"
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "绑定有效，但工作音频处理无法启动。检查工作插件和音频源，然后再次启动 Live。"
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "链接已更改 – 再次选择"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "本地控制手势已激活 – 同步等待"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "无效参数链接被拒绝"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "保存的主机身份不匹配"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "此主机角色不可用"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "达到并发主机链接限制"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "无法保留冲突 – 覆盖被阻止"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "达到版本限制 – 创建新链接"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "实时模式尚不可用"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "渲染模式/离线"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "渲染已过时"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "组合 MIDI/音轨"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "双击：点·拖动：时间/值·Shift+拖动：范围·Ctrl/Cmd+C/X/V：复制/剪切/粘贴"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "关闭"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "直播"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "渲染"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "集群回放"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – 双击打开钢琴卷帘"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "音频"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "渲染已过时"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "渲染{progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "实时缓冲区 {milliseconds} 毫秒"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "此连接尚不支持集群播放。"
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "处理失败 – 保留现有音频。"
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "来自证书的远程主机-LAN-IP / SHA-256（非独立证明）"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "根据证书计算的 SHA-256 指纹"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "导出前选择可用的物理 LAN 接口及其当前 IPv4 地址。"
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "不存在通过本地物理 LAN 接口到达此对等 IP 的直接路由。检查对端IP和本地网络。"
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "现有对等 IP/CIDR 条目无效。导入前更正；现有条目将被保留。"
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "对等 IP/CIDR 列表已满。无法添加所需的/32建议；现有条目将被保留。"
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI/MCP - 权限适用于此应用程序会话"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "允许删除/丢弃/覆盖"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "添加文件夹..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "项目可以加载其保存的乐器/插件。新文件目标必须位于所选文件夹内。没有 shell 命令。"
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "允许进行破坏性 MCP 操作，包括丢弃未保存的项目和覆盖现有文件。"
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "授权文件夹用于外部项目和 MIDI 文件访问"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "本地 Unix 套接字仅侦听此用户。"
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "本地命名管道侦听此 Windows 用户。"
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI客户端启动MCP服务器；没有永久进程监视器。\nClients = 最近活动的本地服务器实例，不是声明的实时连接。\n权限更改撤销写租约和旧请求纪元。"
+    },
+    {
+      "key": "remote.feedback",
+      "text": "反馈"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "所选主机上的实例 |参数、自动化和状态预设"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "状态预设名称"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "打开目标主机上的本机插件窗口。远程图像/输入需要那里的明确许可。对不支持的渲染器使用参数控件。"
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "主机/歌曲版本已过时。刷新反馈。"
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "|参数控制仍然可用"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "远程修订已更改。草案保留在这里；重新加载明确丢弃它。"
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "主机在导入期间发生更改。草案被保留；重新加载会丢弃它。"
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "离线 - 只读"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "等待主持人/批准"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "在master上打开集群项目"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "疏散星团之歌"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "关闭簇歌"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "有未保存的更改。以下所有项目参与者一起切换："
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "放弃更改并继续"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "确认所有参与者放弃"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "自动并确认"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "已保存的作业属于该歌曲。新联轴器需要选择；信任仍然是分开的。"
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "选择作业"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "确认分配"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "歌曲在选择过程中发生了变化。再次选择联轴器。"
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "对于受信任的主机自动"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "自动确认新插件"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "自动打开远程窗口"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "主控 - 选择主机"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "没有可用的授权集群主机"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "进程终止未确认"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "请求取消 - 确认终止"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "扫描和插件加载是独立的操作。"
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "显示/隐藏该轨道下方的自动化"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "允许选定的主控创建自动绑定"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "撤销所有自动绑定权限"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "自动绑定未授权：允许在工作人员本地进行"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "只读"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "确认每次写入"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "为每个客户端会话授权操作组"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "轨道/运输"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI/剪辑"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "搅拌机/自动化"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "工具/插件"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "集群"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "项目/文件"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "为选定的会话授权选中的组"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "允许选择的操作一次（60 秒）"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "拒绝所选操作"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP 连接：只读"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP 连接：需要 DAW 授权"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "|更改主机"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "离线：保留已保存的绑定"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "所选主机：绑定待定"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "所选主机：无工作总线"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "本地授权的新自动绑定"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "掌握自动化"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "绑定待处理：在工作人员上手动接受"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "已授权写入组"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "没有授权写入组"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW 模式："
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "主机无权访问集群"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "冲突的约束：对工人的审查"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "允许通过 MCP 进行完全控制"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "启动时自动连接"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "自动恢复之前授权的集群绑定"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "保存权限"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "撤销已保存和当前的权限"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "持久授权适用于该操作系统用户的已验证程序。更改的程序文件需要新的授权。主机权限与 TLS 身份绑定。"
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "选择配对的master或worker"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "启用完全控制并首先选择权限组。"
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "权限已永久保存。"
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "未保存：选择经过验证的可写客户端或配对主机。"
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "当前和已保存的权限已撤销。集群控制断开；自动连接已禁用。"
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "当前权限已撤销；持久保存失败。重新启动之前重试。"
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "程序身份已验证"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "仅会话授予"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "已保存：{clients} 客户端、{peers} 主机"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "已连接"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "已断开连接"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS 身份已验证"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "未经过身份验证"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – 会话授予和保存的权限"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "重启时恢复保存的授权"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "仅限此应用程序会话；尚未保存持久补助金"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "已同步"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "簇绑定"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "尚未进行集群绑定"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "所有者已确认：网关 {version}，权限组 {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "授予所有五个音乐团体进行工人绑定。文件权限保持独立。"
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "编辑乐器和 SoundFonts"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "为选定的客户端或主机明确保存。允许编目乐器和预设，包括更换。文件系统路径、安装和删除保留单独的保护。"
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "该视图不包含轨道。添加音频或 MIDI 轨道。"
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "该工作人员在已确认的项目状态下没有任何轨迹。首页显示主人的安排；集群主机轨道是一个单独的绑定。"
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "工作线程状态正在加载或未确认。检查上面的连接和权限状态。"
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Worker 视图：已确认该主机的项目状态。住所：当地师傅安排。集群主机轨道：主节点中已确认绑定的投影。"
+    },
+    {
+      "key": "language.search",
+      "text": "按名称或区域设置搜索语言"
+    },
+    {
+      "key": "language.none",
+      "text": "没有匹配的语言"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} 安装的语言"
+    },
+    {
+      "key": "language.local",
+      "text": "显示语言是此安装的本地语言，包括远程视图。"
+    },
+    {
+      "key": "about.title",
+      "text": "关于 OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "分布式数字音频工作站"
+    },
+    {
+      "key": "about.version",
+      "text": "产品版本"
+    },
+    {
+      "key": "about.build",
+      "text": "开发构建"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "此版本不提供"
+    },
+    {
+      "key": "about.platform",
+      "text": "平台"
+    },
+    {
+      "key": "about.languages",
+      "text": "可用语言"
+    },
+    {
+      "key": "about.features",
+      "text": "创建、排列和连接"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "使用编曲器和钢琴卷帘进行音频和 MIDI 制作"
+    },
+    {
+      "key": "about.mixer",
+      "text": "混音器、轨道自动化和主自动化"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 乐器和效果器； SF2/SF3 声音字体"
+    },
+    {
+      "key": "about.cluster",
+      "text": "跨 Windows、Linux 和 macOS 主机的分布式处理"
+    },
+    {
+      "key": "about.remote",
+      "text": "具有明确目标主机权限的双向远程控制"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP 接口、节拍器、走带和居中播放头跟随"
+    },
+    {
+      "key": "about.license_title",
+      "text": "许可和致谢"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE：AGPLv3 或商业术语。组件许可证不会重新许可整个项目。请参阅捆绑的许可证文件。"
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). 完整声明随软件包提供。"
+    },
+    {
+      "key": "about.copy",
+      "text": "复制版本和诊断"
+    },
+    {
+      "key": "about.copied",
+      "text": "版本和诊断已复制。"
+    },
+    {
+      "key": "about.privacy",
+      "text": "诊断仅包含构建、平台和语言信息。"
+    },
+    {
+      "key": "transport.metronome",
+      "text": "节拍器"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "点击：目标主机"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "单击：静音"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "在此目标主机的音频输出处播放喀哒声。没有网络点击或导出。单独将其他主机静音。"
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "跟随开启"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "跟随关闭"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "恢复跟随"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "将播放头居中。接下来是手动导航暂停；在这里继续。"
+    },
+    {
+      "key": "transport.tempo",
+      "text": "节奏"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "项目节奏"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "速度图在播放头上处于活动状态；基本速度被锁定。查看 MIDI 歌曲信息。"
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "项目基本节奏；没有活动的节奏图"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "拍号分子"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "拍号分母"
+    },
+    {
+      "key": "transport.loop",
+      "text": "循环"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "启用或禁用循环"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = 位置"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = 位置"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT 和搜索使用 Bar:Beat:Tick，带 960 PPQ。"
+    },
+    {
+      "key": "transport.seconds",
+      "text": "秒"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "条：节拍：滴答声"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "时间显示格式"
+    },
+    {
+      "key": "transport.playing",
+      "text": "播放"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "已停止"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "音频引擎已关闭"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "已同步"
+    },
+    {
+      "key": "transport.pending",
+      "text": "命令待处理"
+    },
+    {
+      "key": "transport.offline",
+      "text": "离线"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "冲突"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "重新同步"
+    },
+    {
+      "key": "remote.reload",
+      "text": "重新加载"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "安排"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "仪器"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "该远程视图是只读的。"
+    },
+    {
+      "key": "menu.language",
+      "text": "语言"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "搜索所有语言..."
+    },
+    {
+      "key": "view.groups",
+      "text": "团体"
+    },
+    {
+      "key": "view.session",
+      "text": "会话/场景"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "创建子混音组"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI/音频信号诊断"
+    },
+    {
+      "key": "signal.scope",
+      "text": "离线副本。MIDI 数据和乐器分配保持不变。"
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "只读|音乐编辑|制作|自定义"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "在已批准的文件夹中创建新文件"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "覆盖现有项目文件"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "撤销所选客户端的权限"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI 输入|乐器已加载|预设有效|MIDI 已处理|乐器音频|混音器音频|主控音频|音频设备"
+    },
+    {
+      "key": "help.manual",
+      "text": "用户手册"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "找不到用户手册。\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "无法用默认查看器打开用户手册。\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "缺少德语手册，已打开英语版。\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP 会话空闲超时（分钟）"
+    }
+  ]
+}

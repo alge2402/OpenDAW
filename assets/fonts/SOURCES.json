@@ -1,0 +1,116 @@
+[
+  {
+    "path": "assets/fonts/NotoSansArabic.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansarabic/NotoSansArabic%5Bwdth%2Cwght%5D.ttf",
+    "gitBlob": "f1d01edce4ebaedcbe9a06fc75fec07b304ec3df",
+    "sha256": "6ae1102ff9cec63d28a85f5c1db99efaa6cf1ea4eb2b7b9ed052f45358d42624",
+    "bytes": 194336,
+    "upstreamSha256": "63111b5b2e074dd48cc67692e0a2726d86ee94c1c37fe8598257b7b4e87e869e",
+    "derivation": {
+      "tool": "fonttools 4.55.8 varLib.instancer",
+      "axes": {
+        "wght": 400,
+        "wdth": 100
+      },
+      "purpose": "Static regular instance; consistent weight and native renderer support"
+    }
+  },
+  {
+    "path": "assets/fonts/NotoSansArabic-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansarabic/OFL.txt",
+    "gitBlob": "14c589f6384505ede3f8e52627d397513af3662d",
+    "sha256": "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96",
+    "bytes": 4382
+  },
+  {
+    "path": "assets/fonts/NotoSansHebrew.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanshebrew/NotoSansHebrew%5Bwdth%2Cwght%5D.ttf",
+    "gitBlob": "f31f73b8be8086692ff0156544f80975640e5a42",
+    "sha256": "bc409d11d68a37e8ba1b8e120ced0a950b1955c1495ce2f271241f2b8b8203c8",
+    "bytes": 47772,
+    "upstreamSha256": "7ef36a2c3593758cdb622e1bdef4f84523e92fbc3ccc667438dd80ff54c2de88",
+    "derivation": {
+      "tool": "fonttools 4.55.8 varLib.instancer",
+      "axes": {
+        "wght": 400,
+        "wdth": 100
+      },
+      "purpose": "Static regular instance; consistent weight and native renderer support"
+    }
+  },
+  {
+    "path": "assets/fonts/NotoSansHebrew-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanshebrew/OFL.txt",
+    "gitBlob": "56662b6243717dbe8acee6d87c3f0e795f9c4295",
+    "sha256": "9b9fe028b5ba74d231659a1bbaf0ed09b11e759d1ca6a070999e16d151616b47",
+    "bytes": 4382
+  },
+  {
+    "path": "assets/fonts/NotoSansDevanagari.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansdevanagari/NotoSansDevanagari%5Bwdth%2Cwght%5D.ttf",
+    "gitBlob": "163f04bddc5a96fc523e4080466cac5c588f6594",
+    "sha256": "8f0c14cb54d9308b888c136b47315cb6023afe356787672f54b1b6060b803154",
+    "bytes": 218236,
+    "upstreamSha256": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e",
+    "derivation": {
+      "tool": "fonttools 4.55.8 varLib.instancer",
+      "axes": {
+        "wght": 400,
+        "wdth": 100
+      },
+      "purpose": "Static regular instance; consistent weight and native renderer support"
+    }
+  },
+  {
+    "path": "assets/fonts/NotoSansDevanagari-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansdevanagari/OFL.txt",
+    "gitBlob": "cd2cc5c94b4151933eba6ee508e3975274d6fa07",
+    "sha256": "a216f6f8d85c7228093e0ee5e258d9d377e6671f68acb4db1930b29583d0f331",
+    "bytes": 4386
+  },
+  {
+    "path": "assets/fonts/NotoSansThai.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansthai/NotoSansThai%5Bwdth%2Cwght%5D.ttf",
+    "gitBlob": "34b48ab6f74867dbfce19410a2f452abef34e3ff",
+    "sha256": "59286d60fbbe1278e7fe638063a4fc364a7a767a6afaa46978b42ff1dc894df2",
+    "bytes": 47788,
+    "upstreamSha256": "5a1c559bb539583c8a1fd99d1c5b9491e5e14478c9cd2bd0970d5c3096cc9ef8",
+    "derivation": {
+      "tool": "fonttools 4.55.8 varLib.instancer",
+      "axes": {
+        "wght": 400,
+        "wdth": 100
+      },
+      "purpose": "Static regular instance; consistent weight and native renderer support"
+    }
+  },
+  {
+    "path": "assets/fonts/NotoSansThai-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansthai/OFL.txt",
+    "gitBlob": "7fa8dcb08ce4d2667b683ac4a8e79166e44e5277",
+    "sha256": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0",
+    "bytes": 4380
+  },
+  {
+    "path": "assets/fonts/NotoSansKR.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanskr/NotoSansKR%5Bwght%5D.ttf",
+    "gitBlob": "b386890ba945e1f39448a6b59f20c5d194f58808",
+    "sha256": "af08a35c86c3ff8bf817a05c715dfc06b608da9fcf7d8a31fd84977bbf7dbcd0",
+    "bytes": 6224884,
+    "upstreamSha256": "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252",
+    "derivation": {
+      "tool": "fonttools 4.55.8 varLib.instancer",
+      "axes": {
+        "wght": 400
+      },
+      "purpose": "Static regular instance; consistent weight and native renderer support"
+    }
+  },
+  {
+    "path": "assets/fonts/NotoSansKR-OFL.txt",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanskr/OFL.txt",
+    "gitBlob": "1c9f43281b8f216c5461fe9ac729afbade7724e4",
+    "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "bytes": 4388
+  }
+]

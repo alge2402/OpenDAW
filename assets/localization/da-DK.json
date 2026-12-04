@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "da-DK",
+  "nativeName": "Dansk",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Fil"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Rediger"
+    },
+    {
+      "key": "menu.view",
+      "text": "Se"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Spor"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klip"
+    },
+    {
+      "key": "menu.options",
+      "text": "Indstillinger"
+    },
+    {
+      "key": "menu.help",
+      "text": "Hjælp"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Tilstand"
+    },
+    {
+      "key": "language.title",
+      "text": "Sprog"
+    },
+    {
+      "key": "language.settings",
+      "text": "Indstillinger / Sprog..."
+    },
+    {
+      "key": "language.hint",
+      "text": "Sproget gælder med det samme og gemmes for denne bruger."
+    },
+    {
+      "key": "language.saved",
+      "text": "Sprog gemt."
+    },
+    {
+      "key": "language.error",
+      "text": "Sprog aktivt; præferencen kunne ikke gemmes."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} af {total}-meddelelser"
+    },
+    {
+      "key": "common.open",
+      "text": "Åben..."
+    },
+    {
+      "key": "common.save",
+      "text": "Gem"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Gem som..."
+    },
+    {
+      "key": "common.cancel",
+      "text": "Annuller"
+    },
+    {
+      "key": "common.close",
+      "text": "Luk"
+    },
+    {
+      "key": "common.apply",
+      "text": "Anvend"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Opdater"
+    },
+    {
+      "key": "common.undo",
+      "text": "Fortryd"
+    },
+    {
+      "key": "common.redo",
+      "text": "Gentag"
+    },
+    {
+      "key": "common.delete",
+      "text": "Slet"
+    },
+    {
+      "key": "common.add",
+      "text": "Tilføj"
+    },
+    {
+      "key": "common.remove",
+      "text": "Fjern"
+    },
+    {
+      "key": "common.copy",
+      "text": "Kopi"
+    },
+    {
+      "key": "common.paste",
+      "text": "Indsæt"
+    },
+    {
+      "key": "common.rename",
+      "text": "Omdøb"
+    },
+    {
+      "key": "common.name",
+      "text": "Navn"
+    },
+    {
+      "key": "common.title",
+      "text": "Titel"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Til"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Fra"
+    },
+    {
+      "key": "common.none",
+      "text": "(ingen)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automatisk"
+    },
+    {
+      "key": "common.start",
+      "text": "Start"
+    },
+    {
+      "key": "common.stop",
+      "text": "Stop"
+    },
+    {
+      "key": "common.reset",
+      "text": "Nulstil"
+    },
+    {
+      "key": "common.settings",
+      "text": "Indstillinger"
+    },
+    {
+      "key": "common.preview",
+      "text": "Forhåndsvisning"
+    },
+    {
+      "key": "common.load",
+      "text": "Indlæs"
+    },
+    {
+      "key": "common.import",
+      "text": "Import"
+    },
+    {
+      "key": "common.export",
+      "text": "Eksport"
+    },
+    {
+      "key": "file.new",
+      "text": "Ny sang Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Åbn... Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Gem Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Importer MIDI-fil..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Eksporter SMF Type 0..."
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Eksporter SMF Type 1..."
+    },
+    {
+      "key": "file.metadata",
+      "text": "Sangoplysninger..."
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Eksporter lyd..."
+    },
+    {
+      "key": "edit.undo",
+      "text": "Fortryd Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Gentag Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Følg afspilningsmarkøren"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Følg Playhead (pause – genoptag)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Følg: højre margin"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Vis mixer"
+    },
+    {
+      "key": "view.compact",
+      "text": "Kompakt mixer"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Udvidet mixer"
+    },
+    {
+      "key": "view.automation",
+      "text": "Rediger sporautomatisering..."
+    },
+    {
+      "key": "view.workspace",
+      "text": "Arbejdsområde"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klassisk"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Aktiver Arranger-afspilning"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Stop sessionsklip"
+    },
+    {
+      "key": "view.master",
+      "text": "Master Track i Arrangør"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Mixer synlig"
+    },
+    {
+      "key": "view.piano",
+      "text": "Åben klaverrulle"
+    },
+    {
+      "key": "view.back",
+      "text": "Skift til arbejdsområde"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Opret lydspor"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Opret MIDI-spor"
+    },
+    {
+      "key": "track.rename",
+      "text": "Rediger spornavn"
+    },
+    {
+      "key": "track.delete",
+      "text": "Slet spor"
+    },
+    {
+      "key": "clip.add",
+      "text": "Opret MIDI-klip"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Kopi klip"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Kopi klip Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Slet klip"
+    },
+    {
+      "key": "clip.left",
+      "text": "Flyt et slag til venstre"
+    },
+    {
+      "key": "clip.right",
+      "text": "Flyt et slag til højre"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Forkort et slag"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Forlæng et slag"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Gør mønsterinstansen uafhængig"
+    },
+    {
+      "key": "clip.link",
+      "text": "Link til mønster"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Vælg alle noter"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Vælg alle noter Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Kopier noter Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Indsæt noter Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Slet Noter Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Kvantiser noter Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Transponer toner op en halvtone"
+    },
+    {
+      "key": "piano.down",
+      "text": "Transponer toner ned en halvtone"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI-sangoplysninger..."
+    },
+    {
+      "key": "midi.markers",
+      "text": "Sangmarkører..."
+    },
+    {
+      "key": "audio.import",
+      "text": "Importer lydfil..."
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Optag lyd (planlagt)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Instrumenter / SoundFonts..."
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Rediger masterindsættelseseffekter"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 Browser / Scan / Instrumenter..."
+    },
+    {
+      "key": "options.audio",
+      "text": "Lydenheder..."
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP og klyngeforberedelse..."
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Systemdiagnostik..."
+    },
+    {
+      "key": "help.about",
+      "text": "Om OpenDAW..."
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Rediger..."
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(ingen pladser)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Indsæt (metadata)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Sender: planlagt"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Indstil lydstyrken til 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automatisering i Arranger"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Rediger Indsæt metadata"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Nulstil klip / Peak Hold"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Sporfarve"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: Lydstyrke"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI-indlæring: panorering"
+    },
+    {
+      "key": "audio.output",
+      "text": "Lydudgang"
+    },
+    {
+      "key": "audio.input",
+      "text": "Lydindgang"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Udgangskanaler"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Indgangskanaler"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Samplefrekvens (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Buffer (prøver)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Start motoren"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Stop motor"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Fra (ingen input)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Tangenter / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Ingen hardware MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI-porten kunne ikke åbnes. Vælg den musikalske port i stedet for DAW-porten."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Stoppet"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akkord: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Akkompagnementsspil"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Synkroniseringsstart klar"
+    },
+    {
+      "key": "style.editor",
+      "text": "Style Editor..."
+    },
+    {
+      "key": "style.root",
+      "text": "Rod"
+    },
+    {
+      "key": "style.third",
+      "text": "Tredje"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Femte"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Syvende"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktav"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Kromatisk"
+    },
+    {
+      "key": "style.bar",
+      "text": "Takt"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Egen del"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Mønster kopieret"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Mønster redigeret"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Forhåndsvisning er startet"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Projekt ændret: luk og genåbn editoren."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Venter på lydmotoren/grafen. Tjek lydindstillinger; Stop annullerer."
+    },
+    {
+      "key": "export.title",
+      "text": "Lydeksport – Master Mix / Stems"
+    },
+    {
+      "key": "export.song",
+      "text": "Hele sangen"
+    },
+    {
+      "key": "export.between",
+      "text": "Mellem IN og OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Eksportområde"
+    },
+    {
+      "key": "export.scope",
+      "text": "Eksportomfang"
+    },
+    {
+      "key": "export.master",
+      "text": "Hovedmix"
+    },
+    {
+      "key": "export.stems",
+      "text": "Separate spor (stammer)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Yderligere effekthale (sekunder)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC-komprimering"
+    },
+    {
+      "key": "export.format",
+      "text": "Lydformat"
+    },
+    {
+      "key": "export.channels",
+      "text": "Eksportkanaler"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (Encoder mangler)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Alle spor"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Valgte spor"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Valg af stammespor"
+    },
+    {
+      "key": "export.processing",
+      "text": "Stængelbehandling"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Filtypenavnet matcher ikke eksportformatet."
+    },
+    {
+      "key": "export.exists",
+      "text": "Destinationen eksisterer. Vælg et nyt fil- eller mappenavn."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Forbereder eksport..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "Ingen sangtitel"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Vælg mindst et spindelspor først."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Kunstner"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Genre"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Årgang"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Kommentar"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Komponist"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Ophavsret"
+    },
+    {
+      "key": "transport.play",
+      "text": "Afspil"
+    },
+    {
+      "key": "transport.record",
+      "text": "Optag"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Forrige markør"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Næste markør"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Tilføj markør"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Ugyldig IN/OUT: Bar:Beat:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Volumen"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Læs"
+    },
+    {
+      "key": "automation.write",
+      "text": "Skriv"
+    },
+    {
+      "key": "automation.off",
+      "text": "Fra"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Bypass"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Tom"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Flyt op"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Flyt ned"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Åbn Editor"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Scan"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Søg"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Leverandør"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Status"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Sti"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Fejl"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Annuller scanning"
+    },
+    {
+      "key": "common.new",
+      "text": "Ny"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Duplikat"
+    },
+    {
+      "key": "common.all",
+      "text": "Alle"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Kopi"
+    },
+    {
+      "key": "common.description",
+      "text": "Beskrivelse"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategori"
+    },
+    {
+      "key": "common.author",
+      "text": "Forfatter"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zone aktiveret"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Zone"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Fjern zone"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Lær Split"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Armzone"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Opdater MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Laveste note (inklusive)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Højeste note (inklusive)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Halvtoner"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Minimum hastighed"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Maksimal hastighed"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Fast hastighed"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Indgang 0=Alle"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Output 0=Match input"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "MIDI-splitnode"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Hastighedskurve"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Lineær"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Blød"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Hårdt"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Rettet"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Zonenavn"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Instrumentzoner (op til fire)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Hold sidste akkord"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Stop ved frigivelse"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Start med intro"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Synkronisering starter, når den er aktiveret"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Indlæs stil"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Stilfil..."
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Nye akkompagnementsspor"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Stiltempo"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Optag præstation"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Stop optagelse"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Forpligt dig til MIDI-klip"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Kassér Tag"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Rediger stil..."
+    },
+    {
+      "key": "style.name",
+      "text": "Stilnavn"
+    },
+    {
+      "key": "style.section",
+      "text": "Afsnit"
+    },
+    {
+      "key": "style.part",
+      "text": "Akkompagnementsdel"
+    },
+    {
+      "key": "style.bars",
+      "text": "Søjler"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI-kanal"
+    },
+    {
+      "key": "style.register",
+      "text": "Toneleje"
+    },
+    {
+      "key": "style.low",
+      "text": "Laveste note"
+    },
+    {
+      "key": "style.high",
+      "text": "Højeste note"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Målvolumen"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Målpan"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Målinstrument"
+    },
+    {
+      "key": "style.transition",
+      "text": "Overgang"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Næste afsnit"
+    },
+    {
+      "key": "style.grid",
+      "text": "Gitter"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Testakkord"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Bemærk Hastighed"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktavregister"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Kromatisk 0-11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Skift gitter"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmonisk rolle"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Del aktiveret"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Tillad eksplicit kromatiske noter"
+    },
+    {
+      "key": "style.listen",
+      "text": "Prøvelytning"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Anvend stiltempo"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automatisk (Main / End)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Gentag afsnit"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Tangenter > Stileditor"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Stilformat"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Bar"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Rediger metadata..."
+    },
+    {
+      "key": "export.cover",
+      "text": "Vælg cover..."
+    },
+    {
+      "key": "export.start",
+      "text": "Eksporter lyd..."
+    },
+    {
+      "key": "export.cancel",
+      "text": "Annuller eksport"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Gengiv næsten realtid (plugin-kompatibilitet)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Anvend Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Tør: Instrument/klip, ingen spor eller masterbehandling"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Sporindsatser, mixer og automatisering; Ingen master (standard)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Spor- og masterbehandling pr. stamme"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Albumkunstner"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Dato/år"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Spornummer"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Disknummer"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Vælg cover..."
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Fjern låget"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Markørliste"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Valg = Region"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Forudindstillinger for mit instrument"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Scan alle fuldstændigt igen"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Kun favoritter"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Som instrument"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Plugin aktiveret"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Scan Standard + Gemte mapper"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Mappe..."
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Scanningssti"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Scan indtastning igen"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Favorit"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Indlæs / tildel"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Åbn Editor"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Gem tilstand"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Sanginformation"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Eksporter lyd"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – lydenheder"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Systemdiagnostik"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Omdøb"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Slet spor"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Kopi"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Slet klip"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Lydindgang"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Spornavn"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Tilkobling af MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanal"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Fastgør til gitter"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Kvant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klip + takt"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Controllerbaner"
+    },
+    {
+      "key": "piano.title",
+      "text": "Pianorulle – MIDI-nodeeditor"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Indsæt"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Slet"
+    },
+    {
+      "key": "style.double",
+      "text": "Dobbelt mønster"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kvantiser"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Sæt Tromle Mapping"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Vis Drum Lane"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Importer MIDI-klip"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Kildenote (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Målnote i tromle VSTi, -1 = Fra"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Afspil"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Optag"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Måler"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Plugin-automatisering"
+    },
+    {
+      "key": "automation.values",
+      "text": "Indstil værdier"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Alle typer"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Instrumenter"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Effekter"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Intet plugin på denne kanal"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Vælg parameter"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Find plugin: Navn / Leverandør / Kategori"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Brugerdefineret VST3-mappe eller enkelt .vst3-fil"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Tjek signatur"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Brug cache"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Sprang over"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Valider plugin"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Gem registreringsdatabasen"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Bekræft fuldførelse af scanning"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Udført"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Annulleret"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Klar"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Forbered anmodning"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Isoleret Preflight"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Initialisering i kø"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Opret og initialiser plugin"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Føj til lydgraf"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Udført: Audio Graph udgivet"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Initialiser vindue (synkron)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Vinduet er klar"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Vindueinitialisering mislykkedes"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Vindueinitialisering annulleret"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Akkordområde lavt"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Akkordområde højt"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI-kanal (0=alle)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Akkompagnementsvolumen"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Sangtempo"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Instrumenter / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW-stileditor"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Gem OpenDAW-sang"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Åbn OpenDAW-sang"
+    },
+    {
+      "key": "export.headings",
+      "text": "Område / Eksportomfang"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Slotsnavn"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identifikator (metadata)"
+    },
+    {
+      "key": "error.none",
+      "text": "OK"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempo skal være mellem 20 og 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Højst 64 kommandoer pr. batch."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Resultatbuffer for lille."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Navn: 1–128 UTF-8 bytes, ingen kontroltegn."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Måler: tæller 1–32; nævner 1, 2, 4, 8, 16 eller 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Ukendt sportype."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Sporet blev ikke fundet."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Klip ikke fundet."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI-klip kræver et MIDI-spor."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Ugyldig musikalsk position."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Kliplængden skal være positiv og passe til tidslinjen."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Projektstørrelsesgrænsen er overskredet."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Ikke flere objekt-id'er tilgængelige."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Intet at fortryde."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Intet at lave om."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Ugyldig side: 1-128 poster; offset skal være gyldigt."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Sang ændret. Opdater og prøv igen."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Kunne ikke læse eller skrive projektfilen."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Forkert eller inkonsekvent OpenDAW-projekt."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Ikke-understøttet projektformatversion."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Utilstrækkelig hukommelse; kommando blev ikke anvendt."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Kommando mislykkedes uventet."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Lydstyrke: 0–2, panorering: -1–1, mute/solo: 0 eller 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Ugyldig automatiseringsparameter, tid eller værdi."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Der findes allerede et automatiseringspunkt ved dette flueben."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Automatiseringspunktet blev ikke fundet."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Effektmetadataplads blev ikke fundet."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Ugyldig note: Kontroller tonehøjde, tid, længde, hastighed og kanal."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Bemærk ikke fundet i dette klip."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Et note-id forekommer mere end én gang i batchen."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kvantiseringsgitter uden for det gyldige område."
+    },
+    {
+      "key": "error.busy",
+      "text": "Lydjobkøen er fuld."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Lydimport kræver et lydspor."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Lydfil kunne ikke afkodes."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Lydenhedstjeneste er ikke tilgængelig."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Ugyldig MIDI-hændelse."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI-begivenhed blev ikke fundet."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Dupliker MIDI-hændelses-ID i batch."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Ugyldigt tempo eller meterkort."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Korrupt MIDI-fil."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Ikke-understøttet MIDI-filvariant."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Mål PPQ ville runde en seddel til nul længde."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Mønster blev ikke fundet."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Gruppen blev ikke fundet."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Lydplads blev ikke fundet."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Mønsterforekomst blev ikke fundet."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Der henvises stadig til mønster/lyd. Fjern referencer først."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Ugyldig mønsterkonfiguration eller lydtildeling."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Duplikattrin i atombatch."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont-reference blev ikke fundet."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont er i brug. Aflæs eksplicit med sinusfald."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Ugyldigt instrument eller forudindstilling."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Scene blev ikke fundet."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Ugyldig scene, sportildeling eller kvantisering."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Lancering afvist: kø fuld eller revision forældet."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Ugyldig VST3-beskrivelse eller -tildeling."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Plugin-slot blev ikke fundet."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Kun mono/stereo hovedbusser understøttes."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Plugin-parameter kræver et stabilt ID og en værdi fra 0 til 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Plugin mangler, ikke klar, eller værten er ikke tilgængelig."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Plugin-tilstanden er for stor eller korrupt."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Ugyldig eller ikke-understøttet SF2/SF3-fil. Eksisterende instrument bibeholdes."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont overstiger 2 GiB minus 1 byte. Brug flere mindre banker."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Ugyldigt forudindstillet ID."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Instrumentforudindstilling blev ikke fundet."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Operation annulleret."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 klasse-id stemmer ikke overens."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Sampler-forudindstillingen er korrupt eller ugyldig."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Ukendt fejl."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Gennemse stilbibliotek"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Intet MIDI-klip"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akkord"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Værktøjer"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Lyd- og MIDI-analysator..."
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Audio & MIDI Analyzer / Målinger og musikalske fund"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analyser lyd"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analyser MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analyser begge"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Lydfil..."
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON-rapport..."
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Inkluder Master Mix"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Mastereffekter pr. stilk"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofonisk tonehøjdeestimering"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Indstil noteområde"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Hele sangen: Spor + Master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Kun mastermix"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Ekstern lydfil"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Estimatnøgle automatisk"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Mindre"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Major"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Kvantiseret timing"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Menneskelig timing"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Fri timing"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Tidstolerance (flåter)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI lav / høj"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Alle kategorier"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Niveau"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frekvenser"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmoni"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Instrumentproblemer"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Tip"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Niveauhistorik"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Loudness historie"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Frekvensspektrum"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereobalance"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Sporvalg: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Klar. Vælg analyseområdet og mulighederne."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "ikke pålideligt målbar"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analyse ændrer ikke noter, instrumenter, automatisering eller blandingsparametre. Musikalske resultater er usikre forslag."
+    },
+    {
+      "key": "fx.add",
+      "text": "Tilføj FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Erstat FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Anvend"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Genindlæs"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Kompakt / udvidet"
+    },
+    {
+      "key": "common.active",
+      "text": "Aktiveret"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Slet punkt"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analyse"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Analyserer BPM..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Korriger BPM manuelt"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM indstillet manuelt"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Halver BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Dobbelt BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempo/pitch-tilstand"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Hastighed + tonehøjde"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Bevar tonehøjde"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempomester"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Synk"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Justering af beatfase..."
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Her"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Hot cues"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Hot cue {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Sløjfe"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Looplængde (slag)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Afslut"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Kvantiser"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Farve"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Omdøb hot cue"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Estimat: {bpm} BPM · Kvalitet {score} %"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Usikker: {bpm} BPM · Kvalitet {score} %"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Ingen pålidelig BPM: analyser eller indtast manuelt."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed ændrer tempo og tonehøjde. Bevar tonehøjdeskiftende tempo, mens tonehøjden holdes så stabil som muligt (75–150 %)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ-indstillinger kunne ikke gemmes. Tjek skriveadgang til DJ-mappen."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/halv/dobbelt kandidater: {values} BPM. Kvalitet måler periodicitet og garanterer ikke det musikalsk korrekte tempo."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Bevar tonehøjde: tempo 75–150 %, output 8–192 kHz. Tjek BPM og dækværdier."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Dette dæk følger den valgte tempomesters BPM og beatfase. Der kræves et korrekt konstant beatgrid."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Flyt beatgrid 10 ms tidligere"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Flyt beatgrid 10 ms senere"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Indstil den aktuelle dækposition som første slag"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Første slag: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Klik for at indstille en hot cue på den aktuelle position. Højreklik for at se cue-menuen."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Klik for at spille replikken. Højreklik for at indstille, slette, omdøbe eller farvelægge den."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Sæt kø her"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Indstil sløjfestart ved den aktuelle dækposition"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Indstil sløjfeende og aktiver sløjfe"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Denne handling er ikke tilgængelig med de aktuelle dækværdier."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Dæktilstanden ændrede sig. Åbn handlingen igen."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Dæk {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Indlæs spor..."
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Indlæs lyd i Deck {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Indlæs en WAV-, FLAC- eller MP3-fil"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Intet spor indlæst"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Pause"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Forstærkning"
+    },
+    {
+      "key": "dj.low",
+      "text": "Lav"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Midt"
+    },
+    {
+      "key": "dj.high",
+      "text": "Høj"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Dræb"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Tidsvindue"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Oversigt over kurveform"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Rullebølgeform"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Beregner bølgeform i baggrunden..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Kurveformen er ikke tilgængelig endnu"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Forbereder spor..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Lydfilen kunne ikke indlæses eller afkodes."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Bufferunderløb registreret — kontroller lydydeevne."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Hovedvolumen"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfader-kurve"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Lineær"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Lige kraft"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count}-udgange (DJ-master + forhåndslyt)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Forbereder lyd..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Vend tilbage til DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "To uafhængige dæk. DAW-afspilningshovedet forbliver uændret. Klik på en bølgeform for at søge."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Stop DAW-optagelsen, før du går ind i DJ-tilstand."
+    },
+    {
+      "key": "dj.library",
+      "text": "Musikbibliotek"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Tilføj mappe..."
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Indlæs i dæk A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Indlæs i dæk B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Varighed"
+    },
+    {
+      "key": "dj.key",
+      "text": "Nøgle (tag *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Scanning · {count} spor"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} spor · * uverificeret tag"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} spor · ufuldstændigt indeks"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filter"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Forsinkelse"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Rumklang"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Dækeffekter"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Sæt begge dæk på pause for at ændre effektkæden."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Effekt utilgængelig — tjek tildeling og latens."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Forbereder effekter..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Latenskompensation: {frames} prøver · op til 64 kontroller pr. effekt"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Udgange / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Masterudgange"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Hovedtelefonudgange"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Ikke tilgængelig"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Alle MIDI-kanaler"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 deaktiverer"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Omvendt retning"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Vælg distinkte tilgængelige stereopar."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Start lydenheden: Indstillinger → Lyd."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Uafhængig cue har brug for mindst fire aktive udgange."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Masterpar ikke tilgængelig: bruger det første par."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master og cue bruger separate udgange."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Hovedtelefoner"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Forhør"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Cue"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "UD"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ-session"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Optag mix..."
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Eksporter blanding..."
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Optagelse: {seconds} s · {frames} prøver skrevet"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Filhandling: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ-filbetjening mislykkedes. Tjek sti, tilladelser og dæk, der er sat på pause."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Vil du kassere ikke-gemte DJ-indstillinger og indlæse den valgte session?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Sæt begge dæk på pause for at gemme eller indlæse."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Afskæring"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Højpas (0 = lavpas)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Våd blanding"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Forsinkelsestid"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Feedback"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Rumstørrelse"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Dæmpning"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Lyd..."
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Optagelsen sluttede med en fejl. Tjek WAV og lydenheden."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ-sessionen har ikke-gemte indstillinger. Kassere og lukke?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Kassér og luk"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Tilpas rudestørrelse (piletaster)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ-layout"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Ydelse"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Bibliotek"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Bland"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Klipning"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Frihøjde"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Afspilningslister"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Årgang"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Bedømmelse"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Kommentar"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Filsti"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Analysetilstand"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analysefilter"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Alle spor"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analyseret"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Usikker / afventer"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Ny afspilningsliste"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Duplikat"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Fremstilling"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Historie"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Sporsamling"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Føj til..."
+    },
+    {
+      "key": "dj4.up",
+      "text": "Flyt op"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Flyt ned"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – kopi"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Kan ikke anvende redigering"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Start automatisk mix"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Stop automatisk mix"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Genoptag"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Spring over næste"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Tag over"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Overgangsprofil"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Overgangslængde"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Simpel fade"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → intro"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Sløjfeovergang"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Energiomstilling"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} slår"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Sekunder"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Matchtempo"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Match energi"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Uafhængig forhåndsvisning af blanding er ikke tilgængelig"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automix fra"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Spiller"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Forudindlæser næste spor"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Overgangs klar"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Overgang"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automix sat på pause"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Afspilningsliste færdig"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix kræver opmærksomhed"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Nu: {current} / Næste: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Bland ved {point} s / {seconds} s / konfidens {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Sikker standard fade"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Manuelle kontroller har prioritet"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Dæk manuelt optaget"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Afskæring af første aktive filterindsats; tilføje et filter i FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Tilbage 4 slag"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Fremad 4 slag"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Afspil næste"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Pålidelig lydanalyse er ikke tilgængelig"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Usikker beatgrid"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Tempoforskellen er for stor"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Kort spor eller mix-punkt allerede nået"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Synkronisering, sløjfe eller stræk ikke sikkert forberedt"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Spor afsluttet"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM forskel {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Automix frihøjde"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Arrangør"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Blander"
+    },
+    {
+      "key": "view.combined",
+      "text": "Arrangør + Mixer"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Kanalbredde"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Vis aktiv; præference kunne ikke gemmes."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Prøvelytning"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Audition handlinger..."
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Auditionshastighed"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Bemærk rækkehøjden; Alt + musehjul"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Ved oprettelse"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Ved bevægelse"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Ved valg"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Audition ikke tilgængelig: tjek lyd og instrument."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Audition: slip sustain først."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Audition: denne node spilles allerede."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Audition: spor dæmpet af mute/solo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont-editor"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont Editor..."
+    },
+    {
+      "key": "sf.export",
+      "text": "Eksporter SF2..."
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Undersøg SF2..."
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Vend tilbage til redigering"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Forbered forhåndsvisning"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "Forhåndsvisning af MIDI til SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Instrumenter og zoner"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Forudindstillinger"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 inspektion"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Prøve"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Forudindstillet"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Bank (0-128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI-program (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Rodnøgle (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Tuning (halvtoner)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Finjustering (cents)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Forstærkning (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Prøvestart"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Prøveslut"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Sløjfestart"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Sløjfeende"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Forsinkelse (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Angreb (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Holdetid (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Henfald (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Sustain dæmpning (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Frigivelse (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Sløjfetilstand"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Kontinuerlig"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Indtil nøglen slippes"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Yderligere SF2-generatorer (tal=værdi; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2-parametre i native enheder, f.eks. filter 8=12000; resonans 9=40. Ugyldige eller duplikerede poster afvises."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Ugyldig generator: brug tal=værdi;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Importer prøver..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Ingen tilgængelig prøve"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM indlejret; originalen forbliver uændret."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Vælg flere instrumenter med Ctrl-klik og anvend. MIDI-programmer er nul-baserede. Bank 128 er GM percussion bank. Hver forudindstilling har brug for et unikt bank/program-par."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-klik: vælg flere instrumenter til denne forudindstilling."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "SoundFont-redigeringsprojektet har ikke-gemte ændringer."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Kassér ændringer"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Redaktøren ændrede sig i mellemtiden. Prøv venligst igen."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2-inspektion: skrivebeskyttet"
+    },
+    {
+      "key": "sf.working",
+      "text": "Forbereder SoundFont..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont forhåndsvisning klar"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont-redigeringsprojekt"
+    },
+    {
+      "key": "sf.error",
+      "text": "Meddelelse"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "SoundFont-redigeringsprojektet er ikke gemt. Annuller for at vende tilbage og gemme i SoundFont-editoren, eller kasser dens ændringer, når du lukker."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Kassér og luk"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Denne outputfil findes. Vil du udtrykkeligt udskifte det?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Fjern ubrugte prøver"
+    },
+    {
+      "key": "parts.add",
+      "text": "Tilføj del"
+    },
+    {
+      "key": "parts.up",
+      "text": "Flyt op"
+    },
+    {
+      "key": "parts.down",
+      "text": "Flyt ned"
+    },
+    {
+      "key": "parts.name",
+      "text": "Akkompagnementets delnavn"
+    },
+    {
+      "key": "parts.role",
+      "text": "Harmoni og transponeringsrolle"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Trommer / percussion"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bas"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Akkompagnement"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Klangflade / fastholdelse"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Sætning / arpeggio"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melodisk akkompagnement"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Delændring anvendt."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Prøvespids / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Efter gain, EQ og FX, før fadere. RMS: 300 ms. Maksimal hold: 1,5 s. Rød: overbelastning. Klik for at nulstille hold og klip."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Åbn playliste..."
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Gem afspilningsliste"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Gem afspilningsliste som..."
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Brug afspilningsliste som kø"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Start afspilningsliste"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Kopierer hele den valgte afspilningsliste til en ny Automix-kø. Afspilningslisten er bevaret."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Kopierer hele afspilningslisten til køen og starter Automix. Kræver mindst to titler, en aktiv lydenhed og tilgængelige dæk."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Starter Automix-køen. Brug først \"Brug afspilningsliste som kø\" for at kopiere en afspilningsliste."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix kan ikke starte: køen er tom. Kopier en afspilningsliste eller tilføj titler."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix kan ikke starte: ingen lydudgangsenhed er aktiv. Start lydmotoren."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix kan ikke starte: Aktiver DJ-tilstand først."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix kan ikke starte endnu: Deck-effekter forberedes. Vent kort og prøv igen."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix kører allerede. Stop før du starter et nyt løb."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix lukker. En ny kørsel kan ikke starte nu."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Et dæk læsser stadig. Vent, indtil forberedelsen er færdig."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "En påkrævet filmappe er ikke godkendt. Tjek adgangstilladelser."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "En titel kunne ikke indlæses. Tjek dens sti, tilgængelighed og lydformat."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Køen ændrede sig. Stop Automix og genstart med den ønskede rækkefølge."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Lydlevering gik i stå. Kontroller kilden og lydenheden, og genstart derefter."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Vælg først en afspilningsliste."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Playlist Automix kræver mindst to titler. Tilføj flere titler."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Stop den kørende eller standsede Automix, før dens kø udskiftes."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Hele afspilningslisten blev kopieret til køen i rækkefølge."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Afspilningsliste kopieret; Automix start anmodet."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Afspilningslistefil gemt."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Afspilningslistefil åbnet. Decks og afspilning forbliver under din kontrol."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Afspilningslisten har ingen filsti"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Behandler afspilningslistefil..."
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Kan ikke læse afspilningslistefil. Tjek stien og adgangen."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Afspilningslistefilen er ugyldig eller beskadiget. Den aktuelle afspilningsliste bevares."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Denne afspilningslistefilversion understøttes ikke."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Udgangen findes. Bekræft eksplicit udskiftning, eller vælg et andet navn."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Den gemte fil blev ændret uden for OpenDAW. Brug Gem som med et andet navn."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ-data blev ændret under filanmodningen. Tjek valget og prøv igen."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Brug Gem som til denne afspilningsliste først."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Afspilningsliste eller titelgrænse nået. En afspilningsliste kan indeholde op til 64 titler."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Outputmappe eller -sti er ikke tilgængelig. Vælg en eksisterende skrivbar mappe."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Udgangen refereres til som en lydkilde og vil ikke blive overskrevet."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Anmodning om afspilningslistefil blev annulleret."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Anmodningen kunne ikke afsluttes. Tjek filstien og den aktuelle DJ-tilstand."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Kø: {count}-titler"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix sat på pause: lydoutput er ikke længere tilgængelig. Tjek enheden og genstart."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Den aktuelle kilde blev afbrudt. Automix falmer til den bufferlagrede næste titel."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Overgangen kunne ikke forberedes eller startes. Tjek dæk og titelgrænser, og genstart derefter Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Denne vært"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Tilføj endnu en vært | Host LAN IP | uafhængigt bekræftet SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Forbundne værter / målt netværksstatus"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "Værts LAN-IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 fingeraftryk uafhængigt bekræftet af brugeren"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Offentligt JSON-parringskort for den anden vært"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Kopiér SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Kopiér parring af JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Indsæt"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Indsæt JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Åbn parringsfil …"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Bekræft certifikat"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Tillidsvært …"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Jeg sammenlignede SHA-256 gennem en uafhængig, betroet kanal."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON og SHA-256 fra samme overførsel er ikke uafhængige beviser. Sammenlign SHA-256 direkte på den anden vært eller gennem en separat betroet kanal. Import giver ingen tillid."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Certifikat bekræftet. Bekræft den uafhængige SHA-256-sammenligning, og stol derefter på værten."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Parringsdata overskrider grænsen på 12.288 UTF-8 byte."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Ugyldig JSON. Vælg et offentligt UTF-8-parringskort."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Ikke-understøttet parringsformatversion."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Forkert værtsrolle. En master kræver arbejdsdata; en arbejder kræver stamdata."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Kun offentlige parringsfelter og et offentligt certifikat er tilladt. Importer ikke private nøgler eller ukendte felter."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Certifikatet, node-id eller SHA-256 er ugyldigt eller stemmer ikke overens. Kopier det offentlige parringskort igen på den anden vært."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Bekræft først den uafhængige SHA-256-sammenligning."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Uafhængigt bekræftet SHA-256 matcher ikke certifikatet."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Indtast den nøjagtige private værts-LAN IPv4-adresse."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Dette node-id kan ikke tilføjes som en anden vært."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Vært er allerede parret, dublet IP-adresse eller værtsgrænse nået."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Bekræft værtstillid lokalt"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Tillid"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Annuller"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Parringsdata, rolle eller tilladelser ændret. Bekræft og bekræft igen."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Vært gemt efter lokal bekræftelse. Aktiver forbindelsen separat."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Det aktuelle offentlige værtscertifikat er ikke klar eller er ugyldigt."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 kopieret."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Offentlig parring JSON kopieret."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 skal indeholde nøjagtigt 64 hexadecimale tegn efter trimning."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 indsat. Uafhængig sammenligning er stadig påkrævet."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Eksempel: {name} | Node ID: {id} | Rolle: {role} | OS: {os}\nCertifikatfingeraftryk beregnet ud fra JSON:\n{hash}\nUverificeret adresseforslag: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Kunne ikke åbne en offentlig lokal .json-fil til læsning."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Udklipsholder er tom eller ikke tilgængelig. Prøv igen, eller brug en parringsfil."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Parring"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Værter og job"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Tilføj valgt IP til tilladelseslisten …"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Tillad nøjagtig peer IP lokalt"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Tilføj kun denne direkte tilgængelige private IP som /32. Dette ændrer ingen firewallregel og aktiverer ikke værten."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Tillad denne IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "En direkte tilgængelig privat LAN-IP og et værelse på tilladelseslisten er påkrævet."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Konfiguration ændret eller opdatering afventer. Gennemgå den aktuelle tilstand, og prøv igen."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Validering og atomisk anvendelse af ændringen."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Vært gemt; IP er ikke tilladt endnu. Tillad den nøjagtige IP lokalt under Værter og job."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Peer-redigeringer bevarer andre TLS-sessioner. Globale netværksredigeringer kan genstarte sessioner."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP blokeret af tilladelsesliste eller direkte LAN-rute"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Vælg en tilsluttet, kompatibel medarbejder."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Gem parringsfil …"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Offentlig parringsfil gemt: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Kunne ikke gemme parringsfilen sikkert. Vælg en skrivbar mappe og en .json-fil; eksisterende filer kræver bekræftelse af overskrivning."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Vil du erstatte parringsfil?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Filen \"{name}\" eksisterer allerede. Vil du erstatte det med det aktuelle offentlige parringskort?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Udskift"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Den bekræftede værtsrolle eller offentlige parringskort er ændret. Åbn dialogboksen Gem igen."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Klynge"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Klyngeværtsspor"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Vælg arbejder"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Vælg automatisk"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Kør lokalt"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Arbejder"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Tilsluttet"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Medarbejder ikke tilgængelig. Den gemte opgave bevares. Vælg en anden arbejder, eller kør eksplicit lokalt."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Offline kildefilanalyse"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Analyser kildefilen lokalt"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Gengiv gemt projekt offline …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Jobstatus"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Åbne værter og job"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Vælg klyngevært til offline opgaver..."
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Ingen værtstildeling – lokal"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Ingen offline job endnu. Højreklik for at inspicere alle job."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Fejl"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Luk"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Offlinejob kan kun indsendes af den lokale master eller i selvstændig tilstand."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Værtssporet hører ikke længere til det aktuelle projekt."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 job afvist. Tjek arbejder, rolle, ressourcer eller kø."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 resultat valideret. Analyse dækker hele kildefilen; klip og original forbliver uændret."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Historisk resultat: klippet blev ændret eller blev fjernet siden indsendelsen. Ingen automatisk applikation."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "I kø"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Forberedelse"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Overførsel"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Kører"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Udført"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Mislykkedes"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Annulleret"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Arbejder mistet"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Muligheder afventer"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Godkendt"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Synkronisering klar"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Beregning er inkompatibel"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Klyngemasterspor"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Arbejdermesterspor"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Værtsunderblanding"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Tilbyd værtsmasterspor til sammenkædning"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Link et tilbudt værtsmasterspor..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Brug masterparametre; fastholde den tidligere tilstand lokalt."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Opret et nyt arbejder-masterspor"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Fjern link parametre (behold data)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Åben automatiseringsbane"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Skjul underordnede spor"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Sporfarve"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Delt niveau: 0 dB = 1; gain påføres på arbejderunderblandingen."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Volumen og automatisering synkroniseret"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Synkronisering"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Synkroniseringskonflikt – lokalt udkast bevaret"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Arbejder afbrudt – data bevares"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Parameterlink inaktivt"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Arbejder er ikke tilgængelig eller understøtter ikke dette link"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Den tilsluttede peer understøtter ikke den påkrævede Live/Render-funktion."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Denne sporbinding er endnu ikke bekræftet. En eksisterende binding bliver synkroniseret; en ny binding skal accepteres for arbejderen."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Master og worker bruger forskellige lydmotorrevisioner. Start den samme udgivelsesbuild på begge computere."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Bindingen er gyldig, men arbejderlydbehandling kunne ikke starte. Tjek worker plugins og lydkilder, og start derefter Live igen."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Link ændret – vælg igen"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Lokal kontrolbevægelse aktiv – synkronisering venter"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Ugyldig parameterlink afvist"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Gemt værtsidentitet stemmer ikke overens"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Ikke tilgængelig for denne værtsrolle"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Grænsen for samtidig værtslink nået"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Kan ikke bevare konflikt – overskrivning blokeret"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Versionsgrænse nået – opret et nyt link"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Live-tilstand er ikke tilgængelig endnu"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Gengivelsestilstand / offline"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Gengivelse forældet"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Kombineret MIDI/lydspor"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Dobbeltklik: peg · Træk: tid/værdi · Shift-træk: område · Ctrl/Cmd+C/X/V: kopier/klip/indsæt"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Fra"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Live"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Render"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Klyngeafspilning"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – dobbeltklik åbner klaverrulle"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Lyd"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Gengivelse forældet"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Gengivelse af {progress} %"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Levende buffer {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Klyngeafspilning er ikke tilgængelig for denne forbindelse endnu."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Behandling mislykkedes – eksisterende lyd bibeholdes."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Fjernvært-LAN-IP / SHA-256 fra certifikat (ikke uafhængigt bevis)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "SHA-256 fingeraftryk beregnet ud fra certifikat"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Vælg en tilgængelig fysisk LAN-grænseflade med dens aktuelle IPv4-adresse før eksport."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Der findes ingen direkte rute til denne peer-IP gennem en lokal fysisk LAN-grænseflade. Tjek peer-IP'en og det lokale netværk."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "En eksisterende Peer-IP/CIDR-post er ugyldig. Ret det før import; eksisterende poster bevares."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Peer-IP/CIDR-listen er fuld. Det påkrævede /32-forslag kan ikke tilføjes; eksisterende poster bevares."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI/MCP - tilladelser gælder for denne app-session"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Tillad sletning / kassering / overskrivning"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Tilføj mappe..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projekter kan indlæse deres gemte instrumenter/plugins. Nye fildestinationer skal være i den valgte mappe. Ingen shell-kommandoer."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Tilladelse til destruktive MCP-handlinger, herunder kassering af ikke-gemte projekter og overskrivning af eksisterende filer."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Godkend en mappe til eksternt projekt og MIDI-filadgang"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Den lokale Unix-socket lytter kun for denne bruger."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Den lokale navngivne pipe lytter efter denne Windows-bruger."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI-klienten starter MCP-serveren; der er ingen permanent procesmonitor.\nClients = nyligt aktive lokale serverforekomster, ikke en påstået liveforbindelse.\nPermissionsændringer tilbagekalder skriveleje og gamle anmodningsepoker."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Feedback"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Forekomster på den valgte vært | Parametre, automatisering og tilstandsforudindstillinger"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Angiv forudindstillet navn"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Åbner det native plugin-vindue på målværten. Fjernbilleder/input kræver eksplicit tilladelse der. Brug parameterkontrol til ikke-understøttede renderere."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Værts-/sangrevision er forældet. Opdater feedback."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Parameterkontroller forbliver tilgængelige"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Fjernrevision ændret. Udkastet bibeholdes her; Genindlæsning kasserer det eksplicit."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Værten blev ændret under import. Udkastet bibeholdes; Genindlæs kasserer det."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Offline - skrivebeskyttet"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Venter på vært/godkendelse"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Åbent klyngeprojekt på masteren"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Åbn klyngesang"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Luk klyngesang"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Der er ikke-gemte ændringer. Alle følgende projektdeltagere skifter sammen:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Kassér ændringer og fortsæt"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Bekræft kassering for alle deltagere"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automatisk med bekræftelse"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Gemte opgaver hører til sangen. Nye koblinger kræver et valg; tillid forbliver adskilt."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Vælg tildeling"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Bekræft tildeling"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Sangen ændrede sig under valget. Vælg koblingen igen."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automatisk for betroede værter"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automatisk med bekræftelse af nye plugins"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Åbn fjernvindue automatisk"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - Vælg vært"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Ingen godkendte klyngeværter tilgængelige"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Procesafslutning ubekræftet"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Annullering anmodet - bekræfter opsigelse"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Scanning og indlæsning af plugin er uafhængige operationer."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Vis/skjul automatisering under dette spor"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Tillad den valgte master at oprette automatiske bindinger"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Tilbagekald alle automatiske bindingstilladelser"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Automatisk binding ikke godkendt: tillad lokalt på arbejderen"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Skrivebeskyttet"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Bekræft hver skrivning"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Godkend handlingsgrupper pr. klientsession"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Spor / transport"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klip"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Blander / automatisering"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Instrumenter / plugins"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Klynge"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projekter / filer"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Godkend kontrollerede grupper for den valgte session"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Tillad valgt handling én gang (60 sekunder)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Afvis valgt handling"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP-forbindelse: skrivebeskyttet"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP-forbindelse: DAW-autorisation påkrævet"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Skift vært"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Offline: gemt binding bevares"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Vært valgt: binding afventer"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Vært valgt: ingen arbejderbus"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Nye automatiske bindinger godkendt lokalt"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Masterautomatisering"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Afventer binding: accepter manuelt på arbejder"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Skrivegrupper er godkendt"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Ingen skrivegrupper godkendt"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW-tilstand:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Værten er ikke autoriseret til klyngeadgang"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Modstridende binding: gennemgang af arbejderen"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Tillad fuld kontrol gennem MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Tilslut automatisk ved opstart"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Gendan automatisk tidligere godkendte klyngebindinger"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Gem tilladelser"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Tilbagekald gemte og aktuelle tilladelser"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Vedvarende tilskud gælder for verificerede programmer fra denne operativsystembruger. Ændrede programfiler kræver en ny bevilling. Værtstilladelser er bundet til TLS-identiteten."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Vælg parret master eller arbejder"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Aktiver fuld kontrol og vælg tilladelsesgrupper først."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Tilladelser gemt konstant."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Ikke gemt: Vælg en verificeret skrivbar klient eller parret vært."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Aktuelle og gemte tilladelser tilbagekaldt. Klyngekontrol afbrudt; automatisk forbindelse deaktiveret."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Nuværende tilladelser tilbagekaldt; vedvarende lagring mislykkedes. Prøv igen, før du genstarter."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Programidentitet bekræftet"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Kun sessionsbevilling"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Gemt: {clients}-klienter, {peers}-værter"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Tilsluttet"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Afbrudt"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS-identitet godkendt"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Ikke godkendt"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – sessionsbevillinger og gemte tilladelser"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Gendan gemte bevillinger ved genstart"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Kun denne app-session; ingen vedvarende bevillinger gemt endnu"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Synkroniseret"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Klyngebundet"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Ingen klyngebinding endnu"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Ejer bekræftet: gateway {version}, tilladelsesgrupper {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Giv alle fem musikgrupper til en arbejderbinding. Filtilladelser forbliver adskilte."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Rediger instrumenter og SoundFonts"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Gem eksplicit for den valgte klient eller vært. Tillader katalogiserede instrumenter og forudindstillinger inklusive udskiftning. Filsystemstier, installationer og sletninger bevarer separat beskyttelse."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Denne visning indeholder ingen spor. Tilføj et lyd- eller MIDI-spor."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Denne arbejder har ingen spor i den bekræftede projekttilstand. Home viser master arrangementet; et klyngeværtsspor er en separat binding."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Arbejdsstatus indlæses eller er ikke bekræftet. Tjek forbindelsen og tilladelsesstatus ovenfor."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Arbejdervisning: bekræftet projektstatus for denne vært. Hjem: lokal masterarrangement. Cluster-værtsspor: projektion af en bekræftet binding i masteren."
+    },
+    {
+      "key": "language.search",
+      "text": "Søg efter sprog efter navn eller lokalitet"
+    },
+    {
+      "key": "language.none",
+      "text": "Intet matchende sprog"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} installerede sprog"
+    },
+    {
+      "key": "language.local",
+      "text": "Skærmsproget er lokalt for denne installation, inklusive fjernvisninger."
+    },
+    {
+      "key": "about.title",
+      "text": "Om OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Distribueret digital lydarbejdsstation"
+    },
+    {
+      "key": "about.version",
+      "text": "Produktversion"
+    },
+    {
+      "key": "about.build",
+      "text": "Udviklingsopbygning"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Leveres ikke af denne build"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platform"
+    },
+    {
+      "key": "about.languages",
+      "text": "Tilgængelige sprog"
+    },
+    {
+      "key": "about.features",
+      "text": "Opret, arrangere og tilslut"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Lyd- og MIDI-produktion med arrangør og klaverrulle"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mixer, sporautomatisering og masterautomatisering"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 instrumenter og effekter; SF2/SF3 SoundFonts"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Distribueret behandling på tværs af Windows-, Linux- og macOS-værter"
+    },
+    {
+      "key": "about.remote",
+      "text": "Tovejs fjernbetjening med eksplicitte målværtstilladelser"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP-interface, metronom, transport og centreret afspilningshoved følger"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Licenser og anerkendelser"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 eller kommercielle vilkår. Komponentlicenser genlicenserer ikke hele projektet. Se de medfølgende licensfiler."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). De fuldstændige licensmeddelelser følger med pakken."
+    },
+    {
+      "key": "about.copy",
+      "text": "Kopiversion og diagnostik"
+    },
+    {
+      "key": "about.copied",
+      "text": "Version og diagnostik kopieret."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Diagnostik indeholder kun oplysninger om build, platform og sprog."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronom"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Klik: målvært"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Klik: dæmpet"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Afspil klikket på denne målværts lydudgang. Intet netværksklik eller eksport. Slå lyden fra for andre værter separat."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Følgning til"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Følgning fra"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Genoptag følgning"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Centrer afspilningshovedet. Manuelle navigationspauser følger; genoptage her."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Projekttempo"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Tempokort aktivt ved afspilningshovedet; basistempoet er låst. Se MIDI-sangoplysninger."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Projektets basistempo; intet aktivt tempokort"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Tidssignaturtæller"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Tidssignaturnævner"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Sløjfe"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Aktiver eller deaktiver sløjfe"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = position"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = position"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT og søg brug Bar:Beat:Tick, med 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Sekunder"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Takt:Slag:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Tidsvisningsformat"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Spiller"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Stoppet"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Lydmotor lukket"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Synkroniseret"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Kommando afventer"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Konflikt"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Gensynkronisering"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Genindlæs"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Arrangement"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Instrumenter"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Denne fjernvisning er skrivebeskyttet."
+    },
+    {
+      "key": "menu.language",
+      "text": "Sprog"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Søg på alle sprog..."
+    },
+    {
+      "key": "view.groups",
+      "text": "Grupper"
+    },
+    {
+      "key": "view.session",
+      "text": "Session / scener"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Opret undermixgruppe"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI-/lydsignaldiagnose"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Offlinekopi. MIDI-data og instrumenttildelinger ændres ikke."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Kun læsning|Musikredigering|Produktion|Brugerdefineret"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Opret nye filer i godkendte mapper"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Overskriv eksisterende projektfiler"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Tilbagekald den valgte klient"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI-input|Instrument indlæst|Gyldig preset|MIDI behandlet|Instrumentlyd|Mixerlyd|Masterlyd|Lydenhed"
+    },
+    {
+      "key": "help.manual",
+      "text": "Brugervejledning"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Brugervejledningen blev ikke fundet.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Brugervejledningen kunne ikke åbnes i systemets fremviser.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Den tyske vejledning mangler. Den engelske version blev åbnet.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Inaktivitet for MCP-session (min.)"
+    }
+  ]
+}

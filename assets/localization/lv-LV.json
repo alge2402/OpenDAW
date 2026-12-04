@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "lv-LV",
+  "nativeName": "Latviešu",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Fails"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Rediģēt"
+    },
+    {
+      "key": "menu.view",
+      "text": "Skats"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Dziesmas"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klipi"
+    },
+    {
+      "key": "menu.options",
+      "text": "Iespējas"
+    },
+    {
+      "key": "menu.help",
+      "text": "Palīdzība"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Režīms"
+    },
+    {
+      "key": "language.title",
+      "text": "Valoda"
+    },
+    {
+      "key": "language.settings",
+      "text": "Iestatījumi/Valoda…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Valoda tiek piemērota nekavējoties un tiek saglabāta šim lietotājam."
+    },
+    {
+      "key": "language.saved",
+      "text": "Valoda saglabāta."
+    },
+    {
+      "key": "language.error",
+      "text": "Valoda aktīva; preferenci nevarēja saglabāt."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} no {total} ziņojumiem"
+    },
+    {
+      "key": "common.open",
+      "text": "Atvērts…"
+    },
+    {
+      "key": "common.save",
+      "text": "Saglabāt"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Saglabāt kā…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Atcelt"
+    },
+    {
+      "key": "common.close",
+      "text": "Aizvērt"
+    },
+    {
+      "key": "common.apply",
+      "text": "Pieteikties"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Atsvaidzināt"
+    },
+    {
+      "key": "common.undo",
+      "text": "Atsaukt"
+    },
+    {
+      "key": "common.redo",
+      "text": "Atkārtoti"
+    },
+    {
+      "key": "common.delete",
+      "text": "Dzēst"
+    },
+    {
+      "key": "common.add",
+      "text": "Pievienot"
+    },
+    {
+      "key": "common.remove",
+      "text": "Noņemt"
+    },
+    {
+      "key": "common.copy",
+      "text": "Kopēt"
+    },
+    {
+      "key": "common.paste",
+      "text": "Ielīmēt"
+    },
+    {
+      "key": "common.rename",
+      "text": "Pārdēvēt"
+    },
+    {
+      "key": "common.name",
+      "text": "Nosaukums"
+    },
+    {
+      "key": "common.title",
+      "text": "Nosaukums"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Ieslēgts"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Izslēgts"
+    },
+    {
+      "key": "common.none",
+      "text": "(nav)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automātiski"
+    },
+    {
+      "key": "common.start",
+      "text": "Sākt"
+    },
+    {
+      "key": "common.stop",
+      "text": "Apturēt"
+    },
+    {
+      "key": "common.reset",
+      "text": "Atiestatīt"
+    },
+    {
+      "key": "common.settings",
+      "text": "Iestatījumi"
+    },
+    {
+      "key": "common.preview",
+      "text": "Priekšskatījums"
+    },
+    {
+      "key": "common.load",
+      "text": "Slodze"
+    },
+    {
+      "key": "common.import",
+      "text": "Importēt"
+    },
+    {
+      "key": "common.export",
+      "text": "Eksportēt"
+    },
+    {
+      "key": "file.new",
+      "text": "Jauna dziesma Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Atvērt… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Saglabājiet Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Importēt MIDI failu…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Eksportēt SMF veidu 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Eksportēt SMF Type 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Dziesmas informācija…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Eksportēt audio…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Atsaukt Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Atkārtoti Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Sekot atskaņošanas kursoram"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Sekot Playhead (pauzēts – atsākt)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Sekot: labā mala"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Rādīt mikseri"
+    },
+    {
+      "key": "view.compact",
+      "text": "Kompakts mikseris"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Paplašināts mikseris"
+    },
+    {
+      "key": "view.automation",
+      "text": "Rediģēt sliežu ceļu automatizāciju…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Darbvieta"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klasika"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Aktivizējiet aranžētāja atskaņošanu"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Sesijas apturēšanas klipi"
+    },
+    {
+      "key": "view.master",
+      "text": "Master Track aranžētājā"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Redzams maisītājs"
+    },
+    {
+      "key": "view.piano",
+      "text": "Atvērt klavieru redaktoru"
+    },
+    {
+      "key": "view.back",
+      "text": "Pārslēgties uz darbvietu"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Izveidojiet audio celiņu"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Izveidojiet MIDI celiņu"
+    },
+    {
+      "key": "track.rename",
+      "text": "Rediģēt celiņa nosaukumu"
+    },
+    {
+      "key": "track.delete",
+      "text": "Dzēst ierakstu"
+    },
+    {
+      "key": "clip.add",
+      "text": "Izveidojiet MIDI klipu"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Kopēt klipu"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Kopēt klipu Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Dzēst klipu"
+    },
+    {
+      "key": "clip.left",
+      "text": "Pārvietot vienu sitienu pa kreisi"
+    },
+    {
+      "key": "clip.right",
+      "text": "Pārvietojieties pa labi vienu sitienu"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Saīsināt vienu sitienu"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Pagariniet vienu sitienu"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Padarīt modeļa gadījumu neatkarīgu"
+    },
+    {
+      "key": "clip.link",
+      "text": "Saite uz modeli"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Atlasiet Visas piezīmes"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Atlasiet Visas piezīmes Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Kopēt piezīmes Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Ielīmējiet piezīmes Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Dzēst piezīmes Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Kvantēt piezīmes Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Transponēt notis vienu pustoni uz augšu"
+    },
+    {
+      "key": "piano.down",
+      "text": "Transponēt notis vienu pustoni zemāk"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI dziesmas informācija…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Dziesmu marķieri…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Importēt audio failu…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Ierakstīt audio (plānots)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Instrumenti / SoundFonts…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Rediģēt galvenos ievietošanas efektus"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 pārlūks / skenēšana / instrumenti…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Audio ierīces…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI/MCP un klasteru sagatavošana…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Sistēmas diagnostika…"
+    },
+    {
+      "key": "help.about",
+      "text": "Par OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Rediģēt…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(nav vietu)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Ieliktņi (metadati)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Nosūta: plānots"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Iestatiet skaļumu uz 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automatizācija aranžētājā"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Rediģēt ievietošanas metadatus"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Atiestatīt pārslodzes un maksimuma aizturi"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Trases krāsa"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI mācīšanās: skaļums"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI mācīšanās: Pan"
+    },
+    {
+      "key": "audio.output",
+      "text": "Audio izvade"
+    },
+    {
+      "key": "audio.input",
+      "text": "Audio ieeja"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Izvades kanāli"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Ievades kanāli"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Iztveršanas ātrums (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Buferis (paraugi)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Iedarbiniet dzinēju"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Apturēt dzinēju"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Izslēgts (nav ievades)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Tastatūra / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Nav aparatūras MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI portu nevarēja atvērt. Izvēlieties mūzikas portu, nevis DAW portu."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Apturēts"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akords: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Pavadījuma spēle"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Sinhronizācijas sākšana ir gatava"
+    },
+    {
+      "key": "style.editor",
+      "text": "Stila redaktors…"
+    },
+    {
+      "key": "style.root",
+      "text": "Sakne"
+    },
+    {
+      "key": "style.third",
+      "text": "Treškārt"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Piektkārt"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Septītais"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktāva"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Hromatisks"
+    },
+    {
+      "key": "style.bar",
+      "text": "Bārs"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Paša daļa"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Raksts kopēts"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Rediģēts modelis"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Priekšskatījums sākts"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Projekts mainīts: aizveriet un atkārtoti atveriet redaktoru."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Gaida audio programmu/grafiku. Pārbaudiet audio iestatījumus; Pārtraukt atcelšanu."
+    },
+    {
+      "key": "export.title",
+      "text": "Audio eksportēšana — galvenais mikss / kāti"
+    },
+    {
+      "key": "export.song",
+      "text": "Visa dziesma"
+    },
+    {
+      "key": "export.between",
+      "text": "Starp IN un OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Eksporta diapazons"
+    },
+    {
+      "key": "export.scope",
+      "text": "Eksporta joma"
+    },
+    {
+      "key": "export.master",
+      "text": "Galvenais maisījums"
+    },
+    {
+      "key": "export.stems",
+      "text": "Atsevišķi celiņi (stublāji)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Papildu efekta aste (sekundes)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC kompresija"
+    },
+    {
+      "key": "export.format",
+      "text": "Audio formāts"
+    },
+    {
+      "key": "export.channels",
+      "text": "Eksportēt kanālus"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (nav kodētāja)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Visas dziesmas"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Atlasītie ieraksti"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Kāta sliežu ceļa izvēle"
+    },
+    {
+      "key": "export.processing",
+      "text": "Kāta apstrāde"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Faila paplašinājums neatbilst eksportēšanas formātam."
+    },
+    {
+      "key": "export.exists",
+      "text": "Galamērķis pastāv. Izvēlieties jaunu faila vai mapes nosaukumu."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Notiek eksporta sagatavošana…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Nav dziesmas nosaukuma"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Vispirms atlasiet vismaz vienu kāta celiņu."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Mākslinieks"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Albums"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Žanrs"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Gads"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Komentārs"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Komponists"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Autortiesības"
+    },
+    {
+      "key": "transport.play",
+      "text": "Atskaņot"
+    },
+    {
+      "key": "transport.record",
+      "text": "Ierakstīt"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Iepriekšējais marķieris"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Nākamais marķieris"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Pievienot marķieri"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Nederīgs IN/OUT: Takts:Sitiena daļa:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Sējums"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Lasīt"
+    },
+    {
+      "key": "automation.write",
+      "text": "Rakstiet"
+    },
+    {
+      "key": "automation.off",
+      "text": "Izslēgts"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Apvedceļš"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Tukšs"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Pārvietot uz augšu"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Pārvietot uz leju"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Atvērt redaktoru"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Skenēšana"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Meklēt"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Instruments"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Pārdevējs"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Statuss"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Ceļš"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Kļūda"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Atcelt skenēšanu"
+    },
+    {
+      "key": "common.new",
+      "text": "Jaunums"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Dublikāts"
+    },
+    {
+      "key": "common.all",
+      "text": "Viss"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Kopēt"
+    },
+    {
+      "key": "common.description",
+      "text": "Apraksts"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategorija"
+    },
+    {
+      "key": "common.author",
+      "text": "Autors"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zona iespējota"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Zona"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Noņemt zonu"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Uzziniet Split"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Roku zona"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Atsvaidzināt MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Zemākā piezīme (ieskaitot)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Augstākā piezīme (ieskaitot)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Pustoņi"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Minimālais ātrums"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Maksimālais ātrums"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Fiksēts ātrums"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Ievade 0 = viss"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Izvade 0 = atbilst ievadei"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Sadalīta MIDI piezīme"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Ātruma līkne"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Lineārs"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Mīksts"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Grūti"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Fiksēts"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Zonas nosaukums"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Instrumentu zonas (līdz četrām)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Turiet pēdējo akordu"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Apstāties, izlaižot"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Sāciet ar ievadu"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Sinhronizācijas sākšana, kad ir iespējota"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Iekraušanas stils"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Stila fails…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Jaunas pavadījuma dziesmas"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Stila temps"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Ierakstiet veiktspēju"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Pārtraukt ierakstīšanu"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Apņemieties izmantot MIDI klipus"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Izmest Take"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Rediģēt stilu…"
+    },
+    {
+      "key": "style.name",
+      "text": "Stila nosaukums"
+    },
+    {
+      "key": "style.section",
+      "text": "Sadaļa"
+    },
+    {
+      "key": "style.part",
+      "text": "Pavadījuma daļa"
+    },
+    {
+      "key": "style.bars",
+      "text": "Stieņi"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI kanāls"
+    },
+    {
+      "key": "style.register",
+      "text": "Reģistrēties"
+    },
+    {
+      "key": "style.low",
+      "text": "Zemākā piezīme"
+    },
+    {
+      "key": "style.high",
+      "text": "Augstākā piezīme"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Mērķa apjoms"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Mērķa panna"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Mērķa instruments"
+    },
+    {
+      "key": "style.transition",
+      "text": "Pāreja"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Nākamā sadaļa"
+    },
+    {
+      "key": "style.grid",
+      "text": "Režģis"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Testa akords"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Piezīme Ātrums"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktāvu reģistrs"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Hromatisks 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Mainīt režģi"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmoniskā loma"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Daļa iespējota"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Skaidri atļaut hromatiskās piezīmes"
+    },
+    {
+      "key": "style.listen",
+      "text": "Klausīšanās"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Piemērot stila tempu"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automātiski (galvenais / beigas)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Atkārtojiet sadaļu"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Tastatūra > Stila redaktors"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Stila formāts"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Bārs"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Rediģēt metadatus…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Atlasiet vāku…"
+    },
+    {
+      "key": "export.start",
+      "text": "Eksportēt audio…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Atcelt eksportēšanu"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Renderēt gandrīz reāllaikā (saderība ar spraudni)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Lietot projektu Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Sauss: instruments/klips, bez sliežu ceļa vai galvenā apstrāde"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Kāpurķēžu ieliktņi, mikseris un automatizācija; Nav galvenā (noklusējuma)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Track and Master Processing uz vienu kātu"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Albuma mākslinieks"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Datums/gads"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Trases numurs"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Diska numurs"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Izvēlieties vāku…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Noņemiet vāku"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Marķieru saraksts"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Atlase = reģions"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Mani instrumenta sākotnējie iestatījumi"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Pilnībā atkārtoti skenēt visu"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Tikai izlasei"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Kā instruments"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Spraudnis iespējots"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Skenēšanas noklusējums + saglabātās mapes"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Mape…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Skenēšanas ceļš"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Atkārtoti skenēt ierakstu"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Izlase"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Ielādēt/Piešķirt"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Atvērt redaktoru"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Saglabāt stāvokli"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW — informācija par dziesmu"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW — eksportēt audio"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW — audio ierīces"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW — sistēmas diagnostika"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Pārdēvēt"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Dzēst ierakstu"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Kopēt"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Dzēst klipu"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Audio ieeja"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Trases nosaukums"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Sagatavot MIDI ierakstam"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanāls"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Piesaistīt režģim"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Kvant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klips + josla"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Kontrollera joslas"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll — MIDI piezīmju redaktors"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Ielīmēt"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Dzēst"
+    },
+    {
+      "key": "style.double",
+      "text": "Dubultais modelis"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kvantēt"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Iestatīt Drum Mapping"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Parādīt bungu joslu"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Importēt MIDI klipu"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Avota piezīme (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Mērķa piezīme cilindrā VSTi, -1 = izslēgts"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Atskaņot"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Ierakstīt"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Skaitītājs"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Spraudņu automatizācija"
+    },
+    {
+      "key": "automation.values",
+      "text": "Iestatīt vērtības"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Visi veidi"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Instrumenti"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Ietekme"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Šajā kanālā nav spraudņa"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Atlasiet Parametrs"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Atrodiet spraudni: nosaukums/pārdevējs/kategorija"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Pielāgota VST3 mape vai viens .vst3 fails"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Pārbaudiet parakstu"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Izmantojiet kešatmiņu"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Izlaists"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Validēt spraudni"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Saglabāt reģistru"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Apstipriniet skenēšanas pabeigšanu"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Pabeigts"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Atcelts"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Gatavs"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Sagatavot pieprasījumu"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Izolēts pirmslidojums"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Inicializācija rindā"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Izveidot un inicializēt spraudni"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Pievienot audio grafikam"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Pabeigts: Publicēts audiografiks"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Inicializēt logu (sinhroni)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Logs gatavs"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Logu inicializācija neizdevās"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Logu inicializācija atcelta"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Akordu diapazons zems"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Akordu diapazons Augsts"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI kanāls (0 = viss)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Pavadījuma apjoms"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Dziesmas temps"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW — instrumenti / skaņas fonti"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW stila redaktors"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Saglabāt OpenDAW dziesmu"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Atvērt OpenDAW dziesmu"
+    },
+    {
+      "key": "export.headings",
+      "text": "Diapazons/eksporta joma"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Slota nosaukums"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identifikators (metadati)"
+    },
+    {
+      "key": "error.none",
+      "text": "Labi"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempam jābūt no 20 līdz 400 sitieniem minūtē."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Ne vairāk kā 64 komandas vienā partijā."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Rezultātu buferis ir pārāk mazs."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Nosaukums: 1–128 UTF-8 baiti, bez kontroles rakstzīmēm."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Skaitītājs: skaitītājs 1–32; saucējs 1, 2, 4, 8, 16 vai 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Nezināms trases veids."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Dziesma nav atrasta."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Klips nav atrasts."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI klipiem ir nepieciešams MIDI celiņš."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Nederīga muzikālā pozīcija."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Klipa garumam jābūt pozitīvam un jāatbilst laika skalai."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Pārsniegts projekta lieluma ierobežojums."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Vairs nav pieejams objektu ID."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Nav ko atsaukt."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Nav ko pārtaisīt."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Nederīga lapa: 1–128 ieraksti; kompensācijai jābūt derīgai."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Dziesma mainīta. Atsvaidziniet un mēģiniet vēlreiz."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Nevarēja nolasīt vai rakstīt projekta failu."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Nepareizi veidots vai nekonsekvents OpenDAW projekts."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Neatbalstīta projekta formāta versija."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Nepietiekama atmiņa; komanda netika piemērota."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Komanda negaidīti neizdevās."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Skaļums: 0–2, panna: -1–1, izslēgts/solo: 0 vai 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Nederīgs automatizācijas parametrs, laiks vai vērtība."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Pie šīs atzīmes jau pastāv automatizācijas punkts."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Automatizācijas punkts nav atrasts."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Efekta metadatu slots nav atrasts."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Nederīga piezīme: pārbaudiet augstumu, laiku, garumu, ātrumu un kanālu."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Piezīme šajā klipā nav atrasta."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Piezīmes ID partijā parādās vairāk nekā vienu reizi."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kvantēšanas režģis ārpus derīgā diapazona."
+    },
+    {
+      "key": "error.busy",
+      "text": "Audio darbu rinda ir pilna."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Audio importēšanai nepieciešams audio celiņš."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Audio failu nevarēja atšifrēt."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Audio ierīces pakalpojums nav pieejams."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Nederīgs MIDI notikums."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI notikums nav atrasts."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Dublēts MIDI notikuma ID paketē."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Nederīga tempa vai skaitītāja karte."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Bojāts MIDI fails."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Neatbalstīts MIDI faila variants."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Mērķa PPQ noapaļo noti līdz nullei."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Raksts nav atrasts."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Grupa nav atrasta."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Skaņas slots nav atrasts."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Modeļa gadījums nav atrasts."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Raksts/skaņa joprojām ir atsauce. Vispirms noņemiet atsauces."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Nederīga modeļa konfigurācija vai skaņas piešķiršana."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Dublējiet soli atomu partijā."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont atsauce nav atrasta."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont tiek izmantots. Skaidri izlādēt ar sinusa atkāpšanos."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Nederīgs instruments vai priekšiestatījums."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Aina nav atrasta."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Nederīgs sižets, celiņa piešķiršana vai kvantēšana."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Palaišana noraidīta: rinda ir pilna vai pārskatīšana ir novecojusi."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Nederīgs VST3 apraksts vai piešķiršana."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Spraudņa slots nav atrasts."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Tiek atbalstītas tikai galvenās mono/stereo kopnes."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Spraudņa parametram ir nepieciešams stabils ID un vērtība no 0 līdz 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Trūkst spraudņa, tas nav gatavs vai resursdators nav pieejams."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Spraudņa stāvoklis ir pārāk liels vai bojāts."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Nederīgs vai neatbalstīts SF2/SF3 fails. Esošais instruments tiek saglabāts."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont pārsniedz 2 GiB mīnus 1 baitu. Izmantojiet vairākas mazākas bankas."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Nederīgs iepriekš iestatītais ID."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Instrumenta priekšiestatījums nav atrasts."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Operācija atcelta."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 klases ID neatbilst."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Sampler priekšiestatījums ir bojāts vai nederīgs."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Nezināma kļūda."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Pārlūkot stilu bibliotēku"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Nav MIDI klipa"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akords"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Instrumenti"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Audio un MIDI analizators…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Audio un MIDI analizators / Mērījumi un muzikālie atklājumi"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analizējiet audio"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analizējiet MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analizējiet abus"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Audio fails…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON ziņojums…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Iekļaut galveno maisījumu"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Galvenie efekti uz kātu"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofoniskā toņa novērtējums"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Iestatiet piezīmju diapazonu"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Visa dziesma: Dziesmas + Master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Tikai galvenais maisījums"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Ārējais audio fails"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Aplēses atslēga automātiski"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Neliels"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Major"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Kvantētais laiks"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Cilvēka laiks"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Brīvais laiks"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Laika pielaide (ērces)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI zems/augsts"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Visas kategorijas"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Līmenis"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frekvences"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmonija"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Instrumentu problēmas"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Padomi"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Līmeņu vēsture"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Skaļuma vēsture"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Frekvenču spektrs"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereo balanss"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Dziesmas izvēle: Ctrl/Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Gatavs. Atlasiet analīzes diapazonu un opcijas."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "nav ticami izmērāms"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analīze nemaina notis, instrumentus, automatizāciju vai sajaukšanas parametrus. Muzikālie atklājumi ir neskaidri ieteikumi."
+    },
+    {
+      "key": "fx.add",
+      "text": "Pievienot FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Aizstāt FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Pieteikties"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Pārlādēt"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Kompakts/izvērsts"
+    },
+    {
+      "key": "common.active",
+      "text": "Iespējots"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Dzēst punktu"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analizēt"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Notiek BPM analīze…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Labojiet BPM manuāli"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM iestatīts manuāli"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Uz pusi BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Dubultot BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempa/augstuma režīms"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Ātrums + solis"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Saglabāt piķi"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempa meistars"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Sinhronizācija"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Notiek sitienu fāzes saskaņošana…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Šeit"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Karstie signāli"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Hot cue {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Cilpa"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Cilpas garums (sitieni)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Iziet"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Kvantēt"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Krāsa"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Pārdēvējiet karsto signālu"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Aprēķins: {bpm} BPM · Kvalitāte {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Neskaidrs: {bpm} BPM · Kvalitāte {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Nav uzticama BPM: analizējiet vai ievadiet manuāli."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed maina tempu un augstumu. Saglabājiet toņa maiņas tempu, vienlaikus saglabājot toni pēc iespējas stabilāku (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ iestatījumus nevarēja saglabāt. Pārbaudiet rakstīšanas piekļuvi DJ mapei."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/pus/double kandidāti: {values} BPM. Kvalitāte mēra periodiskumu un negarantē muzikāli pareizu tempu."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Saglabāt augstumu: temps 75–150%, izeja 8–192 kHz. Pārbaudiet BPM un klāja vērtības."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Šis komplekts seko atlasītā tempa meistara BPM un sitienu fāzei. Nepieciešams pareizs konstants ritmu režģis."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Pārvietot beatgrid par 10 ms agrāk"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Pārvietojiet beatgrid par 10 ms vēlāk"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Iestatiet pašreizējo klāja pozīciju kā pirmo sitienu"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Pirmais sitiens: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Noklikšķiniet, lai iestatītu karsto signālu pašreizējā pozīcijā. Ar peles labo pogu noklikšķiniet, lai atvērtu norādes izvēlni."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Noklikšķiniet, lai atskaņotu signālu. Ar peles labo pogu noklikšķiniet, lai to iestatītu, dzēstu, pārdēvētu vai krāsotu."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Iestatiet signālu šeit"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Iestatiet cilpas sākumu pašreizējā klāja pozīcijā"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Iestatiet cilpas galu un iespējojiet cilpu"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Šī darbība nav pieejama ar pašreizējām klāja vērtībām."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Klāja stāvoklis ir mainīts. Atveriet darbību vēlreiz."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Klānis {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Ielādēt ierakstu…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Ielādējiet audio klājā {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Ielādējiet WAV, FLAC vai MP3 failu"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Nav ielādēts celiņš"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Pauze"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Ieguvums"
+    },
+    {
+      "key": "dj.low",
+      "text": "Zems"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Vid"
+    },
+    {
+      "key": "dj.high",
+      "text": "Augsts"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Nogalināt"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Laika logs"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Viļņu formas pārskats"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Ritināšanas viļņu forma"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Notiek viļņu formas aprēķināšana fonā…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Viļņu forma vēl nav pieejama"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Notiek ieraksta sagatavošana…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Audio failu nevarēja ielādēt vai atkodēt."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Konstatēts bufera nepietiekamība — pārbaudiet audio veiktspēju."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Pamatsējums"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfader līkne"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Lineārs"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Vienāda jauda"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} izejas (DJ galvenais + priekšklausīšanās)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Notiek audio sagatavošana…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Atgriezties uz DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Divi neatkarīgi klāji. DAW atskaņošanas galviņa paliek nemainīga. Noklikšķiniet uz viļņu formas, lai meklētu."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Apturiet DAW ierakstīšanu pirms ieslēgšanas DJ režīmā."
+    },
+    {
+      "key": "dj.library",
+      "text": "Mūzikas bibliotēka"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Pievienot mapi…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Iekraut klājā A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Iekraut klājā B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Ilgums"
+    },
+    {
+      "key": "dj.key",
+      "text": "Atslēga (tag *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Skenēšana · {count} ieraksti"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} ieraksti · * Nepārbaudīts tags"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} ieraksti · nepilnīgs indekss"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filtrs"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Aizkave"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Reverb"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Klāja efekti"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Apturiet abus komplektus, lai mainītu efektu ķēdi."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Efekts nav pieejams — pārbaudiet piešķiršanu un latentumu."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Notiek efektu sagatavošana…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Latenta kompensācija: {frames} paraugi · līdz 64 vadīklām vienam efektam"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Izejas / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Galvenās izejas"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Austiņu izejas"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Nav pieejams"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Visi MIDI kanāli"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 atspējo"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Apgrieztais virziens"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Izvēlieties atsevišķus pieejamos stereo pārus."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Palaidiet audio ierīci: Iestatījumi → Audio."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Neatkarīgai norādei ir nepieciešamas vismaz četras aktīvas izejas."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Galvenais pāris nav pieejams: tiek izmantots pirmais pāris."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master un cue izmanto atsevišķas izejas."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Austiņas"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Iepriekšēja noklausīšanās"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Priekšnoklausīšanās punkts"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ sesija"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Ieraksta mikss…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Eksportēt kombināciju…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Ieraksts: {seconds} s · Rakstīti {frames} paraugi"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Faila darbība: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ faila darbība neizdevās. Pārbaudiet ceļu, atļaujas un apturētos klājus."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Vai atmest nesaglabātos DJ iestatījumus un ielādēt atlasīto sesiju?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Apturiet abus klājus, lai saglabātu vai ielādētu."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Nogrieznis"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Augstā caurlaidība (0 = zemā caurlaide)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Mitrs maisījums"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Aizkaves laiks"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Atsauksmes"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Telpas lielums"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Amortizācija"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Audio…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Ieraksts beidzās ar kļūdu. Pārbaudiet WAV un audio ierīci."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ sesijai ir nesaglabāti iestatījumi. Izmest un aizvērt?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Izmest un aizvērt"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Rūts izmēra maiņa (bulttaustiņi)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ izkārtojums"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Veiktspēja"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Bibliotēka"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Sajauc"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Izgriešana"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Augstums"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Atskaņošanas saraksti"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Gads"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Reitings"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Komentārs"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Faila ceļš"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Analīzes stāvoklis"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analīzes filtrs"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Visas dziesmas"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analizēts"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Neskaidrs / gaida"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Jauns atskaņošanas saraksts"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Dublikāts"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Sagatavošana"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Vēsture"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Trases kolekcija"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Pievienot…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Pārvietot uz augšu"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Pārvietot uz leju"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} — kopija"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Nevar piemērot labojumu"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Sāciet automātisko sajaukumu"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Pārtrauciet automātisko sajaukšanu"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Atsākt"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Izlaist nākamo"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Pārņemt"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Pārejas profils"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Pārejas garums"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Vienkārša izbalēšana"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → ievads"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Cilpas pāreja"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Enerģijas pāreja"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} pārspēj"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Sekundes"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Mača temps"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Saskaņot enerģiju"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Neatkarīgs miksa priekšskatījums nav pieejams"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automātiskā sajaukšana izslēgta"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Spēlē"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Notiek nākamā ieraksta priekšielādēšana"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Pāreja gatava"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Pāreja"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automix pauzēts"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Atskaņošanas saraksts ir pabeigts"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix ir jāpievērš uzmanība"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Tagad: {current} / Nākamais: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Sajaukšana pie {point} s / {seconds} s / ticamība {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Droša standarta izbalēšana"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Manuālajai vadībai ir prioritāte"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Klājs ir manuāli aizņemts"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Pirmā aktīvā filtra ieliktņa nogrieznis; pievienojiet filtru FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Atpakaļ 4 sitieni"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Uz priekšu 4 sitieni"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Spēlēt nākamo"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Uzticama audio analīze nav pieejama"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Nenoteikts sitienu režģis"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Pārāk liela tempa atšķirība"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Jau sasniegts šorttreka vai mix punkts"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Sinhronizācija, cilpa vai stiepšana nav droši sagatavota"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Trase beigusies"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM atšķirība {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Automix augstums"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Aranžētājs"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Mikseris"
+    },
+    {
+      "key": "view.combined",
+      "text": "Aranžētājs + mikseris"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Kanāla platums"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Skatīt aktīvo; preferenci nevarēja saglabāt."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Klausīšanās"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Auditorijas darbības…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Klausīšanās ātrums"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Piezīme rindas augstumu; Alt + peles ritenis"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Par radīšanu"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Kustībā"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Par atlasi"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Klausīšanās nav pieejama: pārbaudiet audio un instrumentu."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Klausīšanās: vispirms atlaidiet uzturēšanu."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Klausīšanās: šī nots jau tiek atskaņota."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Klausīšanās: ieraksts izslēgts ar skaņu/solo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont redaktors"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont redaktors…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Eksportēt SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Pārbaudiet SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Atgriezties pie rediģēšanas"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Sagatavojiet priekšskatījumu"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI uz SoundFont priekšskatījums"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Instrumenti un zonas"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Iepriekšējie iestatījumi"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 pārbaude"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Instruments"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Paraugs"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Iepriekš iestatīts"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Banka (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI programma (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Saknes taustiņš (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Noskaņošana (pustoņi)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Precīza regulēšana (centi)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Pastiprinājums (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Parauga sākums"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Parauga beigas"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Cikla sākums"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Cilpas gals"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Aizkave (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Uzbrukums (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Aizturēt (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Samazināšanās (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Noturīga vājināšanās (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Izlaidums (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Cilpas režīms"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Nepārtraukts"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Līdz atslēgas atlaišanai"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Papildu SF2 ģeneratori (skaitlis = vērtība; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2 parametri vietējās vienībās, piem. filtrs 8=12000; rezonanse 9=40. Nederīgi vai dublēti ieraksti tiek noraidīti."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Nederīgs ģenerators: use number=value;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Importēt paraugus…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Nav pieejams paraugs"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM iegults; oriģināls paliek nemainīgs."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Atlasiet vairākus instrumentus, nospiežot taustiņu Ctrl un noklikšķiniet un lietojiet. MIDI programmas ir balstītas uz nulli. Banka 128 ir GM perkusiju banka. Katram priekšiestatījumam ir nepieciešams unikāls bankas/programmas pāris."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Nospiežot taustiņu Ctrl: atlasiet vairākus instrumentus šim priekšiestatījumam."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "SoundFont rediģēšanas projektā ir nesaglabātas izmaiņas."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Atmest izmaiņas"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Pa to laiku mainījās redaktors. Lūdzu, mēģiniet vēlreiz."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 pārbaude: tikai lasāma"
+    },
+    {
+      "key": "sf.working",
+      "text": "Notiek SoundFont sagatavošana…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont priekšskatījums ir gatavs"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont rediģēšanas projekts"
+    },
+    {
+      "key": "sf.error",
+      "text": "Paziņojums"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "SoundFont rediģēšanas projekts nav saglabāts. Atceliet, lai atgrieztos un saglabātu SoundFont redaktorā, vai aizverot, atmetiet izmaiņas."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Izmest un aizvērt"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Šis izvades fails pastāv. Vai to tieši aizstāt?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Izņemiet neizmantotos paraugus"
+    },
+    {
+      "key": "parts.add",
+      "text": "Pievienot daļu"
+    },
+    {
+      "key": "parts.up",
+      "text": "Pārvietot uz augšu"
+    },
+    {
+      "key": "parts.down",
+      "text": "Pārvietot uz leju"
+    },
+    {
+      "key": "parts.name",
+      "text": "Pavadījuma daļas nosaukums"
+    },
+    {
+      "key": "parts.role",
+      "text": "Harmonijas un transponēšanas loma"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Bungas / perkusijas"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bass"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Akordu pavadījums"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Spilventiņš/atbalsts"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Frāze / arpedžo"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melodiskais pavadījums"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Ir piemērotas daļas izmaiņas."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Parauga maksimums / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Pēc pastiprinājuma, EQ un FX, pirms faderiem. RMS: 300 ms. Maksimālā noturība: 1,5 s. Sarkans: pārslodze. Noklikšķiniet, lai atiestatītu aizturēšanu un klipu."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Atvērt atskaņošanas sarakstu…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Saglabāt atskaņošanas sarakstu"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Saglabāt atskaņošanas sarakstu kā…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Izmantot atskaņošanas sarakstu kā rindu"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Sākt atskaņošanas sarakstu"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Kopē visu atlasīto atskaņošanas sarakstu jaunā Automix rindā. Atskaņošanas saraksts tiek saglabāts."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Kopē visu atskaņošanas sarakstu rindā un palaiž Automix. Nepieciešami vismaz divi nosaukumi, aktīva audio ierīce un pieejamie klāji."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Sāk Automix rindu. Vispirms izmantojiet opciju “Izmantot atskaņošanas sarakstu kā rindu”, lai kopētu atskaņošanas sarakstu."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix nevar startēt: rinda ir tukša. Kopējiet atskaņošanas sarakstu vai pievienojiet nosaukumus."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix nevar startēt: nav aktīva audio izvades ierīce. Iedarbiniet audio dzinēju."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix nevar startēt: vispirms iespējojiet DJ režīmu."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix vēl nevar sākt: tiek gatavoti klāja efekti. Īsi uzgaidiet un mēģiniet vēlreiz."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix jau darbojas. Apstājieties, pirms sākat jaunu skrējienu."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix tiek aizvērts. Tagad nevar sākt jaunu skrējienu."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Klājs joprojām tiek ielādēts. Pagaidiet, līdz gatavošanās beidzas."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Nepieciešamā faila mape nav apstiprināta. Pārbaudiet piekļuves atļaujas."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Virsrakstu nevarēja ielādēt. Pārbaudiet tā ceļu, pieejamību un audio formātu."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Rinda ir mainīta. Apturiet Automix un restartējiet ar vēlamo pasūtījumu."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Audio piegāde apstājās. Pārbaudiet avotu un audio ierīci, pēc tam restartējiet."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Vispirms atlasiet atskaņošanas sarakstu."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Playlist Automix ir nepieciešami vismaz divi nosaukumi. Pievienojiet vairāk nosaukumu."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Pirms rindas nomaiņas apturiet darbojošos vai pauzēto Automix darbību."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Viss atskaņošanas saraksts tika kopēts rindā secībā."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Atskaņošanas saraksts nokopēts; Pieprasīta automātiskās miksēšanas sākšana."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Atskaņošanas saraksta fails ir saglabāts."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Atskaņošanas saraksta fails ir atvērts. Klāji un atskaņošana paliek jūsu kontrolē."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Atskaņošanas sarakstam nav faila ceļa"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Notiek atskaņošanas saraksta faila apstrāde…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Nevar nolasīt atskaņošanas saraksta failu. Pārbaudiet ceļu un piekļuvi."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Atskaņošanas saraksta fails ir nederīgs vai bojāts. Pašreizējais atskaņošanas saraksts tiek saglabāts."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Šī atskaņošanas saraksta faila versija netiek atbalstīta."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Izvade pastāv. Skaidri apstipriniet nomaiņu vai izvēlieties citu nosaukumu."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Saglabātais fails ir mainīts ārpus OpenDAW. Izmantojiet Saglabāt kā ar citu nosaukumu."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ dati tika mainīti faila pieprasījuma laikā. Pārbaudiet atlasi un mēģiniet vēlreiz."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Šim atskaņošanas sarakstam vispirms izmantojiet Saglabāt kā."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Sasniegts atskaņošanas sarakstu vai nosaukumu ierobežojums. Atskaņošanas sarakstā var būt līdz 64 nosaukumiem."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Izvades mape vai ceļš nav pieejams. Izvēlieties esošu rakstāmo mapi."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Izvade ir norādīta kā audio avots, un tā netiks pārrakstīta."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Atskaņošanas saraksta faila pieprasījums ir atcelts."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Pieprasījumu nevarēja pabeigt. Pārbaudiet faila ceļu un pašreizējo DJ stāvokli."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Rinda: {count} nosaukumi"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix pauzēts: audio izvade vairs nav pieejama. Pārbaudiet ierīci un restartējiet."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Pašreizējais avots tika pārtraukts. Automix pāriet uz nākamo buferizēto nosaukumu."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Pāreju nevarēja sagatavot vai sākt. Pārbaudiet klājus un nosaukumu robežas, pēc tam restartējiet Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Šis saimnieks"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Pievienot citu resursdatoru | Host LAN IP | neatkarīgi apstiprināts SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Savienotie resursdatori / izmērīts tīkla statuss"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "Resursdatora LAN-IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 pirkstu nospiedumu neatkarīgi apstiprinājis lietotājs"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Otra resursdatora publiskā JSON karte savienošanai pārī"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Kopēt SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Kopēt pārī JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Ielīmēt"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Ielīmēt JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Atvērt failu savienošanai pārī…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Pārbaudiet sertifikātu"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Uzticēties saimniekam…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Es salīdzināju SHA-256, izmantojot neatkarīgu, uzticamu kanālu."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON un SHA-256 no viena pārsūtīšanas nav neatkarīgi pierādījumi. Salīdziniet SHA-256 tieši citā resursdatorā vai izmantojot atsevišķu uzticamu kanālu. Importēšana neuzticas."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Sertifikāts pārbaudīts. Apstipriniet neatkarīgo SHA-256 salīdzinājumu un pēc tam uzticieties saimniekdatoram."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Savienošanas pārī dati pārsniedz 12 288 UTF-8 baitu ierobežojumu."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Nederīgs JSON. Atlasiet publisko UTF-8 karti savienošanai pārī."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Neatbalstīta savienošanas pārī formāta versija."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Nepareiza saimnieka loma. Meistaram ir nepieciešami darbinieka dati; strādniekam ir nepieciešami pamatdati."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Ir atļauti tikai publiskie pārošanas lauki un publiskais sertifikāts. Neimportējiet privātās atslēgas vai nezināmus laukus."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Sertifikāts, mezgla ID vai SHA-256 nav derīgs vai neatbilst. Vēlreiz kopējiet publiskā savienojuma karti citā resursdatorā."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Vispirms skaidri apstipriniet neatkarīgo SHA-256 salīdzinājumu."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Neatkarīgi apstiprināts SHA-256 neatbilst sertifikātam."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Ievadiet precīzu privātā resursdatora LAN IPv4 adresi."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Šo mezgla ID nevar pievienot kā citu resursdatoru."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Hosts jau ir savienots pārī, ir sasniegta dublikāta IP adrese vai resursdatora ierobežojums."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Apstipriniet resursdatora uzticību lokāli"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Uzticība"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Atcelt"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Pārī savienošanas dati, loma vai atļaujas ir mainītas. Pārbaudiet un vēlreiz apstipriniet."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Saimniekdators saglabāts pēc vietējā apstiprinājuma. Iespējojiet savienojumu atsevišķi."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Pašreizējais publiskais resursdatora sertifikāts nav gatavs vai ir nederīgs."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 nokopēts."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Publisks savienošanas pārī JSON kopēts."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "Pēc apgriešanas SHA-256 ir jāsatur tieši 64 heksadecimālās rakstzīmes."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 ielīmēts. Joprojām ir nepieciešama neatkarīga salīdzināšana."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Priekšskatījums: {name} | Mezgla ID: {id} | Loma: {role} | OS: {os}\nSertifikāta pirkstu nospiedums, kas aprēķināts no JSON: \n{hash}\nNepārbaudīts adreses ieteikums: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Nevarēja atvērt publisku lokālo .json failu lasīšanai."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Starpliktuve ir tukša vai nav pieejama. Mēģiniet vēlreiz vai izmantojiet failu savienošanai pārī."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Savienošana pārī"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Saimnieki un darbi"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Pievienot atlasīto IP atļauju sarakstam…"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Atļaut precīzu vienādranga IP lokāli"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Pievienojiet tikai šo tieši sasniedzamo privāto IP kā /32. Tas nemaina ugunsmūra kārtulu un neiespējo resursdatoru."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Atļaut šo IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Nepieciešams tieši sasniedzams privātā LAN IP un telpa atļauju sarakstā."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Konfigurācija mainīta vai gaida atjaunināšanu. Pārskatiet pašreizējo stāvokli un mēģiniet vēlreiz."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Izmaiņu apstiprināšana un atomāra piemērošana."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Saimniekdators saglabāts; IP vēl nav atļauts. Atļaujiet precīzu IP lokāli sadaļā Hosts and jobs."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Vienādranga labojumi saglabā citas TLS sesijas. Globālā tīkla labojumi var atsākt sesijas."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP bloķē atļauju saraksts vai tiešais LAN maršruts"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Izvēlieties pievienotu, saderīgu darbinieku."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Saglabāt savienošanas failu pārī…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Saglabāts publiskais savienošanas pārī fails: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Nevarēja droši saglabāt pārī savienošanas failu. Izvēlieties ierakstāmu mapi un .json failu; esošajiem failiem ir nepieciešams pārrakstīšanas apstiprinājums."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Vai aizstāt pārī savienošanas failu?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Fails “{name}” jau pastāv. Vai aizstāt to ar pašreizējo publisko pārī savienošanas karti?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Aizstāt"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Ir mainīta apstiprinātā saimniekdatora loma vai publiskā savienošanas pārī karte. Atkal atveriet saglabāšanas dialoglodziņu."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Kopa"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Klastera saimniekdatora celiņš"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Izvēlieties darbinieku"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Atlasīt automātiski"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Palaist lokāli"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Strādnieks"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Savienots"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Bezsaistē"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Darbinieks nav pieejams. Saglabātais uzdevums tiek saglabāts. Atlasiet citu darbinieku vai palaidiet lokāli."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Bezsaistes avota failu analīze"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Lokāli analizējiet avota failu"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Renderēt saglabāto projektu bezsaistē…"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Darba statuss"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Atvērtie saimnieki un darbi"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Izvēlieties klastera saimniekdatoru bezsaistes uzdevumiem…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Nav resursdatora piešķiršanas — lokāls"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Vēl nav bezsaistes darbu. Ar peles labo pogu noklikšķiniet, lai pārbaudītu visus darbus."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Kļūda"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Aizvērt"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Bezsaistes darbus var iesniegt tikai vietējais meistars vai savrupajā režīmā."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Uzņēmēja celiņš vairs nepieder pašreizējam projektam."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 darbs noraidīts. Pārbaudiet darbinieku, lomu, resursus vai rindu."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 rezultāts apstiprināts. Analīze aptver visu avota failu; klips un oriģināls paliek nemainīgi."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Vēsturiskais rezultāts: klips ir mainīts vai noņemts kopš iesniegšanas. Nav automātiskas lietojumprogrammas."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Rindā"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Sagatavošana"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Nodošana"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Skriešana"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Pabeigts"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Neizdevās"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Atcelts"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Strādnieks pazudis"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Iespējas tiek gaidītas"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Autentificēts"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Sinhronizācija gatava"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Aprēķins nav saderīgs"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Klastera galvenā trase"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Strādnieku galvenā trase"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Resursdatora submikss"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Piedāvājiet resursdatora galveno celiņu saistīšanai"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Saistiet piedāvāto saimniekdatora galveno ierakstu…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Izmantot galvenos parametrus; saglabā iepriekšējo stāvokli lokāli."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Izveidojiet jaunu darbinieka galveno celiņu"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Atsaistīt parametrus (saglabāt datus)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Atvērta automatizācijas josla"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Sakļaut bērnu ierakstus"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Trases krāsa"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Dalītais līmenis: 0 dB = 1; ieguvums tiek piemērots darbinieka apakšmiksam."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Skaļums un automatizācija sinhronizēta"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Sinhronizācija"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Sinhronizācijas konflikts — lokālais melnraksts saglabāts"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Darbinieks atvienots — dati saglabāti"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Parametru saite neaktīva"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Darbinieks nav pieejams vai neatbalsta šo saiti"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Pievienotais vienādrangs neatbalsta nepieciešamo tiešraides/renderēšanas iespēju."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Šis ierakstu saistījums vēl nav apstiprināts. Tiek sinhronizēts esošais saistījums; darba ņēmējam jāpieņem jauns iesējums."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Meistars un strādnieks izmanto dažādas audio dzinēja versijas. Sāciet vienu un to pašu laidiena versiju abos datoros."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Saistīšana ir derīga, bet darbinieka audio apstrādi nevarēja sākt. Pārbaudiet darbinieka spraudņus un audio avotus, pēc tam vēlreiz sāciet Live."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Saite mainīta — atlasiet vēlreiz"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Lokālais vadības žests ir aktīvs — sinhronizācija gaida"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Nederīga parametra saite noraidīta"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Saglabātā saimniekdatora identitāte neatbilst"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Nav pieejams šai saimniekdatora lomai"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Sasniegts vienlaicīgas saimniekdatora saites ierobežojums"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Nevar saglabāt konfliktu — pārrakstīšana bloķēta"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Sasniegts versiju ierobežojums — izveidojiet jaunu saiti"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Tiešraides režīms vēl nav pieejams"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Renderēšanas režīms / bezsaistē"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Renderēšana novecojusi"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Kombinēts MIDI/audio celiņš"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Veiciet dubultklikšķi: punkts · Velciet: laiks/vērtība · Shift-velciet: diapazons · Ctrl/Cmd+C/X/V: kopēt/izgriezt/ielīmēt"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Izslēgts"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Tiešraide"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Renderēt"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Klasteru atskaņošana"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI — ar dubultklikšķi tiek atvērts klavieru rullis"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Audio"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Renderēšana novecojusi"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Renderēšana {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Tiešais buferis {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Šim savienojumam vēl nav pieejama klasteru atskaņošana."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Apstrāde neizdevās — esošais audio tiek saglabāts."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Remote Host-LAN-IP / SHA-256 no sertifikāta (nav neatkarīgs pierādījums)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "SHA-256 pirksta nospiedums, kas aprēķināts no sertifikāta"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Pirms eksportēšanas atlasiet pieejamo fizisko LAN interfeisu ar pašreizējo IPv4 adresi."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Nav tieša maršruta uz šo vienādranga IP, izmantojot lokālo fizisko LAN interfeisu. Pārbaudiet vienādranga IP un vietējo tīklu."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Esošais Peer-IP/CIDR ieraksts nav derīgs. Izlabojiet to pirms importēšanas; esošie ieraksti tiek saglabāti."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Vienādranga IP/CIDR saraksts ir pilns. Nepieciešamo /32 ieteikumu nevar pievienot; esošie ieraksti tiek saglabāti."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI/MCP — atļaujas attiecas uz šo lietotnes sesiju"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Atļaut dzēšanu/izmešanu/pārrakstīšanu"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Pievienot mapi..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projekti var ielādēt savus saglabātos instrumentus/spraudņus. Jauno failu adresātiem ir jāatrodas atlasītajā mapē. Nav čaulas komandu."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Atļauja destruktīvām MCP darbībām, tostarp nesaglabātu projektu atmešanai un esošo failu pārrakstīšanai."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Autorizēt mapi, lai piekļūtu ārējam projektam un MIDI failiem"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Vietējā Unix ligzda klausās tikai šim lietotājam."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Vietējā nosauktā caurule klausās šo Windows lietotāju."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI klients startē MCP serveri; nav pastāvīga procesa monitora.\nClients = nesen aktīvi lokālā servera gadījumi, nevis pieprasīts tiešraides savienojums.\nAtļauju izmaiņas atceļ rakstīšanas nomu un vecos pieprasījumu periodus."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Atsauksmes"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Gadījumi atlasītajā resursdatorā | Parametri, automatizācija un stāvokļa iestatījumi"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Nosakiet iepriekš iestatīto nosaukumu"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Atver mērķa resursdatora vietējā spraudņa logu. Attālinātiem attēliem/ievadei ir nepieciešama skaidra atļauja. Izmantojiet parametru vadīklas neatbalstītiem renderētājiem."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Saimniekdatora/dziesmas pārskatīšana ir novecojusi. Atsvaidziniet atsauksmes."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Parametru vadīklas joprojām ir pieejamas"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Mainīta attālā versija. Melnraksts tiek saglabāts šeit; Atkārtoti ielādējot, tas tiek atmests."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Importēšanas laikā ir mainīts saimniekdators. Melnraksts tiek saglabāts; Atkārtoti ielādējiet to."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Bezsaistē — tikai lasāms"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Gaida saimniekdatoru/apstiprinājumu"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Atvērt klastera projektu galvenajā ierīcē"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Atvērt klastera dziesmu"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Aizvērt klastera dziesmu"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Ir nesaglabātas izmaiņas. Visi tālāk minētie projekta dalībnieki pāriet kopā:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Atmest izmaiņas un turpināt"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Apstipriniet izmešanu visiem dalībniekiem"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automātiski ar apstiprinājumu"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Saglabātie uzdevumi pieder dziesmai. Jauniem savienojumiem ir nepieciešama atlase; uzticība paliek atsevišķi."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Izvēlieties uzdevumu"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Apstiprināt piešķiršanu"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Dziesma atlases laikā mainījās. Atkal izvēlieties savienojumu."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automātiski uzticamiem saimniekiem"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automātiski ar apstiprinājumu jauniem spraudņiem"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Automātiski atvērt attālo logu"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER — atlasiet saimniekdatoru"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Nav pieejami autorizēti klasteru saimnieki"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Procesa pārtraukšana nav apstiprināta"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Pieprasīta atcelšana – apstiprina izbeigšanu"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Skenēšana un spraudņu ielāde ir neatkarīgas darbības."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Rādīt/slēpt automatizāciju zem šī celiņa"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Atļaut atlasītajam meistaram izveidot automātiskus saistījumus"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Atsaukt visas automātiskās saistīšanas atļaujas"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Automātiskā saistīšana nav atļauta: atļaut lokāli darbiniekam"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Tikai lasāms"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Apstipriniet katru ierakstu"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Autorizēt darbības grupas katrai klienta sesijai"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Sliežu ceļi / transports"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klipi"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Mikseris / automatizācija"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Instrumenti/spraudņi"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Kopa"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projekti/faili"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Autorizēt atlasītās sesijas atlasītās grupas"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Atļaut atlasīto darbību vienu reizi (60 sekundes)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Noraidīt atlasīto darbību"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP savienojums: tikai lasāms"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP savienojums: nepieciešama DAW autorizācija"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Mainīt saimniekdatoru"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Bezsaistē: saglabātā iesiešana ir saglabāta"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Atlasīts saimniekdators: gaida iesiešanu"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Atlasīts saimniekdators: nav darbinieka kopnes"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Jaunas automātiskās iesiešanas autorizētas lokāli"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Galvenā automatizācija"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Saistīšana gaida: pieņemt manuāli uz darbinieka"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Rakstīt grupas pilnvarotas"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Nav atļautas rakstīšanas grupas"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW režīms:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Saimniekdators nav pilnvarots piekļūt klasterim"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Konfliktējoša saistība: pārskats par darbinieku"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Atļaut pilnu kontroli, izmantojot MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Izveidojiet savienojumu automātiski startēšanas laikā"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Automātiski atjaunot iepriekš autorizētos klasteru piesaistes"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Saglabāt atļaujas"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Atsaukt saglabātās un pašreizējās atļaujas"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Pastāvīgās dotācijas attiecas uz šī operētājsistēmas lietotāja pārbaudītajām programmām. Mainītajiem programmas failiem ir nepieciešama jauna dotācija. Saimniekdatora atļaujas ir saistītas ar TLS identitāti."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Izvēlieties pārī savienoto meistaru vai darbinieku"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Iespējojiet pilnu kontroli un vispirms atlasiet atļauju grupas."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Atļaujas tiek pastāvīgi saglabātas."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Nav saglabāts: atlasiet verificētu rakstāmo klientu vai pārī savienotu resursdatoru."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Pašreizējās un saglabātās atļaujas atsauktas. Klastera vadība atvienota; automātiskais savienojums ir atspējots."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Pašreizējās atļaujas atsauktas; pastāvīga saglabāšana neizdevās. Pirms restartēšanas mēģiniet vēlreiz."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Programmas identitāte pārbaudīta"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Tikai sesijas dotācija"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Saglabāts: {clients} klienti, {peers} resursdatori"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Savienots"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Atvienots"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS identitāte autentificēta"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Nav autentificēts"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – sesiju piešķiršana un saglabātās atļaujas"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Atjaunojiet saglabātās dotācijas restartējot"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Tikai šī lietotnes sesija; vēl nav saglabātas pastāvīgas dotācijas"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Sinhronizēts"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Saistīts ar kopu"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Vēl nav klasteru saistīšanas"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Īpašnieks apstiprināts: vārteja {version}, atļauju grupas {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Piešķirt visām piecām mūzikas grupām strādnieku iesiešanu. Failu atļaujas paliek atsevišķas."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Rediģēt instrumentus un skaņas fontus"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Saglabāt tieši atlasītajam klientam vai resursdatoram. Ļauj kataloģizētus instrumentus un sākotnējos iestatījumus, tostarp nomaiņu. Failu sistēmas ceļi, instalācijas un dzēšana saglabā atsevišķu aizsardzību."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Šajā skatā nav ierakstu. Pievienojiet audio vai MIDI celiņu."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Šim darbiniekam apstiprinātajā projekta stāvoklī nav ierakstu. Sākums parāda galveno izkārtojumu; klastera saimniekdatora celiņš ir atsevišķs saistījums."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Darbinieka stāvoklis tiek ielādēts vai nav apstiprināts. Pārbaudiet savienojuma un atļaujas statusu iepriekš."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Darbinieka skats: apstiprināts šī saimniekdatora projekta stāvoklis. Sākums: vietējais meistarsakārtojums. Klastera saimniektrase: apstiprinātas saistīšanas projekcija galvenajā ierīcē."
+    },
+    {
+      "key": "language.search",
+      "text": "Meklēt valodas pēc nosaukuma vai lokalizācijas"
+    },
+    {
+      "key": "language.none",
+      "text": "Nav atbilstošas valodas"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} instalētās valodas"
+    },
+    {
+      "key": "language.local",
+      "text": "Displeja valoda ir lokāla šai instalācijai, ieskaitot attālos skatus."
+    },
+    {
+      "key": "about.title",
+      "text": "Par OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Sadalīta digitālā audio darbstacija"
+    },
+    {
+      "key": "about.version",
+      "text": "Produkta versija"
+    },
+    {
+      "key": "about.build",
+      "text": "Izstrādes būve"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Nav nodrošināts ar šo būvējumu"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platforma"
+    },
+    {
+      "key": "about.languages",
+      "text": "Pieejamās valodas"
+    },
+    {
+      "key": "about.features",
+      "text": "Izveidot, sakārtot un savienot"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Audio un MIDI producēšana ar aranžētāju un klavieru rullīti"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mikseris, sliežu ceļu automatizācija un galvenā automatizācija"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 instrumenti un efekti; SF2/SF3 skaņas fonti"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Izkliedēta apstrāde Windows, Linux un macOS saimniekdatoros"
+    },
+    {
+      "key": "about.remote",
+      "text": "Divvirzienu tālvadības pults ar precīzām mērķa-saimnieka atļaujām"
+    },
+    {
+      "key": "about.transport",
+      "text": "Tālāk seko MCP saskarne, metronoms, transports un centrēta atskaņošanas galviņa"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Licences un apliecinājumi"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 vai komerciālie noteikumi. Komponentu licences nepārlicencē visu projektu. Skatiet komplektā iekļautos licences failus."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Pilni paziņojumi ir pievienoti pakotnei."
+    },
+    {
+      "key": "about.copy",
+      "text": "Kopēt versiju un diagnostiku"
+    },
+    {
+      "key": "about.copied",
+      "text": "Versija un diagnostika nokopēta."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Diagnostika ietver tikai informāciju par būvējumu, platformu un valodu."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronoms"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Noklikšķiniet: mērķa saimniekdators"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Noklikšķiniet: izslēgts"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Atskaņojiet klikšķi pie šī mērķa saimniekdatora audio izejas. Nav tīkla klikšķu vai eksporta. Izslēdziet citus saimniekdatorus atsevišķi."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Sekošana ieslēgta"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Sekošana izslēgta"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Atsākt sekošanu"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Centrējiet atskaņošanas galviņu. Seko manuālās navigācijas pauzes; atsākt šeit."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Projekta temps"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Tempo karte aktīva atskaņošanas galviņā; bāzes temps ir bloķēts. Skatiet informāciju par MIDI dziesmu."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Projekta bāzes temps; nav aktīvas tempa kartes"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Laika paraksta skaitītājs"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Laika paraksta saucējs"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Cilpa"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Iespējot vai atspējot cilpu"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = pozīcija"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = pozīcija"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT un meklējiet, izmantojiet Bar:Beat:Tick, ar 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Sekundes"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Takts:Sitiena daļa:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Laika displeja formāts"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Spēlē"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Apturēts"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Audio dzinējs aizvērts"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Sinhronizēts"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Komanda gaida"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Bezsaistē"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Konflikts"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Resinhronizācija"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Pārlādēt"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Izkārtojums"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Instrumenti"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Šis attālais skats ir tikai lasāms."
+    },
+    {
+      "key": "menu.language",
+      "text": "Valoda"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Meklēt visās valodās…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Grupas"
+    },
+    {
+      "key": "view.session",
+      "text": "Sesija / ainas"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Izveidot submix grupu"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI/audio signāla diagnostika"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Bezsaistes kopija. MIDI dati un instrumentu piešķīrumi netiek mainīti."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Tikai lasīšana|Mūzikas rediģēšana|Produkcija|Pielāgots"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Izveidot jaunus failus apstiprinātajās mapēs"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Pārrakstīt esošos projekta failus"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Atsaukt atlasīto klientu"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI ievade|Instruments ielādēts|Derīgs priekšiestatījums|MIDI apstrādāts|Instrumenta audio|Miksera audio|Mastera audio|Audioierīce"
+    },
+    {
+      "key": "help.manual",
+      "text": "Lietotāja rokasgrāmata"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Lietotāja rokasgrāmata netika atrasta.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Rokasgrāmatu neizdevās atvērt noklusējuma lietotnē.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Rokasgrāmatas vācu valodā nav. Tika atvērta angļu versija.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP sesijas dīkstāves ilgums (min)"
+    }
+  ]
+}

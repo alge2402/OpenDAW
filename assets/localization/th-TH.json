@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "th-TH",
+  "nativeName": "ไทย",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "ไฟล์"
+    },
+    {
+      "key": "menu.edit",
+      "text": "แก้ไข"
+    },
+    {
+      "key": "menu.view",
+      "text": "ดู"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "แทร็ก"
+    },
+    {
+      "key": "menu.clips",
+      "text": "คลิป"
+    },
+    {
+      "key": "menu.options",
+      "text": "ตัวเลือก"
+    },
+    {
+      "key": "menu.help",
+      "text": "ช่วยด้วย"
+    },
+    {
+      "key": "menu.mode",
+      "text": "โหมด"
+    },
+    {
+      "key": "language.title",
+      "text": "ภาษา"
+    },
+    {
+      "key": "language.settings",
+      "text": "การตั้งค่า / ภาษา…"
+    },
+    {
+      "key": "language.hint",
+      "text": "ภาษานำไปใช้ทันทีและบันทึกไว้สำหรับผู้ใช้รายนี้"
+    },
+    {
+      "key": "language.saved",
+      "text": "บันทึกภาษาแล้ว"
+    },
+    {
+      "key": "language.error",
+      "text": "ภาษาที่ใช้งาน; ไม่สามารถบันทึกการตั้งค่าได้"
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} ของข้อความ {total}"
+    },
+    {
+      "key": "common.open",
+      "text": "เปิด..."
+    },
+    {
+      "key": "common.save",
+      "text": "บันทึก"
+    },
+    {
+      "key": "common.save_as",
+      "text": "บันทึกเป็น..."
+    },
+    {
+      "key": "common.cancel",
+      "text": "ยกเลิก"
+    },
+    {
+      "key": "common.close",
+      "text": "ปิด"
+    },
+    {
+      "key": "common.apply",
+      "text": "สมัคร"
+    },
+    {
+      "key": "common.refresh",
+      "text": "รีเฟรช"
+    },
+    {
+      "key": "common.undo",
+      "text": "เลิกทำ"
+    },
+    {
+      "key": "common.redo",
+      "text": "ทำซ้ำ"
+    },
+    {
+      "key": "common.delete",
+      "text": "ลบ"
+    },
+    {
+      "key": "common.add",
+      "text": "เพิ่ม"
+    },
+    {
+      "key": "common.remove",
+      "text": "ลบ"
+    },
+    {
+      "key": "common.copy",
+      "text": "คัดลอก"
+    },
+    {
+      "key": "common.paste",
+      "text": "วาง"
+    },
+    {
+      "key": "common.rename",
+      "text": "เปลี่ยนชื่อ"
+    },
+    {
+      "key": "common.name",
+      "text": "ชื่อ"
+    },
+    {
+      "key": "common.title",
+      "text": "หัวเรื่อง"
+    },
+    {
+      "key": "common.enabled",
+      "text": "เปิด"
+    },
+    {
+      "key": "common.disabled",
+      "text": "ปิด"
+    },
+    {
+      "key": "common.none",
+      "text": "(ไม่มี)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "อัตโนมัติ"
+    },
+    {
+      "key": "common.start",
+      "text": "เริ่มต้น"
+    },
+    {
+      "key": "common.stop",
+      "text": "หยุด"
+    },
+    {
+      "key": "common.reset",
+      "text": "รีเซ็ต"
+    },
+    {
+      "key": "common.settings",
+      "text": "การตั้งค่า"
+    },
+    {
+      "key": "common.preview",
+      "text": "ดูตัวอย่าง"
+    },
+    {
+      "key": "common.load",
+      "text": "โหลด"
+    },
+    {
+      "key": "common.import",
+      "text": "นำเข้า"
+    },
+    {
+      "key": "common.export",
+      "text": "ส่งออก"
+    },
+    {
+      "key": "file.new",
+      "text": "เพลงใหม่ Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "เปิด… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "บันทึก Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "นำเข้าไฟล์ MIDI..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "ส่งออก SMF ประเภท 0..."
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "ส่งออก SMF ประเภท 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "ข้อมูลเพลง…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "ส่งออกเสียง..."
+    },
+    {
+      "key": "edit.undo",
+      "text": "เลิกทำ Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "ทำซ้ำ Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "ติดตามเคอร์เซอร์การเล่น"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "ติดตาม Playhead (หยุดชั่วคราว – เล่นต่อ)"
+    },
+    {
+      "key": "view.margin",
+      "text": "ติดตาม: ขอบขวา"
+    },
+    {
+      "key": "view.mixer",
+      "text": "แสดงมิกเซอร์"
+    },
+    {
+      "key": "view.compact",
+      "text": "มิกเซอร์ขนาดกะทัดรัด"
+    },
+    {
+      "key": "view.expanded",
+      "text": "มิกเซอร์ขยายเสียง"
+    },
+    {
+      "key": "view.automation",
+      "text": "แก้ไขการติดตามอัตโนมัติ..."
+    },
+    {
+      "key": "view.workspace",
+      "text": "พื้นที่ทำงาน"
+    },
+    {
+      "key": "view.classic",
+      "text": "คลาสสิค"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "เปิดใช้งานการเล่น Arranger"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "หยุดคลิปเซสชัน"
+    },
+    {
+      "key": "view.master",
+      "text": "มาสเตอร์แทร็กใน Arranger"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "มิกเซอร์มองเห็นได้"
+    },
+    {
+      "key": "view.piano",
+      "text": "เปิดเปียโนโรล"
+    },
+    {
+      "key": "view.back",
+      "text": "สลับไปยังพื้นที่ทำงาน"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "สร้างแทร็กเสียง"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "สร้างแทร็ก MIDI"
+    },
+    {
+      "key": "track.rename",
+      "text": "แก้ไขชื่อแทร็ก"
+    },
+    {
+      "key": "track.delete",
+      "text": "ลบแทร็ก"
+    },
+    {
+      "key": "clip.add",
+      "text": "สร้างคลิป MIDI"
+    },
+    {
+      "key": "clip.copy",
+      "text": "คัดลอกคลิป"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "คัดลอกคลิป Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "ลบคลิป"
+    },
+    {
+      "key": "clip.left",
+      "text": "เลื่อนไปทางซ้ายหนึ่งจังหวะ"
+    },
+    {
+      "key": "clip.right",
+      "text": "เลื่อนไปทางขวาหนึ่งจังหวะ"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "ย่อหนึ่งจังหวะ"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "ยืดจังหวะหนึ่งจังหวะ"
+    },
+    {
+      "key": "clip.independent",
+      "text": "ทำให้อินสแตนซ์รูปแบบเป็นอิสระ"
+    },
+    {
+      "key": "clip.link",
+      "text": "ลิงก์ไปยังรูปแบบ"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "เลือกบันทึกย่อทั้งหมด"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "เลือกบันทึกย่อทั้งหมด Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "คัดลอกบันทึกย่อ Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "วางบันทึกย่อ Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "ลบบันทึกย่อ ลบ"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Quantize Notes Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "ย้ายโน้ตขึ้นหนึ่งเซมิโทน"
+    },
+    {
+      "key": "piano.down",
+      "text": "ย้ายบันทึกลงหนึ่งเซมิโทน"
+    },
+    {
+      "key": "midi.information",
+      "text": "ข้อมูลเพลง MIDI..."
+    },
+    {
+      "key": "midi.markers",
+      "text": "เครื่องหมายเพลง…"
+    },
+    {
+      "key": "audio.import",
+      "text": "นำเข้าไฟล์เสียง..."
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "บันทึกเสียง (วางแผนไว้)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "เครื่องดนตรี / แบบอักษรเสียง…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "แก้ไขเอฟเฟกต์การแทรกต้นแบบ"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "เบราว์เซอร์ VST3 / สแกน / เครื่องมือ…"
+    },
+    {
+      "key": "options.audio",
+      "text": "อุปกรณ์เครื่องเสียง…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP และการเตรียมคลัสเตอร์..."
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "การวินิจฉัยระบบ..."
+    },
+    {
+      "key": "help.about",
+      "text": "เกี่ยวกับ OpenDAW..."
+    },
+    {
+      "key": "mixer.edit",
+      "text": "แก้ไข..."
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(ไม่มีช่อง)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "ส่วนแทรก (ข้อมูลเมตา)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / ส่ง: วางแผนไว้"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "ตั้งระดับเสียงเป็น 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "ระบบอัตโนมัติใน Arranger"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "แก้ไขการแทรกข้อมูลเมตา"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "รีเซ็ตคลิป / พีคโฮลด์"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "สีของแทร็ก"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI เรียนรู้: ระดับเสียง"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI เรียนรู้: แพน"
+    },
+    {
+      "key": "audio.output",
+      "text": "เอาต์พุตเสียง"
+    },
+    {
+      "key": "audio.input",
+      "text": "อินพุตเสียง"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "ช่องเอาท์พุต"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "ช่องสัญญาณเข้า"
+    },
+    {
+      "key": "audio.rate",
+      "text": "อัตราตัวอย่าง (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "บัฟเฟอร์ (ตัวอย่าง)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "สตาร์ทเครื่องยนต์"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "ดับเครื่องยนต์"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "ปิด (ไม่มีอินพุต)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "คีย์บอร์ด / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "ไม่มีฮาร์ดแวร์ MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "ไม่สามารถเปิดพอร์ต MIDI ได้ เลือกพอร์ตดนตรีแทนพอร์ต DAW"
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "หยุดแล้ว"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "คอร์ด: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "การเล่นดนตรีประกอบ"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "เริ่มการซิงค์พร้อมแล้ว"
+    },
+    {
+      "key": "style.editor",
+      "text": "ตัวแก้ไขสไตล์…"
+    },
+    {
+      "key": "style.root",
+      "text": "รูท"
+    },
+    {
+      "key": "style.third",
+      "text": "สาม"
+    },
+    {
+      "key": "style.fifth",
+      "text": "ที่ห้า"
+    },
+    {
+      "key": "style.seventh",
+      "text": "ที่เจ็ด"
+    },
+    {
+      "key": "style.octave",
+      "text": "อ็อกเทฟ"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "โครเมติกส์"
+    },
+    {
+      "key": "style.bar",
+      "text": "บาร์"
+    },
+    {
+      "key": "style.own_part",
+      "text": "เป็นเจ้าของส่วนหนึ่ง"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "คัดลอกรูปแบบแล้ว"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "แก้ไขรูปแบบแล้ว"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "เริ่มแสดงตัวอย่างแล้ว"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "โปรเจ็กต์มีการเปลี่ยนแปลง: ปิดและเปิดตัวแก้ไขอีกครั้ง"
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "กำลังรอเอ็นจิ้นเสียง/กราฟ ตรวจสอบการตั้งค่าเสียง หยุดยกเลิก."
+    },
+    {
+      "key": "export.title",
+      "text": "การส่งออกเสียง – มาสเตอร์มิกซ์ / สเต็ม"
+    },
+    {
+      "key": "export.song",
+      "text": "ทั้งเพลง"
+    },
+    {
+      "key": "export.between",
+      "text": "ระหว่างเข้าและออก"
+    },
+    {
+      "key": "export.range",
+      "text": "ช่วงการส่งออก"
+    },
+    {
+      "key": "export.scope",
+      "text": "ขอบเขตการส่งออก"
+    },
+    {
+      "key": "export.master",
+      "text": "มาสเตอร์มิกซ์"
+    },
+    {
+      "key": "export.stems",
+      "text": "แยกราง (ลำต้น)"
+    },
+    {
+      "key": "export.tail",
+      "text": "เอฟเฟกต์เพิ่มเติมหาง (วินาที)"
+    },
+    {
+      "key": "export.flac",
+      "text": "การบีบอัด FLAC"
+    },
+    {
+      "key": "export.format",
+      "text": "รูปแบบเสียง"
+    },
+    {
+      "key": "export.channels",
+      "text": "ช่องทางการส่งออก"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (ตัวเข้ารหัสหายไป)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "แทร็กทั้งหมด"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "แทร็กที่เลือก"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "การเลือกสเตมแทร็ก"
+    },
+    {
+      "key": "export.processing",
+      "text": "การประมวลผลต้นกำเนิด"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "นามสกุลไฟล์ไม่ตรงกับรูปแบบการส่งออก"
+    },
+    {
+      "key": "export.exists",
+      "text": "มีปลายทางแล้ว เลือกชื่อไฟล์หรือโฟลเดอร์ใหม่"
+    },
+    {
+      "key": "export.preparing",
+      "text": "กำลังเตรียมการส่งออก..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "ไม่มีชื่อเพลง"
+    },
+    {
+      "key": "export.select_first",
+      "text": "เลือกสเตมแทร็กอย่างน้อยหนึ่งแทร็กก่อน"
+    },
+    {
+      "key": "metadata.artist",
+      "text": "ศิลปิน"
+    },
+    {
+      "key": "metadata.album",
+      "text": "อัลบั้ม"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "ประเภท"
+    },
+    {
+      "key": "metadata.year",
+      "text": "ปี"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "ความคิดเห็น"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "ผู้แต่ง"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "ลิขสิทธิ์"
+    },
+    {
+      "key": "transport.play",
+      "text": "เล่น"
+    },
+    {
+      "key": "transport.record",
+      "text": "บันทึก"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "เครื่องหมายก่อนหน้า"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "เครื่องหมายถัดไป"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "เพิ่มมาร์กเกอร์"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "IN/OUT ไม่ถูกต้อง: Bar:Beat:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "ปริมาตร"
+    },
+    {
+      "key": "automation.pan",
+      "text": "แพน"
+    },
+    {
+      "key": "automation.read",
+      "text": "อ่าน"
+    },
+    {
+      "key": "automation.write",
+      "text": "เขียน"
+    },
+    {
+      "key": "automation.off",
+      "text": "ปิด"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "บายพาส"
+    },
+    {
+      "key": "fx.empty",
+      "text": "ว่างเปล่า"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "เลื่อนขึ้น"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "เลื่อนลง"
+    },
+    {
+      "key": "fx.editor",
+      "text": "เปิดตัวแก้ไข"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "สแกน"
+    },
+    {
+      "key": "plugins.search",
+      "text": "ค้นหา"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "เครื่องดนตรี"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "ผู้จำหน่าย"
+    },
+    {
+      "key": "plugins.status",
+      "text": "สถานะ"
+    },
+    {
+      "key": "plugins.path",
+      "text": "พาธ"
+    },
+    {
+      "key": "plugins.error",
+      "text": "เกิดข้อผิดพลาด"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "ยกเลิกการสแกน"
+    },
+    {
+      "key": "common.new",
+      "text": "ใหม่"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "ซ้ำกัน"
+    },
+    {
+      "key": "common.all",
+      "text": "ทั้งหมด"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "คัดลอก"
+    },
+    {
+      "key": "common.description",
+      "text": "คำอธิบาย"
+    },
+    {
+      "key": "common.category",
+      "text": "หมวดหมู่"
+    },
+    {
+      "key": "common.author",
+      "text": "ผู้เขียน"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "เปิดใช้งานโซนแล้ว"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ โซน"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "ลบโซน"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "เรียนรู้การแยก"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "อาร์มโซน"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "รีเฟรช MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "หมายเหตุต่ำสุด (รวม)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "หมายเหตุสูงสุด (รวม)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "เซมิโทน"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "ความเร็วต่ำสุด"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "ความเร็วสูงสุด"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "ความเร็วคงที่"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "อินพุต 0=ทั้งหมด"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "เอาท์พุต 0=ตรงกับอินพุต"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "แยก MIDI Note"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "เส้นโค้งความเร็ว"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "เชิงเส้น"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "ซอฟท์"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "แข็ง"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "แก้ไขแล้ว"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "ชื่อโซน"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "โซนเครื่องมือ (สูงสุดสี่)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "กดคอร์ดสุดท้ายค้างไว้"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "หยุดเมื่อปล่อย"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "เริ่มต้นด้วยอินโทร"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "การซิงค์เริ่มต้นเมื่อเปิดใช้งาน"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "รูปแบบการโหลด"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "ไฟล์สไตล์…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "เพลงประกอบใหม่"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "สไตล์เทมโป"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "บันทึกประสิทธิภาพ"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "หยุดการบันทึก"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "ยอมรับการใช้คลิป MIDI"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "ทิ้งเทค"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "แก้ไขสไตล์..."
+    },
+    {
+      "key": "style.name",
+      "text": "ชื่อสไตล์"
+    },
+    {
+      "key": "style.section",
+      "text": "มาตรา"
+    },
+    {
+      "key": "style.part",
+      "text": "ส่วนประกอบ"
+    },
+    {
+      "key": "style.bars",
+      "text": "บาร์"
+    },
+    {
+      "key": "style.channel",
+      "text": "ช่อง MIDI"
+    },
+    {
+      "key": "style.register",
+      "text": "ลงทะเบียน"
+    },
+    {
+      "key": "style.low",
+      "text": "หมายเหตุต่ำสุด"
+    },
+    {
+      "key": "style.high",
+      "text": "โน้ตสูงสุด"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "ปริมาณเป้าหมาย"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "แพนเป้าหมาย"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "เครื่องมือเป้าหมาย"
+    },
+    {
+      "key": "style.transition",
+      "text": "การเปลี่ยนแปลง"
+    },
+    {
+      "key": "style.next_section",
+      "text": "ตอนถัดไป"
+    },
+    {
+      "key": "style.grid",
+      "text": "กริด"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "ทดสอบคอร์ด"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "หมายเหตุความเร็ว"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "อ็อกเทฟรีจิสเตอร์"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "รงค์ 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "เปลี่ยนกริด"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "บทบาทฮาร์มอนิก"
+    },
+    {
+      "key": "style.part_active",
+      "text": "เปิดใช้งานชิ้นส่วนแล้ว"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "อนุญาตให้ใช้บันทึกย่อแบบโครมาติกอย่างชัดเจน"
+    },
+    {
+      "key": "style.listen",
+      "text": "ออดิชั่น"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "ใช้จังหวะสไตล์"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "อัตโนมัติ (หลัก / สิ้นสุด)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "ทำซ้ำส่วน"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "คีย์บอร์ด > ตัวแก้ไขสไตล์"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "รูปแบบสไตล์"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "บาร์"
+    },
+    {
+      "key": "export.metadata",
+      "text": "แก้ไขข้อมูลเมตา..."
+    },
+    {
+      "key": "export.cover",
+      "text": "เลือกปก…"
+    },
+    {
+      "key": "export.start",
+      "text": "ส่งออกเสียง..."
+    },
+    {
+      "key": "export.cancel",
+      "text": "ยกเลิกการส่งออก"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "แสดงผลใกล้เรียลไทม์ (ความเข้ากันได้ของปลั๊กอิน)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "ใช้โปรเจ็กต์ปิดเสียง/โซโล"
+    },
+    {
+      "key": "export.dry",
+      "text": "แบบแห้ง: เครื่องมือ/คลิป ไม่มีแทร็กหรือการประมวลผลหลัก"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "ติดตามการแทรก มิกเซอร์ และระบบอัตโนมัติ; ไม่มีมาสเตอร์ (ค่าเริ่มต้น)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "การติดตามและการประมวลผลหลักต่อต้นกำเนิด"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "ศิลปินอัลบั้ม"
+    },
+    {
+      "key": "metadata.date",
+      "text": "วันที่/ปี"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "หมายเลขแทร็ก"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "หมายเลขดิสก์"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "เลือกปก…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "ถอดฝาครอบออก"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "รายการมาร์กเกอร์"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "การเลือก = ภูมิภาค"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "เครื่องดนตรีของฉันตั้งค่าล่วงหน้า"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "สแกนใหม่ทั้งหมดทั้งหมด"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "รายการโปรดเท่านั้น"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "เป็นเครื่องดนตรี"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "เปิดใช้งานปลั๊กอินแล้ว"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "สแกนค่าเริ่มต้น + โฟลเดอร์ที่บันทึกไว้"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "โฟลเดอร์…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "เส้นทางการสแกน"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "สแกนรายการอีกครั้ง"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "ของโปรด"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "โหลด / กำหนด"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "เปิดตัวแก้ไข"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "บันทึกสถานะ"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – ข้อมูลเพลง"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – ส่งออกเสียง"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – อุปกรณ์เสียง"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – การวินิจฉัยระบบ"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "เปลี่ยนชื่อ"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "ลบแทร็ก"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "คัดลอก"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "ลบคลิป"
+    },
+    {
+      "key": "arranger.input",
+      "text": "อินพุตเสียง"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "ชื่อแทร็ก"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "อาร์ม MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "ช่อง"
+    },
+    {
+      "key": "piano.snap",
+      "text": "สแนป"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "ปริมาณ"
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "คลิป+บาร์"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "เลนคอนโทรลเลอร์"
+    },
+    {
+      "key": "piano.title",
+      "text": "เปียโนโรล – ตัวแก้ไขบันทึก MIDI"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "วาง"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "ลบ"
+    },
+    {
+      "key": "style.double",
+      "text": "ลายคู่"
+    },
+    {
+      "key": "style.quantize",
+      "text": "หาปริมาณ"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "ตั้งค่าการแมปดรัม"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "แสดงดรัมเลน"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "นำเข้าคลิป MIDI"
+    },
+    {
+      "key": "style.source_note",
+      "text": "หมายเหตุแหล่งที่มา (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "หมายเหตุเป้าหมายใน Drum VSTi, -1 = ปิด"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "เล่น"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "บันทึก"
+    },
+    {
+      "key": "transport.meter",
+      "text": "มิเตอร์"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "ปลั๊กอินอัตโนมัติ"
+    },
+    {
+      "key": "automation.values",
+      "text": "ตั้งค่า"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "ทุกประเภท"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "เครื่องดนตรี"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "เอฟเฟกต์"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "ไม่มีปลั๊กอินในช่องนี้"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "เลือกพารามิเตอร์"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "ค้นหาปลั๊กอิน: ชื่อ / ผู้ขาย / หมวดหมู่"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "โฟลเดอร์ VST3 แบบกำหนดเองหรือไฟล์ .vst3 เดี่ยว"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "ตรวจสอบลายเซ็น"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "ใช้แคช"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "ข้ามไป"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "ตรวจสอบปลั๊กอิน"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "บันทึกรีจิสทรี"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "ยืนยันการสแกนเสร็จสิ้น"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "เสร็จสมบูรณ์"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "ยกเลิกแล้ว"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "พร้อมแล้ว"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 เตรียมคำขอ"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 แยกก่อนบิน"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 การเตรียมใช้งานอยู่ในคิว"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 สร้างและเริ่มต้นปลั๊กอิน"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 เพิ่มลงในกราฟเสียง"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "เสร็จสมบูรณ์: กราฟเสียงเผยแพร่แล้ว"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "หน้าต่างเตรียมใช้งาน (ซิงโครนัส)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "หน้าต่างพร้อมแล้ว"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "การเริ่มต้นหน้าต่างล้มเหลว"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "การเริ่มต้นหน้าต่างถูกยกเลิก"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "ช่วงคอร์ดต่ำ"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "ช่วงคอร์ดสูง"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "ช่อง MIDI (0=ทั้งหมด)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "ระดับเสียงประกอบ"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "จังหวะเพลง"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – เครื่องดนตรี / แบบอักษรเสียง"
+    },
+    {
+      "key": "window.style",
+      "text": "เครื่องมือแก้ไขสไตล์ OpenDAW"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "บันทึกเพลง OpenDAW"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "เปิดเพลง OpenDAW"
+    },
+    {
+      "key": "export.headings",
+      "text": "ช่วง / ขอบเขตการส่งออก"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "ชื่อสล็อต"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "ตัวระบุ (ข้อมูลเมตา)"
+    },
+    {
+      "key": "error.none",
+      "text": "โอเค"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "จังหวะต้องอยู่ระหว่าง 20 ถึง 400 BPM"
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "สูงสุด 64 คำสั่งต่อชุด"
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "บัฟเฟอร์ผลลัพธ์น้อยเกินไป"
+    },
+    {
+      "key": "error.invalidName",
+      "text": "ชื่อ: 1–128 UTF-8 ไบต์ ไม่มีอักขระควบคุม"
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "มิเตอร์: ตัวเศษ 1–32; ตัวส่วน 1, 2, 4, 8, 16 หรือ 32"
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "ไม่ทราบประเภทแทร็ก"
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "ไม่พบแทร็ก"
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "ไม่พบคลิป"
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "คลิป MIDI ต้องมีแทร็ก MIDI"
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "ตำแหน่งทางดนตรีไม่ถูกต้อง"
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "ความยาวของคลิปต้องเป็นค่าบวกและพอดีกับไทม์ไลน์"
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "เกินขีดจำกัดขนาดโปรเจ็กต์"
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "ไม่มี ID อ็อบเจ็กต์อีกต่อไป"
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "ไม่มีอะไรจะเลิกทำ"
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "ไม่มีอะไรให้ทำซ้ำ"
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "เพจไม่ถูกต้อง: 1–128 รายการ; ออฟเซ็ตจะต้องถูกต้อง"
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "เพลงเปลี่ยนไป รีเฟรชและลองอีกครั้ง"
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "ไม่สามารถอ่านหรือเขียนไฟล์โครงการได้"
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "โครงการ OpenDAW มีรูปแบบไม่ถูกต้องหรือไม่สอดคล้องกัน"
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "เวอร์ชันรูปแบบโปรเจ็กต์ที่ไม่รองรับ"
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "หน่วยความจำไม่เพียงพอ ไม่ได้ใช้คำสั่ง"
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "คำสั่งล้มเหลวโดยไม่คาดคิด"
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "ระดับเสียง: 0–2, แพน: -1–1, ปิดเสียง/โซโล: 0 หรือ 1"
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "พารามิเตอร์อัตโนมัติ เวลา หรือค่าไม่ถูกต้อง"
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "จุดอัตโนมัติมีอยู่แล้วที่เครื่องหมายนี้"
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "ไม่พบจุดการทำงานอัตโนมัติ"
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "ไม่พบช่องข้อมูลเมตาของเอฟเฟกต์"
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "หมายเหตุไม่ถูกต้อง: ตรวจสอบระดับเสียง เวลา ความยาว ความเร็ว และช่องสัญญาณ"
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "ไม่พบหมายเหตุในคลิปนี้"
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "ID หมายเหตุเกิดขึ้นมากกว่าหนึ่งครั้งในชุดงาน"
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "ตารางการหาปริมาณอยู่นอกช่วงที่ถูกต้อง"
+    },
+    {
+      "key": "error.busy",
+      "text": "คิวงานเสียงเต็ม"
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "การนำเข้าเสียงต้องใช้แทร็กเสียง"
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "ไม่สามารถถอดรหัสไฟล์เสียงได้"
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "บริการอุปกรณ์เสียงไม่พร้อมใช้งาน"
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "เหตุการณ์ MIDI ไม่ถูกต้อง"
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "ไม่พบเหตุการณ์ MIDI"
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "ID เหตุการณ์ MIDI ซ้ำกันเป็นกลุ่ม"
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "แผนที่จังหวะหรือมิเตอร์ไม่ถูกต้อง"
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "ไฟล์ MIDI เสียหาย"
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "รูปแบบไฟล์ MIDI ที่ไม่รองรับ"
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "เป้าหมาย PPQ จะปัดเศษบันทึกให้มีความยาวเป็นศูนย์"
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "ไม่พบรูปแบบ"
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "ไม่พบกลุ่ม"
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "ไม่พบช่องเสียง"
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "ไม่พบอินสแตนซ์รูปแบบ"
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "ยังคงอ้างอิงรูปแบบ/เสียงอยู่ ลบการอ้างอิงออกก่อน"
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "การกำหนดค่ารูปแบบหรือการกำหนดเสียงไม่ถูกต้อง"
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "ทำซ้ำขั้นตอนในชุดอะตอม"
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "ไม่พบการอ้างอิง SoundFont"
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "มีการใช้งาน SoundFont ยกเลิกการโหลดอย่างชัดเจนด้วยไซน์สำรอง"
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "เครื่องมือหรือการตั้งค่าล่วงหน้าไม่ถูกต้อง"
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "ไม่พบฉาก"
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "ฉาก การกำหนดแทร็ก หรือการหาปริมาณไม่ถูกต้อง"
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "การเปิดตัวถูกปฏิเสธ: คิวเต็มหรือการแก้ไขเก่า"
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "คำอธิบายหรือการกำหนด VST3 ไม่ถูกต้อง"
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "ไม่พบสล็อตปลั๊กอิน"
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "รองรับเฉพาะบัสหลักโมโน/สเตอริโอเท่านั้น"
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "พารามิเตอร์ปลั๊กอินต้องมี ID ที่เสถียรและค่าตั้งแต่ 0 ถึง 1"
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "ปลั๊กอินหายไป ไม่พร้อม หรือโฮสต์ไม่พร้อมใช้งาน"
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "สถานะของปลั๊กอินมีขนาดใหญ่เกินไปหรือเสียหาย"
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "ไฟล์ SF2/SF3 ไม่ถูกต้องหรือไม่รองรับ เครื่องมือที่มีอยู่จะยังคงอยู่"
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont เกิน 2 GiB ลบ 1 ไบต์ ใช้ธนาคารขนาดเล็กหลายแห่ง"
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "ID ที่ตั้งไว้ล่วงหน้าไม่ถูกต้อง"
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "ไม่พบค่าที่ตั้งไว้ล่วงหน้าของเครื่องดนตรี"
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "การดำเนินการถูกยกเลิก"
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "ID คลาส VST3 ไม่ตรงกัน"
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "ค่าที่ตั้งล่วงหน้าของ Sampler เสียหายหรือไม่ถูกต้อง"
+    },
+    {
+      "key": "error.unknown",
+      "text": "ข้อผิดพลาดที่ไม่รู้จัก"
+    },
+    {
+      "key": "style.library_search",
+      "text": "เรียกดูไลบรารีสไตล์"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "ไม่มีคลิป MIDI"
+    },
+    {
+      "key": "style.chord",
+      "text": "คอร์ด"
+    },
+    {
+      "key": "menu.tools",
+      "text": "เครื่องมือช่าง"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "เครื่องวิเคราะห์เสียง & MIDI..."
+    },
+    {
+      "key": "analyzer.title",
+      "text": "เครื่องวิเคราะห์เสียงและ MIDI / การวัดและการค้นพบทางดนตรี"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "วิเคราะห์เสียง"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "วิเคราะห์ MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "วิเคราะห์ทั้งสองอย่าง"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "ไฟล์เสียง…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "รายงาน JSON..."
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "รวมมาสเตอร์มิกซ์"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "เอฟเฟกต์ระดับมาสเตอร์ต่อต้นกำเนิด"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "การประมาณค่าพิทช์โมโนโฟนิก"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "กำหนดช่วงบันทึก"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "ทั้งเพลง: แทร็ก + มาสเตอร์"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "มาสเตอร์มิกซ์เท่านั้น"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "ไฟล์เสียงภายนอก"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "ประมาณการคีย์โดยอัตโนมัติ"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "ไมเนอร์"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "เมเจอร์"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "ไทม์มิ่งเชิงปริมาณ"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "การจับเวลาของมนุษย์"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "ไทม์มิ่งฟรี"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "ความทนทานต่อไทม์มิ่ง (เห็บ)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI ต่ำ/สูง"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "ทุกหมวดหมู่"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "ระดับ"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "ความถี่"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "ความสามัคคี"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "ปัญหาเกี่ยวกับเครื่องมือ"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "คำแนะนำ"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "ประวัติระดับ"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "ประวัติความดัง"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "คลื่นความถี่"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "สมดุลสเตอริโอ"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "การเลือกแทร็ก: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "พร้อมแล้ว เลือกช่วงการวิเคราะห์และตัวเลือก"
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "ไม่สามารถวัดได้อย่างน่าเชื่อถือ"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "การวิเคราะห์ไม่เปลี่ยนแปลงบันทึก เครื่องมือ ระบบอัตโนมัติ หรือพารามิเตอร์ผสม การค้นพบทางดนตรีถือเป็นข้อเสนอแนะที่ไม่แน่นอน"
+    },
+    {
+      "key": "fx.add",
+      "text": "เพิ่ม FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "แทนที่ FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "สมัคร"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "โหลดใหม่"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "กะทัดรัด / ขยาย"
+    },
+    {
+      "key": "common.active",
+      "text": "เปิดใช้งานแล้ว"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "ลบจุด"
+    },
+    {
+      "key": "dj.mode",
+      "text": "ดีเจ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "วิเคราะห์"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "กำลังวิเคราะห์ BPM..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "แก้ไข BPM ด้วยตนเอง"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "ตั้งค่า BPM ด้วยตนเอง"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "BPM ครึ่งหนึ่ง"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "BPM สองเท่า"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "จังหวะ"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "โหมดจังหวะ/พิทช์"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "ความเร็ว + ระยะพิทช์"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "รักษาระดับเสียง"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "ต้นแบบจังหวะ"
+    },
+    {
+      "key": "dj.sync",
+      "text": "ซิงค์"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "กำลังปรับเฟสจังหวะ..."
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "นี่"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "สัญญาณร้อนแรง"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "ฮอตคิว {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "วนซ้ำ"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "ความยาวลูป (บีท)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "ออก"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "หาปริมาณ"
+    },
+    {
+      "key": "dj.colour",
+      "text": "สี"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "เปลี่ยนชื่อคิวร้อน"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "การประมาณการ: {bpm} BPM · คุณภาพ {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "ไม่แน่นอน: {bpm} BPM · คุณภาพ {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "ไม่มี BPM ที่เชื่อถือได้: วิเคราะห์หรือป้อนด้วยตนเอง"
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed เปลี่ยนจังหวะและระดับเสียง รักษาจังหวะการเปลี่ยนระดับเสียงโดยรักษาระดับเสียงให้คงที่มากที่สุด (75–150%)"
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "ไม่สามารถบันทึกการตั้งค่า DJ ได้ ตรวจสอบสิทธิ์การเขียนในโฟลเดอร์ DJ"
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "ตัวเลือกจังหวะ/ครึ่ง/คู่: {values} BPM คุณภาพจะวัดตามช่วงเวลาและไม่รับประกันจังหวะที่ถูกต้องทางดนตรี"
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "รักษาระดับเสียง: จังหวะ 75–150%, เอาต์พุต 8–192 kHz ตรวจสอบค่า BPM และเด็ค"
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "เด็คนี้จะติดตาม BPM และเฟสจังหวะของมาสเตอร์จังหวะที่เลือก จำเป็นต้องมีบีทกริดคงที่ที่ถูกต้อง"
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "ย้ายบีทกริดเร็วขึ้น 10 ms"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "ย้ายบีทกริดในภายหลัง 10 ms"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "กำหนดตำแหน่งเด็คปัจจุบันเป็นจังหวะแรก"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "จังหวะแรก: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "คลิกเพื่อตั้งคิวร้อนที่ตำแหน่งปัจจุบัน คลิกขวาเพื่อดูเมนูคิว"
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "คลิกเพื่อเล่นคิว คลิกขวาเพื่อตั้งค่า ลบ เปลี่ยนชื่อ หรือระบายสี"
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "ตั้งคิวที่นี่"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Set loop start ที่ตำแหน่งเด็คปัจจุบัน"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "ตั้งค่าจุดสิ้นสุดของลูปและเปิดใช้งานลูป"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "การกระทำนี้ไม่สามารถใช้ได้กับค่าสำรับปัจจุบัน"
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "สถานะของเด็คเปลี่ยนไป เปิดการดำเนินการอีกครั้ง"
+    },
+    {
+      "key": "dj.deck",
+      "text": "เด็ค {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "โหลดแทร็ก…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "โหลดเสียงลงใน Deck {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "โหลดไฟล์ WAV, FLAC หรือ MP3"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "ไม่มีการโหลดแทร็ก"
+    },
+    {
+      "key": "dj.pause",
+      "text": "หยุดชั่วคราว"
+    },
+    {
+      "key": "dj.gain",
+      "text": "ได้รับ"
+    },
+    {
+      "key": "dj.low",
+      "text": "ต่ำ"
+    },
+    {
+      "key": "dj.mid",
+      "text": "กลาง"
+    },
+    {
+      "key": "dj.high",
+      "text": "สูง"
+    },
+    {
+      "key": "dj.kill",
+      "text": "ฆ่า"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "กรอบเวลา"
+    },
+    {
+      "key": "dj.overview",
+      "text": "ภาพรวมรูปคลื่น"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "รูปคลื่นการเลื่อน"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "กำลังคำนวณรูปคลื่นในพื้นหลัง..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "ยังไม่มีรูปคลื่น"
+    },
+    {
+      "key": "dj.loading",
+      "text": "กำลังเตรียมแทร็ก..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "ไม่สามารถโหลดหรือถอดรหัสไฟล์เสียงได้"
+    },
+    {
+      "key": "dj.underrun",
+      "text": "ตรวจพบบัฟเฟอร์ต่ำกว่า — ตรวจสอบประสิทธิภาพเสียง"
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "ครอสเฟดเดอร์ A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "วอลุ่มหลัก"
+    },
+    {
+      "key": "dj.curve",
+      "text": "เส้นโค้งครอสเฟดเดอร์"
+    },
+    {
+      "key": "dj.linear",
+      "text": "เชิงเส้น"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "พลังเท่าเทียมกัน"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "เอาต์พุต {count} (ดีเจมาสเตอร์ + ฟังล่วงหน้า)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "กำลังเตรียมเสียง..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "กลับสู่ DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "สองชั้นแยกกัน ส่วนหัวของตัวควบคุม DAW ยังคงไม่เปลี่ยนแปลง คลิกรูปคลื่นเพื่อค้นหา"
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "หยุดการบันทึก DAW ก่อนเข้าสู่โหมด DJ"
+    },
+    {
+      "key": "dj.library",
+      "text": "คลังเพลง"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "เพิ่มโฟลเดอร์…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "โหลดเข้าสู่สำรับ A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "โหลดเข้าเด็ค B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "ระยะเวลา"
+    },
+    {
+      "key": "dj.key",
+      "text": "คีย์ (แท็ก *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "กำลังสแกน · แทร็ก {count}"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "แทร็ก {count} · * แท็กที่ไม่ได้รับการยืนยัน"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "แทร็ก {count} · ดัชนีไม่สมบูรณ์"
+    },
+    {
+      "key": "dj.filter",
+      "text": "ฟิลเตอร์"
+    },
+    {
+      "key": "dj.delay",
+      "text": "ล่าช้า"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "รีเวิร์บ"
+    },
+    {
+      "key": "dj.fx",
+      "text": "เอฟเฟกต์เด็ค"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "หยุดทั้งสองสำรับเพื่อเปลี่ยนเอฟเฟกต์ต่อเนื่อง"
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "เอฟเฟกต์ไม่พร้อมใช้งาน — ตรวจสอบการมอบหมายและเวลาแฝง"
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "กำลังเตรียมเอฟเฟกต์..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "การชดเชยเวลาแฝง: ตัวอย่าง {frames} · ควบคุมได้สูงสุด 64 รายการต่อเอฟเฟกต์"
+    },
+    {
+      "key": "dj.routing",
+      "text": "เอาท์พุต / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "เอาต์พุตหลัก"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "เอาต์พุตหูฟัง"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "ไม่พร้อมใช้งาน"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "ช่อง MIDI ทั้งหมด"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 ปิดใช้งาน"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "ทิศทางย้อนกลับ"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "เลือกคู่สเตอริโอที่แตกต่างกัน"
+    },
+    {
+      "key": "dj.device_required",
+      "text": "เริ่มต้นอุปกรณ์เสียง: การตั้งค่า → เสียง"
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "คิวอิสระต้องมีเอาต์พุตแอ็คทีฟอย่างน้อยสี่เอาต์พุต"
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "คู่หลักไม่พร้อมใช้งาน: กำลังใช้คู่แรก"
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "มาสเตอร์และคิวใช้เอาต์พุตแยกกัน"
+    },
+    {
+      "key": "dj.phones",
+      "text": "หูฟัง"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "ฟังล่วงหน้า"
+    },
+    {
+      "key": "dj.cue",
+      "text": "คิว"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "อิน"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "ออก"
+    },
+    {
+      "key": "dj.session",
+      "text": "งานดีเจ"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "แผ่นเสียงมิกซ์…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "ส่งออกมิกซ์..."
+    },
+    {
+      "key": "dj.record_status",
+      "text": "การบันทึก: {seconds} s · เขียนตัวอย่าง {frames}"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "การทำงานของไฟล์: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "การทำงานของไฟล์ DJ ล้มเหลว ตรวจสอบเส้นทาง การอนุญาต และเด็คที่หยุดชั่วคราว"
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "ละทิ้งการตั้งค่า DJ ที่ไม่ได้บันทึกไว้และโหลดเซสชันที่เลือกหรือไม่"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "หยุดทั้งสองสำรับชั่วคราวเพื่อบันทึกหรือโหลด"
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "คัทออฟ"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "ไฮพาส (0 = โลว์พาส)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "ส่วนผสมเปียก"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "เวลาหน่วง"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "ผลตอบรับ"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "ขนาดห้อง"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "แดมป์ปิ้ง"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "เสียง…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "การบันทึกสิ้นสุดลงโดยมีข้อผิดพลาด ตรวจสอบ WAV และอุปกรณ์เสียง"
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "เซสชัน DJ ยังไม่ได้บันทึกการตั้งค่า ทิ้งแล้วปิด?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "ทิ้งและปิด"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "บีพีเอ็ม"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "ปรับขนาดบานหน้าต่าง (ปุ่มลูกศร)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "เค้าโครงดีเจ"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "ประสิทธิภาพ"
+    },
+    {
+      "key": "dj4.library",
+      "text": "ห้องสมุด"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "มิกซ์"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "การตัดภาพ"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "เฮดรูม"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "เพลย์ลิสต์"
+    },
+    {
+      "key": "dj4.year",
+      "text": "ปี"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "เรตติ้ง"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "ความคิดเห็น"
+    },
+    {
+      "key": "dj4.path",
+      "text": "เส้นทางของไฟล์"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "สถานะการวิเคราะห์"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "ตัวกรองการวิเคราะห์"
+    },
+    {
+      "key": "dj4.all",
+      "text": "ทุกแทร็ก"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "วิเคราะห์แล้ว"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "ไม่แน่นอน / อยู่ระหว่างการพิจารณา"
+    },
+    {
+      "key": "dj4.new",
+      "text": "เพลย์ลิสต์ใหม่"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "ซ้ำกัน"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "ออโต้มิกซ์"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "การเตรียมการ"
+    },
+    {
+      "key": "dj4.history",
+      "text": "ประวัติศาสตร์"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "การรวบรวมแทร็ก"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "เพิ่มไปที่..."
+    },
+    {
+      "key": "dj4.up",
+      "text": "เลื่อนขึ้น"
+    },
+    {
+      "key": "dj4.down",
+      "text": "เลื่อนลง"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – คัดลอก"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "ไม่สามารถใช้การแก้ไขได้"
+    },
+    {
+      "key": "dj4.start",
+      "text": "เริ่มมิกซ์อัตโนมัติ"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "หยุดการมิกซ์อัตโนมัติ"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "ดำเนินการต่อ"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "ข้ามไปถัดไป"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "ยึดครอง"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "โปรไฟล์การเปลี่ยนแปลง"
+    },
+    {
+      "key": "dj4.length",
+      "text": "ความยาวการเปลี่ยน"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "เฟดเรียบง่าย"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "บีทแมตช์"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "เอาโทร → อินโทร"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "การเปลี่ยนแปลงแบบวนซ้ำ"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "การเปลี่ยนแปลงพลังงาน"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "จังหวะ {count}"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "วินาที"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "จับคู่จังหวะ"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "จับคู่พลังงาน"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "การแสดงตัวอย่างมิกซ์อิสระไม่พร้อมใช้งาน"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "ปิดมิกซ์อัตโนมัติ"
+    },
+    {
+      "key": "dj4.running",
+      "text": "กำลังเล่น"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "กำลังโหลดแทร็กถัดไปล่วงหน้า"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "การเปลี่ยนผ่านพร้อมแล้ว"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "การเปลี่ยนแปลง"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "มิกซ์อัตโนมัติหยุดชั่วคราว"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "เพลย์ลิสต์เสร็จสมบูรณ์"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix ต้องการความสนใจ"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "ตอนนี้: {current} / ถัดไป: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "ผสมที่ {point} s / {seconds} s / ความมั่นใจ {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "เฟดมาตรฐานปลอดภัย"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "การควบคุมแบบแมนนวลมีลำดับความสำคัญ"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "ดาดฟ้าถูกครอบครองด้วยตนเอง"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "จุดตัดของการแทรกตัวกรองที่ใช้งานครั้งแรก เพิ่มตัวกรองใน FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "ถอยหลัง 4 จังหวะ"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "เดินหน้า 4 จังหวะ"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "เล่นต่อไป"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "การวิเคราะห์เสียงที่เชื่อถือได้ไม่พร้อมใช้งาน"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "บีทกริดไม่แน่นอน"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "ความแตกต่างของจังหวะมากเกินไป"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "ถึงจุดผสมหรือแทร็กสั้นแล้ว"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "ไม่ได้เตรียมการซิงค์ วนซ้ำ หรือยืดอย่างปลอดภัย"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "แทร็กสิ้นสุดแล้ว"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "ความแตกต่าง BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "เฮดรูมออโต้มิกซ์"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "ผู้เรียบเรียง"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "มิกเซอร์"
+    },
+    {
+      "key": "view.combined",
+      "text": "ผู้จัด + มิกเซอร์"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "ความกว้างของช่อง"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "ดูแอ็คทีฟ; ไม่สามารถบันทึกการตั้งค่าได้"
+    },
+    {
+      "key": "piano.audition",
+      "text": "ออดิชั่น"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "การดำเนินการออดิชั่น..."
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "ความเร็วออดิชั่น"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "หมายเหตุความสูงของแถว Alt + ล้อเมาส์"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "ในการสร้างสรรค์"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "ในการเคลื่อนไหว"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "ในการเลือก"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "ไม่สามารถออดิชั่นได้: ตรวจสอบเสียงและเครื่องดนตรี"
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Audition: ปล่อยซัสเทนก่อน"
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "ออดิชั่น: โน้ตนี้กำลังเล่นอยู่"
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "ออดิชั่น: ปิดเสียงเพลงโดยปิดเสียง/โซโล"
+    },
+    {
+      "key": "sf.editor",
+      "text": "โปรแกรมแก้ไขแบบอักษรเสียง"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "ตัวแก้ไขแบบอักษร…"
+    },
+    {
+      "key": "sf.export",
+      "text": "ส่งออก SF2..."
+    },
+    {
+      "key": "sf.inspect",
+      "text": "ตรวจสอบ SF2..."
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "กลับสู่การแก้ไข"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "เตรียมการแสดงตัวอย่าง"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "การแสดงตัวอย่าง MIDI ถึง SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "เครื่องมือและโซน"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "ค่าที่ตั้งล่วงหน้า"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "การตรวจสอบ SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "เครื่องดนตรี"
+    },
+    {
+      "key": "sf.sample",
+      "text": "ตัวอย่าง"
+    },
+    {
+      "key": "sf.preset",
+      "text": "ตั้งค่าล่วงหน้า"
+    },
+    {
+      "key": "sf.bank",
+      "text": "ธนาคาร (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "โปรแกรม MIDI (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "รูทคีย์ (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "การปรับ (เซมิโทน)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "ปรับจูนแบบละเอียด (เซ็นต์)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "เกน (เดซิเบล)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "ตัวอย่างการเริ่มต้น"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "ตัวอย่างสิ้นสุด"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "วงเริ่มต้น"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "ห่วงปลาย"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "ความล่าช้า (มิลลิวินาที)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "การโจมตี (มิลลิวินาที)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "ค้างไว้ (มิลลิวินาที)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "การสลายตัว (มิลลิวินาที)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "การลดทอนอย่างต่อเนื่อง (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "ปล่อย (มิลลิวินาที)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "โหมดวนซ้ำ"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "ต่อเนื่อง"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "จนกว่าจะปล่อยกุญแจ"
+    },
+    {
+      "key": "sf.generators",
+      "text": "ตัวสร้าง SF2 เพิ่มเติม (หมายเลข=ค่า; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "พารามิเตอร์ SF2 ในหน่วยดั้งเดิม เช่น ตัวกรอง 8=12000; เสียงสะท้อน 9=40 รายการที่ไม่ถูกต้องหรือซ้ำกันจะถูกปฏิเสธ"
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "ตัวสร้างไม่ถูกต้อง: ใช้ number=value;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "นำเข้าตัวอย่าง..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "ไม่มีตัวอย่าง"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM ฝังตัว; ต้นฉบับยังคงไม่เปลี่ยนแปลง"
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "เลือกตราสารหลายรายการด้วยการกดปุ่ม Ctrl แล้วคลิกนำไปใช้ โปรแกรม MIDI เป็นแบบศูนย์ Bank 128 คือธนาคารเครื่องเพอร์คัชชันของ GM ค่าที่ตั้งไว้ล่วงหน้าแต่ละรายการต้องมีคู่ธนาคาร/โปรแกรมที่ไม่ซ้ำกัน"
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-คลิก: เลือกหลายเครื่องดนตรีสำหรับการตั้งค่าล่วงหน้านี้"
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "โครงการแก้ไข SoundFont มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก"
+    },
+    {
+      "key": "sf.discard",
+      "text": "ละทิ้งการเปลี่ยนแปลง"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "ตัวแก้ไขมีการเปลี่ยนแปลงในระหว่างนี้ โปรดลองอีกครั้ง"
+    },
+    {
+      "key": "sf.read_only",
+      "text": "การตรวจสอบ SF2: อ่านอย่างเดียว"
+    },
+    {
+      "key": "sf.working",
+      "text": "กำลังเตรียม SoundFont..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "ตัวอย่าง SoundFont พร้อมแล้ว"
+    },
+    {
+      "key": "sf.editing",
+      "text": "โครงการแก้ไข SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "ประกาศ"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "โปรเจ็กต์การแก้ไข SoundFont ไม่ได้รับการบันทึก ยกเลิกเพื่อส่งคืนและบันทึกในตัวแก้ไข SoundFont หรือละทิ้งการเปลี่ยนแปลงเมื่อปิด"
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "ทิ้งและปิด"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "มีไฟล์เอาต์พุตนี้อยู่ แทนที่อย่างชัดเจน?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "ลบตัวอย่างที่ไม่ได้ใช้"
+    },
+    {
+      "key": "parts.add",
+      "text": "เพิ่มชิ้นส่วน"
+    },
+    {
+      "key": "parts.up",
+      "text": "เลื่อนขึ้น"
+    },
+    {
+      "key": "parts.down",
+      "text": "เลื่อนลง"
+    },
+    {
+      "key": "parts.name",
+      "text": "ชื่อชิ้นส่วนประกอบ"
+    },
+    {
+      "key": "parts.role",
+      "text": "บทบาทความสามัคคีและการขนย้าย"
+    },
+    {
+      "key": "parts.drums",
+      "text": "กลอง/เพอร์คัชชัน"
+    },
+    {
+      "key": "parts.bass",
+      "text": "เบส"
+    },
+    {
+      "key": "parts.chord",
+      "text": "คอร์ดคลอ"
+    },
+    {
+      "key": "parts.pad",
+      "text": "แพด/ซัสเทน"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "วลี / อาร์เพจจิโอ"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "ดนตรีประกอบอันไพเราะ"
+    },
+    {
+      "key": "parts.applied",
+      "text": "นำการเปลี่ยนแปลงชิ้นส่วนไปใช้"
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · พีคของตัวอย่าง / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "หลังจากเกน EQ และ FX ก่อนเฟดเดอร์ RMS: 300 มิลลิวินาที การถือครองสูงสุด: 1.5 วิ สีแดง: โอเวอร์โหลด คลิกเพื่อรีเซ็ตการระงับและคลิป"
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "เปิดเพลย์ลิสต์…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "บันทึกเพลย์ลิสต์"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "บันทึกเพลย์ลิสต์เป็น..."
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "ใช้เพลย์ลิสต์เป็นคิว"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "เริ่มเพลย์ลิสต์"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "คัดลอกเพลย์ลิสต์ที่เลือกทั้งหมดไปยังคิว Automix ใหม่ เพลย์ลิสต์จะถูกเก็บรักษาไว้"
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "คัดลอกเพลย์ลิสต์ทั้งหมดไปยังคิวและเริ่ม Automix ต้องมีอย่างน้อยสองชื่อ อุปกรณ์เสียงที่ใช้งานอยู่ และสำรับที่พร้อมใช้งาน"
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "เริ่มคิว Automix ขั้นแรกให้ใช้ \"ใช้เพลย์ลิสต์เป็นคิว\" เพื่อคัดลอกเพลย์ลิสต์"
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix ไม่สามารถเริ่มได้: คิวว่างเปล่า คัดลอกเพลย์ลิสต์หรือเพิ่มชื่อ"
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix ไม่สามารถเริ่มทำงานได้: ไม่มีอุปกรณ์เอาต์พุตเสียงทำงานอยู่ สตาร์ทเครื่องเสียง"
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix ไม่สามารถเริ่มได้: เปิดใช้งานโหมด DJ ก่อน"
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix ยังไม่สามารถเริ่มได้: กำลังเตรียมเอฟเฟกต์สำรับ รอสักครู่แล้วลองอีกครั้ง"
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix กำลังทำงานอยู่ หยุดก่อนที่จะเริ่มวิ่งใหม่"
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix กำลังปิด การรันใหม่ไม่สามารถเริ่มได้ในขณะนี้"
+    },
+    {
+      "key": "dj5.loading",
+      "text": "เด็คยังคงโหลดอยู่ รอจนกว่าการเตรียมการจะเสร็จสิ้น"
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "โฟลเดอร์ไฟล์ที่ต้องการไม่ได้รับการอนุมัติ ตรวจสอบสิทธิ์การเข้าถึง"
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "ไม่สามารถโหลดชื่อได้ ตรวจสอบเส้นทาง ความพร้อมใช้งาน และรูปแบบเสียง"
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "คิวมีการเปลี่ยนแปลง หยุด Automix และรีสตาร์ทตามลำดับที่ต้องการ"
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "การส่งเสียงหยุดทำงาน ตรวจสอบแหล่งสัญญาณและอุปกรณ์เสียง จากนั้นรีสตาร์ท"
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "เลือกเพลย์ลิสต์ก่อน"
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Playlist Automix ต้องมีอย่างน้อยสองชื่อ เพิ่มชื่อเพิ่มเติม"
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "หยุด Automix ที่ทำงานหรือหยุดชั่วคราวก่อนที่จะเปลี่ยนคิว"
+    },
+    {
+      "key": "dj5.queued",
+      "text": "เพลย์ลิสต์ทั้งหมดถูกคัดลอกไปยังคิวตามลำดับ"
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "คัดลอกเพลย์ลิสต์แล้ว ร้องขอการเริ่มต้นมิกซ์อัตโนมัติ"
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "บันทึกไฟล์เพลย์ลิสต์แล้ว"
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "เปิดไฟล์เพลย์ลิสต์แล้ว เด็คและการเล่นยังคงอยู่ภายใต้การควบคุมของคุณ"
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "เพลย์ลิสต์ไม่มีเส้นทางของไฟล์"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "กำลังประมวลผลไฟล์เพลย์ลิสต์..."
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "ไม่สามารถอ่านไฟล์เพลย์ลิสต์ได้ ตรวจสอบเส้นทางและการเข้าถึง"
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "ไฟล์เพลย์ลิสต์ไม่ถูกต้องหรือเสียหาย เพลย์ลิสต์ปัจจุบันจะถูกเก็บรักษาไว้"
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "ไม่รองรับไฟล์เพลย์ลิสต์เวอร์ชันนี้"
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "มีเอาต์พุตอยู่ ยืนยันการเปลี่ยนอย่างชัดเจนหรือเลือกชื่ออื่น"
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "ไฟล์ที่บันทึกมีการเปลี่ยนแปลงนอก OpenDAW ใช้บันทึกเป็นกับชื่ออื่น"
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "ข้อมูล DJ เปลี่ยนแปลงระหว่างการร้องขอไฟล์ ตรวจสอบการเลือกแล้วลองอีกครั้ง"
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "ใช้บันทึกเป็นสำหรับเพลย์ลิสต์นี้ก่อน"
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "ถึงขีดจำกัดเพลย์ลิสต์หรือชื่อแล้ว เพลย์ลิสต์สามารถมีได้สูงสุด 64 รายการ"
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "โฟลเดอร์เอาต์พุตหรือเส้นทางไม่พร้อมใช้งาน เลือกโฟลเดอร์ที่เขียนได้ที่มีอยู่"
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "เอาต์พุตถูกอ้างอิงเป็นแหล่งเสียงและจะไม่ถูกเขียนทับ"
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "คำขอไฟล์เพลย์ลิสต์ถูกยกเลิก"
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "ไม่สามารถดำเนินการร้องขอให้เสร็จสิ้นได้ ตรวจสอบเส้นทางของไฟล์และสถานะ DJ ปัจจุบัน"
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "คิว: ชื่อ {count}"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "หยุดมิกซ์อัตโนมัติชั่วคราว: เอาต์พุตเสียงไม่พร้อมใช้งานอีกต่อไป ตรวจสอบอุปกรณ์และรีสตาร์ท"
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "แหล่งที่มาปัจจุบันถูกขัดจังหวะ Automix กำลังจางหายไปในชื่อถัดไปที่บัฟเฟอร์"
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "ไม่สามารถเตรียมหรือเริ่มต้นการเปลี่ยนแปลงได้ ตรวจสอบสำรับและขอบเขตชื่อ จากนั้นรีสตาร์ท Automix"
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "โฮสต์นี้"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "เพิ่มโฮสต์อื่น | โฮสต์ LAN IP | ยืนยัน SHA-256 อย่างอิสระ"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "โฮสต์ที่เชื่อมต่อ / สถานะเครือข่ายที่วัดได้"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "โฮสต์ LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "ลายนิ้วมือ SHA-256 ได้รับการยืนยันอย่างเป็นอิสระจากผู้ใช้"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "การ์ดจับคู่ JSON สาธารณะของโฮสต์อื่น"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "คัดลอก SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "คัดลอกการจับคู่ JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "วาง"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "วาง JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "เปิดไฟล์การจับคู่…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "ตรวจสอบใบรับรอง"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "เชื่อถือโฮสต์ …"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "ฉันเปรียบเทียบ SHA-256 ผ่านช่องทางอิสระและเชื่อถือได้"
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON และ SHA-256 จากการถ่ายโอนเดียวกันไม่ใช่ข้อพิสูจน์อิสระ เปรียบเทียบ SHA-256 กับโฮสต์อื่นโดยตรงหรือผ่านช่องทางที่เชื่อถือได้ที่แยกต่างหาก การนำเข้าไม่ได้รับความไว้วางใจ"
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "ตรวจสอบใบรับรองแล้ว ยืนยันการเปรียบเทียบ SHA-256 อิสระ จากนั้นเชื่อถือโฮสต์"
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "การจับคู่ข้อมูลเกินขีดจำกัด 12,288 UTF-8 ไบต์"
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON ไม่ถูกต้อง เลือกการ์ดจับคู่ UTF-8 สาธารณะ"
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "เวอร์ชันรูปแบบการจับคู่ที่ไม่รองรับ"
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "บทบาทของโฮสต์ไม่ถูกต้อง ต้นแบบต้องการข้อมูลผู้ปฏิบัติงาน ผู้ปฏิบัติงานต้องการข้อมูลหลัก"
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "อนุญาตเฉพาะช่องการจับคู่สาธารณะและใบรับรองสาธารณะเท่านั้น อย่านำเข้าคีย์ส่วนตัวหรือฟิลด์ที่ไม่รู้จัก"
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "ใบรับรอง รหัสโหนด หรือ SHA-256 ไม่ถูกต้องหรือไม่ตรงกัน คัดลอกการ์ดการจับคู่สาธารณะอีกครั้งบนโฮสต์อื่น"
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "ยืนยันการเปรียบเทียบ SHA-256 อิสระอย่างชัดเจนก่อน"
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "ยืนยันโดยอิสระว่า SHA-256 ไม่ตรงกับใบรับรอง"
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "ป้อนที่อยู่ IPv4 ของโฮสต์ LAN ส่วนตัวที่แน่นอน"
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "ไม่สามารถเพิ่ม ID โหนดนี้เป็นโฮสต์อื่นได้"
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "จับคู่โฮสต์แล้ว ซ้ำที่อยู่ IP หรือถึงขีดจำกัดของโฮสต์แล้ว"
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "ยืนยันความน่าเชื่อถือของโฮสต์ในเครื่อง"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "ความน่าเชื่อถือ"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "ยกเลิก"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "ข้อมูลการจับคู่ บทบาท หรือการอนุญาตมีการเปลี่ยนแปลง ตรวจสอบและยืนยันอีกครั้ง"
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "โฮสต์ถูกบันทึกหลังจากการยืนยันในเครื่อง เปิดใช้งานการเชื่อมต่อแยกกัน"
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "ใบรับรองโฮสต์สาธารณะปัจจุบันไม่พร้อมหรือไม่ถูกต้อง"
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "คัดลอก SHA-256 แล้ว"
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "คัดลอก JSON การจับคู่สาธารณะแล้ว"
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 ต้องมีอักขระเลขฐานสิบหก 64 ตัวหลังจากตัดแต่งแล้ว"
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "วาง SHA-256 แล้ว ยังจำเป็นต้องมีการเปรียบเทียบอย่างอิสระ"
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "ดูตัวอย่าง: {name} | รหัสโหนด: {id} | บทบาท: {role} | ระบบปฏิบัติการ: {os}\nใบรับรองลายนิ้วมือที่คำนวณจาก JSON:\n{hash}\nคำแนะนำที่อยู่ที่ไม่ได้รับการยืนยัน: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "ไม่สามารถเปิดไฟล์ .json ในเครื่องสาธารณะเพื่ออ่านได้"
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "คลิปบอร์ดว่างเปล่าหรือไม่พร้อมใช้งาน ลองอีกครั้งหรือใช้ไฟล์จับคู่"
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "กำลังจับคู่"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "เจ้าภาพและงาน"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "เพิ่ม IP ที่เลือกลงในรายการที่อนุญาต ..."
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "อนุญาต IP เพียร์ที่แน่นอนในเครื่อง"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "เพิ่มเฉพาะ IP ส่วนตัวที่สามารถเข้าถึงได้โดยตรงเป็น /32 สิ่งนี้จะไม่เปลี่ยนแปลงกฎไฟร์วอลล์และไม่ได้เปิดใช้งานโฮสต์"
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "อนุญาต IP นี้"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "จำเป็นต้องมี LAN IP ส่วนตัวที่เข้าถึงได้โดยตรงและห้องในรายการที่อนุญาต"
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "การกำหนดค่ามีการเปลี่ยนแปลงหรือการอัปเดตอยู่ระหว่างดำเนินการ ตรวจสอบสถานะปัจจุบันแล้วลองอีกครั้ง"
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "กำลังตรวจสอบความถูกต้องและนำการเปลี่ยนแปลงไปใช้แบบอะตอมมิก"
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "บันทึกโฮสต์แล้ว IP ยังไม่ได้รับอนุญาต อนุญาต IP ที่แน่นอนภายในเครื่องภายใต้โฮสต์และงาน"
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "การแก้ไขแบบเพียร์จะรักษาเซสชัน TLS อื่นๆ การแก้ไขเครือข่ายทั่วโลกอาจรีสตาร์ทเซสชัน"
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP ถูกบล็อกโดยรายการที่อนุญาตหรือเส้นทาง LAN โดยตรง"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "เลือกผู้ปฏิบัติงานที่เชื่อมต่อและเข้ากันได้"
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "บันทึกไฟล์การจับคู่…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "บันทึกไฟล์การจับคู่สาธารณะแล้ว: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "ไม่สามารถบันทึกไฟล์การจับคู่ได้อย่างปลอดภัย เลือกโฟลเดอร์ที่เขียนได้และไฟล์ .json ไฟล์ที่มีอยู่ต้องมีการยืนยันการเขียนทับ"
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "แทนที่ไฟล์การจับคู่หรือไม่"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "มีไฟล์ “{name}” อยู่แล้ว แทนที่ด้วยการ์ดการจับคู่สาธารณะปัจจุบันหรือไม่"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "แทนที่"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "บทบาทโฮสต์ที่ยืนยันหรือการ์ดการจับคู่สาธารณะมีการเปลี่ยนแปลง เปิดกล่องโต้ตอบบันทึกอีกครั้ง"
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ คลัสเตอร์"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "แทร็กโฮสต์คลัสเตอร์"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "เลือกผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "เลือกอัตโนมัติ"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "เรียกใช้ในเครื่อง"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "คนงาน"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "เชื่อมต่อแล้ว"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "ออฟไลน์"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "ผู้ปฏิบัติงานไม่พร้อมใช้งาน งานที่บันทึกไว้จะถูกเก็บรักษาไว้ เลือกผู้ปฏิบัติงานอื่นหรือเรียกใช้ภายในเครื่องอย่างชัดเจน"
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "การวิเคราะห์ไฟล์ต้นฉบับแบบออฟไลน์"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "วิเคราะห์ไฟล์ต้นฉบับในเครื่อง"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "เรนเดอร์โปรเจ็กต์ที่บันทึกไว้แบบออฟไลน์ …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "สถานะงาน"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "เปิดโฮสต์และงาน"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "เลือกโฮสต์คลัสเตอร์สำหรับงานออฟไลน์ …"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "ไม่มีการมอบหมายโฮสต์ – ในพื้นที่"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "ยังไม่มีงานออฟไลน์ คลิกขวาเพื่อตรวจสอบงานทั้งหมด"
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "เกิดข้อผิดพลาด"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "ปิด"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "งานออฟไลน์สามารถส่งได้โดยผู้เชี่ยวชาญในพื้นที่หรือในโหมดสแตนด์อโลนเท่านั้น"
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "แทร็กโฮสต์ไม่ได้เป็นของโปรเจ็กต์ปัจจุบันอีกต่อไป"
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "งาน C2 ถูกปฏิเสธ ตรวจสอบผู้ปฏิบัติงาน บทบาท ทรัพยากร หรือคิว"
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "ตรวจสอบผลลัพธ์ C2 แล้ว การวิเคราะห์ครอบคลุมไฟล์ต้นฉบับที่สมบูรณ์ คลิปและต้นฉบับยังคงไม่เปลี่ยนแปลง"
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "ผลลัพธ์ในอดีต: คลิปมีการเปลี่ยนแปลงหรือถูกลบออกนับตั้งแต่ส่ง ไม่มีแอปพลิเคชันอัตโนมัติ"
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "เข้าคิว"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "กำลังเตรียมการ"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "กำลังถ่ายโอน"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "กำลังวิ่ง"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "เสร็จสมบูรณ์"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "ล้มเหลว"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "ยกเลิกแล้ว"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "คนงานสูญหาย"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "ความสามารถที่ค้างอยู่"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "รับรองความถูกต้องแล้ว"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "การซิงโครไนซ์พร้อมแล้ว"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "การคำนวณเข้ากันไม่ได้"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "แทร็กมาสเตอร์คลัสเตอร์"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "แทร็กหลักของผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "โฮสต์ซับมิกซ์"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "เสนอแทร็กหลักของโฮสต์สำหรับการเชื่อมโยง"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "เชื่อมโยงแทร็กมาสเตอร์ของโฮสต์ที่นำเสนอ..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "ใช้พารามิเตอร์หลัก รักษาสถานะก่อนหน้าไว้ภายในเครื่อง"
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "สร้างแทร็กหลักของผู้ปฏิบัติงานใหม่"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "ยกเลิกการเชื่อมโยงพารามิเตอร์ (เก็บข้อมูล)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "เปิดช่องทางอัตโนมัติ"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "ยุบแทร็กย่อย"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "สีของแทร็ก"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "ระดับที่ใช้ร่วมกัน: 0 dB = 1; กำไรจะถูกนำไปใช้กับซับมิกซ์ของผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "ซิงโครไนซ์ระดับเสียงและระบบอัตโนมัติ"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "กำลังซิงโครไนซ์"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "ข้อขัดแย้งในการซิงโครไนซ์ – ร่างในเครื่องยังคงอยู่"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "ผู้ปฏิบัติงานถูกตัดการเชื่อมต่อ – ข้อมูลถูกเก็บไว้"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "ลิงก์พารามิเตอร์ไม่ทำงาน"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "ผู้ปฏิบัติงานไม่พร้อมใช้งานหรือไม่รองรับลิงก์นี้"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "เพียร์ที่เชื่อมต่อไม่รองรับความสามารถ Live/Render ที่จำเป็น"
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "การเชื่อมโยงแทร็กนี้ยังไม่ได้รับการยืนยัน กำลังซิงโครไนซ์การเชื่อมโยงที่มีอยู่ ต้องยอมรับการผูกมัดใหม่กับผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "อาจารย์และผู้ปฏิบัติงานใช้การแก้ไขกลไกเสียงที่แตกต่างกัน เริ่มรุ่นเดียวกันบนคอมพิวเตอร์ทั้งสองเครื่อง"
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "การเชื่อมโยงถูกต้อง แต่การประมวลผลเสียงของผู้ปฏิบัติงานไม่สามารถเริ่มได้ ตรวจสอบปลั๊กอินสำหรับผู้ปฏิบัติงานและแหล่งที่มาของเสียง จากนั้นเริ่ม Live อีกครั้ง"
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "ลิงก์เปลี่ยนไป – เลือกอีกครั้ง"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "ท่าทางควบคุมในเครื่องใช้งานอยู่ - รอการซิงโครไนซ์"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "ลิงก์พารามิเตอร์ไม่ถูกต้องถูกปฏิเสธ"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "ข้อมูลระบุตัวตนของโฮสต์ที่บันทึกไว้ไม่ตรงกัน"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "ไม่พร้อมใช้งานสำหรับบทบาทโฮสต์นี้"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "ถึงขีดจำกัดลิงก์โฮสต์พร้อมกันแล้ว"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "ไม่สามารถเก็บข้อขัดแย้ง – เขียนทับถูกบล็อก"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "ถึงขีดจำกัดเวอร์ชันแล้ว – สร้างลิงก์ใหม่"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "โหมดสดยังไม่พร้อมใช้งาน"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "โหมดเรนเดอร์ / ออฟไลน์"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "การแสดงผลล้าสมัย"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "รวม MIDI/แทร็กเสียง"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "ดับเบิลคลิก: ชี้ · ลาก: เวลา/ค่า · Shift-ลาก: ช่วง · Ctrl/Cmd+C/X/V: คัดลอก/ตัด/วาง"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "ปิด"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "สด"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "เรนเดอร์"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "การเล่นคลัสเตอร์"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – ดับเบิลคลิกเพื่อเปิดม้วนเปียโน"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "เสียง"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "การแสดงผลล้าสมัย"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "กำลังเรนเดอร์ {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "บัฟเฟอร์สด {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "การเล่นคลัสเตอร์ยังไม่พร้อมใช้งานสำหรับการเชื่อมต่อนี้"
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "การประมวลผลล้มเหลว - เสียงที่มีอยู่ยังคงอยู่"
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Remote Host-LAN-IP / SHA-256 จากใบรับรอง (ไม่ใช่หลักฐานอิสระ)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "ลายนิ้วมือ SHA-256 คำนวณจากใบรับรอง"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "เลือกอินเทอร์เฟซ LAN จริงที่มีอยู่ด้วยที่อยู่ IPv4 ปัจจุบันก่อนส่งออก"
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "ไม่มีเส้นทางตรงไปยังเพียร์ IP นี้ผ่านทางอินเทอร์เฟซ LAN ทางกายภาพในเครื่อง ตรวจสอบ IP เพียร์และเครือข่ายท้องถิ่น"
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "รายการ Peer-IP/CIDR ที่มีอยู่ไม่ถูกต้อง แก้ไขให้ถูกต้องก่อนนำเข้า รายการที่มีอยู่จะถูกเก็บรักษาไว้"
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "รายการ Peer-IP/CIDR เต็ม ไม่สามารถเพิ่มคำแนะนำ /32 ที่จำเป็นได้ รายการที่มีอยู่จะถูกเก็บรักษาไว้"
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP - สิทธิ์ใช้กับเซสชันแอปนี้"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "อนุญาตให้ลบ / ทิ้ง / เขียนทับ"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "เพิ่มโฟลเดอร์..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "โปรเจ็กต์สามารถโหลดเครื่องมือ/ปลั๊กอินที่บันทึกไว้ได้ ปลายทางของไฟล์ใหม่ต้องอยู่ภายในโฟลเดอร์ที่เลือก ไม่มีคำสั่งเชลล์"
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "การอนุญาตสำหรับการดำเนินการ MCP แบบทำลายล้าง รวมถึงการทิ้งโปรเจ็กต์ที่ยังไม่ได้บันทึกและการเขียนทับไฟล์ที่มีอยู่"
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "อนุญาตโฟลเดอร์สำหรับโครงการภายนอกและการเข้าถึงไฟล์ MIDI"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "ซ็อกเก็ต Unix ในเครื่องจะรับฟังเฉพาะผู้ใช้รายนี้เท่านั้น"
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "ไปป์ที่มีชื่อในเครื่องรอรับข้อมูลจากผู้ใช้ Windows รายนี้"
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "ไคลเอ็นต์ AI เริ่มต้นเซิร์ฟเวอร์ MCP ไม่มีการตรวจสอบกระบวนการถาวร \nClients = อินสแตนซ์เซิร์ฟเวอร์ภายในที่ใช้งานล่าสุด ไม่ใช่การเชื่อมต่อสดที่อ้างสิทธิ์ การเปลี่ยนแปลง \nPermission เพิกถอนสัญญาเช่าการเขียนและยุคคำขอเก่า"
+    },
+    {
+      "key": "remote.feedback",
+      "text": "ผลตอบรับ"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "อินสแตนซ์บนโฮสต์ที่เลือก | พารามิเตอร์ ระบบอัตโนมัติ และการตั้งค่าสถานะ"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "ชื่อที่ตั้งไว้ของรัฐ"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "เปิดหน้าต่างปลั๊กอินดั้งเดิมบนโฮสต์เป้าหมาย รูปภาพ/อินพุตระยะไกลต้องได้รับอนุญาตอย่างชัดเจนที่นั่น ใช้การควบคุมพารามิเตอร์สำหรับตัวแสดงผลที่ไม่รองรับ"
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "การแก้ไขโฮสต์/เพลงเก่าแล้ว รีเฟรชความคิดเห็น"
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| การควบคุมพารามิเตอร์ยังคงใช้งานได้"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "การแก้ไขระยะไกลมีการเปลี่ยนแปลง ฉบับร่างยังคงอยู่ที่นี่ โหลดซ้ำทิ้งอย่างชัดเจน"
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "โฮสต์มีการเปลี่ยนแปลงระหว่างการนำเข้า ฉบับร่างยังคงอยู่ โหลดซ้ำทิ้งเลย"
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "ออฟไลน์ - อ่านอย่างเดียว"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "กำลังรอโฮสต์ / การอนุมัติ"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "เปิดโปรเจ็กต์คลัสเตอร์บนต้นแบบ"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "เปิดเพลงคลัสเตอร์"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "ปิดเพลงคลัสเตอร์"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ผู้เข้าร่วมโครงการต่อไปนี้ทั้งหมดสลับกัน:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "ละทิ้งการเปลี่ยนแปลงและดำเนินการต่อ"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "ยืนยันการยกเลิกสำหรับผู้เข้าร่วมทั้งหมด"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "อัตโนมัติพร้อมการยืนยัน"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "การมอบหมายที่บันทึกไว้เป็นของเพลง ข้อต่อใหม่จำเป็นต้องเลือก ความไว้วางใจยังคงแยกจากกัน"
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "เลือกการมอบหมาย"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "ยืนยันการมอบหมาย"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "เพลงเปลี่ยนไประหว่างการเลือก เลือกข้อต่ออีกครั้ง"
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "อัตโนมัติสำหรับโฮสต์ที่เชื่อถือได้"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "อัตโนมัติพร้อมการยืนยันปลั๊กอินใหม่"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "เปิดหน้าต่างระยะไกลโดยอัตโนมัติ"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - เลือกโฮสต์"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "ไม่มีโฮสต์คลัสเตอร์ที่ได้รับอนุญาต"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "การยกเลิกกระบวนการไม่ได้รับการยืนยัน"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "ขอยกเลิก - ยืนยันการยุติ"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "การสแกนและการโหลดปลั๊กอินเป็นการดำเนินการอิสระ"
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "แสดง/ซ่อนการทำงานอัตโนมัติใต้แทร็กนี้"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "อนุญาตให้ต้นแบบที่เลือกสร้างการเชื่อมโยงอัตโนมัติ"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "เพิกถอนสิทธิ์การผูกอัตโนมัติทั้งหมด"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "การผูกอัตโนมัติไม่ได้รับอนุญาต: อนุญาตเฉพาะผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "อ่านอย่างเดียว"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "ยืนยันการเขียนแต่ละครั้ง"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "อนุญาตกลุ่มการดำเนินการต่อเซสชันไคลเอ็นต์"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "ราง/ขนส่ง"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / คลิป"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "มิกเซอร์/ออโตเมชั่น"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "เครื่องมือ/ปลั๊กอิน"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "คลัสเตอร์"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "โปรเจ็กต์/ไฟล์"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "อนุญาตกลุ่มที่เลือกสำหรับเซสชันที่เลือก"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "อนุญาตการกระทำที่เลือกหนึ่งครั้ง (60 วินาที)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "ปฏิเสธการกระทำที่เลือก"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "การเชื่อมต่อ MCP: อ่านอย่างเดียว"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "การเชื่อมต่อ MCP: ต้องมีการอนุญาต DAW"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| เปลี่ยนโฮสต์"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "ออฟไลน์: การเชื่อมโยงที่บันทึกไว้ยังคงอยู่"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "โฮสต์ที่เลือก: การเชื่อมโยงรอดำเนินการ"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "โฮสต์ที่เลือก: ไม่มีบัสผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "การเชื่อมโยงอัตโนมัติใหม่ที่ได้รับอนุญาตภายในเครื่อง"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "ระบบอัตโนมัติหลัก"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "อยู่ระหว่างดำเนินการผูก: ยอมรับด้วยตนเองกับผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "เขียนกลุ่มที่ได้รับอนุญาต"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "ไม่มีกลุ่มการเขียนที่ได้รับอนุญาต"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "โหมดออว์:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "โฮสต์ไม่ได้รับอนุญาตสำหรับการเข้าถึงคลัสเตอร์"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "การผูกมัดที่ขัดแย้งกัน: ตรวจสอบผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "อนุญาตการควบคุมเต็มรูปแบบผ่าน MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "เชื่อมต่ออัตโนมัติเมื่อเริ่มต้น"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "กู้คืนการเชื่อมโยงคลัสเตอร์ที่ได้รับอนุญาตก่อนหน้านี้โดยอัตโนมัติ"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "บันทึกสิทธิ์"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "เพิกถอนสิทธิ์ที่บันทึกไว้และปัจจุบัน"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "สิทธิ์ถาวรมีผลกับโปรแกรมที่ได้รับการตรวจสอบแล้วของผู้ใช้ระบบปฏิบัติการนี้ ไฟล์โปรแกรมที่เปลี่ยนแปลงต้องได้รับสิทธิ์ใหม่ สิทธิ์ของโฮสต์เชื่อมโยงกับข้อมูลระบุตัวตน TLS"
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "เลือกคู่หลักหรือผู้ปฏิบัติงาน"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "เปิดใช้งานการควบคุมเต็มรูปแบบและเลือกกลุ่มสิทธิ์ก่อน"
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "บันทึกสิทธิ์อย่างต่อเนื่อง"
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "ไม่ได้บันทึก: เลือกไคลเอนต์ที่สามารถเขียนได้หรือโฮสต์ที่จับคู่ที่ได้รับการยืนยัน"
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "การอนุญาตปัจจุบันและที่บันทึกไว้ถูกเพิกถอน การควบคุมคลัสเตอร์ถูกตัดการเชื่อมต่อ ปิดใช้งานการเชื่อมต่ออัตโนมัติ"
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "การอนุญาตปัจจุบันถูกเพิกถอน บันทึกถาวรล้มเหลว ลองอีกครั้งก่อนที่จะรีสตาร์ท"
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "ยืนยันตัวตนของโปรแกรมแล้ว"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "การให้สิทธิ์เซสชันเท่านั้น"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "บันทึกแล้ว: ไคลเอ็นต์ {clients}, โฮสต์ {peers}"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "เชื่อมต่อแล้ว"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "ตัดการเชื่อมต่อแล้ว"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "รับรองความถูกต้องของข้อมูลประจำตัว TLS แล้ว"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "ไม่ได้รับการรับรองความถูกต้อง"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – การให้สิทธิ์เซสชันและการอนุญาตที่บันทึกไว้"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "คืนค่าทุนที่บันทึกไว้เมื่อรีสตาร์ท"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "เซสชันของแอปนี้เท่านั้น ยังไม่มีการบันทึกทุนถาวร"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "ซิงโครไนซ์แล้ว"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "คลัสเตอร์ถูกผูกไว้"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "ยังไม่มีการเชื่อมโยงคลัสเตอร์"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "เจ้าของยืนยันแล้ว: เกตเวย์ {version}, กลุ่มสิทธิ์ {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "มอบวงดนตรีทั้งห้ากลุ่มสำหรับการผูกมัดคนงาน สิทธิ์ของไฟล์ยังคงแยกจากกัน"
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "แก้ไขเครื่องดนตรีและแบบอักษรเสียง"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "บันทึกอย่างชัดเจนสำหรับไคลเอ็นต์หรือโฮสต์ที่เลือก อนุญาตให้ใช้เครื่องมือและค่าที่ตั้งล่วงหน้าตามแคตตาล็อกรวมถึงการเปลี่ยน เส้นทางของระบบไฟล์ การติดตั้ง และการลบจะมีการป้องกันที่แยกจากกัน"
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "มุมมองนี้ไม่มีแทร็ก เพิ่มแทร็กเสียงหรือ MIDI"
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "ผู้ปฏิบัติงานรายนี้ไม่มีแทร็กในสถานะโปรเจ็กต์ที่ได้รับการยืนยัน หน้าแรกแสดงการจัดเรียงหลัก แทร็กโฮสต์ของคลัสเตอร์เป็นการผูกแยกต่างหาก"
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "สถานะของผู้ปฏิบัติงานกำลังโหลดหรือไม่ได้รับการยืนยัน ตรวจสอบสถานะการเชื่อมต่อและการอนุญาตด้านบน"
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "มุมมองผู้ปฏิบัติงาน: ยืนยันสถานะโครงการของโฮสต์นี้ หน้าแรก: การจัดการหลักในท้องถิ่น แทร็กโฮสต์ของคลัสเตอร์: การฉายภาพของการเชื่อมโยงที่ได้รับการยืนยันในต้นแบบ"
+    },
+    {
+      "key": "language.search",
+      "text": "ค้นหาภาษาตามชื่อหรือสถานที่"
+    },
+    {
+      "key": "language.none",
+      "text": "ไม่มีภาษาที่ตรงกัน"
+    },
+    {
+      "key": "language.count",
+      "text": "ภาษาที่ติดตั้ง {count}"
+    },
+    {
+      "key": "language.local",
+      "text": "ภาษาที่แสดงเป็นภาษาท้องถิ่นสำหรับการติดตั้งนี้ รวมถึงมุมมองระยะไกล"
+    },
+    {
+      "key": "about.title",
+      "text": "เกี่ยวกับ OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "เวิร์คสเตชั่นเสียงดิจิตอลแบบกระจาย"
+    },
+    {
+      "key": "about.version",
+      "text": "รุ่นผลิตภัณฑ์"
+    },
+    {
+      "key": "about.build",
+      "text": "การพัฒนาบิลด์"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "ไม่ได้มาจากบิลด์นี้"
+    },
+    {
+      "key": "about.platform",
+      "text": "แพลตฟอร์ม"
+    },
+    {
+      "key": "about.languages",
+      "text": "ภาษาที่ใช้ได้"
+    },
+    {
+      "key": "about.features",
+      "text": "สร้าง จัดเรียง และเชื่อมต่อ"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "การผลิตเสียงและ MIDI ด้วยตัวเรียบเรียงและเปียโนโรล"
+    },
+    {
+      "key": "about.mixer",
+      "text": "มิกเซอร์ ระบบติดตามอัตโนมัติ และระบบอัตโนมัติหลัก"
+    },
+    {
+      "key": "about.instruments",
+      "text": "เครื่องมือและเอฟเฟกต์ VST3; SF2/SF3 แบบอักษรเสียง"
+    },
+    {
+      "key": "about.cluster",
+      "text": "การประมวลผลแบบกระจายทั่วทั้งโฮสต์ Windows, Linux และ macOS"
+    },
+    {
+      "key": "about.remote",
+      "text": "รีโมทคอนโทรลแบบสองทิศทางพร้อมสิทธิ์โฮสต์เป้าหมายที่ชัดเจน"
+    },
+    {
+      "key": "about.transport",
+      "text": "อินเทอร์เฟซ MCP, เครื่องเมตรอนอม, การขนส่งและส่วนหัวของตัวควบคุมที่อยู่ตรงกลาง"
+    },
+    {
+      "key": "about.license_title",
+      "text": "ใบอนุญาตและการรับทราบ"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 หรือข้อกำหนดทางการค้า สิทธิ์ใช้งานส่วนประกอบไม่อนุญาตซ้ำโครงการทั้งหมด ดูไฟล์ลิขสิทธิ์ที่แถมมา"
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). ประกาศฉบับเต็มรวมอยู่ในแพ็กเกจ"
+    },
+    {
+      "key": "about.copy",
+      "text": "คัดลอกเวอร์ชันและการวินิจฉัย"
+    },
+    {
+      "key": "about.copied",
+      "text": "คัดลอกเวอร์ชันและการวินิจฉัยแล้ว"
+    },
+    {
+      "key": "about.privacy",
+      "text": "การวินิจฉัยประกอบด้วยข้อมูลบิลด์ แพลตฟอร์ม และภาษาเท่านั้น"
+    },
+    {
+      "key": "transport.metronome",
+      "text": "เมโทรนอม"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "คลิก: โฮสต์เป้าหมาย"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "คลิก: ปิดเสียง"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "เล่นคลิกที่เอาต์พุตเสียงของโฮสต์เป้าหมายนี้ ไม่มีการคลิกหรือส่งออกเครือข่าย ปิดเสียงโฮสต์อื่นแยกกัน"
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "เปิดการติดตาม"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "ปิดการติดตาม"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "ติดตามต่อ"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "จัดกึ่งกลางส่วนหัวของตัวควบคุมการเล่น การนำทางแบบแมนนวลจะหยุดชั่วคราวตาม; ดำเนินการต่อที่นี่"
+    },
+    {
+      "key": "transport.tempo",
+      "text": "เทมโป"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "จังหวะของโครงการ"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "แผนที่ Tempo ทำงานอยู่ที่ส่วนหัวของตัวควบคุมการเล่น จังหวะพื้นฐานถูกล็อค ดูข้อมูลเพลง MIDI"
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "จังหวะฐานของโปรเจ็กต์; ไม่มีแผนที่จังหวะที่ใช้งานอยู่"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "ตัวเศษลายเซ็นเวลา"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "ตัวส่วนลายเซ็นเวลา"
+    },
+    {
+      "key": "transport.loop",
+      "text": "วนซ้ำ"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "เปิดหรือปิดใช้งานการวนซ้ำ"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "ใน = ตำแหน่ง"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "ออก = ตำแหน่ง"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "เข้า/ออก และขอใช้ Bar:Beat:Tick ด้วย 960 PPQ"
+    },
+    {
+      "key": "transport.seconds",
+      "text": "วินาที"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "บาร์:บีท:ติ๊ก"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "รูปแบบการแสดงเวลา"
+    },
+    {
+      "key": "transport.playing",
+      "text": "กำลังเล่น"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "หยุดแล้ว"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "เครื่องเสียงปิดอยู่"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "ซิงโครไนซ์แล้ว"
+    },
+    {
+      "key": "transport.pending",
+      "text": "คำสั่งรอดำเนินการ"
+    },
+    {
+      "key": "transport.offline",
+      "text": "ออฟไลน์"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "ความขัดแย้ง"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "กำลังซิงโครไนซ์ใหม่"
+    },
+    {
+      "key": "remote.reload",
+      "text": "โหลดใหม่"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "การจัด"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "เครื่องดนตรี"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "มุมมองระยะไกลนี้อ่านอย่างเดียว"
+    },
+    {
+      "key": "menu.language",
+      "text": "ภาษา"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "ค้นหาทุกภาษา..."
+    },
+    {
+      "key": "view.groups",
+      "text": "กลุ่ม"
+    },
+    {
+      "key": "view.session",
+      "text": "เซสชัน / ฉาก"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "สร้างกลุ่มย่อยมิกซ์"
+    },
+    {
+      "key": "signal.menu",
+      "text": "วินิจฉัยสัญญาณ MIDI/เสียง"
+    },
+    {
+      "key": "signal.scope",
+      "text": "สำเนาออฟไลน์ ข้อมูล MIDI และการกำหนดเครื่องดนตรีจะไม่เปลี่ยนแปลง"
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "อ่านอย่างเดียว|แก้ไขดนตรี|การผลิต|กำหนดเอง"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "สร้างไฟล์ใหม่ในโฟลเดอร์ที่อนุมัติ"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "เขียนทับไฟล์โปรเจกต์ที่มีอยู่"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "เพิกถอนสิทธิ์ไคลเอนต์ที่เลือก"
+    },
+    {
+      "key": "signal.stages",
+      "text": "อินพุต MIDI|โหลดเครื่องดนตรีแล้ว|พรีเซ็ตถูกต้อง|ประมวลผล MIDI แล้ว|เสียงเครื่องดนตรี|เสียงมิกเซอร์|เสียงมาสเตอร์|อุปกรณ์เสียง"
+    },
+    {
+      "key": "help.manual",
+      "text": "คู่มือผู้ใช้"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "ไม่พบคู่มือผู้ใช้\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "ไม่สามารถเปิดคู่มือด้วยโปรแกรมเริ่มต้นได้\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "ไม่พบคู่มือภาษาเยอรมัน จึงเปิดฉบับภาษาอังกฤษ\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "เวลาหมดอายุเมื่อเซสชัน MCP ไม่ได้ใช้งาน (นาที)"
+    }
+  ]
+}

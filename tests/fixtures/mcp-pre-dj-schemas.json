@@ -1,0 +1,5261 @@
+{
+  "add_automation_point": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "curve_type": {
+        "maximum": 5.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "target_id": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      },
+      "tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "value": {
+        "maximum": 16383.0,
+        "minimum": -1.0,
+        "type": "number"
+      },
+      "visible": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "target_id",
+      "tick",
+      "value"
+    ],
+    "type": "object"
+  },
+  "add_marker": {
+    "additionalProperties": false,
+    "properties": {
+      "bar": {
+        "maximum": 1000000.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "beat": {
+        "maximum": 32.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "tick": {
+        "maximum": 3839.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name",
+      "bar"
+    ],
+    "type": "object"
+  },
+  "add_midi_note": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "channel": {
+        "maximum": 16.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "length_ticks": {
+        "maximum": 3840000000.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "pitch": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "start_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "velocity": {
+        "maximum": 127.0,
+        "minimum": 1.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id",
+      "pitch",
+      "start_tick",
+      "length_ticks",
+      "velocity"
+    ],
+    "type": "object"
+  },
+  "add_style_pattern_note": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "chromatic": {
+        "maximum": 11.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "degree": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "length": {
+        "maximum": 30720.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "octave": {
+        "maximum": 2.0,
+        "minimum": -2.0,
+        "type": "integer"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "section": {
+        "maximum": 7.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "tick": {
+        "maximum": 30719.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "velocity": {
+        "maximum": 127.0,
+        "minimum": 1.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "section",
+      "part",
+      "tick",
+      "length",
+      "degree",
+      "octave",
+      "chromatic",
+      "velocity"
+    ],
+    "type": "object"
+  },
+  "add_track_fx": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "plugin_class_id": {
+        "maxLength": 32,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "plugin_class_id"
+    ],
+    "type": "object"
+  },
+  "arranger_record_start": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "arranger_record_stop": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "arranger_start": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "arranger_stop": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "arranger_sync_start": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "arranger_trigger_break": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "arranger_trigger_ending": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "arranger_trigger_fill": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "arranger_trigger_intro": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "assign_soundfont_instrument": {
+    "additionalProperties": false,
+    "properties": {
+      "bank": {
+        "maximum": 16383.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "font_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "program": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "font_id",
+      "bank",
+      "program"
+    ],
+    "type": "object"
+  },
+  "cancel_analysis": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id"
+    ],
+    "type": "object"
+  },
+  "cancel_export": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "operation_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "operation_id"
+    ],
+    "type": "object"
+  },
+  "cancel_operation": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "operation_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "operation_id"
+    ],
+    "type": "object"
+  },
+  "commit_arranger_to_midi": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "copy_clips": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_ids": {
+        "items": {
+          "pattern": "^[1-9][0-9]{0,19}$",
+          "type": "string"
+        },
+        "maxItems": 64,
+        "minItems": 1,
+        "type": "array",
+        "uniqueItems": true
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_ids"
+    ],
+    "type": "object"
+  },
+  "create_audio_track": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name"
+    ],
+    "type": "object"
+  },
+  "create_keyboard_zone": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name"
+    ],
+    "type": "object"
+  },
+  "create_midi_clip": {
+    "additionalProperties": false,
+    "properties": {
+      "bar": {
+        "maximum": 1000000.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "beat": {
+        "maximum": 32.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "length_ticks": {
+        "maximum": 3840000000.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "tick": {
+        "maximum": 3839.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "name",
+      "bar",
+      "length_ticks"
+    ],
+    "type": "object"
+  },
+  "create_midi_track": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name"
+    ],
+    "type": "object"
+  },
+  "create_style": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name"
+    ],
+    "type": "object"
+  },
+  "cut_clips": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_ids": {
+        "items": {
+          "pattern": "^[1-9][0-9]{0,19}$",
+          "type": "string"
+        },
+        "maxItems": 64,
+        "minItems": 1,
+        "type": "array",
+        "uniqueItems": true
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_ids"
+    ],
+    "type": "object"
+  },
+  "delete_audio_clip": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id"
+    ],
+    "type": "object"
+  },
+  "delete_keyboard_zone": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "zone_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "zone_id"
+    ],
+    "type": "object"
+  },
+  "delete_marker": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "marker_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "marker_id"
+    ],
+    "type": "object"
+  },
+  "delete_midi_clip": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id"
+    ],
+    "type": "object"
+  },
+  "discard_arranger_take": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "duplicate_clips": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_ids": {
+        "items": {
+          "pattern": "^[1-9][0-9]{0,19}$",
+          "type": "string"
+        },
+        "maxItems": 64,
+        "minItems": 1,
+        "type": "array",
+        "uniqueItems": true
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_ids"
+    ],
+    "type": "object"
+  },
+  "duplicate_performance_preset": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "new_name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name",
+      "new_name"
+    ],
+    "type": "object"
+  },
+  "duplicate_style": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name"
+    ],
+    "type": "object"
+  },
+  "edit_clips": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "edits": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "action": {
+              "maxLength": 12,
+              "type": "string"
+            },
+            "clip_id": {
+              "pattern": "^[1-9][0-9]{0,19}$",
+              "type": "string"
+            },
+            "length_frames": {
+              "maximum": 9007199254740991.0,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "length_ticks": {
+              "maximum": 3840000000.0,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "source_offset_frames": {
+              "maximum": 9007199254740991.0,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "source_offset_ticks": {
+              "maximum": 3840000000.0,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "start_tick": {
+              "maximum": 3840000000.0,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "track_id": {
+              "pattern": "^[1-9][0-9]{0,19}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "clip_id",
+            "action"
+          ],
+          "type": "object"
+        },
+        "maxItems": 64,
+        "minItems": 1,
+        "type": "array"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "edits"
+    ],
+    "type": "object"
+  },
+  "export_audio": {
+    "additionalProperties": false,
+    "properties": {
+      "bitrate": {
+        "maximum": 320.0,
+        "minimum": 128.0,
+        "type": "integer"
+      },
+      "bits": {
+        "maximum": 32.0,
+        "minimum": 16.0,
+        "type": "integer"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "channels": {
+        "maximum": 2.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "flac_compression": {
+        "maximum": 8.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "format": {
+        "maxLength": 4,
+        "minLength": 1,
+        "type": "string"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "realtime_pacing": {
+        "type": "boolean"
+      },
+      "region": {
+        "type": "boolean"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "sample_rate": {
+        "maximum": 96000.0,
+        "minimum": 44100.0,
+        "type": "integer"
+      },
+      "tail_seconds": {
+        "maximum": 60.0,
+        "minimum": 0.0,
+        "type": "number"
+      },
+      "vbr": {
+        "type": "boolean"
+      },
+      "vbr_quality": {
+        "maximum": 9.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "path"
+    ],
+    "type": "object"
+  },
+  "export_stems": {
+    "additionalProperties": false,
+    "properties": {
+      "bitrate": {
+        "maximum": 320.0,
+        "minimum": 128.0,
+        "type": "integer"
+      },
+      "bits": {
+        "maximum": 32.0,
+        "minimum": 16.0,
+        "type": "integer"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "channels": {
+        "maximum": 2.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "flac_compression": {
+        "maximum": 8.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "format": {
+        "maxLength": 4,
+        "minLength": 1,
+        "type": "string"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "processing": {
+        "maxLength": 16,
+        "minLength": 1,
+        "type": "string"
+      },
+      "realtime_pacing": {
+        "type": "boolean"
+      },
+      "region": {
+        "type": "boolean"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "respect_mute_solo": {
+        "type": "boolean"
+      },
+      "sample_rate": {
+        "maximum": 96000.0,
+        "minimum": 44100.0,
+        "type": "integer"
+      },
+      "tail_seconds": {
+        "maximum": 60.0,
+        "minimum": 0.0,
+        "type": "number"
+      },
+      "track_ids": {
+        "items": {
+          "pattern": "^[1-9][0-9]{0,19}$",
+          "type": "string"
+        },
+        "maxItems": 256,
+        "type": "array",
+        "uniqueItems": true
+      },
+      "vbr": {
+        "type": "boolean"
+      },
+      "vbr_quality": {
+        "maximum": 9.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "path"
+    ],
+    "type": "object"
+  },
+  "get_analysis_finding": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "finding_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id",
+      "finding_id"
+    ],
+    "type": "object"
+  },
+  "get_analysis_series": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id",
+      "track_id"
+    ],
+    "type": "object"
+  },
+  "get_analysis_status": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id"
+    ],
+    "type": "object"
+  },
+  "get_analysis_summary": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id"
+    ],
+    "type": "object"
+  },
+  "get_analyzer_capabilities": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_application_info": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_arranger_chord": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_arranger_status": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_automation_curve_types": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_automation_segment": {
+    "additionalProperties": false,
+    "properties": {
+      "channel_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "first_point_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "parameter": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "target": {
+        "maximum": 2.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "first_point_id"
+    ],
+    "type": "object"
+  },
+  "get_clip_editing_info": {
+    "additionalProperties": false,
+    "properties": {
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "clip_id"
+    ],
+    "type": "object"
+  },
+  "get_default_soundfont_status": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_export_formats": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_export_status": {
+    "additionalProperties": false,
+    "properties": {
+      "operation_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation_id"
+    ],
+    "type": "object"
+  },
+  "get_frequency_conflicts": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id"
+    ],
+    "type": "object"
+  },
+  "get_harmony_analysis": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id"
+    ],
+    "type": "object"
+  },
+  "get_keyboard_performance_status": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_light_guide_colors": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_light_guide_status": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_loop_region": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_midi_clip_notes": {
+    "additionalProperties": false,
+    "properties": {
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "clip_id"
+    ],
+    "type": "object"
+  },
+  "get_operation": {
+    "additionalProperties": false,
+    "properties": {
+      "operation_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation_id"
+    ],
+    "type": "object"
+  },
+  "get_project_info": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_project_modified_state": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_song_metadata": {
+    "additionalProperties": false,
+    "properties": {
+      "field": {
+        "maxLength": 32,
+        "minLength": 1,
+        "type": "string"
+      },
+      "limit": {
+        "maximum": 4096.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "get_style_pattern": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "section": {
+        "maximum": 7.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "section",
+      "part"
+    ],
+    "type": "object"
+  },
+  "get_style_sections": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "get_tempo_map": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "get_time_signature_map": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "get_track": {
+    "additionalProperties": false,
+    "properties": {
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "track_id"
+    ],
+    "type": "object"
+  },
+  "get_track_audio_metrics": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id",
+      "track_id"
+    ],
+    "type": "object"
+  },
+  "get_track_fx": {
+    "additionalProperties": false,
+    "properties": {
+      "revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "track_id",
+      "slot_id"
+    ],
+    "type": "object"
+  },
+  "get_track_fx_parameters": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "track_id",
+      "slot_id"
+    ],
+    "type": "object"
+  },
+  "get_track_fx_state": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 4096.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 2097152.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "track_id",
+      "slot_id"
+    ],
+    "type": "object"
+  },
+  "get_track_instrument": {
+    "additionalProperties": false,
+    "properties": {
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "track_id"
+    ],
+    "type": "object"
+  },
+  "get_transport": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "import_clip_to_style": {
+    "additionalProperties": false,
+    "properties": {
+      "allow_chromatic": {
+        "type": "boolean"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "chord_type": {
+        "maximum": 9.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "reference_midi": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "section": {
+        "maximum": 7.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id",
+      "section",
+      "part",
+      "reference_midi",
+      "chord_type"
+    ],
+    "type": "object"
+  },
+  "import_midi_song": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "import_maps": {
+        "type": "boolean"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "path"
+    ],
+    "type": "object"
+  },
+  "jump_to_marker": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "marker_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "marker_id"
+    ],
+    "type": "object"
+  },
+  "list_analysis_findings": {
+    "additionalProperties": false,
+    "properties": {
+      "analysis_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "category": {
+        "maxLength": 32,
+        "minLength": 1,
+        "type": "string"
+      },
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "analysis_id"
+    ],
+    "type": "object"
+  },
+  "list_arranger_styles": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "list_audio_clips": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "track_id"
+    ],
+    "type": "object"
+  },
+  "list_automation_points": {
+    "additionalProperties": false,
+    "properties": {
+      "end_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "start_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "target_id": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "target_id"
+    ],
+    "type": "object"
+  },
+  "list_automation_segments": {
+    "additionalProperties": false,
+    "properties": {
+      "channel_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "parameter": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "target": {
+        "maximum": 2.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "list_automation_targets": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 16777216,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "target_type": {
+        "maxLength": 32,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "list_available_fx_plugins": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "search": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "list_exportable_tracks": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "list_keyboard_zones": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "list_markers": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "list_midi_clips": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "track_id"
+    ],
+    "type": "object"
+  },
+  "list_performance_presets": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "list_selected_clips": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "list_soundfont_presets": {
+    "additionalProperties": false,
+    "properties": {
+      "font_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "list_styles": {
+    "additionalProperties": false,
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "list_track_fx": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "track_id"
+    ],
+    "type": "object"
+  },
+  "list_tracks": {
+    "additionalProperties": false,
+    "properties": {
+      "limit": {
+        "maximum": 64,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "offset": {
+        "maximum": 65536,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "revision": {
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "load_arranger_style": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "new_parts": {
+        "type": "boolean"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "style_id": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "style_id"
+    ],
+    "type": "object"
+  },
+  "load_performance_preset": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name"
+    ],
+    "type": "object"
+  },
+  "move_audio_clip": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "start_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id",
+      "track_id",
+      "start_tick"
+    ],
+    "type": "object"
+  },
+  "move_marker": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "marker_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "marker_id",
+      "tick"
+    ],
+    "type": "object"
+  },
+  "move_midi_clip": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "start_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id",
+      "track_id",
+      "start_tick"
+    ],
+    "type": "object"
+  },
+  "move_track_fx": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "index": {
+        "maximum": 31.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "slot_id",
+      "index"
+    ],
+    "type": "object"
+  },
+  "new_project": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "open_project": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "path"
+    ],
+    "type": "object"
+  },
+  "open_style": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "path"
+    ],
+    "type": "object"
+  },
+  "paste_clips": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "start_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "start_tick"
+    ],
+    "type": "object"
+  },
+  "play": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "preview_style": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "chord_type": {
+        "maximum": 9.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "play": {
+        "type": "boolean"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "root": {
+        "maximum": 11.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "section": {
+        "maximum": 7.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "play"
+    ],
+    "type": "object"
+  },
+  "redo": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "remove_automation_point": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "point_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "target_id": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "target_id",
+      "point_id"
+    ],
+    "type": "object"
+  },
+  "remove_midi_note": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "note_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id",
+      "note_id"
+    ],
+    "type": "object"
+  },
+  "remove_style_pattern_note": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "note_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "section": {
+        "maximum": 7.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "section",
+      "part",
+      "note_id"
+    ],
+    "type": "object"
+  },
+  "remove_track_fx": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "slot_id"
+    ],
+    "type": "object"
+  },
+  "rename_marker": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "marker_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "marker_id",
+      "name"
+    ],
+    "type": "object"
+  },
+  "rename_performance_preset": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "new_name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name",
+      "new_name"
+    ],
+    "type": "object"
+  },
+  "rename_track": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "name"
+    ],
+    "type": "object"
+  },
+  "replace_track_fx": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "plugin_class_id": {
+        "maxLength": 32,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "slot_id",
+      "plugin_class_id"
+    ],
+    "type": "object"
+  },
+  "resize_audio_clip": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "length_frames": {
+        "maximum": 9007199254740991.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "length_ticks": {
+        "maximum": 3840000000.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "source_offset_frames": {
+        "maximum": 9007199254740991.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "start_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id"
+    ],
+    "type": "object"
+  },
+  "resize_midi_clip": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "length_ticks": {
+        "maximum": 3840000000.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "source_offset_ticks": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "start_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id",
+      "length_ticks"
+    ],
+    "type": "object"
+  },
+  "save_performance_preset": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "name"
+    ],
+    "type": "object"
+  },
+  "save_project": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "save_project_as": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "path"
+    ],
+    "type": "object"
+  },
+  "save_style": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "overwrite": {
+        "type": "boolean"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "path"
+    ],
+    "type": "object"
+  },
+  "set_arranger_chord_control_region": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "high": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "hold_last": {
+        "type": "boolean"
+      },
+      "input_channel": {
+        "maximum": 16.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "low": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "stop_on_release": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "low",
+      "high"
+    ],
+    "type": "object"
+  },
+  "set_arranger_mode": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "enabled"
+    ],
+    "type": "object"
+  },
+  "set_arranger_part_instrument": {
+    "additionalProperties": false,
+    "properties": {
+      "bank": {
+        "maximum": 16383.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "program": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "soundfont_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "part",
+      "bank",
+      "program"
+    ],
+    "type": "object"
+  },
+  "set_arranger_part_volume": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "volume": {
+        "maximum": 2.0,
+        "minimum": 0.0,
+        "type": "number"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "part",
+      "volume"
+    ],
+    "type": "object"
+  },
+  "set_arranger_variation": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "variation": {
+        "maximum": 3.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "variation"
+    ],
+    "type": "object"
+  },
+  "set_arranger_volume": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "volume": {
+        "maximum": 1.0,
+        "minimum": 0.0,
+        "type": "number"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "volume"
+    ],
+    "type": "object"
+  },
+  "set_automation_points": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "end_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "points": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "curve_type": {
+              "maximum": 5,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "point_id": {
+              "pattern": "^[1-9][0-9]{0,19}$",
+              "type": "string"
+            },
+            "tick": {
+              "maximum": 3840000000.0,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "value": {
+              "maximum": 16383,
+              "minimum": -1,
+              "type": "number"
+            }
+          },
+          "required": [
+            "tick",
+            "value"
+          ],
+          "type": "object"
+        },
+        "maxItems": 128,
+        "type": "array"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "start_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "strategy": {
+        "maxLength": 24,
+        "minLength": 1,
+        "type": "string"
+      },
+      "target_id": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      },
+      "visible": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "target_id",
+      "strategy",
+      "points"
+    ],
+    "type": "object"
+  },
+  "set_automation_segment_curve": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "channel_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "curve_type": {
+        "maximum": 5.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "first_point_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "last_point_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "parameter": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "target": {
+        "maximum": 2.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "first_point_id",
+      "last_point_id",
+      "curve_type"
+    ],
+    "type": "object"
+  },
+  "set_keyboard_mode": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "enabled"
+    ],
+    "type": "object"
+  },
+  "set_keyboard_split": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "note": {
+        "maximum": 127.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "note"
+    ],
+    "type": "object"
+  },
+  "set_light_guide_enabled": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "enabled"
+    ],
+    "type": "object"
+  },
+  "set_light_guide_zone_colors": {
+    "additionalProperties": false,
+    "properties": {
+      "background": {
+        "maximum": 63.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "chord": {
+        "maximum": 63.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "highlight": {
+        "type": "boolean"
+      },
+      "layer1": {
+        "maximum": 63.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "layer2": {
+        "maximum": 63.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "layer3": {
+        "maximum": 63.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "layer4": {
+        "maximum": 63.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "sustain": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "set_loop_enabled": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "enabled"
+    ],
+    "type": "object"
+  },
+  "set_loop_region": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "in_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "out_tick": {
+        "maximum": 3840000000.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "in_tick",
+      "out_tick"
+    ],
+    "type": "object"
+  },
+  "set_midi_note_velocity": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clip_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "note_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "velocity": {
+        "maximum": 127.0,
+        "minimum": 1.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "clip_id",
+      "note_id",
+      "velocity"
+    ],
+    "type": "object"
+  },
+  "set_song_metadata": {
+    "additionalProperties": false,
+    "properties": {
+      "album": {
+        "maxLength": 4096,
+        "minLength": 0,
+        "type": "string"
+      },
+      "album_artist": {
+        "maxLength": 4096,
+        "minLength": 0,
+        "type": "string"
+      },
+      "artist": {
+        "maxLength": 4096,
+        "minLength": 0,
+        "type": "string"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "clear_cover": {
+        "type": "boolean"
+      },
+      "comment": {
+        "maxLength": 16384,
+        "minLength": 0,
+        "type": "string"
+      },
+      "composer": {
+        "maxLength": 4096,
+        "minLength": 0,
+        "type": "string"
+      },
+      "copyright": {
+        "maxLength": 4096,
+        "minLength": 0,
+        "type": "string"
+      },
+      "date": {
+        "maxLength": 64,
+        "minLength": 0,
+        "type": "string"
+      },
+      "disc_number": {
+        "maxLength": 32,
+        "minLength": 0,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "genre": {
+        "maxLength": 4096,
+        "minLength": 0,
+        "type": "string"
+      },
+      "isrc": {
+        "maxLength": 12,
+        "minLength": 0,
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": {
+        "maxLength": 4096,
+        "minLength": 0,
+        "type": "string"
+      },
+      "track_number": {
+        "maxLength": 32,
+        "minLength": 0,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "set_song_position": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "tick"
+    ],
+    "type": "object"
+  },
+  "set_style_drum_mapping": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "destination": {
+        "maximum": 127.0,
+        "minimum": -1.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "source": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "part",
+      "source",
+      "destination"
+    ],
+    "type": "object"
+  },
+  "set_style_pattern": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "notes": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "chromatic": {
+              "maximum": 11,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "degree": {
+              "maximum": 127,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "length": {
+              "maximum": 30720,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "octave": {
+              "maximum": 2,
+              "minimum": -2,
+              "type": "integer"
+            },
+            "tick": {
+              "maximum": 30719,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "velocity": {
+              "maximum": 127,
+              "minimum": 1,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "tick",
+            "length",
+            "degree",
+            "octave",
+            "chromatic",
+            "velocity"
+          ],
+          "type": "object"
+        },
+        "maxItems": 512,
+        "type": "array"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "section": {
+        "maximum": 7.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "section",
+      "part",
+      "notes"
+    ],
+    "type": "object"
+  },
+  "set_style_section": {
+    "additionalProperties": false,
+    "properties": {
+      "bars": {
+        "maximum": 8.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "next": {
+        "maximum": 7.0,
+        "minimum": -1.0,
+        "type": "integer"
+      },
+      "quantization": {
+        "maximum": 3840.0,
+        "minimum": 120.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "section": {
+        "maximum": 7.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "transition": {
+        "maximum": 3.0,
+        "minimum": 0.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "section",
+      "bars",
+      "quantization",
+      "transition"
+    ],
+    "type": "object"
+  },
+  "set_tempo": {
+    "additionalProperties": false,
+    "properties": {
+      "bpm": {
+        "maximum": 400.0,
+        "minimum": 20.0,
+        "type": "number"
+      },
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "bpm"
+    ],
+    "type": "object"
+  },
+  "set_track_fx_bypass": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "bypass": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "slot_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "slot_id",
+      "bypass"
+    ],
+    "type": "object"
+  },
+  "set_track_mute": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "value": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "value"
+    ],
+    "type": "object"
+  },
+  "set_track_pan": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "value": {
+        "maximum": 1.0,
+        "minimum": -1.0,
+        "type": "number"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "value"
+    ],
+    "type": "object"
+  },
+  "set_track_solo": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "value": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "value"
+    ],
+    "type": "object"
+  },
+  "set_track_volume": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "track_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "value": {
+        "maximum": 2.0,
+        "minimum": 0.0,
+        "type": "number"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "track_id",
+      "value"
+    ],
+    "type": "object"
+  },
+  "start_audio_analysis": {
+    "additionalProperties": false,
+    "properties": {
+      "grid_ticks": {
+        "maximum": 3840.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "include_master_effects": {
+        "type": "boolean"
+      },
+      "include_tracks": {
+        "type": "boolean"
+      },
+      "key_root": {
+        "maximum": 11.0,
+        "minimum": -1.0,
+        "type": "integer"
+      },
+      "master": {
+        "type": "boolean"
+      },
+      "minor": {
+        "type": "boolean"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "pitch": {
+        "type": "boolean"
+      },
+      "range_high": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "range_low": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "region": {
+        "type": "boolean"
+      },
+      "respect_mute_solo": {
+        "type": "boolean"
+      },
+      "revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "timing_mode": {
+        "maximum": 3.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "tolerance_ticks": {
+        "maximum": 960.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "track_ids": {
+        "items": {
+          "pattern": "^[1-9][0-9]{0,19}$",
+          "type": "string"
+        },
+        "maxItems": 16,
+        "type": "array",
+        "uniqueItems": true
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "start_combined_analysis": {
+    "additionalProperties": false,
+    "properties": {
+      "grid_ticks": {
+        "maximum": 3840.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "include_master_effects": {
+        "type": "boolean"
+      },
+      "include_tracks": {
+        "type": "boolean"
+      },
+      "key_root": {
+        "maximum": 11.0,
+        "minimum": -1.0,
+        "type": "integer"
+      },
+      "master": {
+        "type": "boolean"
+      },
+      "minor": {
+        "type": "boolean"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "pitch": {
+        "type": "boolean"
+      },
+      "range_high": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "range_low": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "region": {
+        "type": "boolean"
+      },
+      "respect_mute_solo": {
+        "type": "boolean"
+      },
+      "revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "timing_mode": {
+        "maximum": 3.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "tolerance_ticks": {
+        "maximum": 960.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "track_ids": {
+        "items": {
+          "pattern": "^[1-9][0-9]{0,19}$",
+          "type": "string"
+        },
+        "maxItems": 16,
+        "type": "array",
+        "uniqueItems": true
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "start_midi_analysis": {
+    "additionalProperties": false,
+    "properties": {
+      "grid_ticks": {
+        "maximum": 3840.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "include_master_effects": {
+        "type": "boolean"
+      },
+      "include_tracks": {
+        "type": "boolean"
+      },
+      "key_root": {
+        "maximum": 11.0,
+        "minimum": -1.0,
+        "type": "integer"
+      },
+      "master": {
+        "type": "boolean"
+      },
+      "minor": {
+        "type": "boolean"
+      },
+      "path": {
+        "maxLength": 4096,
+        "minLength": 1,
+        "type": "string"
+      },
+      "pitch": {
+        "type": "boolean"
+      },
+      "range_high": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "range_low": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "region": {
+        "type": "boolean"
+      },
+      "respect_mute_solo": {
+        "type": "boolean"
+      },
+      "revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "timing_mode": {
+        "maximum": 3.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "tolerance_ticks": {
+        "maximum": 960.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "track_ids": {
+        "items": {
+          "pattern": "^[1-9][0-9]{0,19}$",
+          "type": "string"
+        },
+        "maxItems": 16,
+        "type": "array",
+        "uniqueItems": true
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "stop": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "undo": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch"
+    ],
+    "type": "object"
+  },
+  "update_automation_point": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "curve_type": {
+        "maximum": 5.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "point_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "target_id": {
+        "maxLength": 1024,
+        "minLength": 1,
+        "type": "string"
+      },
+      "tick": {
+        "maximum": 3840000000.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "value": {
+        "maximum": 16383.0,
+        "minimum": -1.0,
+        "type": "number"
+      },
+      "visible": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "target_id",
+      "point_id"
+    ],
+    "type": "object"
+  },
+  "update_keyboard_zone": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "fixed_velocity": {
+        "maximum": 127.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "high": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "input_channel": {
+        "maximum": 16.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "low": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "name": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "octave": {
+        "maximum": 4.0,
+        "minimum": -4.0,
+        "type": "integer"
+      },
+      "output_channel": {
+        "maximum": 16.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "pan": {
+        "maximum": 1.0,
+        "minimum": -1.0,
+        "type": "number"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "transpose": {
+        "maximum": 48.0,
+        "minimum": -48.0,
+        "type": "integer"
+      },
+      "velocity_curve": {
+        "maximum": 3.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "velocity_gain": {
+        "maximum": 200.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "velocity_high": {
+        "maximum": 127.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "velocity_low": {
+        "maximum": 127.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "volume": {
+        "maximum": 2.0,
+        "minimum": 0.0,
+        "type": "number"
+      },
+      "zone_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "zone_id"
+    ],
+    "type": "object"
+  },
+  "update_style_pattern_note": {
+    "additionalProperties": false,
+    "properties": {
+      "bridge_epoch": {
+        "maxLength": 64,
+        "minLength": 1,
+        "type": "string"
+      },
+      "chromatic": {
+        "maximum": 11.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "degree": {
+        "maximum": 127.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "expected_revision": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "length": {
+        "maximum": 30720.0,
+        "minimum": 1.0,
+        "type": "integer"
+      },
+      "note_id": {
+        "description": "Unsigned 64-bit ID/revision as decimal string.",
+        "pattern": "^(0|[1-9][0-9]{0,19})$",
+        "type": "string"
+      },
+      "octave": {
+        "maximum": 2.0,
+        "minimum": -2.0,
+        "type": "integer"
+      },
+      "part": {
+        "maximum": 4.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "request_id": {
+        "maxLength": 96,
+        "minLength": 1,
+        "type": "string"
+      },
+      "section": {
+        "maximum": 7.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "tick": {
+        "maximum": 30719.0,
+        "minimum": 0.0,
+        "type": "integer"
+      },
+      "velocity": {
+        "maximum": 127.0,
+        "minimum": 1.0,
+        "type": "integer"
+      }
+    },
+    "required": [
+      "request_id",
+      "expected_revision",
+      "bridge_epoch",
+      "section",
+      "part",
+      "note_id",
+      "tick",
+      "length",
+      "degree",
+      "octave",
+      "chromatic",
+      "velocity"
+    ],
+    "type": "object"
+  }
+}

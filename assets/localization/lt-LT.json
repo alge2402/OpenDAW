@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "lt-LT",
+  "nativeName": "Lietuvių",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Failas"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Redaguoti"
+    },
+    {
+      "key": "menu.view",
+      "text": "Žiūrėti"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Takeliai"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klipai"
+    },
+    {
+      "key": "menu.options",
+      "text": "Parinktys"
+    },
+    {
+      "key": "menu.help",
+      "text": "Pagalba"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Režimas"
+    },
+    {
+      "key": "language.title",
+      "text": "Kalba"
+    },
+    {
+      "key": "language.settings",
+      "text": "Nustatymai / kalba…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Kalba taikoma nedelsiant ir išsaugoma šiam vartotojui."
+    },
+    {
+      "key": "language.saved",
+      "text": "Kalba išsaugota."
+    },
+    {
+      "key": "language.error",
+      "text": "Kalba aktyvi; pasirinkimo išsaugoti nepavyko."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} {total} pranešimų"
+    },
+    {
+      "key": "common.open",
+      "text": "Atidaryta…"
+    },
+    {
+      "key": "common.save",
+      "text": "Išsaugoti"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Išsaugoti kaip…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Atšaukti"
+    },
+    {
+      "key": "common.close",
+      "text": "Uždaryti"
+    },
+    {
+      "key": "common.apply",
+      "text": "Taikyti"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Atnaujinti"
+    },
+    {
+      "key": "common.undo",
+      "text": "Anuliuoti"
+    },
+    {
+      "key": "common.redo",
+      "text": "Perdaryti"
+    },
+    {
+      "key": "common.delete",
+      "text": "Ištrinti"
+    },
+    {
+      "key": "common.add",
+      "text": "Pridėti"
+    },
+    {
+      "key": "common.remove",
+      "text": "Pašalinti"
+    },
+    {
+      "key": "common.copy",
+      "text": "Kopija"
+    },
+    {
+      "key": "common.paste",
+      "text": "Įklijuoti"
+    },
+    {
+      "key": "common.rename",
+      "text": "Pervardyti"
+    },
+    {
+      "key": "common.name",
+      "text": "Pavadinimas"
+    },
+    {
+      "key": "common.title",
+      "text": "Pavadinimas"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Įjungta"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Išjungta"
+    },
+    {
+      "key": "common.none",
+      "text": "(nėra)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automatinis"
+    },
+    {
+      "key": "common.start",
+      "text": "Pradžia"
+    },
+    {
+      "key": "common.stop",
+      "text": "Sustabdyti"
+    },
+    {
+      "key": "common.reset",
+      "text": "Atstatyti"
+    },
+    {
+      "key": "common.settings",
+      "text": "Nustatymai"
+    },
+    {
+      "key": "common.preview",
+      "text": "Peržiūra"
+    },
+    {
+      "key": "common.load",
+      "text": "Apkrova"
+    },
+    {
+      "key": "common.import",
+      "text": "Importuoti"
+    },
+    {
+      "key": "common.export",
+      "text": "Eksportuoti"
+    },
+    {
+      "key": "file.new",
+      "text": "Nauja daina Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Atidaryti… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Išsaugokite Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Importuoti MIDI failą…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Eksportuoti SMF tipą 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Eksportuoti 1 tipo SMF…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Dainos informacija…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Eksportuoti garsą…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Anuliuoti Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Pakartokite Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Sekti atkūrimo žymeklį"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Stebėti „Playhead“ (pristabdyta – tęsti)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Sekite: dešinė paraštė"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Rodyti maišytuvą"
+    },
+    {
+      "key": "view.compact",
+      "text": "Kompaktiškas maišytuvas"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Išplėstas maišytuvas"
+    },
+    {
+      "key": "view.automation",
+      "text": "Redaguoti bėgių kelio automatizavimą…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Darbo sritis"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klasika"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Suaktyvinkite Arranger Playback"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Seanso sustabdymo klipai"
+    },
+    {
+      "key": "view.master",
+      "text": "Pagrindinis takelis aranžuotoje"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Maišytuvas matomas"
+    },
+    {
+      "key": "view.piano",
+      "text": "Atviras fortepijono ritinys"
+    },
+    {
+      "key": "view.back",
+      "text": "Perjungti į darbo sritį"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Sukurkite garso takelį"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Sukurkite MIDI takelį"
+    },
+    {
+      "key": "track.rename",
+      "text": "Redaguoti takelio pavadinimą"
+    },
+    {
+      "key": "track.delete",
+      "text": "Ištrinti takelį"
+    },
+    {
+      "key": "clip.add",
+      "text": "Sukurkite MIDI klipą"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Kopijuoti klipą"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Kopijuoti klipą Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Ištrinti klipą"
+    },
+    {
+      "key": "clip.left",
+      "text": "Perkelti vienu taktu į kairę"
+    },
+    {
+      "key": "clip.right",
+      "text": "Judėti vienu taktu dešinėn"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Sutrumpinkite vieną taktą"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Pailginkite vieną taktą"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Padarykite šablono egzempliorių nepriklausomą"
+    },
+    {
+      "key": "clip.link",
+      "text": "Nuoroda į šabloną"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Pasirinkite visas pastabas"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Pasirinkite Visos pastabos Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Kopijuoti pastabas Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Įklijuokite pastabas Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Ištrinti pastabas Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Kvantuoti pastabas Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Perkelkite natas vienu pustoniu aukštyn"
+    },
+    {
+      "key": "piano.down",
+      "text": "Perkelkite pastabas vienu pustoniu žemyn"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI dainos informacija…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Dainų žymekliai…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Importuoti garso failą…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Įrašyti garsą (planuojama)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Instrumentai / Garso šriftai…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Redaguoti pagrindinius įterpimo efektus"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 naršyklė / nuskaitymas / instrumentai…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Garso įrenginiai…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP ir klasterio paruošimas…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Sistemos diagnostika…"
+    },
+    {
+      "key": "help.about",
+      "text": "Apie OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Redaguoti…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(nėra laiko tarpsnių)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Intarpai (metaduomenys)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Siunčia: planuojama"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Nustatykite garsumą į 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automatizavimas tvarkyklėje"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Redaguoti įterpti metaduomenis"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Atkurti perkrovos ir piko laikymą"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Takelio spalva"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI mokymasis: garsumas"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI mokymasis: Pan"
+    },
+    {
+      "key": "audio.output",
+      "text": "Garso išvestis"
+    },
+    {
+      "key": "audio.input",
+      "text": "Garso įvestis"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Išvesties kanalai"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Įvesties kanalai"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Mėginio dažnis (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Buferis (pavyzdžiai)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Užveskite variklį"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Išjunkite variklį"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Išjungta (nėra įvesties)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Klaviatūra / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Nėra aparatinės įrangos MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI prievado atidaryti nepavyko. Pasirinkite muzikinį prievadą, o ne DAW prievadą."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Sustojo"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akordas: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Grojimas akompanimentu"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Sinchronizavimo pradžia paruošta"
+    },
+    {
+      "key": "style.editor",
+      "text": "Stiliaus redaktorius…"
+    },
+    {
+      "key": "style.root",
+      "text": "Šaknis"
+    },
+    {
+      "key": "style.third",
+      "text": "Trečia"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Penkta"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Septinta"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktava"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Chromatinis"
+    },
+    {
+      "key": "style.bar",
+      "text": "Baras"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Nuosavoji dalis"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Raštas nukopijuotas"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Redaguotas modelis"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Peržiūra pradėta"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Projektas pakeistas: uždarykite ir vėl atidarykite redaktorių."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Laukiama garso variklio/grafiko. Patikrinkite garso nustatymus; Sustabdyti atšaukimus."
+    },
+    {
+      "key": "export.title",
+      "text": "Garso eksportas – pagrindinis mišinys / stiebai"
+    },
+    {
+      "key": "export.song",
+      "text": "Visa daina"
+    },
+    {
+      "key": "export.between",
+      "text": "Tarp IN ir OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Eksporto diapazonas"
+    },
+    {
+      "key": "export.scope",
+      "text": "Eksporto apimtis"
+    },
+    {
+      "key": "export.master",
+      "text": "Pagrindinis mišinys"
+    },
+    {
+      "key": "export.stems",
+      "text": "Atskiri takeliai (stiebeliai)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Papildomas efektas (sekundėmis)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC suspaudimas"
+    },
+    {
+      "key": "export.format",
+      "text": "Garso formatas"
+    },
+    {
+      "key": "export.channels",
+      "text": "Eksportuoti kanalus"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (nėra kodavimo)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Visi takeliai"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Pasirinkti takeliai"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Stiebo takelio pasirinkimas"
+    },
+    {
+      "key": "export.processing",
+      "text": "Stiebo apdorojimas"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Failo plėtinys neatitinka eksporto formato."
+    },
+    {
+      "key": "export.exists",
+      "text": "Paskirties vieta yra. Pasirinkite naują failo arba aplanko pavadinimą."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Ruošiamasi eksportuoti…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Nėra dainos pavadinimo"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Pirmiausia pasirinkite bent vieną kamieno takelį."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Menininkas"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Albumas"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Žanras"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Metai"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Komentaras"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Kompozitorius"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Autorių teisės"
+    },
+    {
+      "key": "transport.play",
+      "text": "Leisti"
+    },
+    {
+      "key": "transport.record",
+      "text": "Įrašyti"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Ankstesnis žymeklis"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Kitas žymeklis"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Pridėti žymeklį"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Neteisinga IN/OUT: Bar:Beat:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Tomas"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Skaityti"
+    },
+    {
+      "key": "automation.write",
+      "text": "Rašykite"
+    },
+    {
+      "key": "automation.off",
+      "text": "Išjungta"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Aplenkimas"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Tuščia"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Judėti aukštyn"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Judėti žemyn"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Atidaryti redaktorių"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Nuskaitymas"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Paieška"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Prietaisas"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Pardavėjas"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Būsena"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Kelias"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Klaida"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Atšaukti nuskaitymą"
+    },
+    {
+      "key": "common.new",
+      "text": "Nauja"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Dublikatas"
+    },
+    {
+      "key": "common.all",
+      "text": "Viskas"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Kopija"
+    },
+    {
+      "key": "common.description",
+      "text": "Aprašymas"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategorija"
+    },
+    {
+      "key": "common.author",
+      "text": "Autorius"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zona įjungta"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ zona"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Pašalinti zoną"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Sužinokite Splitą"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Rankų zona"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Atnaujinkite MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Žemiausia pastaba (imtinai)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Aukščiausia pastaba (imtinai)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Pustoniai"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Minimalus greitis"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Didžiausias greitis"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Fiksuotas greitis"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Įvestis 0 = Viskas"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "0 išvestis = suderinti įvestį"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Padalinta MIDI pastaba"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Greičio kreivė"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Linijinis"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Minkštas"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Sunku"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Ištaisyta"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Zonos pavadinimas"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Instrumentų zonos (iki keturių)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Laikykite paskutinį akordą"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Sustabdykite išleidus"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Pradėkite nuo įvado"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Sinchronizavimo pradžia, kai įjungta"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Apkrovos stilius"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Stiliaus failas…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Nauji akompanimentiniai takeliai"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Stiliaus tempas"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Įrašas"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Sustabdykite įrašymą"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Įsipareigokite MIDI klipams"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Išmeskite paimti"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Redaguoti stilių…"
+    },
+    {
+      "key": "style.name",
+      "text": "Stiliaus pavadinimas"
+    },
+    {
+      "key": "style.section",
+      "text": "Skyrius"
+    },
+    {
+      "key": "style.part",
+      "text": "Akompanimento dalis"
+    },
+    {
+      "key": "style.bars",
+      "text": "Barai"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI kanalas"
+    },
+    {
+      "key": "style.register",
+      "text": "Registras"
+    },
+    {
+      "key": "style.low",
+      "text": "Žemiausia pastaba"
+    },
+    {
+      "key": "style.high",
+      "text": "Aukščiausia pastaba"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Tikslinis tūris"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Taikinys"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Tikslinė priemonė"
+    },
+    {
+      "key": "style.transition",
+      "text": "Perėjimas"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Kitas skyrius"
+    },
+    {
+      "key": "style.grid",
+      "text": "Tinklelis"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Bandomasis akordas"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Pastaba Greitis"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktavos registras"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Chromatinis 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Keisti tinklelį"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmoninis vaidmuo"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Dalis įjungta"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Aiškiai leisti chromatines pastabas"
+    },
+    {
+      "key": "style.listen",
+      "text": "Perklausa"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Taikyti stiliaus tempą"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automatinis (pagrindinis / pabaiga)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Pakartokite skyrių"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Klaviatūra > Stiliaus rengyklė"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Stiliaus formatas"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Baras"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Redaguoti metaduomenis…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Pasirinkite viršelį…"
+    },
+    {
+      "key": "export.start",
+      "text": "Eksportuoti garsą…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Atšaukti eksportavimą"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Pateikimas beveik realiuoju laiku (įskiepių suderinamumas)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Taikyti projekto nutildymą / solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Sausas: instrumentas / klipas, be takelio arba pagrindinis apdorojimas"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Bėgių įdėklai, maišytuvas ir automatika; Nėra pagrindinio (numatytasis)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Bėgių ir pagrindinio stiebo apdorojimas"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Albumo atlikėjas"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Data / metai"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Takelio numeris"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Disko numeris"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Pasirinkite viršelį…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Nuimkite dangtelį"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Žymeklių sąrašas"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Pasirinkimas = regionas"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Mano instrumento išankstiniai nustatymai"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Visiškai iš naujo nuskaityti viską"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Tik parankiniai"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Kaip priemonė"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Įskiepis įjungtas"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Numatytasis nuskaitymas + išsaugoti aplankai"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Aplankas…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Nuskaitymo kelias"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Iš naujo nuskaityti įrašą"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Mėgstamiausias"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Įkelti / priskirti"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Atidaryti redaktorių"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Išsaugoti būseną"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – dainos informacija"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – eksportuoti garsą"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – garso įrenginiai"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – sistemos diagnostika"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Pervardyti"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Ištrinti takelį"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Kopija"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Ištrinti klipą"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Garso įvestis"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Takelio pavadinimas"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Rankena MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanalas"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Pritraukti prie tinklelio"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Kiekis."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klipas + juosta"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Valdymo juostos"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll – MIDI natų redaktorius"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Įklijuoti"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Ištrinti"
+    },
+    {
+      "key": "style.double",
+      "text": "Dvigubas modelis"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kvantuoti"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Nustatyti būgno atvaizdavimą"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Rodyti būgnų juostą"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Importuoti MIDI klipą"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Šaltinio pastaba (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Tikslinė pastaba būgne VSTi, -1 = Išjungta"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Leisti"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Įrašyti"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Matuoklis"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Įskiepių automatizavimas"
+    },
+    {
+      "key": "automation.values",
+      "text": "Nustatykite vertes"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Visi tipai"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Instrumentai"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Poveikis"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Šiame kanale nėra papildinio"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Pasirinkite parametrą"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Raskite papildinį: pavadinimas / pardavėjas / kategorija"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Pasirinktinis VST3 aplankas arba vienas .vst3 failas"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Patikrinkite parašą"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Naudokite talpyklą"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Praleista"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Patvirtinkite papildinį"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Išsaugoti registrą"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Patvirtinkite nuskaitymo pabaigą"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Užbaigta"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Atšauktas"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Paruošta"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Parengti užklausą"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Izoliuotas išankstinis skrydis"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Inicializacijos eilėje"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Sukurti ir inicijuoti papildinį"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Pridėti prie garso grafiko"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Užbaigta: paskelbtas garso grafikas"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Inicijuoti langą (sinchroninis)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Langas paruoštas"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Lango inicijavimas nepavyko"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Lango inicijavimas atšauktas"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Akordų diapazonas žemas"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Akordų diapazonas Aukštas"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI kanalas (0 = visi)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Akompanimento tūris"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Dainos tempas"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – instrumentai / garso šriftai"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW stiliaus redaktorius"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Išsaugoti OpenDAW dainą"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Atidarykite OpenDAW dainą"
+    },
+    {
+      "key": "export.headings",
+      "text": "Diapazonas / eksporto apimtis"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Lizdo pavadinimas"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identifikatorius (metaduomenys)"
+    },
+    {
+      "key": "error.none",
+      "text": "Gerai"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempas turi būti nuo 20 iki 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Vienoje partijoje daugiausiai 64 komandos."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Rezultatų buferis per mažas."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Pavadinimas: 1–128 UTF-8 baitai, be valdymo simbolių."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Matuoklis: skaitiklis 1–32; vardiklis 1, 2, 4, 8, 16 arba 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Nežinomas takelio tipas."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Takelis nerastas."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Klipas nerastas."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI klipams reikalingas MIDI takelis."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Neteisinga muzikinė padėtis."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Klipo ilgis turi būti teigiamas ir atitikti laiko juostą."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Viršytas projekto dydžio limitas."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Daugiau objektų ID nėra."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Nėra ko anuliuoti."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Nėra ką perdaryti."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Neteisingas puslapis: 1–128 įrašai; užskaita turi galioti."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Daina pakeista. Atnaujinkite ir bandykite dar kartą."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Nepavyko nuskaityti arba įrašyti projekto failo."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Netinkamai suformuotas arba nenuoseklus OpenDAW projektas."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Nepalaikoma projekto formato versija."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Nepakankama atminties; komanda nebuvo pritaikyta."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Komanda netikėtai nepavyko."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Garsumas: 0–2, pan: -1–1, nutildymas / solo: 0 arba 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Neteisingas automatikos parametras, laikas arba reikšmė."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Šioje žymėje jau yra automatizavimo taškas."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Automatikos taškas nerastas."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Efekto metaduomenų vieta nerasta."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Neteisinga pastaba: patikrinkite žingsnį, laiką, ilgį, greitį ir kanalą."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Pastaba šiame klipe nerasta."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Pastabos ID partijoje pasitaiko daugiau nei vieną kartą."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kvantifikavimo tinklelis už galiojančio diapazono ribų."
+    },
+    {
+      "key": "error.busy",
+      "text": "Garso užduočių eilė pilna."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Garso importavimui reikalingas garso takelis."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Nepavyko iššifruoti garso failo."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Garso įrenginio paslauga nepasiekiama."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Neteisingas MIDI įvykis."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI įvykis nerastas."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Pasikartojantis MIDI įvykio ID pakete."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Neteisingas tempo arba matuoklio žemėlapis."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Sugadintas MIDI failas."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Nepalaikomas MIDI failo variantas."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Tikslinis PPQ suapvalintų natą iki nulio ilgio."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Šablonas nerastas."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Grupė nerasta."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Garso lizdas nerastas."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Šablono pavyzdys nerastas."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Raštas/garsas vis dar nurodomas. Pirmiausia pašalinkite nuorodas."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Neteisinga šablono konfigūracija arba garso priskyrimas."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Pakartokite etapą atominėje partijoje."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont nuoroda nerasta."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont naudojamas. Aiškiai iškraunama naudojant sinuso atsarginę dalį."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Neteisingas instrumentas arba išankstinis nustatymas."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Scena nerasta."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Neteisinga scena, takelio priskyrimas arba kvantavimas."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Paleidimas atmestas: eilė pilna arba versija pasenusi."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Neteisingas VST3 aprašymas arba priskyrimas."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Įskiepio lizdas nerastas."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Palaikomos tik pagrindinės mono/stereo magistralės."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Įskiepio parametrui reikalingas stabilus ID ir reikšmė nuo 0 iki 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Trūksta papildinio, jis neparengtas arba pagrindinis kompiuteris nepasiekiamas."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Papildinio būsena per didelė arba sugadinta."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Neteisingas arba nepalaikomas SF2/SF3 failas. Esamas instrumentas išsaugomas."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont viršija 2 GiB atėmus 1 baitą. Naudokite kelis mažesnius bankus."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Neteisingas iš anksto nustatytas ID."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Prietaiso išankstinis nustatymas nerastas."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Operacija atšaukta."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 klasės ID nesutampa."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Išankstinis atrankos nustatymas yra sugadintas arba netinkamas."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Nežinoma klaida."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Naršyti stilių biblioteką"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Nėra MIDI klipo"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akordas"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Įrankiai"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Garso ir MIDI analizatorius…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Garso ir MIDI analizatorius / Matavimai ir muzikiniai radiniai"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analizuokite garsą"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analizuokite MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analizuoti abu"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Garso failas…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON ataskaita…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Įtraukti pagrindinį mišinį"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Pagrindiniai efektai vienam kamienui"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofoninio tono įvertinimas"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Nustatyti pastabų diapazoną"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Visa daina: takeliai + meistras"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Tik pagrindinis mišinys"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Išorinis garso failas"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Įvertinimo raktas automatiškai"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Nedidelis"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Majoras"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Kvantuotas laikas"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Žmogaus laikas"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Laisvas laikas"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Laiko tolerancija (tikrai)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI žemas / aukštas"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Visos kategorijos"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Lygis"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Dažniai"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmonija"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Prietaiso problemos"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Patarimai"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Lygio istorija"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Garsumo istorija"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Dažnių spektras"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereo balansas"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Takelio pasirinkimas: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Paruošta. Pasirinkite analizės diapazoną ir parinktis."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "nepatikimai išmatuojamas"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analizė nekeičia natų, instrumentų, automatikos ar mišinio parametrų. Muzikiniai atradimai yra neaiškūs pasiūlymai."
+    },
+    {
+      "key": "fx.add",
+      "text": "Pridėti FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Pakeiskite FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Taikyti"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Įkelti iš naujo"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Kompaktiškas / išplėstas"
+    },
+    {
+      "key": "common.active",
+      "text": "Įjungta"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Ištrinti tašką"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analizuoti"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Analizuojamas BPM…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Rankiniu būdu pataisykite BPM"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM nustatytas rankiniu būdu"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Pusė BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Dvigubas BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempas"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempo / tono režimas"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Greitis + žingsnis"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Išsaugokite pikį"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempo meistras"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Sinchr"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Lygiuojama ritmo fazė…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Čia"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Karšti signalai"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Karštas signalas {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Kilpa"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Kilpos ilgis (tūk.)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Išeiti"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Kvantuoti"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Spalva"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Pervardykite karštąjį signalą"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Įvertinimas: {bpm} BPM · Kokybė {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Neaišku: {bpm} BPM · Kokybė {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Nėra patikimo BPM: analizuokite arba įveskite rankiniu būdu."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed keičia tempą ir aukštį. Išsaugokite tono keitimo tempą, išlaikant aukštį kiek įmanoma stabilesnį (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "Nepavyko išsaugoti DJ nustatymų. Patikrinkite rašymo prieigą prie DJ aplanko."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/pusė/dvigubas kandidatas: {values} BPM. Kokybė matuoja periodiškumą ir negarantuoja muzikiškai teisingo tempo."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Išsaugomas aukštis: tempas 75–150%, išėjimas 8–192 kHz. Patikrinkite BPM ir denio vertes."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Ši kaladė seka pasirinkto tempo meistro BPM ir ritmo fazę. Reikalingas teisingas pastovus ritmų tinklelis."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Perkelkite ritmų tinklelį 10 ms anksčiau"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Perkelkite ritmo tinklelį 10 ms vėliau"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Nustatykite dabartinę denio padėtį kaip pirmąjį taktą"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Pirmasis smūgis: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Spustelėkite, kad nustatytumėte karštąjį signalą esamoje padėtyje. Dešiniuoju pelės mygtuku spustelėkite užuominos meniu."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Spustelėkite, kad paleistumėte signalą. Dešiniuoju pelės mygtuku spustelėkite, kad nustatytumėte, ištrintumėte, pervardytumėte arba nuspalvintumėte."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Čia nustatykite signalą"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Nustatyti ciklo pradžią esamoje denio padėtyje"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Nustatyti kilpos pabaigą ir įjungti kilpą"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Šis veiksmas negalimas naudojant dabartines denio vertes."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Pakeista denio būsena. Dar kartą atidarykite veiksmą."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Denis {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Įkelti takelį…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Įkelkite garsą į denį {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Įkelkite WAV, FLAC arba MP3 failą"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Neįkeltas takelis"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Pauzė"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Pelnas"
+    },
+    {
+      "key": "dj.low",
+      "text": "Žemas"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Vid"
+    },
+    {
+      "key": "dj.high",
+      "text": "Aukštas"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Nužudyk"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Laiko langas"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Bangos formos apžvalga"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Slenkanti bangos forma"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Skaičiuojama bangos forma fone..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Bangos forma dar nepasiekiama"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Ruošiamas takelis…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Nepavyko įkelti arba iššifruoti garso failo."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Aptiktas buferio trūkumas – patikrinkite garso našumą."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Pagrindinis tomas"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfader kreivė"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Linijinis"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Vienoda galia"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} išėjimai (DJ master + išankstinis klausymas)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Ruošiamas garsas…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Grįžti į DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Du nepriklausomi deniai. DAW atkūrimo galvutė lieka nepakitusi. Norėdami ieškoti, spustelėkite bangos formą."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Prieš įjungdami DJ režimą, sustabdykite DAW įrašymą."
+    },
+    {
+      "key": "dj.library",
+      "text": "Muzikos biblioteka"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Pridėti aplanką…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Pakrovimas į A denį"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Pakrovimas į denį B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Trukmė"
+    },
+    {
+      "key": "dj.key",
+      "text": "Raktas (žyma *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Nuskaitymas · {count} takeliai"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} takeliai · * nepatvirtinta žyma"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} takeliai · neužbaigtas indeksas"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filtras"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Vėlavimas"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Reverb"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Denio efektai"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Pristabdykite abi kaladėles, kad pakeistumėte efektų grandinę."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Efektas nepasiekiamas – patikrinkite priskyrimą ir delsą."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Ruošiami efektai…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Vėlavimo kompensavimas: {frames} mėginiai · iki 64 valdiklių vienam efektui"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Išėjimai / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Pagrindiniai išėjimai"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Ausinių išėjimai"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Nepasiekiamas"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Visi MIDI kanalai"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 išjungia"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Atvirkštinė kryptis"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Pasirinkite skirtingas galimas stereo poras."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Paleiskite garso įrenginį: Nustatymai → Garsas."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Nepriklausomam signalui reikia mažiausiai keturių aktyvių išėjimų."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Pagrindinė pora nepasiekiama: naudojama pirmoji pora."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Pagrindinis ir signalas naudoja atskirus išėjimus."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Ausinės"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Išankstinis klausymas"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Užuomina"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ sesija"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Įrašyti derinį…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Eksportuoti mišinį…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Įrašymas: {seconds} s · Parašyti {frames} pavyzdžiai"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Failo operacija: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ failo operacija nepavyko. Patikrinkite kelią, leidimus ir pristabdytus denius."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Atmesti neišsaugotus DJ nustatymus ir įkelti pasirinktą seansą?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Pristabdykite abi kaladėles, kad išsaugotumėte arba įkeltumėte."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Ribinė riba"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Aukštasis dažnis (0 = žemasis dažnis)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Šlapias mišinys"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Vėlavimo laikas"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Atsiliepimai"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Kambario dydis"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Slopinimas"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Garsas…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Įrašymas baigtas su klaida. Patikrinkite WAV ir garso įrenginį."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ seanso nustatymai neišsaugoti. Išmesti ir uždaryti?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Išmeskite ir uždarykite"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Keisti srities dydį (rodyklių klavišai)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ išdėstymas"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Veikimas"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Biblioteka"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Sumaišykite"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Iškirpimas"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Aukštis"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Grojaraščiai"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Metai"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Įvertinimas"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Komentaras"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Failo kelias"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Analizės būsena"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analizės filtras"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Visi takeliai"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analizuojama"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Neaišku / laukiama"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Naujas grojaraštis"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Dublikatas"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Paruošimas"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Istorija"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Takelių rinkimas"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Pridėti prie…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Perkelti aukštyn"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Judėti žemyn"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – kopija"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Negalima taikyti redagavimo"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Paleiskite automatinį maišymą"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Sustabdykite automatinį maišymą"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Tęsti"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Praleisti kitą"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Perimti"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Perėjimo profilis"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Perėjimo ilgis"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Paprastas išblukimas"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → intro"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Kilpos perėjimas"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Energijos perėjimas"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} plaka"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Sekundės"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Rungtynių tempas"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Suderinkite energiją"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Nepriklausoma mišinio peržiūra negalima"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automatinis maišymas išjungtas"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Žaidžia"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Iš anksto įkeliamas kitas takelis"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Perėjimas paruoštas"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Perėjimas"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automatinis maišymas pristabdytas"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Grojaraštis baigtas"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "„Automix“ reikia dėmesio"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Dabar: {current} / Kitas: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Sumaišyti esant {point} s / {seconds} s / pasitikėjimas {confidence} % / {progress} %"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Saugus standartinis išnykimas"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Pirmenybė teikiama rankiniam valdymui"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Denis užimtas rankiniu būdu"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Pirmojo aktyvaus filtro įdėklo atkarpa; pridėkite filtrą FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Atgal 4 dūžiai"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Pirmyn 4 smūgiai"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Žaisti toliau"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Patikima garso analizė nepasiekiama"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Neaiškus ritmų tinklelis"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Per didelis tempo skirtumas"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Jau pasiektas trumpasis takelis arba mišinio taškas"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Sinchronizavimas, kilpa arba ruožas nėra saugiai paruoštas"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Trasa baigėsi"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM skirtumas {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Automix aukštis"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Aranžuotojas"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Maišytuvas"
+    },
+    {
+      "key": "view.combined",
+      "text": "Aranžuotojas + maišytuvas"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Kanalo plotis"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Aktyvus vaizdas; nuostatos nepavyko išsaugoti."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Perklausa"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Perklausos veiksmai…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Klausos greitis"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Atkreipkite dėmesį į eilutės aukštį; Alt + pelės ratukas"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Apie kūrimą"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Judant"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Pasirinkus"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Klausymas nepasiekiamas: patikrinkite garsą ir instrumentą."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Perklausa: pirmiausia paleiskite sustain."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Perklausa: ši nata jau groja."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Klausymas: takelis nutildytas nutildžius / solo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont redaktorius"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont redaktorius…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Eksportuoti SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Patikrinkite SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Grįžti į redagavimą"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Paruoškite peržiūrą"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI į SoundFont peržiūra"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Prietaisai ir zonos"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Išankstiniai nustatymai"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 patikrinimas"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Prietaisas"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Pavyzdys"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Iš anksto nustatytas"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Bankas (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI programa (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Šakninis klavišas (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Derinimas (pustonio)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Tikslus derinimas (centais)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Stiprinimas (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Mėginio pradžia"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Mėginio pabaiga"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Ciklo pradžia"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Kilpos galas"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Vėlavimas (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Ataka (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Laikyti (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Mažėjimas (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Palaikomas slopinimas (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Išleidimas (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Ciklo režimas"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Nepertraukiamas"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Iki rakto atleidimo"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Papildomi SF2 generatoriai (skaičius = vertė; ...)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2 parametrai vietiniais vienetais, pvz. filtras 8=12000; rezonansas 9=40. Neteisingi arba pasikartojantys įrašai atmetami."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Neteisingas generatorius: use number=value;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Importuoti pavyzdžius…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Pavyzdžio nėra"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM įterptas; originalas lieka nepakitęs."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Pasirinkite kelis instrumentus naudodami Ctrl ir spustelėkite ir pritaikykite. MIDI programos yra nulinės. 128 bankas yra GM perkusijos bankas. Kiekvienam išankstiniam nustatymui reikalinga unikali banko / programos pora."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl spustelėjimas: pasirinkite kelis šio išankstinio nustatymo instrumentus."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "„SoundFont“ redagavimo projekte yra neišsaugotų pakeitimų."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Atmesti pakeitimus"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Tuo tarpu redaktorius pasikeitė. Bandykite dar kartą."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 patikrinimas: tik skaitymas"
+    },
+    {
+      "key": "sf.working",
+      "text": "Ruošiamas SoundFont…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont peržiūra paruošta"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont redagavimo projektas"
+    },
+    {
+      "key": "sf.error",
+      "text": "Pastaba"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "„SoundFont“ redagavimo projektas neišsaugotas. Atšaukite, kad grįžtumėte ir išsaugotumėte „SoundFont“ rengyklėje, arba atmeskite pakeitimus uždarydami."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Išmeskite ir uždarykite"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Šis išvesties failas egzistuoja. Pakeisti jį aiškiai?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Pašalinkite nepanaudotus mėginius"
+    },
+    {
+      "key": "parts.add",
+      "text": "Pridėti dalį"
+    },
+    {
+      "key": "parts.up",
+      "text": "Perkelti aukštyn"
+    },
+    {
+      "key": "parts.down",
+      "text": "Judėti žemyn"
+    },
+    {
+      "key": "parts.name",
+      "text": "Akompanimento dalies pavadinimas"
+    },
+    {
+      "key": "parts.role",
+      "text": "Harmonija ir perkėlimo vaidmuo"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Būgnai / perkusija"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bosas"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Akordas"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Fonas / išlaikymas"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Frazė / arpeggio"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melodinis akompanimentas"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Pritaikytas dalies pakeitimas."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Imties pikas / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Po stiprinimo, EQ ir FX, prieš faderius. RMS: 300 ms. Didžiausias išlaikymas: 1,5 s. Raudona: perkrova. Spustelėkite, kad iš naujo nustatytumėte sulaikymą ir nukirpkite."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Atidaryti grojaraštį…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Išsaugoti grojaraštį"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Išsaugoti grojaraštį kaip…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Naudoti grojaraštį kaip eilę"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Pradėti grojaraštį"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Nukopijuoja visą pasirinktą grojaraštį į naują Automix eilę. Grojaraštis išsaugomas."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Nukopijuoja visą grojaraštį į eilę ir paleidžia „Automix“. Reikia bent dviejų pavadinimų, aktyvaus garso įrenginio ir galimų denių."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Paleidžiama „Automix“ eilė. Pirmiausia naudokite „Naudoti grojaraštį kaip eilę“, kad nukopijuotumėte grojaraštį."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "„Automix“ negalima paleisti: eilė tuščia. Nukopijuokite grojaraštį arba pridėkite pavadinimų."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "„Automix“ negalima paleisti: neaktyvus joks garso išvesties įrenginys. Paleiskite garso variklį."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "„Automix“ negalima paleisti: pirmiausia įjunkite DJ režimą."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "„Automix“ dar negali prasidėti: ruošiami denio efektai. Trumpai palaukite ir bandykite dar kartą."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "„Automix“ jau veikia. Sustokite prieš pradėdami naują bėgimą."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "„Automix“ užsidaro. Naujas bėgimas negali prasidėti dabar."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Denis vis dar kraunamas. Palaukite, kol paruošimas bus baigtas."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Reikalingas failų aplankas nepatvirtintas. Patikrinkite prieigos leidimus."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Nepavyko įkelti pavadinimo. Patikrinkite jo kelią, prieinamumą ir garso formatą."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Eilė pasikeitė. Sustabdykite Automix ir paleiskite iš naujo su norimu užsakymu."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Garso pristatymas sustojo. Patikrinkite šaltinį ir garso įrenginį, tada paleiskite iš naujo."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Pirmiausia pasirinkite grojaraštį."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Grojaraščio Automix reikia mažiausiai dviejų pavadinimų. Pridėkite daugiau pavadinimų."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Sustabdykite veikiantį arba pristabdytą Automix prieš pakeisdami jo eilę."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Visas grojaraštis buvo nukopijuotas į eilę eilės tvarka."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Grojaraštis nukopijuotas; Pateikta automatinio maišymo paleidimo užklausa."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Grojaraščio failas išsaugotas."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Grojaraščio failas atidarytas. Dekas ir atkūrimas lieka jūsų valdomi."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Grojaraštyje nėra failo kelio"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Apdorojamas grojaraščio failas…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Negalima nuskaityti grojaraščio failo. Patikrinkite kelią ir prieigą."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Grojaraščio failas neteisingas arba sugadintas. Dabartinis grojaraštis išsaugomas."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Ši grojaraščio failo versija nepalaikoma."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Išvestis egzistuoja. Patvirtinkite pakeitimą arba pasirinkite kitą pavadinimą."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Išsaugotas failas pakeistas už OpenDAW ribų. Naudokite Išsaugoti kaip su kitu pavadinimu."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ duomenys pakeisti failo užklausos metu. Patikrinkite pasirinkimą ir bandykite dar kartą."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Šiam grojaraščiui pirmiausia naudokite Išsaugoti kaip."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Pasiektas grojaraščio arba pavadinimų limitas. Grojaraštyje gali būti iki 64 pavadinimų."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Išvesties aplankas arba kelias nepasiekiamas. Pasirinkite esamą įrašomą aplanką."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Išvestis nurodoma kaip garso šaltinis ir nebus perrašoma."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Grojaraščio failo užklausa atšaukta."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Užklausa negalėjo užbaigti. Patikrinkite failo kelią ir dabartinę DJ būseną."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Eilė: {count} pavadinimai"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automatinis maišymas pristabdytas: garso išvestis nebepasiekiama. Patikrinkite įrenginį ir paleiskite iš naujo."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Srovės šaltinis buvo nutrauktas. „Automix“ išnyksta į kitą buferinį pavadinimą."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Perėjimo nepavyko paruošti arba pradėti. Patikrinkite denius ir pavadinimo ribas, tada iš naujo paleiskite „Automix“."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Šis šeimininkas"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Pridėti kitą pagrindinį kompiuterį | Pagrindinio kompiuterio LAN IP | nepriklausomai patvirtino SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Prisijungtos prieglobos / išmatuota tinklo būsena"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "Pagrindinio kompiuterio LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 piršto atspaudas nepriklausomai patvirtintas naudotojo"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Kito pagrindinio kompiuterio viešoji JSON poravimo kortelė"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Kopijuoti SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Kopijuoti susiejimo JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Įklijuoti"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Įklijuoti JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Atidaryti poravimo failą…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Patikrinkite sertifikatą"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Pasitikėti šeimininku…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Palyginau SHA-256 per nepriklausomą, patikimą kanalą."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON ir SHA-256 iš to paties perdavimo nėra nepriklausomi įrodymai. Palyginkite SHA-256 tiesiogiai kitame pagrindiniame kompiuteryje arba per atskirą patikimą kanalą. Importas nesuteikia pasitikėjimo."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Sertifikatas patvirtintas. Patvirtinkite nepriklausomą SHA-256 palyginimą, tada pasitikėkite pagrindiniu kompiuteriu."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Suporavimo duomenys viršija 12 288 UTF-8 baitų limitą."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Neteisingas JSON. Pasirinkite viešą UTF-8 poravimo kortelę."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Nepalaikoma poravimo formato versija."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Neteisingas šeimininko vaidmuo. Meistras reikalauja darbuotojo duomenų; darbuotojui reikalingi pagrindiniai duomenys."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Leidžiami tik vieši susiejimo laukai ir viešas sertifikatas. Neimportuokite privačių raktų ar nežinomų laukų."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Sertifikatas, mazgo ID arba SHA-256 yra neteisingas arba nesutampa. Dar kartą nukopijuokite viešą susiejimo kortelę kitame pagrindiniame kompiuteryje."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Pirmiausia aiškiai patvirtinkite nepriklausomą SHA-256 palyginimą."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Nepriklausomai patvirtintas SHA-256 neatitinka sertifikato."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Įveskite tikslų privataus pagrindinio kompiuterio LAN IPv4 adresą."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Šio mazgo ID negalima pridėti kaip kito pagrindinio kompiuterio."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Pagrindinis kompiuteris jau susietas, pasiektas pasikartojančio IP adreso arba pagrindinio kompiuterio limitas."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Patvirtinkite pagrindinio kompiuterio pasitikėjimą vietoje"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Pasitikėjimas"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Atšaukti"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Pakeisti susiejimo duomenys, vaidmuo arba leidimai. Patvirtinkite ir dar kartą patvirtinkite."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Priegloba išsaugota po vietinio patvirtinimo. Įjunkite ryšį atskirai."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Dabartinis viešasis prieglobos sertifikatas neparengtas arba neteisingas."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 nukopijuotas."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Viešas susiejimo JSON nukopijuotas."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "Po apkarpymo SHA-256 turi būti tiksliai 64 šešioliktainiai simboliai."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 įklijuotas. Vis dar reikalingas nepriklausomas palyginimas."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Peržiūra: {name} | Mazgo ID: {id} | Vaidmuo: {role} | OS: {os}\nSertifikato kontrolinis kodas, apskaičiuotas iš JSON: \n{hash}\nNepatvirtintas adreso pasiūlymas: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Nepavyko atidaryti viešojo vietinio .json failo skaitymui."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Iškarpinė tuščia arba nepasiekiama. Bandykite dar kartą arba naudokite susiejimo failą."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Poravimas"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Šeimininkai ir darbai"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Pridėti pasirinktą IP prie leidžiamųjų sąrašo…"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Leisti tikslų lygiaverčio IP vietoje"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Pridėkite tik šį tiesiogiai pasiekiamą privatų IP kaip /32. Tai nekeičia ugniasienės taisyklės ir neįjungia pagrindinio kompiuterio."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Leisti šį IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Reikalingas tiesiogiai pasiekiamas privatus LAN IP ir kambarys leidimų sąraše."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Konfigūracija pakeista arba laukiama atnaujinimo. Peržiūrėkite dabartinę būseną ir bandykite dar kartą."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Pakeitimo patvirtinimas ir atominis taikymas."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Pagrindinis kompiuteris išsaugotas; IP dar neleidžiama. Leiskite tikslų IP vietoje, skiltyje „Hosts and jobs“."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Bendradarbių redagavimai išsaugo kitus TLS seansus. Pasaulinio tinklo redagavimai gali paleisti seansus iš naujo."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP užblokuotas leidžiamųjų sąrašo arba tiesioginio LAN maršruto"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Pasirinkite prijungtą suderinamą darbuotoją."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Išsaugoti susiejimo failą…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Išsaugotas viešas susiejimo failas: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Nepavyko saugiai išsaugoti susiejimo failo. Pasirinkite įrašomąjį aplanką ir .json failą; esamiems failams reikia perrašymo patvirtinimo."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Pakeisti susiejimo failą?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Failas „{name}“ jau yra. Pakeisti ją dabartine vieša susiejimo kortele?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Pakeisti"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Pasikeitė patvirtintas šeimininko vaidmuo arba vieša susiejimo kortelė. Dar kartą atidarykite išsaugojimo dialogo langą."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Klasteris"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Klasterio prieglobos takelis"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Pasirinkite darbuotoją"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Pasirinkite automatiškai"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Vykdyti vietoje"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Darbuotojas"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Prijungta"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Neprisijungęs"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Darbuotojas nepasiekiamas. Išsaugota užduotis išsaugoma. Pasirinkite kitą darbuotoją arba tiesiogiai paleiskite vietoje."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Šaltinio failo analizė neprisijungus"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Analizuoti šaltinio failą vietoje"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Pateikite išsaugotą projektą neprisijungus…"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Darbo būsena"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Atviri šeimininkai ir darbai"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Pasirinkite klasterio prieglobą, kad galėtumėte atlikti užduotis neprisijungus…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Nėra pagrindinio kompiuterio priskyrimo – vietinis"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Dar nėra darbo neprisijungus. Dešiniuoju pelės mygtuku spustelėkite, kad patikrintumėte visus darbus."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Klaida"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Uždaryti"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Užduotis neprisijungus gali pateikti tik vietinis pagrindinis arba autonominiu režimu."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Pagrindinis takelis nebepriklauso dabartiniam projektui."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 darbas atmestas. Patikrinkite darbuotoją, vaidmenį, išteklius arba eilę."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 rezultatas patvirtintas. Analizė apima visą šaltinio failą; klipas ir originalas lieka nepakitę."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Istorinis rezultatas: klipas pasikeitė arba buvo pašalintas nuo pateikimo. Nėra automatinio taikymo."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Eilėje"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Paruošimas"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Perdavimas"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Bėgimas"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Užbaigta"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Nepavyko"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Atšauktas"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Darbuotojas pasimetė"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Laukiama galimybių"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Autentifikuota"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Sinchronizacija paruošta"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Skaičiavimas nesuderinamas"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Pagrindinis klasterio takelis"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Darbuotojo meistras"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Prieglobos rinkinys"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Siūlykite pagrindinį pagrindinio kompiuterio takelį susiejimui"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Susieti siūlomą pagrindinio kompiuterio takelį…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Naudoti pagrindinius parametrus; išlaikyti ankstesnę būseną vietoje."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Sukurkite naują darbuotojo pagrindinį takelį"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Atsieti parametrus (išsaugoti duomenis)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Atvira automatikos juosta"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Sutraukti antrinius takelius"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Tako spalva"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Bendras lygis: 0 dB = 1; pelnas taikomas darbuotojo submiksui."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Sinchronizuotas garsumas ir automatika"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Sinchronizuojama"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Sinchronizacijos konfliktas – vietinis juodraštis išsaugotas"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Darbuotojas atjungtas – duomenys išsaugoti"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Parametrų nuoroda neaktyvi"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Darbuotojas nepasiekiamas arba nepalaiko šios nuorodos"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Prijungtas lygiavertis įrenginys nepalaiko reikiamos tiesioginio / perteikimo galimybės."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Šis takelio susiejimas dar nepatvirtintas. Esamas susiejimas sinchronizuojamas; darbuotojui turi būti priimtas naujas įrišimas."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Meistras ir darbuotojas naudoja skirtingas garso variklio versijas. Abiejuose kompiuteriuose paleiskite tą pačią versiją."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Susiejimas galioja, bet darbuotojo garso apdorojimo pradėti nepavyko. Patikrinkite darbuotojo papildinius ir garso šaltinius, tada vėl paleiskite „Live“."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Nuoroda pakeista – pasirinkite dar kartą"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Vietinio valdymo gestas aktyvus – laukiama sinchronizavimo"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Neteisinga parametro nuoroda atmesta"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Išsaugota pagrindinio kompiuterio tapatybė nesutampa"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Nepasiekiamas šiam šeimininko vaidmeniui"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Pasiektas lygiagrečiojo pagrindinio kompiuterio nuorodos limitas"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Negalima išlaikyti konflikto – perrašymas užblokuotas"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Pasiektas versijų limitas – sukurkite naują nuorodą"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Tiesioginis režimas dar nepasiekiamas"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Atvaizdavimo režimas / neprisijungus"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Atvaizdavimas pasenęs"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Kombinuotas MIDI/garso takelis"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Dukart spustelėkite: taškas · Vilkimas: laikas/reikšmė · Shift ir vilkimas: diapazonas · Ctrl/Cmd+C/X/V: kopijavimas/iškirpimas/įklijavimas"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Išjungta"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Tiesiogiai"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Atvaizdavimas"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Grupės atkūrimas"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – dukart spustelėjus atidaromas pianino ritinys"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Garsas"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Atvaizdavimas pasenęs"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Atvaizdavimas {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Tiesioginis buferis {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Klasterio atkūrimas šiuo ryšiu dar negalimas."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Apdoroti nepavyko – esamas garsas išsaugomas."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Remote Host-LAN-IP / SHA-256 iš sertifikato (ne nepriklausomas įrodymas)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "SHA-256 piršto atspaudas, apskaičiuotas iš sertifikato"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Prieš eksportuodami pasirinkite turimą fizinę LAN sąsają su dabartiniu IPv4 adresu."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Nėra tiesioginio maršruto į šį lygiavertį IP per vietinę fizinę LAN sąsają. Patikrinkite bendraamžių IP ir vietinį tinklą."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Esamas Peer-IP/CIDR įrašas yra neteisingas. Pataisykite jį prieš importuodami; esami įrašai išsaugomi."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Peer-IP/CIDR sąrašas pilnas. Reikiamo /32 pasiūlymo pridėti negalima; esami įrašai išsaugomi."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP – šiai programos seansui taikomi leidimai"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Leisti ištrinti / atmesti / perrašyti"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Pridėti aplanką..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projektai gali įkelti savo išsaugotus instrumentus / papildinius. Naujų failų paskirties vietos turi būti pasirinktame aplanke. Jokių apvalkalo komandų."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Leidimas atlikti destruktyvius MCP veiksmus, įskaitant neįrašytų projektų atmetimą ir esamų failų perrašymą."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Įgalioti aplanką išoriniam projektui ir MIDI failams pasiekti"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Vietinis Unix lizdas klauso tik šio vartotojo."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Vietinis pavadintas vamzdis klauso šio Windows vartotojo."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI klientas paleidžia MCP serverį; nėra nuolatinio proceso monitoriaus.\nClients = neseniai aktyvūs vietinio serverio egzemplioriai, o ne aktyvus ryšys.\nPakeitus leidimus, panaikinama rašymo nuoma ir senos užklausos epochas."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Atsiliepimai"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Pavyzdžiai pasirinktame pagrindiniame kompiuteryje | Parametrai, automatika ir būsenos nustatymai"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Būsenos iš anksto nustatytas pavadinimas"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Atidaromas vietinio papildinio langas tikslinėje priegloboje. Nuotoliniams vaizdams / įvestims reikalingas aiškus leidimas. Nepalaikomiems atvaizduotojams naudokite parametrų valdiklius."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Prieglobos / dainos peržiūra pasenusi. Atnaujinti atsiliepimą."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Parametrų valdikliai išlieka prieinami"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Pakeistas nuotolinis peržiūra. Juodraštis išsaugomas čia; Įkėlimas iš naujo jį aiškiai atmeta."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Importuojant pasikeitė priegloba. Juodraštis išsaugomas; Iš naujo įkelti jį atmeta."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Neprisijungus – tik skaityti"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Laukiama šeimininko / patvirtinimo"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Atidaryti klasterio projektą pagrindiniame kompiuteryje"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Atidaryti klasterio dainą"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Uždaryti klasterio dainą"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Yra neišsaugotų pakeitimų. Visi šie projekto dalyviai keičiasi kartu:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Atmesti pakeitimus ir tęsti"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Patvirtinkite visų dalyvių atmetimą"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automatinis su patvirtinimu"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Išsaugotos užduotys priklauso dainai. Naujas movas reikia pasirinkti; pasitikėjimas lieka atskiras."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Pasirinkite užduotį"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Patvirtinkite priskyrimą"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Atrankos metu daina pasikeitė. Dar kartą pasirinkite jungtį."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automatinis patikimiems pagrindiniams kompiuteriams"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automatinis su naujų įskiepių patvirtinimu"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Automatiškai atidaryti nuotolinį langą"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER – pasirinkite pagrindinį kompiuterį"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Nėra įgaliotų klasterio pagrindinių kompiuterių"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Proceso nutraukimas nepatvirtintas"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Prašomas atšaukimas – patvirtinamas nutraukimas"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Nuskaitymas ir papildinio įkėlimas yra nepriklausomos operacijos."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Rodyti / slėpti automatiką po šiuo takeliu"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Leisti pasirinktam meistrui kurti automatinius susiejimus"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Atšaukti visus automatinio susiejimo leidimus"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Automatinis susiejimas neleidžiamas: leisti darbuotojui vietoje"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Tik skaityti"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Patvirtinkite kiekvieną rašymą"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Įgalioti veiksmų grupes per kliento seansą"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Vikšrai / transportas"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klipai"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Maišytuvas / automatika"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Prietaisai / papildiniai"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Klasteris"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projektai / failai"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Įgalioti pažymėtas grupes pasirinktam seansui"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Leisti pasirinktą veiksmą vieną kartą (60 sekundžių)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Atmesti pasirinktą veiksmą"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP ryšys: tik skaitymas"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP ryšys: reikalingas DAW leidimas"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Keisti šeimininką"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Neprisijungus: išsaugotas įrišimas išsaugotas"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Pasirinktas pagrindinis kompiuteris: laukiama įrišimo"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Pasirinktas pagrindinis kompiuteris: nėra darbuotojo magistralės"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Nauji automatiniai įrišimai autorizuoti vietoje"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Pagrindinė automatika"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Pririšimas laukia: priimti rankiniu būdu darbuotojui"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Rašyti grupes įgaliotos"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Neleidžiama rašyti grupių"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW režimas:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Pagrindinis kompiuteris neturi prieigos prie klasterio"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Prieštaringas privalomumas: darbuotojo peržiūra"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Leisti visiškai valdyti per MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Prisijunkite automatiškai paleidžiant"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Automatiškai atkurti anksčiau įgaliotus grupių susiejimus"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Išsaugoti leidimus"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Atšaukti išsaugotus ir esamus leidimus"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Nuolatinės dotacijos taikomos šio operacinės sistemos vartotojo patvirtintoms programoms. Pakeistiems programos failams reikalinga nauja dotacija. Prieglobos leidimai yra susieti su TLS tapatybe."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Pasirinkite suporuotą meistrą arba darbuotoją"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Įgalinkite visą valdymą ir pirmiausia pasirinkite leidimų grupes."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Leidimai išsaugomi nuolat."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Neišsaugota: pasirinkite patvirtintą rašomą klientą arba suporuotą pagrindinį kompiuterį."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Esami ir išsaugoti leidimai atšaukti. Klasterio valdymas atjungtas; automatinis ryšys išjungtas."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Dabartiniai leidimai atšaukti; nuolatinis išsaugojimas nepavyko. Prieš paleisdami iš naujo, bandykite dar kartą."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Programos tapatybė patikrinta"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Tik sesijos dotacija"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Išsaugota: {clients} klientai, {peers} prieglobos"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Prijungta"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Atjungtas"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS tapatybė patvirtinta"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Nepatvirtinta"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – seansų suteikimai ir išsaugoti leidimai"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Atkurti išsaugotas dotacijas paleidus iš naujo"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Tik ši programos sesija; dar neišsaugota jokių nuolatinių dotacijų"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Sinchronizuotas"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Klasteris surištas"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Kol kas nesusiejama su grupe"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Patvirtino savininkas: šliuzas {version}, leidimų grupės {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Suteikti visoms penkioms muzikinėms grupėms darbuotojo įrišimą. Failų leidimai lieka atskiri."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Redaguoti instrumentus ir garso šriftus"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Išsaugoti aiškiai pasirinktam klientui arba pagrindiniam kompiuteriui. Leidžia kataloguotus instrumentus ir išankstinius nustatymus, įskaitant pakeitimą. Failų sistemos keliai, diegimai ir trynimai išlaiko atskirą apsaugą."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Šiame rodinyje nėra takelių. Pridėkite garso arba MIDI takelį."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Šis darbuotojas patvirtintoje projekto būsenoje neturi takelių. Namai rodo pagrindinį susitarimą; klasterio prieglobos takelis yra atskiras susiejimas."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Darbuotojo būsena įkeliama arba nepatvirtinta. Patikrinkite ryšio ir leidimo būseną aukščiau."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Darbuotojo vaizdas: patvirtinta šio pagrindinio kompiuterio projekto būsena. Namai: vietinis meistras. Klasterio prieglobos takelis: patvirtinto susiejimo projekcija pagrindiniame kompiuteryje."
+    },
+    {
+      "key": "language.search",
+      "text": "Ieškokite kalbų pagal pavadinimą arba lokalę"
+    },
+    {
+      "key": "language.none",
+      "text": "Nėra atitinkamos kalbos"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} įdiegtos kalbos"
+    },
+    {
+      "key": "language.local",
+      "text": "Ekrano kalba yra vietinė šiam diegimui, įskaitant nuotolinius vaizdus."
+    },
+    {
+      "key": "about.title",
+      "text": "Apie OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Paskirstyta skaitmeninio garso darbo stotis"
+    },
+    {
+      "key": "about.version",
+      "text": "Produkto versija"
+    },
+    {
+      "key": "about.build",
+      "text": "Vystymo konstrukcija"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Šios konstrukcijos nepateikiama"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platforma"
+    },
+    {
+      "key": "about.languages",
+      "text": "Galimos kalbos"
+    },
+    {
+      "key": "about.features",
+      "text": "Sukurkite, tvarkykite ir prijunkite"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Garso ir MIDI gamyba su aranžuotoju ir fortepijonu"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Maišytuvas, bėgių kelio automatika ir pagrindinė automatika"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 instrumentai ir efektai; SF2 / SF3 garso šriftai"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Paskirstytas apdorojimas „Windows“, „Linux“ ir „MacOS“ pagrindiniuose kompiuteriuose"
+    },
+    {
+      "key": "about.remote",
+      "text": "Dvikryptis nuotolinio valdymo pultas su aiškiais tikslinio pagrindinio kompiuterio leidimais"
+    },
+    {
+      "key": "about.transport",
+      "text": "Toliau seka MCP sąsaja, metronomas, transportavimas ir įcentruota grotuvo galvutė"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Licencijos ir patvirtinimai"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 arba komercinės sąlygos. Komponentų licencijos neiš naujo licencijuoja viso projekto. Peržiūrėkite susietus licencijos failus."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Visi pranešimai pateikiami kartu su paketu."
+    },
+    {
+      "key": "about.copy",
+      "text": "Kopijuoti versiją ir diagnostiką"
+    },
+    {
+      "key": "about.copied",
+      "text": "Versija ir diagnostika nukopijuota."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Diagnostikoje yra tik kūrimo, platformos ir kalbos informacija."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronomas"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Spustelėkite: tikslinė priegloba"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Spustelėkite: nutildytas"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Paleiskite spustelėjimą šio tikslinio pagrindinio kompiuterio garso išvestyje. Jokio tinklo paspaudimo ar eksporto. Nutildyti kitus pagrindinius kompiuterius atskirai."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Sekimas įjungtas"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Sekimas išjungtas"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Tęsti sekimą"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Centruokite grotuvo galvutę. Toliau pateikiamos rankinės navigacijos pauzės; tęsti čia."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Projekto tempas"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Tempo žemėlapis aktyvus žaidimų aikštelėje; bazinis tempas užblokuotas. Žr. MIDI dainos informaciją."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Projekto bazinis tempas; nėra aktyvaus tempo žemėlapio"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Laiko parašo skaitiklis"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Laiko parašo vardiklis"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Kilpa"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Įjungti arba išjungti kilpą"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = padėtis"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = padėtis"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT ir ieškokite naudojimo Bar:Beat:Tick, su 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Sekundės"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Baras:Beat:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Laiko rodymo formatas"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Žaidžia"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Sustojo"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Garso variklis uždarytas"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Sinchronizuotas"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Laukiama komanda"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Neprisijungęs"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Konfliktas"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Resinchronizuojama"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Įkelti iš naujo"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Išdėstymas"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Instrumentai"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Šis nuotolinis vaizdas yra tik skaitomas."
+    },
+    {
+      "key": "menu.language",
+      "text": "Kalba"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Ieškoti visose kalbose…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Grupės"
+    },
+    {
+      "key": "view.session",
+      "text": "Sesija / scenos"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Sukurti submix grupę"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI / garso signalo diagnostika"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Neprisijungus naudojama kopija. MIDI ir instrumentų priskyrimai nekeičiami."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Tik skaityti|Muzikos redagavimas|Produkcija|Pasirinktinis"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Kurti naujus failus patvirtintuose aplankuose"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Perrašyti esamus projekto failus"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Atšaukti pasirinktą klientą"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI įvestis|Instrumentas įkeltas|Tinkama išankstinė nuostata|MIDI apdorotas|Instrumento garsas|Maišytuvo garsas|Masterio garsas|Garso įrenginys"
+    },
+    {
+      "key": "help.manual",
+      "text": "Naudotojo vadovas"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Naudotojo vadovas nerastas.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Vadovo nepavyko atverti numatytąja programa.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Vadovo vokiečių kalba nėra. Atverstas vadovas anglų kalba.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP seanso neveiklos trukmė (min.)"
+    }
+  ]
+}

@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "fi-FI",
+  "nativeName": "Suomi",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Tiedosto"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Muokkaa"
+    },
+    {
+      "key": "menu.view",
+      "text": "Näytä"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Kappaleet"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Leikkeet"
+    },
+    {
+      "key": "menu.options",
+      "text": "Vaihtoehdot"
+    },
+    {
+      "key": "menu.help",
+      "text": "Apua"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Tila"
+    },
+    {
+      "key": "language.title",
+      "text": "Kieli"
+    },
+    {
+      "key": "language.settings",
+      "text": "Asetukset / Kieli…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Kieli otetaan käyttöön välittömästi ja tallennetaan tälle käyttäjälle."
+    },
+    {
+      "key": "language.saved",
+      "text": "Kieli tallennettu."
+    },
+    {
+      "key": "language.error",
+      "text": "Kieli aktiivinen; asetusta ei voitu tallentaa."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} {total}-viesteistä"
+    },
+    {
+      "key": "common.open",
+      "text": "Avoinna…"
+    },
+    {
+      "key": "common.save",
+      "text": "Tallenna"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Tallenna nimellä…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Peruuta"
+    },
+    {
+      "key": "common.close",
+      "text": "Sulje"
+    },
+    {
+      "key": "common.apply",
+      "text": "Hae"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Päivitä"
+    },
+    {
+      "key": "common.undo",
+      "text": "Kumoa"
+    },
+    {
+      "key": "common.redo",
+      "text": "Toista"
+    },
+    {
+      "key": "common.delete",
+      "text": "Poista"
+    },
+    {
+      "key": "common.add",
+      "text": "Lisää"
+    },
+    {
+      "key": "common.remove",
+      "text": "Poista"
+    },
+    {
+      "key": "common.copy",
+      "text": "Kopio"
+    },
+    {
+      "key": "common.paste",
+      "text": "Tahna"
+    },
+    {
+      "key": "common.rename",
+      "text": "Nimeä uudelleen"
+    },
+    {
+      "key": "common.name",
+      "text": "Nimi"
+    },
+    {
+      "key": "common.title",
+      "text": "Otsikko"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Päällä"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Pois"
+    },
+    {
+      "key": "common.none",
+      "text": "(ei mitään)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automaattinen"
+    },
+    {
+      "key": "common.start",
+      "text": "Aloita"
+    },
+    {
+      "key": "common.stop",
+      "text": "Pysäytä"
+    },
+    {
+      "key": "common.reset",
+      "text": "Reset"
+    },
+    {
+      "key": "common.settings",
+      "text": "Asetukset"
+    },
+    {
+      "key": "common.preview",
+      "text": "Esikatselu"
+    },
+    {
+      "key": "common.load",
+      "text": "Kuorma"
+    },
+    {
+      "key": "common.import",
+      "text": "Tuo"
+    },
+    {
+      "key": "common.export",
+      "text": "Vie"
+    },
+    {
+      "key": "file.new",
+      "text": "Uusi kappale Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Avaa… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Tallenna Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Tuo MIDI-tiedosto…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Vie SMF-tyyppi 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Vie SMF Type 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Kappaleen tiedot…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Vie ääni…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Kumoa Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Toista Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Seuraa toistokohdistinta"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Seuraa Playheadia (keskeytetty – jatka)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Seuraa: oikea marginaali"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Näytä mikseri"
+    },
+    {
+      "key": "view.compact",
+      "text": "Kompaktisekoitin"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Laajennettu sekoitin"
+    },
+    {
+      "key": "view.automation",
+      "text": "Muokkaa radan automaatiota…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Työtila"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klassinen"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Aktivoi Järjestäjätoisto"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Lopeta istuntoleikkeet"
+    },
+    {
+      "key": "view.master",
+      "text": "Mestariraita sovittajassa"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Sekoitin näkyvissä"
+    },
+    {
+      "key": "view.piano",
+      "text": "Avaa pianorulla"
+    },
+    {
+      "key": "view.back",
+      "text": "Vaihda työtilaan"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Luo ääniraita"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Luo MIDI-raita"
+    },
+    {
+      "key": "track.rename",
+      "text": "Muokkaa raidan nimeä"
+    },
+    {
+      "key": "track.delete",
+      "text": "Poista kappale"
+    },
+    {
+      "key": "clip.add",
+      "text": "Luo MIDI-leike"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Kopioi leike"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Kopioi leike Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Poista leike"
+    },
+    {
+      "key": "clip.left",
+      "text": "Siirrä yksi lyönti vasemmalle"
+    },
+    {
+      "key": "clip.right",
+      "text": "Siirrä yksi lyönti oikealle"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Lyhennä yksi lyönti"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Pidennä yksi lyönti"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Tee kuvioinstanssi itsenäiseksi"
+    },
+    {
+      "key": "clip.link",
+      "text": "Linkki malliin"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Valitse kaikki muistiinpanot"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Valitse Kaikki muistiinpanot Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Kopioi muistiinpanot Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Liitä muistiinpanot Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Poista huomautukset Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Kvantisoi muistiinpanot Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Transponoi nuotit yksi puolisävel"
+    },
+    {
+      "key": "piano.down",
+      "text": "Transponoi nuotit yksi puolisävel"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI-kappaleen tiedot…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Kappalemerkit…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Tuo äänitiedosto…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Äänitä (suunniteltu)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Instrumentit / Äänifontit…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Muokkaa pääkanavan inserttiefektejä"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3-selain / skannaus / instrumentit…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Äänilaitteet…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP ja klusterin valmistelu…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Järjestelmän diagnostiikka…"
+    },
+    {
+      "key": "help.about",
+      "text": "Tietoja OpenDAW:sta…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Muokkaa…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(ei paikkoja)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Lisäosat (metatiedot)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Lähettää: suunniteltu"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Aseta äänenvoimakkuus arvoon 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automaatio Järjestäjässä"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Muokkaa Insert Metadata"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Nollaa leikkautumis- ja huippupito"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Raidan väri"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI-oppiminen: äänenvoimakkuus"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI-oppiminen: panorointi"
+    },
+    {
+      "key": "audio.output",
+      "text": "Äänilähtö"
+    },
+    {
+      "key": "audio.input",
+      "text": "Äänitulo"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Lähtökanavat"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Tulokanavat"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Näytetaajuus (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Puskuri (näytteet)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Käynnistä moottori"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Pysäytä moottori"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Pois (ei syöttöä)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Näppäimistö / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Ei laitteistoa MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI-porttia ei voitu avata. Valitse musiikkiportti DAW-portin sijaan."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Pysäytetty"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Sointu: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Säestyssoitto"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Synkronoinnin aloitus on valmis"
+    },
+    {
+      "key": "style.editor",
+      "text": "Tyylieditori…"
+    },
+    {
+      "key": "style.root",
+      "text": "Perussävel"
+    },
+    {
+      "key": "style.third",
+      "text": "Terssi"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Kvintti"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Septimi"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktaavi"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Kromaattinen"
+    },
+    {
+      "key": "style.bar",
+      "text": "Tahti"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Oma osa"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Kuvio kopioitu"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Kuvio muokattu"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Esikatselu aloitettu"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Projekti muutettu: sulje ja avaa editori uudelleen."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Odotetaan äänimoottoria/kaaviota. Tarkista ääniasetukset; Lopeta peruutukset."
+    },
+    {
+      "key": "export.title",
+      "text": "Audion vienti – Master Mix / Stems"
+    },
+    {
+      "key": "export.song",
+      "text": "Koko kappale"
+    },
+    {
+      "key": "export.between",
+      "text": "IN ja OUT välillä"
+    },
+    {
+      "key": "export.range",
+      "text": "Vientialue"
+    },
+    {
+      "key": "export.scope",
+      "text": "Vientialue"
+    },
+    {
+      "key": "export.master",
+      "text": "Päämiksaus"
+    },
+    {
+      "key": "export.stems",
+      "text": "Erilliset kappaleet (varret)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Lisätehoste (sekuntia)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC-pakkaus"
+    },
+    {
+      "key": "export.format",
+      "text": "Äänimuoto"
+    },
+    {
+      "key": "export.channels",
+      "text": "Vie kanavat"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (kooderi puuttuu)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Kaikki kappaleet"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Valitut kappaleet"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Varren raidan valinta"
+    },
+    {
+      "key": "export.processing",
+      "text": "Varren käsittely"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Tiedostotunniste ei vastaa vientimuotoa."
+    },
+    {
+      "key": "export.exists",
+      "text": "Kohde on olemassa. Valitse uusi tiedoston tai kansion nimi."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Valmistellaan vientiä…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Ei kappaleen nimeä"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Valitse ensin vähintään yksi varren raita."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Taiteilija"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Albumi"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Genre"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Vuosi"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Kommentti"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Säveltäjä"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Tekijänoikeus"
+    },
+    {
+      "key": "transport.play",
+      "text": "Toista"
+    },
+    {
+      "key": "transport.record",
+      "text": "Nauhoita"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Edellinen merkki"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Seuraava merkki"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Lisää merkki"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Virheellinen IN/OUT: Bar:Beat:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Tilavuus"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Lue"
+    },
+    {
+      "key": "automation.write",
+      "text": "Kirjoita"
+    },
+    {
+      "key": "automation.off",
+      "text": "Pois"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Ohitus"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Tyhjä"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Siirrä ylös"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Siirrä alas"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Avaa editori"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Skannaa"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Haku"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Laite"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Myyjä"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Tila"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Polku"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Virhe"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Peruuta skannaus"
+    },
+    {
+      "key": "common.new",
+      "text": "Uusi"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Kaksoiskappale"
+    },
+    {
+      "key": "common.all",
+      "text": "Kaikki"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Kopio"
+    },
+    {
+      "key": "common.description",
+      "text": "Kuvaus"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategoria"
+    },
+    {
+      "key": "common.author",
+      "text": "Tekijä"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Alue käytössä"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ vyöhyke"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Poista vyöhyke"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Opi Split"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Käsivarsialue"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Päivitä MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Alin seteli (mukaan lukien)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Korkein huomautus (mukaan lukien)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Puolisävyt"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Miniminopeus"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Maksiminopeus"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Kiinteä nopeus"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Syöte 0 = Kaikki"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Lähtö 0 = Vastaa tuloa"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Jakokohdan MIDI-nuotti"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Nopeuskäyrä"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Lineaarinen"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Pehmeä"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Kova"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Korjattu"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Alueen nimi"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Instrumenttivyöhykkeet (enintään neljä)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Pidä viimeinen sointu"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Pysäytä julkaisussa"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Aloita johdannosta"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Synkronoinnin aloitus, kun käytössä"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Lataustyyli"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Tyylitiedosto…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Uusia säestysraitoja"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Tyylitempo"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Ennätyssuorituskyky"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Lopeta tallennus"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Sitoudu MIDI-leikkeisiin"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Hylkää Take"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Muokkaa tyyliä…"
+    },
+    {
+      "key": "style.name",
+      "text": "Tyylin nimi"
+    },
+    {
+      "key": "style.section",
+      "text": "Osa"
+    },
+    {
+      "key": "style.part",
+      "text": "Säestysosa"
+    },
+    {
+      "key": "style.bars",
+      "text": "Tangot"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI-kanava"
+    },
+    {
+      "key": "style.register",
+      "text": "Rekisteröidy"
+    },
+    {
+      "key": "style.low",
+      "text": "Alin huomautus"
+    },
+    {
+      "key": "style.high",
+      "text": "Suurin huomautus"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Tavoitetilavuus"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Kohdepanorointi"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Kohdeinstrumentti"
+    },
+    {
+      "key": "style.transition",
+      "text": "Siirtymä"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Seuraava jakso"
+    },
+    {
+      "key": "style.grid",
+      "text": "Ristikko"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Test Sointu"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Huomautus Velocity"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktaavirekisteri"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Kromaattinen 0-11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Muuta ruudukkoa"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmoninen rooli"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Osa käytössä"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Salli nimenomaisesti kromaattiset huomautukset"
+    },
+    {
+      "key": "style.listen",
+      "text": "Koe"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Käytä tyylitempoa"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automaattinen (pää / loppu)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Toista kohta"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Näppäimistö > Tyylieditori"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Tyylimuoto"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Bar"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Muokkaa metatietoja…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Valitse kansi…"
+    },
+    {
+      "key": "export.start",
+      "text": "Vie ääni…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Peruuta vienti"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Renderöi lähes reaaliajassa (laajennusten yhteensopivuus)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Käytä Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Kuiva: instrumentti/leike, ei raitaa tai master-käsittelyä"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Telaterät, sekoitin ja automaatio; Ei päällikköä (oletus)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Track and Master Processing per varsi"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Albumin artisti"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Päivämäärä/vuosi"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Raidan numero"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Levyn numero"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Valitse kansi…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Poista kansi"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Merkintäluettelo"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Valinta = Alue"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Instrumenttini esiasetukset"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Skannaa kaikki kokonaan uudelleen"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Vain suosikit"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Instrumenttina"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Plugin käytössä"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Skannausoletus + Tallennetut kansiot"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Kansio…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Skannauspolku"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Tarkista merkintä uudelleen"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Suosikki"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Lataa/määritä"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Avaa editori"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Tallenna tila"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Kappaleen tiedot"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Vie ääni"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Äänilaitteet"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Järjestelmän diagnostiikka"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Nimeä uudelleen"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Poista kappale"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Kopio"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Poista leike"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Äänitulo"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Raidan nimi"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Käsivarsi MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanava"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Kohdistus ruudukkoon"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Määrä."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klipsi + tanko"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Ohjauskaistat"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll – MIDI-nuottieditori"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Tahna"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Poista"
+    },
+    {
+      "key": "style.double",
+      "text": "Kaksoiskuvio"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kvantisoi"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Aseta rumpukartoitus"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Näytä Drum Lane"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Tuo MIDI-leike"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Lähdehuomautus (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Rummun VSTi:n tavoitehuomautus, -1 = Pois"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Toista"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Nauhoita"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Mittari"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Liitännäisautomaatio"
+    },
+    {
+      "key": "automation.values",
+      "text": "Aseta arvot"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Kaikki tyypit"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Instrumentit"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Vaikutukset"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Ei liitännäistä tällä kanavalla"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Valitse parametri"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Etsi laajennus: nimi / myyjä / luokka"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Mukautettu VST3-kansio tai yksittäinen .vst3-tiedosto"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Tarkista allekirjoitus"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Käytä välimuistia"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Ohitettu"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Vahvista laajennus"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Tallenna rekisteri"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Vahvista skannauksen valmistuminen"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Valmis"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Peruutettu"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Valmis"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Valmistele pyyntö"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 eristetty esilento"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Alustusjono"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Luo ja alusta laajennus"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Lisää äänikaavioon"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Valmis: Äänikaavio julkaistu"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Alusta ikkuna (synkroninen)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Ikkuna valmiina"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Ikkunan alustus epäonnistui"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Ikkunan alustus peruutettu"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Sointualue Matala"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Sointualue korkea"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI-kanava (0 = kaikki)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Säestystilavuus"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Laulun tempo"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Instrumentit / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW-tyylieditori"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Tallenna OpenDAW-kappale"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Avaa OpenDAW-kappale"
+    },
+    {
+      "key": "export.headings",
+      "text": "Alue / Vientialue"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Paikan nimi"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Tunniste (metadata)"
+    },
+    {
+      "key": "error.none",
+      "text": "OK"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempon on oltava välillä 20 - 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Enintään 64 komentoa erää kohden."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Tulospuskuri liian pieni."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Nimi: 1–128 UTF-8 tavua, ei ohjausmerkkejä."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Mittari: osoittaja 1–32; nimittäjä 1, 2, 4, 8, 16 tai 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Tuntematon raidetyyppi."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Raitaa ei löydy."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Leikettä ei löydy."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI-leikkeet vaativat MIDI-raidan."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Virheellinen musiikillinen asema."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Leikkeen pituuden on oltava positiivinen ja sopia aikajanalle."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Projektin kokoraja ylitetty."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Ei enää objektitunnuksia saatavilla."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Ei mitään peruttavaa."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Ei mitään uutta."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Virheellinen sivu: 1–128 merkintää; offsetin on oltava voimassa."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Kappale muutettu. Päivitä ja yritä uudelleen."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Projektitiedostoa ei voitu lukea tai kirjoittaa."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Virheellinen tai epäjohdonmukainen OpenDAW-projekti."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Projektimuotoista versiota ei tueta."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Muisti ei riitä; komentoa ei käytetty."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Komento epäonnistui odottamatta."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Äänenvoimakkuus: 0–2, pan: -1–1, mykistys/soolo: 0 tai 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Virheellinen automaatioparametri, aika tai arvo."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Tässä rastissa on jo automaatiopiste."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Automaatiopistettä ei löydy."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Tehosteen metatietopaikkaa ei löydy."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Virheellinen huomautus: tarkista sävelkorkeus, aika, pituus, nopeus ja kanava."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Tästä leikkeestä ei löydy huomautusta."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Huomautuksen tunnus esiintyy useammin kuin kerran erässä."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kvantisointiruudukko on sallitun alueen ulkopuolella."
+    },
+    {
+      "key": "error.busy",
+      "text": "Äänityöjono on täynnä."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Äänen tuonti vaatii ääniraidan."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Äänitiedostoa ei voitu purkaa."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Äänilaitepalvelu ei ole käytettävissä."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Virheellinen MIDI-tapahtuma."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI-tapahtumaa ei löydy."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Kopioi MIDI-tapahtuman tunnus erässä."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Virheellinen tempo- tai mittarikartta."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Vioittunut MIDI-tiedosto."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "MIDI-tiedostoversiota ei tueta."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Kohde-PPQ pyöristäisi nuotin pituuden nollaan."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Kuviota ei löydy."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Ryhmää ei löydy."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Äänipaikkaa ei löydy."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Mallin esiintymää ei löydy."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Kuvio/ääni viitataan edelleen. Poista viittaukset ensin."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Virheellinen kuvion määritys tai äänen kohdistus."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Toista vaihe atomierässä."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont-viittausta ei löydy."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont on käytössä. Pura nimenomaan sinivarmistuksella."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Virheellinen instrumentti tai esiasetus."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Kohtausta ei löydy."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Virheellinen kohtaus, raidan määritys tai kvantisointi."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Käynnistys hylättiin: jono on täynnä tai versio vanhentunut."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Virheellinen VST3-kuvaus tai määritys."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Plugin-paikkaa ei löydy."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Vain mono- ja stereopääväylät ovat tuettuja."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Plugin-parametri vaatii vakaan tunnuksen ja arvon 0-1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Liitännäinen puuttuu, ei ole valmis tai isäntäkone ei ole käytettävissä."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Plugin tila on liian suuri tai vioittunut."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Virheellinen tai tuettu SF2/SF3-tiedosto. Nykyinen instrumentti säilytetään."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont ylittää 2 GiB miinus 1 tavu. Käytä useita pienempiä pankkeja."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Virheellinen esiasetettu tunnus."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Laitteen esiasetusta ei löydy."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Toiminto peruttu."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3-luokan tunnus ei täsmää."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Samplerin esiasetus on vioittunut tai virheellinen."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Tuntematon virhe."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Selaa tyylikirjastoa"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Ei MIDI-leikettä"
+    },
+    {
+      "key": "style.chord",
+      "text": "Sointu"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Työkalut"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Audio- ja MIDI-analysaattori…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Ääni- ja MIDI-analysoija / mittaukset ja musiikilliset havainnot"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analysoi ääni"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analysoi MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analysoi molemmat"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Äänitiedosto…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON-raportti…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Sisällytä Master Mix"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Master Effects per varsi"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofoninen äänenkorkeuden estimointi"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Aseta nuottialue"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Koko kappale: Kappaleet + Master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Vain Master Mix"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Ulkoinen äänitiedosto"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Arvioi avain automaattisesti"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Vähäinen"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Major"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Kvantisoitu ajoitus"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Ihmisen tuottama ajoitus"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Vapaa ajoitus"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Ajoitustoleranssi (Ticks)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI-alaraja / yläraja"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Kaikki kategoriat"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Taso"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Taajuudet"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmonia"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Instrumenttiongelmat"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Vihjeitä"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Tasohistoria"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Äänekkyyshistoria"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Taajuusspektri"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereotasapaino"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Raidan valinta: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Valmis. Valitse analyysialue ja vaihtoehdot."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "ei ole luotettavasti mitattavissa"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analyysi ei muuta nuotteja, instrumentteja, automaatiota tai sekoitusparametreja. Musiikilliset löydöt ovat epävarmoja ehdotuksia."
+    },
+    {
+      "key": "fx.add",
+      "text": "Lisää FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Vaihda FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Hae"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Lataa uudelleen"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Kompakti / laajennettu"
+    },
+    {
+      "key": "common.active",
+      "text": "Käytössä"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Poista kohta"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analysoi"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "BPM:n analysointi…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Korjaa BPM manuaalisesti"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM asetettu manuaalisesti"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Puolita BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Kaksinkertaista BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempo/pitch-tila"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Nopeus ja sävelkorkeus"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Säilytä piki"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempon päälähde"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Synkronoi"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Tasataan lyöntivaihetta…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Tähän"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Pikamerkit"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Pikamerkki {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Loop"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Silmukan pituus (lyöntiä)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Poistu"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Kvantisoi"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Väri"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Nimeä pikamerkki uudelleen"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Arvio: {bpm} BPM · Laatu {score} %"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Epävarma: {bpm} BPM · Laatu {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Ei luotettavaa BPM:ää: analysoi tai syötä manuaalisesti."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed muuttaa tempoa ja sävelkorkeutta. Preserve pitch changes tempo while keeping the pitch as stable as possible (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ-asetuksia ei voitu tallentaa. Tarkista DJ-kansion kirjoitusoikeudet."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/puoli/kaksoisehdokkaat: {values} BPM. Quality measures periodicity and does not guarantee the musically correct tempo."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Preserve pitch: tempo 75–150%, output 8–192 kHz. Tarkista BPM ja kannen arvot."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "This deck follows the selected tempo master’s BPM and beat phase. Tarvitaan oikea vakio beatgrid."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Siirrä beatgrid 10 ms aikaisemmin"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Siirrä beatgrid 10 ms myöhemmin"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Aseta dekin nykyinen sijainti ensimmäiseksi iskuksi"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Ensimmäinen lyönti: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Click to set a hot cue at the current position. Napsauta hiiren kakkospainikkeella vihjevalikkoa."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Napsauta soittaaksesi vihjeen. Napsauta hiiren kakkospainikkeella asettaaksesi, poistaaksesi, nimetäksesi uudelleen tai värittääksesi sen."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Aseta merkki tähän"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Aseta silmukan alku dekin nykyiseen sijaintiin"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Aseta silmukan pää ja ota silmukka käyttöön"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Tämä toiminto ei ole käytettävissä dekin nykyisillä arvoilla."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Kannen tila muuttui. Avaa toiminto uudelleen."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Dekki {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Lataa kappale…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Lataa ääni dekkiin {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Lataa WAV-, FLAC- tai MP3-tiedosto"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Kappaletta ei ole ladattu"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Tauko"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Voitto"
+    },
+    {
+      "key": "dj.low",
+      "text": "Matala"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Keskiäänet"
+    },
+    {
+      "key": "dj.high",
+      "text": "Korkea"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Tapa"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Aikaikkuna"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Aaltomuodon yleiskatsaus"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Vierivä aaltomuoto"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Aaltomuotoa lasketaan taustalla…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Aaltomuoto ei vielä saatavilla"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Valmistellaan kappaletta…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Äänitiedostoa ei voitu ladata tai purkaa."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Puskurin alivuoto havaittu — tarkista äänen suorituskyky."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Ristiliukusäädin A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Päätilavuus"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfader-käyrä"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Lineaarinen"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Sama teho"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count}-lähdöt (DJ-master + esikuuntelu)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Valmistellaan ääntä…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Palaa DAW:hen"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Kaksi erillistä kantta. DAW-toistopaikka pysyy ennallaan. Napsauta aaltomuotoa etsiäksesi."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Pysäytä DAW-tallennus ennen DJ-tilaan siirtymistä."
+    },
+    {
+      "key": "dj.library",
+      "text": "Musiikkikirjasto"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Lisää kansio…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Kuorma kannelle A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Kuorma kannelle B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Kesto"
+    },
+    {
+      "key": "dj.key",
+      "text": "Sävellaji (tunniste *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Skannaus · {count} raidat"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} kappaleet · * vahvistamaton tunniste"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} raidat · epätäydellinen indeksi"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Suodatin"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Viive"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Kaiku"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Kansiefektit"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Muuta tehosteketjua pysäyttämällä molemmat pakat."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Tehoste ei ole käytettävissä — tarkista määritys ja latenssi."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Valmistellaan efektejä…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Latenssikompensaatio: {frames}-näytteet · jopa 64 kontrollia tehostetta kohden"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Lähdöt / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Päälähdöt"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Kuulokelähdöt"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Ei saatavilla"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Kaikki MIDI-kanavat"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 ei ole käytössä"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Käänteinen suunta"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Valitse erilliset käytettävissä olevat stereoparit."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Käynnistä äänilaite: Asetukset → Ääni."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Itsenäinen cue tarvitsee vähintään neljä aktiivista lähtöä."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Pääpari ei saatavilla: käytetään ensimmäistä paria."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master ja cue käyttävät erillisiä lähtöjä."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Kuulokkeet"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Esikuuntele"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Kuuntelumerkki"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ-istunto"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Ennätysmix…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Vie sekoitus…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Tallennus: {seconds} s · {frames} näytteitä kirjoitettu"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Tiedoston toiminta: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ-tiedoston toiminta epäonnistui. Tarkista polku, käyttöoikeudet ja keskeytetyt kannet."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Hylätäänkö tallentamattomat DJ-asetukset ja ladataanko valittu istunto?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Keskeytä molemmat kannet tallentaaksesi tai ladataksesi."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Raja"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Ylipäästö (0 = alipäästö)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Märkä seos"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Viiveaika"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Palaute"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Huoneen koko"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Vaimennus"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Ääni…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Tallennus päättyi virheeseen. Tarkista WAV- ja äänilaite."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ-istunnossa on tallentamattomia asetuksia. Hävitä ja sulje?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Hävitä ja sulje"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Muuta ruudun kokoa (nuolinäppäimet)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ-layout"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Suorituskyky"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Kirjasto"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Sekoita"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Leikkaus"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Päätila"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Soittolistat"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Vuosi"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Arvosana"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Kommentti"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Tiedostopolku"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Analyysitila"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analyysisuodatin"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Kaikki kappaleet"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analysoitu"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Epävarma / vireillä"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Uusi soittolista"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Kaksoiskappale"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automaattimiksaus"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Valmistus"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Historia"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Raitakokoelma"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Lisää…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Siirrä ylös"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Siirrä alas"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – kopio"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Muokkausta ei voi käyttää"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Käynnistä automix"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Lopeta autosekoitus"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Jatka"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Ohita seuraava"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Ota haltuunsa"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Siirtymäprofiili"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Siirtymäpituus"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Yksinkertainen haalistuminen"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Iskujen kohdistus"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Lopetus → aloitus"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Silmukkasiirtymä"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Energiasiirtymä"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} lyö"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Sekuntia"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Ottelun tempo"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Vastaa energiaa"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Riippumaton miksauksen esikatselu ei ole käytettävissä"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automix pois päältä"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Toistetaan"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Esiladataan seuraavaa raitaa"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Siirtyminen valmis"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Siirtyminen"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automix keskeytetty"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Soittolista valmis"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix vaatii huomiota"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Nyt: {current} / Seuraavaksi: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Sekoita arvolla {point} s / {seconds} s / luotettavuus {confidence} % / {progress} %"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Turvallinen vakiohäivytys"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Manuaalisilla ohjauksilla on etusija"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Kansi käsin varattu"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Ensimmäisen aktiivisen suodatinsisäkkeen katkaisu; lisää suodatin FX:ään"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Takaisin 4 lyöntiä"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Eteenpäin 4 lyöntiä"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Pelaa seuraavaksi"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Luotettavaa äänianalyysiä ei ole saatavilla"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Epävarma beatgrid"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Tempoero liian suuri"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Short track tai mix-piste on jo saavutettu"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Synkronointia, silmukkaa tai venytystä ei ole valmistettu turvallisesti"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Raita päättynyt"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM-ero {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Automix-korkeus"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Järjestäjä"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Sekoitin"
+    },
+    {
+      "key": "view.combined",
+      "text": "Järjestäjä + sekoitin"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Kanavan leveys"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Näytä aktiivinen; asetusta ei voitu tallentaa."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Koe"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Koe-esiintymiset…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Kuulemisnopeus"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Huomioi rivin korkeus; Alt + hiiren rulla"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Luomisen yhteydessä"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Liikkeessä"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Valinnassa"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Audition ei käytettävissä: tarkista ääni ja instrumentti."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Koe: vapauta sustain ensin."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Koe: tämä nuotti soi jo."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Audition: kappale mykistetty mykistys/soolo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont-editori"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont-editori…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Vie SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Tarkasta SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Palaa editointiin"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Valmistele esikatselu"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI to SoundFont esikatselu"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Instrumentit ja vyöhykkeet"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Esiasetukset"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2-tarkastus"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Laite"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Näyte"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Esiasetus"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Pankki (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI-ohjelma (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Pääavain (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Viritys (puoliäänet)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Hienosäätö (senttiä)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Vahvistus (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Näytteen aloitus"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Näytteen loppu"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Silmukan aloitus"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Silmukan pää"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Viive (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Hyökkäys (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Pito (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Vaimeneminen (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Ylläpidon vaimennus (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Julkaisu (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Silmukkatila"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Jatkuva"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Avaimen vapauttamiseen asti"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Muita SF2-generaattoreita (numero = arvo; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2-parametrit alkuperäisissä yksiköissä, esim. suodatin 8 = 12000; resonanssi 9=40. Virheelliset tai päällekkäiset merkinnät hylätään."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Virheellinen generaattori: use number=value;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Tuo näytteitä…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Näytettä ei ole saatavilla"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM upotettu; alkuperäinen säilyy ennallaan."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Valitse useita instrumentteja Ctrl-klikkaamalla ja käytä. MIDI-ohjelmat ovat nollapohjaisia. Pankki 128 on GM:n lyömäsoittimien pankki. Jokainen esiasetus tarvitsee yksilöllisen pankki/ohjelmaparin."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-napsautus: valitse useita instrumentteja tälle esiasetukselle."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "SoundFont-muokkausprojektissa on tallentamattomia muutoksia."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Hylkää muutokset"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Toimittaja vaihtui sillä välin. Yritä uudelleen."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2-tarkastus: vain luku"
+    },
+    {
+      "key": "sf.working",
+      "text": "Valmistellaan SoundFontia…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont esikatselu valmis"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont-editointiprojekti"
+    },
+    {
+      "key": "sf.error",
+      "text": "Huomautus"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "SoundFont-muokkausprojektia ei ole tallennettu. Peruuta palauttaaksesi ja tallentaaksesi SoundFont-editoriin tai hylkää sen muutokset suljettaessa."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Hävitä ja sulje"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Tämä tulostiedosto on olemassa. Korvataanko se nimenomaisesti?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Poista käyttämättömät näytteet"
+    },
+    {
+      "key": "parts.add",
+      "text": "Lisää osa"
+    },
+    {
+      "key": "parts.up",
+      "text": "Siirrä ylös"
+    },
+    {
+      "key": "parts.down",
+      "text": "Siirrä alas"
+    },
+    {
+      "key": "parts.name",
+      "text": "Säestysosan nimi"
+    },
+    {
+      "key": "parts.role",
+      "text": "Harmonia ja transponointirooli"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Rummut / lyömäsoittimet"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Basso"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Sointujen säestys"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Pad/sustain"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Lause / arpeggio"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melodinen säestys"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Osamuutos tehty."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Näytehuippu / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Vahvistuksen jälkeen, EQ ja FX, ennen fadereita. RMS: 300 ms. Huippupito: 1,5 s. Punainen: ylikuormitus. Napsauta palauttaaksesi pito ja klikkaa."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Avaa soittolista…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Tallenna soittolista"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Tallenna soittolista nimellä…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Käytä soittolistaa jonona"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Aloita soittolista"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Kopioi koko valitun soittolistan uuteen Automix-jonoon. Soittolista säilytetään."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Kopioi koko soittolistan jonoon ja käynnistää Automixin. Vaatii vähintään kaksi nimikettä, aktiivisen äänilaitteen ja käytettävissä olevia dekkejä."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Aloittaa Automix-jonon. Käytä ensin \"Käytä soittolistaa jonona\" soittolistan kopioimiseen."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix ei voi käynnistyä: jono on tyhjä. Kopioi soittolista tai lisää nimikkeitä."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix ei käynnisty: mikään äänentoistolaite ei ole aktiivinen. Käynnistä audiomoottori."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix ei käynnisty: ota ensin DJ-tila käyttöön."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix ei voi vielä käynnistyä: kansiefektit valmistelevat. Odota hetki ja yritä uudelleen."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix on jo käynnissä. Pysäytä ennen kuin aloitat uuden lenkin."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix sulkeutuu. Uusi juoksu ei voi alkaa nyt."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Kansi on edelleen lastauksessa. Odota, kunnes valmistelu on valmis."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Vaadittua tiedostokansiota ei ole hyväksytty. Tarkista käyttöoikeudet."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Otsikkoa ei voitu ladata. Tarkista sen polku, saatavuus ja äänimuoto."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Jono muuttui. Pysäytä Automix ja käynnistä uudelleen halutulla järjestyksellä."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Äänen toimitus pysähtynyt. Tarkista lähde ja äänilaite ja käynnistä sitten uudelleen."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Valitse ensin soittolista."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Playlist Automix needs at least two titles. Lisää otsikoita."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Pysäytä käynnissä oleva tai tauotettu automaattimiksaus ennen jonon vaihtamista."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Koko soittolista kopioitiin jonoon järjestyksessä."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Soittolista kopioitu; Automixin käynnistystä pyydetty."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Soittolistatiedosto tallennettiin."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Soittolistatiedosto avattiin. Dekit ja toisto pysyvät hallinnassasi."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Soittolistalla ei ole tiedostopolkua"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Käsitellään soittolistatiedostoa…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Cannot read playlist file. Tarkista polku ja pääsy."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "The playlist file is invalid or damaged. Nykyinen soittolista säilyy."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Tätä soittolistatiedoston versiota ei tueta."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Lähtö on olemassa. Confirm replacement explicitly or choose another name."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Tallennettu tiedosto muuttui OpenDAW:n ulkopuolella. Käytä Tallenna nimellä toisella nimellä."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ data changed during the file request. Tarkista valinta ja yritä uudelleen."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Käytä ensin tämän soittolistan Tallenna nimellä -toimintoa."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Soittolistan tai nimikkeen raja saavutettu. A playlist can contain up to 64 titles."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Tulostuskansio tai polku ei ole käytettävissä. Valitse olemassa oleva kirjoitettava kansio."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Tulosteeseen viitataan äänilähteenä, joten sitä ei korvata."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Soittolistatiedostopyyntö peruutettu."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Pyyntöä ei voitu suorittaa loppuun. Check the file path and current DJ state."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Jono: {count} otsikot"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix paused: audio output is no longer available. Tarkista laite ja käynnistä se uudelleen."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "The current source was interrupted. Automix häipyy puskuroituun seuraavaan nimikkeeseen."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Siirtymää ei voitu valmistella tai aloittaa. Check decks and title boundaries, then restart Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Tämä isäntä"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Lisää toinen isäntä | Isäntä LAN IP | riippumattomasti vahvistettu SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Yhdistetyt isäntäkoneet / mitattu verkkotila"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "Isäntä LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "Käyttäjän riippumattomasti vahvistama SHA-256-sormenjälki"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Toisen isäntäkoneen julkinen JSON-parituskortti"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Kopioi SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Kopioi parituksen JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Tahna"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Liitä JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Avaa paritustiedosto …"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Varmista varmenne"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Luota isäntään…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Vertasin SHA-256-arvoa riippumattoman ja luotettavan kanavan kautta."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "Saman siirron JSON ja SHA-256 eivät ole itsenäisiä todisteita. Vertaa SHA-256:ta suoraan toisessa isännässä tai erillisen luotettavan kanavan kautta. Tuonti ei anna luottamusta."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Todistus vahvistettu. Vahvista riippumaton SHA-256-vertailu ja luota sitten isäntään."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Pariliitosdata ylittää 12 288 UTF-8 tavun rajan."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Virheellinen JSON. Valitse julkinen UTF-8-pariliitoskortti."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Pariliitosmuodon versiota ei tueta."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Väärä isäntärooli. Päällikkö vaatii työntekijän tiedot; työntekijä tarvitsee perustietoja."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Vain julkiset pariliitoskentät ja julkinen varmenne ovat sallittuja. Älä tuo yksityisiä avaimia tai tuntemattomia kenttiä."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Varmenne, solmun tunnus tai SHA-256 on virheellinen tai ei täsmää. Kopioi julkinen pariliitoskortti uudelleen toiselle isännälle."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Vahvista ensin riippumaton SHA-256-vertailu."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Riippumattomasti vahvistettu SHA-256 ei vastaa varmennetta."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Anna isäntäkoneen tarkka yksityinen LAN-IPv4-osoite."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Tätä solmutunnusta ei voi lisätä toiseksi isännäksi."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Isäntä on jo paritettu, kaksois-IP-osoite tai isäntäraja saavutettu."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Vahvista luottamus isäntäkoneeseen paikallisesti"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Luottamus"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Peruuta"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Pariliitostiedot, rooli tai käyttöoikeudet muutettu. Verify and confirm again."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Isäntäkone tallennettiin paikallisen vahvistuksen jälkeen. Ota yhteys käyttöön erikseen."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Isäntäkoneen nykyinen julkinen varmenne ei ole valmis tai on virheellinen."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 kopioitu."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Julkinen parituksen JSON kopioitiin."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256:n tulee sisältää täsmälleen 64 heksadesimaalimerkkiä trimmauksen jälkeen."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 liimattu. Riippumaton vertailu on edelleen tarpeen."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Preview: {name} | Solmun tunnus: {id} | Rooli: {role} | OS: {os}\nCertificate fingerprint calculated from JSON:\n{hash}\nUnverified address suggestion: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Julkista paikallista .json-tiedostoa ei voitu avata luettavaksi."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Leikepöytä on tyhjä tai ei ole käytettävissä. Yritä uudelleen tai käytä paritustiedostoa."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Pariliitos"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Isännät ja työt"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Lisää valittu IP sallittujen luetteloon …"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Salli tarkka vertaiskoneen IP paikallisesti"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Lisää vain tämä suoraan tavoitettava yksityinen IP muodossa /32. Tämä ei muuta palomuurisääntöjä eikä ota isäntäkonetta käyttöön."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Salli tämä IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Tarvitaan suoraan tavoitettavissa oleva yksityinen LAN-IP ja huone sallittujen luettelossa."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Konfiguraatiota muutettu tai päivitys odottaa. Tarkista nykyinen tila ja yritä uudelleen."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Muutoksen validointi ja atominen soveltaminen."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Isäntä tallennettu; IP ei ole vielä sallittu. Salli tarkka IP paikallisesti Isännät ja työt -kohdassa."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Vertaismuokkaukset säilyttävät muut TLS-istunnot. Globaalin verkon muokkaukset voivat käynnistää istunnot uudelleen."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP estetty sallittujen luettelon tai suoran LAN-reitin takia"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Valitse yhdistetty ja yhteensopiva työkone."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Tallenna pariliitostiedosto…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Julkinen pariliitostiedosto tallennettu: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Could not safely save the pairing file. Choose a writable folder and a .json file; olemassa olevat tiedostot vaativat päällekirjoitusvahvistuksen."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Korvataanko pariliitostiedosto?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "The file “{name}” already exists. Korvataanko se nykyisellä julkisella parituskortilla?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Vaihda"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Vahvistettu isäntärooli tai julkinen pariliitoskortti on muuttunut. Avaa tallennusikkuna uudelleen."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Klusteri"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Klusterin isäntäkoneen raita"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Valitse työntekijä"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Valitse automaattisesti"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Suorita paikallisesti"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Työntekijä"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Yhdistetty"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Ei verkossa"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Työntekijä ei tavoitettavissa. The saved assignment is preserved. Valitse toinen työntekijä tai suorita paikallisesti."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Lähdetiedoston analyysi ilman verkkoyhteyttä"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Analysoi lähdetiedosto paikallisesti"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Renderöi tallennettu projekti ilman verkkoyhteyttä …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Työn tila"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Avoimet isännät ja työpaikat"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Valitse klusterin isäntä offline-tehtäville…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Ei isäntäkohdistusta – paikallinen"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Ei vielä offline-töitä. Napsauta hiiren kakkospainikkeella tarkistaaksesi kaikki työt."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Virhe"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Sulje"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Offline-töitä voi lähettää vain paikallinen isäntä tai erillistilassa."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Isäntäraita ei enää kuulu nykyiseen projektiin."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 job rejected. Tarkista työntekijä, rooli, resurssit tai jono."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2-tulos vahvistettiin. Analyysi kattaa koko lähdetiedoston; leike ja alkuperäinen säilyvät muuttumattomina."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Historiallinen tulos: leikkettä on muutettu tai se poistettiin lähettämisen jälkeen. No automatic application."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Jonossa"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Valmistellaan"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Siirto"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Juokse"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Valmis"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Epäonnistui"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Peruutettu"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Työntekijä hukassa"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Ominaisuuksia odotetaan"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Todennettu"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Synkronointi valmis"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Laskenta ei ole yhteensopiva"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Klusterin pääraita"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Työntekijän päärata"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Isäntäkoneen alimiksaus"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Tarjoa isäntäpääraita linkitystä varten"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Linkitä tarjottu isäntäpääraita…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Käytä pääparametreja; säilyttää edellinen tila paikallisesti."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Luo uusi työntekijän pääraita"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Poista parametrien linkitys (säilytä tiedot)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Avoin automaatiokaista"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Kutista alijäljet"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Radan väri"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Jaettu taso: 0 dB = 1; voittoa käytetään työntekijän alimixissa."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Äänenvoimakkuus ja automaatio synkronoitu"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Synkronointi"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Synkronointiristiriita – paikallinen luonnos säilytettiin"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Työntekijä katkaistu – tiedot säilytetään"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Parametrilinkki ei ole aktiivinen"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Työkone ei ole käytettävissä tai ei tue tätä linkkiä"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Yhdistetty vertaiskone ei tue vaadittua Live/Render-ominaisuutta."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "This track binding is not confirmed yet. Olemassa olevaa sidontaa synkronoidaan. työntekijälle on hyväksyttävä uusi sidos."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Master and worker use different audio engine revisions. Käynnistä sama julkaisuversio molemmissa tietokoneissa."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Sidonta on kelvollinen, mutta työkoneen äänenkäsittelyä ei voitu käynnistää. Tarkista liitännäiset ja äänilähteet ja käynnistä Live uudelleen."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Linkki muutettu – valitse uudelleen"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Paikallinen säätöliike on käynnissä – synkronointi odottaa"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Virheellinen parametrilinkki hylätty"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Tallennettu isäntäidentiteetti ei täsmää"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Ei saatavilla tälle isäntäroolille"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Samanaikaisen isäntälinkin raja saavutettu"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Ristiriitaa ei voida säilyttää – korvaaminen estettiin"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Versioraja saavutettiin – luo uusi linkki"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Live-tila ei ole vielä käytettävissä"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Renderöintitila / offline"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Renderöinti vanhentunut"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Yhdistetty MIDI/ääniraita"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Kaksoisnapsautus: piste · Vedä: aika/arvo · Shift-vedä: alue · Ctrl/Cmd+C/X/V: kopioi/leikkaa/liitä"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Pois"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Reaaliaikainen"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Renderöinti"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Klusteritoisto"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – kaksoisnapsautus avaa pianorullan"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Ääni"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Renderöinti vanhentunut"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Renderöinti {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Live-puskuri {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Klusteritoisto ei ole vielä käytettävissä tässä yhteydessä."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Käsittely epäonnistui – nykyinen ääni säilytetään."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Etäisäntäkoneen LAN-IP / varmenteen SHA-256 (ei riippumaton todiste)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "Varmenteesta laskettu SHA-256-sormenjälki"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Valitse käytettävissä oleva fyysinen LAN-liitäntä nykyisellä IPv4-osoitteellaan ennen vientiä."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "No direct route to this peer IP exists through a local physical LAN interface. Tarkista vertais-IP ja paikallinen verkko."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "An existing Peer-IP/CIDR entry is invalid. Korjaa se ennen tuontia; olemassa olevat merkinnät säilytetään."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Peer-IP/CIDR-luettelo on täynnä. Vaadittua /32-ehdotusta ei voi lisätä; olemassa olevat merkinnät säilytetään."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP – oikeudet koskevat tätä sovellusistuntoa"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Salli poistaminen / hylkääminen / korvaaminen"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Lisää kansio..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projects can load their saved instruments/plugins. New file destinations must be inside the selected folder. Ei shell-komentoja."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Oikeus tuhoaviin MCP-toimintoihin, kuten tallentamattomien projektien hylkäämiseen ja tiedostojen korvaamiseen."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Valtuuta kansio ulkoiseen projekti- ja MIDI-tiedostojen käyttöön"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "The local Unix socket listens only for this user."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "The local named pipe listens for this Windows user."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI-asiakas käynnistää MCP-palvelimen; ei ole pysyvää prosessinvalvontaa.\nClients = äskettäin aktiiviset paikalliset palvelinesiintymät, ei vaadittu live-yhteys.\nKäyttöoikeusmuutokset kumoavat kirjoitusvuokrauksen ja vanhat pyynnöt."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Palaute"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Ilmentymät valitulla isännällä | Parametrit, automaatio ja tilan esiasetukset"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Tilan esiasetuksen nimi"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Avaa liitännäisen alkuperäisen ikkunan kohdekoneella. Etäkuvat ja syöte vaativat siellä erillisen luvan. Käytä parametriohjaimia, jos piirtäjää ei tueta."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Isäntä/kappaleversio on vanhentunut. Päivitä palaute."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Parametriohjaimet ovat edelleen käytettävissä"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Etäversio muutettu. Luonnos säilytetään tässä; Uudelleenlataus hylkää sen."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Isäntä vaihtui tuonnin aikana. Luonnos säilytetään; Reload hylkää sen."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Offline - vain luku"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Odotetaan isäntää / hyväksyntää"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Avaa klusteriprojekti masterissa"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Avaa klusterikappale"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Sulje klusterikappale"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Muutoksia ei ole tallennettu. All the following project participants switch together:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Hylkää muutokset ja jatka"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Vahvista hylkääminen kaikille osallistujille"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automaattinen vahvistuksella"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Tallennetut tehtävät kuuluvat kappaleeseen. Uudet kytkimet vaativat valinnan; luottamus on erillään."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Valitse tehtävä"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Vahvista toimeksianto"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Kappale muuttui valinnan aikana. Valitse kytkentä uudelleen."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automaattinen luotetuille koneille"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automaattinen vahvistuksella uusille laajennuksille"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Avaa etäikkuna automaattisesti"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - Valitse isäntä"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Valtuutettuja klusteriisäntiä ei ole saatavilla"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Prosessin lopettamista ei vahvistettu"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Peruutus pyydetty - irtisanomisen vahvistaminen"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Skannaus ja laajennusten lataus ovat itsenäisiä toimintoja."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Näytä/piilota automaatio tämän raidan alla"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Salli valitun masterin luoda automaattisia sidoksia"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Peruuta kaikki automaattiset sidontaoikeudet"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Automaattinen sidonta ei sallittu: salli paikallisesti työntekijälle"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Vain luku"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Vahvista jokainen kirjoitus"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Valtuuta toimintaryhmät asiakasistuntoa kohti"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Telat / kuljetus"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / leikkeet"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Sekoitin / automaatio"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Instrumentit / lisäosat"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Klusteri"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projektit / tiedostot"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Valtuuta valitut ryhmät valittuun istuntoon"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Salli valittu toiminto kerran (60 sekuntia)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Hylkää valittu toiminto"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP-yhteys: vain luku"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP-yhteys: DAW-valtuutus vaaditaan"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Vaihda isäntä"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Offline: tallennettu sidonta säilytetty"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Isäntä valittu: sitominen vireillä"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Isäntä valittu: ei työntekijäväylää"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Uudet automaattiset sidokset sallittu paikallisesti"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Pääautomaatio"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Sidonta vireillä: hyväksy manuaalisesti työntekijälle"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Kirjoittaa ryhmät valtuutettu"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Ei sallittuja kirjoitusryhmiä"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW-tila:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Isäntä ei valtuutettu käyttämään klusteria"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Ristiriitainen sitominen: työntekijän arvostelu"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Salli täysi ohjaus MCP:n kautta"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Yhdistä automaattisesti käynnistyksen yhteydessä"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Palauta automaattisesti aiemmin valtuutetut klusterisidokset"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Tallenna käyttöoikeudet"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Peruuta tallennetut ja nykyiset käyttöoikeudet"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Pysyvät luvat koskevat tämän käyttöjärjestelmän käyttäjän vahvistettuja ohjelmia. Muutetut ohjelmatiedostot vaativat uuden apurahan. Isäntäkäyttöoikeudet on sidottu TLS-identiteettiin."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Valitse pariksi liitetty isäntä tai työntekijä"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Ota täysi hallinta käyttöön ja valitse ensin käyttöoikeusryhmät."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Käyttöoikeudet tallennettu jatkuvasti."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Ei tallennettu: valitse vahvistettu kirjoitettava asiakas tai laitepari."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Nykyiset ja tallennetut käyttöoikeudet peruutettu. Klusterin ohjaus katkaistu; automaattinen yhteys pois päältä."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Nykyiset luvat peruutettu; jatkuva tallennus epäonnistui. Yritä uudelleen ennen uudelleenkäynnistystä."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Ohjelman identiteetti varmistettu"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Vain istunto-apuraha"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Tallennettu: {clients}-asiakkaat, {peers}-isännät"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Yhdistetty"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Yhteys katkaistu"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS-identiteetti todennettu"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Ei todennettu"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – istunnon luvat ja tallennetut käyttöoikeudet"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Palauta tallennetut apurahat uudelleenkäynnistyksen yhteydessä"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Vain tämä sovellusistunto; pysyviä apurahoja ei ole vielä tallennettu"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Synkronoitu"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Klusterisidottu"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Ei vielä klusterin sitomista"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Omistaja vahvistettu: yhdyskäytävä {version}, käyttöoikeusryhmät {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Myönnä kaikille viidelle musiikkiryhmälle työsiito. Tiedostojen käyttöoikeudet pysyvät erillisinä."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Muokkaa instrumentteja ja äänifontteja"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Tallenna erikseen valitulle asiakkaalle tai isännälle. Mahdollistaa luetteloidut instrumentit ja esiasetukset, mukaan lukien vaihdon. Tiedostojärjestelmän polut, asennukset ja poistot säilyttävät erillisen suojan."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Tämä näkymä ei sisällä raitoja. Lisää ääni- tai MIDI-raita."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Tällä työntekijällä ei ole jälkiä vahvistetussa projektitilassa. Home näyttää pääjärjestelyn; klusterin isäntäraita on erillinen sidos."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Työntekijän tila latautuu tai sitä ei ole vahvistettu. Tarkista yhteyden ja käyttöoikeuksien tila yllä."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Työntekijän näkymä: tämän isännän vahvistettu projektin tila. Koti: paikallinen pääjärjestely. Klusterin isäntäraita: vahvistetun sidoksen projektio isäntäkoneessa."
+    },
+    {
+      "key": "language.search",
+      "text": "Hae kieliä nimen tai maan mukaan"
+    },
+    {
+      "key": "language.none",
+      "text": "Ei vastaavaa kieltä"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} asennetut kielet"
+    },
+    {
+      "key": "language.local",
+      "text": "Näyttökieli on paikallinen tälle asennukselle, mukaan lukien etänäkymät."
+    },
+    {
+      "key": "about.title",
+      "text": "Tietoja OpenDAW:sta"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Hajautettu digitaalinen äänityöasema"
+    },
+    {
+      "key": "about.version",
+      "text": "Tuoteversio"
+    },
+    {
+      "key": "about.build",
+      "text": "Kehitysrakenne"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Ei toimita tämä rakennelma"
+    },
+    {
+      "key": "about.platform",
+      "text": "Alusta"
+    },
+    {
+      "key": "about.languages",
+      "text": "Saatavilla olevat kielet"
+    },
+    {
+      "key": "about.features",
+      "text": "Luo, järjestä ja yhdistä"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Ääni- ja MIDI-tuotanto sovittimella ja pianorullalla"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mikseri-, tela- ja master-automaatio"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3-instrumentit ja efektit; SF2/SF3-äänifontit"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Hajautettu käsittely Windows-, Linux- ja macOS-isännille"
+    },
+    {
+      "key": "about.remote",
+      "text": "Kaksisuuntainen kaukosäädin, jossa on nimenomaiset kohde-isäntäoikeudet"
+    },
+    {
+      "key": "about.transport",
+      "text": "Seuraavat MCP-liitäntä, metronomi, siirto ja keskitetty toistopää"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Lisenssit ja tunnustukset"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 tai kaupalliset ehdot. Komponenttilisenssit eivät lisensoi uudelleen koko projektia. Katso mukana tulevat lisenssitiedostot."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Täydelliset lisenssi-ilmoitukset sisältyvät pakettiin."
+    },
+    {
+      "key": "about.copy",
+      "text": "Kopioi versio ja diagnostiikka"
+    },
+    {
+      "key": "about.copied",
+      "text": "Versio ja diagnostiikka kopioitu."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Diagnostiikka sisältää vain koonti-, alusta- ja kielitiedot."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronomi"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Napsauta: kohdeisäntä"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Napsauta: mykistetty"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Toista napsautus tämän kohdeisännän äänilähdöstä. Ei verkkonapsautusta tai vientiä. Mykistä muut isännät erikseen."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Seuranta päällä"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Seuranta pois"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Jatka seurantaa"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Keskitä toistopaikka. Manuaaliset navigoinnin tauot seuraavat; jatka tästä."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Projektin tempo"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Tempokartta aktiivinen toistopaikalla; perustempo on lukittu. Katso MIDI-kappaleen tiedot."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Projektin perustempo; ei aktiivista tempokarttaa"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Aika-allekirjoituksen osoittaja"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Aika-alennuksen nimittäjä"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Loop"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Ota silmukka käyttöön tai poista se käytöstä"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = sijainti"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = sijainti"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT ja etsi käyttö Bar:Beat:Tick, 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Sekuntia"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Tahti:Isku:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Ajan näyttömuoto"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Toistetaan"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Pysäytetty"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Audiomoottori suljettu"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Synkronoitu"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Komento vireillä"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Ei verkossa"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Ristiriita"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Uudelleensynkronointi"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Lataa uudelleen"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Järjestys"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Instrumentit"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Tämä etänäkymä on vain luku -tilassa."
+    },
+    {
+      "key": "menu.language",
+      "text": "Kieli"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Hae kaikista kielistä…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Ryhmät"
+    },
+    {
+      "key": "view.session",
+      "text": "Session / kohtaukset"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Luo submix-ryhmä"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI-/äänisignaalin diagnoosi"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Offline-kopio. MIDI-tiedot ja instrumenttimääritykset eivät muutu."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Vain luku|Musiikin muokkaus|Tuotanto|Mukautettu"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Luo uusia tiedostoja hyväksyttyihin kansioihin"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Korvaa olemassa olevat projektitiedostot"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Peru valitun asiakkaan oikeudet"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI-tulo|Instrumentti ladattu|Esiasetus kelvollinen|MIDI käsitelty|Instrumentin ääni|Mikserin ääni|Masterin ääni|Äänilaite"
+    },
+    {
+      "key": "help.manual",
+      "text": "Käyttöopas"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Käyttöopasta ei löytynyt.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Käyttöopasta ei voitu avata oletussovelluksella.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Saksankielinen opas puuttuu. Englanninkielinen opas avattiin.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP-istunnon aikakatkaisu (min)"
+    }
+  ]
+}

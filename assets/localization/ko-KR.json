@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "ko-KR",
+  "nativeName": "한국어",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "파일"
+    },
+    {
+      "key": "menu.edit",
+      "text": "편집"
+    },
+    {
+      "key": "menu.view",
+      "text": "보기"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "트랙"
+    },
+    {
+      "key": "menu.clips",
+      "text": "클립"
+    },
+    {
+      "key": "menu.options",
+      "text": "옵션"
+    },
+    {
+      "key": "menu.help",
+      "text": "도움말"
+    },
+    {
+      "key": "menu.mode",
+      "text": "모드"
+    },
+    {
+      "key": "language.title",
+      "text": "언어"
+    },
+    {
+      "key": "language.settings",
+      "text": "설정 / 언어…"
+    },
+    {
+      "key": "language.hint",
+      "text": "언어가 즉시 적용되며 이 사용자를 위해 저장됩니다."
+    },
+    {
+      "key": "language.saved",
+      "text": "언어가 저장되었습니다."
+    },
+    {
+      "key": "language.error",
+      "text": "언어 활성; 기본 설정을 저장할 수 없습니다."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{total} 메시지의 {translated}"
+    },
+    {
+      "key": "common.open",
+      "text": "열기…"
+    },
+    {
+      "key": "common.save",
+      "text": "저장"
+    },
+    {
+      "key": "common.save_as",
+      "text": "다른 이름으로 저장…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "취소"
+    },
+    {
+      "key": "common.close",
+      "text": "닫기"
+    },
+    {
+      "key": "common.apply",
+      "text": "적용"
+    },
+    {
+      "key": "common.refresh",
+      "text": "새로고침"
+    },
+    {
+      "key": "common.undo",
+      "text": "실행 취소"
+    },
+    {
+      "key": "common.redo",
+      "text": "다시 실행"
+    },
+    {
+      "key": "common.delete",
+      "text": "삭제"
+    },
+    {
+      "key": "common.add",
+      "text": "추가"
+    },
+    {
+      "key": "common.remove",
+      "text": "제거"
+    },
+    {
+      "key": "common.copy",
+      "text": "복사"
+    },
+    {
+      "key": "common.paste",
+      "text": "붙여넣기"
+    },
+    {
+      "key": "common.rename",
+      "text": "이름 바꾸기"
+    },
+    {
+      "key": "common.name",
+      "text": "이름"
+    },
+    {
+      "key": "common.title",
+      "text": "제목"
+    },
+    {
+      "key": "common.enabled",
+      "text": "켜짐"
+    },
+    {
+      "key": "common.disabled",
+      "text": "꺼짐"
+    },
+    {
+      "key": "common.none",
+      "text": "(없음)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "자동"
+    },
+    {
+      "key": "common.start",
+      "text": "시작"
+    },
+    {
+      "key": "common.stop",
+      "text": "정지"
+    },
+    {
+      "key": "common.reset",
+      "text": "재설정"
+    },
+    {
+      "key": "common.settings",
+      "text": "설정"
+    },
+    {
+      "key": "common.preview",
+      "text": "미리보기"
+    },
+    {
+      "key": "common.load",
+      "text": "로드"
+    },
+    {
+      "key": "common.import",
+      "text": "가져오기"
+    },
+    {
+      "key": "common.export",
+      "text": "내보내기"
+    },
+    {
+      "key": "file.new",
+      "text": "신곡 Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "오픈… Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Ctrl+S 저장"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "MIDI 파일 가져오기…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "SMF 유형 0 내보내기…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "SMF 유형 1 내보내기…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "노래정보…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "오디오 내보내기…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Ctrl+Z 실행 취소"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Ctrl+Y 다시 실행"
+    },
+    {
+      "key": "view.follow",
+      "text": "재생 커서 따라가기"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "플레이헤드 팔로우(일시중지됨 – 재개)"
+    },
+    {
+      "key": "view.margin",
+      "text": "팔로우: 오른쪽 여백"
+    },
+    {
+      "key": "view.mixer",
+      "text": "쇼믹서"
+    },
+    {
+      "key": "view.compact",
+      "text": "컴팩트믹서"
+    },
+    {
+      "key": "view.expanded",
+      "text": "확장믹서"
+    },
+    {
+      "key": "view.automation",
+      "text": "트랙 자동화 편집…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "작업공간"
+    },
+    {
+      "key": "view.classic",
+      "text": "클래식"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "편곡자 재생 활성화"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "세션 클립 중지"
+    },
+    {
+      "key": "view.master",
+      "text": "편곡자의 마스터 트랙"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "믹서 표시"
+    },
+    {
+      "key": "view.piano",
+      "text": "피아노 롤 열기"
+    },
+    {
+      "key": "view.back",
+      "text": "작업공간으로 전환"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "오디오 트랙 생성"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "MIDI 트랙 생성"
+    },
+    {
+      "key": "track.rename",
+      "text": "트랙 이름 편집"
+    },
+    {
+      "key": "track.delete",
+      "text": "트랙 삭제"
+    },
+    {
+      "key": "clip.add",
+      "text": "MIDI 클립 생성"
+    },
+    {
+      "key": "clip.copy",
+      "text": "클립 복사"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "클립 복사 Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "클립 삭제"
+    },
+    {
+      "key": "clip.left",
+      "text": "왼쪽으로 한 비트 이동"
+    },
+    {
+      "key": "clip.right",
+      "text": "오른쪽으로 한 비트 이동"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "한박자 단축"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "한 비트 길게하기"
+    },
+    {
+      "key": "clip.independent",
+      "text": "패턴 인스턴스를 독립적으로 만들기"
+    },
+    {
+      "key": "clip.link",
+      "text": "패턴 링크"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "모든 메모 선택"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "모든 노트 선택 Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "노트 복사 Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "메모 붙여넣기 Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "메모 삭제 삭제"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "노트 퀀타이즈 Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "음표를 한 반음 위로 조옮김"
+    },
+    {
+      "key": "piano.down",
+      "text": "음표를 반음 아래로 조옮김"
+    },
+    {
+      "key": "midi.information",
+      "text": "미디곡 정보…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "노래 마커…"
+    },
+    {
+      "key": "audio.import",
+      "text": "오디오 파일 가져오기…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "오디오 녹음(예정)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "악기 / 사운드폰트…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "마스터 삽입 효과 편집"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 브라우저 / 스캔 / 악기…"
+    },
+    {
+      "key": "options.audio",
+      "text": "오디오 장치…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI/MCP 및 클러스터 준비…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "시스템 진단…"
+    },
+    {
+      "key": "help.about",
+      "text": "OpenDAW에 대하여…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "편집…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(슬롯 없음)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "삽입(메타데이터)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / 센드 : 예정"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "볼륨을 0dB로 설정"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "편곡기의 자동화"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "편집 삽입 메타데이터"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "클립 재설정/피크 홀드"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "트랙 색상"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI 학습: 볼륨"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI 학습: 팬"
+    },
+    {
+      "key": "audio.output",
+      "text": "오디오 출력"
+    },
+    {
+      "key": "audio.input",
+      "text": "오디오 입력"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "출력 채널"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "입력 채널"
+    },
+    {
+      "key": "audio.rate",
+      "text": "샘플링 속도(Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "버퍼(샘플)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "엔진 시작"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "엔진 정지"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "꺼짐(입력 없음)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "키보드 / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "하드웨어 MIDI 없음"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI 포트를 열 수 없습니다. DAW 포트 대신 뮤지컬 포트를 선택하세요."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "중지됨"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "코드: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "반주 연주"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "동기화 시작 준비"
+    },
+    {
+      "key": "style.editor",
+      "text": "스타일 에디터…"
+    },
+    {
+      "key": "style.root",
+      "text": "루트"
+    },
+    {
+      "key": "style.third",
+      "text": "세 번째"
+    },
+    {
+      "key": "style.fifth",
+      "text": "다섯번째"
+    },
+    {
+      "key": "style.seventh",
+      "text": "일곱번째"
+    },
+    {
+      "key": "style.octave",
+      "text": "옥타브"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "크로매틱"
+    },
+    {
+      "key": "style.bar",
+      "text": "바"
+    },
+    {
+      "key": "style.own_part",
+      "text": "자체 부품"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "패턴 복사됨"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "패턴이 편집되었습니다"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "미리보기가 시작되었습니다"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "프로젝트가 변경되었습니다. 편집기를 닫았다가 다시 엽니다."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "오디오 엔진/그래프를 기다리는 중입니다. 오디오 설정을 확인하세요. 중지는 취소됩니다."
+    },
+    {
+      "key": "export.title",
+      "text": "오디오 내보내기 – 마스터 믹스 / 스템"
+    },
+    {
+      "key": "export.song",
+      "text": "전곡"
+    },
+    {
+      "key": "export.between",
+      "text": "IN과 OUT 사이"
+    },
+    {
+      "key": "export.range",
+      "text": "내보내기 범위"
+    },
+    {
+      "key": "export.scope",
+      "text": "내보내기 범위"
+    },
+    {
+      "key": "export.master",
+      "text": "마스터믹스"
+    },
+    {
+      "key": "export.stems",
+      "text": "별도의 트랙(스템)"
+    },
+    {
+      "key": "export.tail",
+      "text": "추가 효과 꼬리(초)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC 압축"
+    },
+    {
+      "key": "export.format",
+      "text": "오디오 형식"
+    },
+    {
+      "key": "export.channels",
+      "text": "채널 내보내기"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3(인코더 없음)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "모든 트랙"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "선택된 트랙"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "스템 트랙 선택"
+    },
+    {
+      "key": "export.processing",
+      "text": "스템 가공"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "파일 확장자가 내보내기 형식과 일치하지 않습니다."
+    },
+    {
+      "key": "export.exists",
+      "text": "대상이 존재합니다. 새 파일이나 폴더 이름을 선택합니다."
+    },
+    {
+      "key": "export.preparing",
+      "text": "내보내기 준비 중…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "노래 제목 없음"
+    },
+    {
+      "key": "export.select_first",
+      "text": "먼저 하나 이상의 줄기 트랙을 선택하십시오."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "아티스트"
+    },
+    {
+      "key": "metadata.album",
+      "text": "앨범"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "장르"
+    },
+    {
+      "key": "metadata.year",
+      "text": "연도"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "코멘트"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "작곡가"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "저작권"
+    },
+    {
+      "key": "transport.play",
+      "text": "재생"
+    },
+    {
+      "key": "transport.record",
+      "text": "녹음"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "이전 마커"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "다음 마커"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "마커 추가"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "잘못된 IN/OUT: 마디:비트:틱"
+    },
+    {
+      "key": "automation.volume",
+      "text": "볼륨"
+    },
+    {
+      "key": "automation.pan",
+      "text": "팬"
+    },
+    {
+      "key": "automation.read",
+      "text": "읽기"
+    },
+    {
+      "key": "automation.write",
+      "text": "쓰기"
+    },
+    {
+      "key": "automation.off",
+      "text": "꺼짐"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "바이패스"
+    },
+    {
+      "key": "fx.empty",
+      "text": "비어있음"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "위로 이동"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "아래로 이동"
+    },
+    {
+      "key": "fx.editor",
+      "text": "편집기 열기"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "스캔"
+    },
+    {
+      "key": "plugins.search",
+      "text": "검색"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "악기"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "공급업체"
+    },
+    {
+      "key": "plugins.status",
+      "text": "상태"
+    },
+    {
+      "key": "plugins.path",
+      "text": "경로"
+    },
+    {
+      "key": "plugins.error",
+      "text": "오류"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "스캔 취소"
+    },
+    {
+      "key": "common.new",
+      "text": "신규"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "중복"
+    },
+    {
+      "key": "common.all",
+      "text": "모두"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "복사"
+    },
+    {
+      "key": "common.description",
+      "text": "설명"
+    },
+    {
+      "key": "common.category",
+      "text": "카테고리"
+    },
+    {
+      "key": "common.author",
+      "text": "작성자"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "영역 활성화됨"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+존"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "영역 제거"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "분할 알아보기"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "암존"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "MIDI 새로 고침"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "최저음(포함)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "최고음(포함)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "반음"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "최소 속도"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "최대 속도"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "고정 속도"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "입력 0=모두"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "출력 0=입력 일치"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "MIDI 노트 분할"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "속도 곡선"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "선형"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "소프트"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "하드"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "고정됨"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "존 이름"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "계기 구역(최대 4개)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "마지막 코드 유지"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "해제 시 중지"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "인트로로 시작"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "활성화 시 동기화 시작"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "스타일 로드"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "스타일 파일…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "새로운 반주 트랙"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "스타일 템포"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "기록 실적"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "녹음 중지"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "MIDI 클립에 커밋"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "테이크 폐기"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "스타일 편집…"
+    },
+    {
+      "key": "style.name",
+      "text": "스타일 이름"
+    },
+    {
+      "key": "style.section",
+      "text": "섹션"
+    },
+    {
+      "key": "style.part",
+      "text": "반주파트"
+    },
+    {
+      "key": "style.bars",
+      "text": "바"
+    },
+    {
+      "key": "style.channel",
+      "text": "미디 채널"
+    },
+    {
+      "key": "style.register",
+      "text": "등록"
+    },
+    {
+      "key": "style.low",
+      "text": "가장 낮은 음표"
+    },
+    {
+      "key": "style.high",
+      "text": "최고음"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "대상 볼륨"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "타겟 팬"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "대상 기기"
+    },
+    {
+      "key": "style.transition",
+      "text": "전환"
+    },
+    {
+      "key": "style.next_section",
+      "text": "다음 섹션"
+    },
+    {
+      "key": "style.grid",
+      "text": "그리드"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "테스트코드"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "노트 벨로시티"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "옥타브 레지스터"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "반음계 0~11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "그리드 변경"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "고조파 역할"
+    },
+    {
+      "key": "style.part_active",
+      "text": "부품 활성화됨"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "명시적으로 반음계 허용"
+    },
+    {
+      "key": "style.listen",
+      "text": "오디션"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "스타일 템포 적용"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "자동(메인/엔드)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "섹션 반복"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "키보드 > 스타일 편집기"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "스타일 형식"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "바"
+    },
+    {
+      "key": "export.metadata",
+      "text": "메타데이터 편집…"
+    },
+    {
+      "key": "export.cover",
+      "text": "표지 선택…"
+    },
+    {
+      "key": "export.start",
+      "text": "오디오 내보내기…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "내보내기 취소"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "거의 실시간으로 렌더링(플러그인 호환성)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "프로젝트 음소거/솔로 적용"
+    },
+    {
+      "key": "export.dry",
+      "text": "건식: 악기/클립, 트랙 없음 또는 마스터 처리"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "트랙 삽입, 믹서 및 자동화; 마스터 없음(기본값)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "스템별 트랙 및 마스터 처리"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "앨범 아티스트"
+    },
+    {
+      "key": "metadata.date",
+      "text": "날짜/연도"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "트랙 번호"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "디스크 번호"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "표지 선택…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "커버 제거"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "마커 목록"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "선택 = 지역"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "내 악기 사전 설정"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "모두 완전히 재검색"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "즐겨찾기만"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "악기로"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "플러그인 활성화됨"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "스캔 기본 + 저장된 폴더"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "폴더…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "스캔 경로"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "항목 재검색"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "즐겨찾기"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "로드/할당"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "편집기 열기"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "상태 저장"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – 노래 정보"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – 오디오 내보내기"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – 오디오 장치"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – 시스템 진단"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "이름 바꾸기"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "트랙 삭제"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "복사"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "클립 삭제"
+    },
+    {
+      "key": "arranger.input",
+      "text": "오디오 입력"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "트랙 이름"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "암미디"
+    },
+    {
+      "key": "piano.channel",
+      "text": "채널"
+    },
+    {
+      "key": "piano.snap",
+      "text": "스냅"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "퀀트."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "클립 + 바"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "컨트롤러 레인"
+    },
+    {
+      "key": "piano.title",
+      "text": "피아노 롤 – MIDI Note Editor"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "붙여넣기"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "삭제"
+    },
+    {
+      "key": "style.double",
+      "text": "더블 패턴"
+    },
+    {
+      "key": "style.quantize",
+      "text": "퀀타이즈"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "드럼 매핑 설정"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "드럼 레인 표시"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "MIDI 클립 가져오기"
+    },
+    {
+      "key": "style.source_note",
+      "text": "소스 노트(GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "드럼 VSTi의 대상 노트, -1 = 꺼짐"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "재생"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "녹음"
+    },
+    {
+      "key": "transport.meter",
+      "text": "미터"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "플러그인 자동화"
+    },
+    {
+      "key": "automation.values",
+      "text": "값 설정"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "모든 유형"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "악기"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "효과"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "이 채널에는 플러그인이 없습니다"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "매개변수 선택"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "플러그인 찾기: 이름/공급업체/카테고리"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "사용자 정의 VST3 폴더 또는 단일 .vst3 파일"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "서명 확인"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "캐시 사용"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "건너뛰었습니다."
+    },
+    {
+      "key": "plugins.validate",
+      "text": "플러그인 확인"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "레지스트리 저장"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "스캔 완료 확인"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "완료됨"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "취소됨"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "준비"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 준비요청"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 격리된 프리플라이트"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 초기화 대기 중"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 플러그인 생성 및 초기화"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 오디오 그래프에 추가"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "완료됨: 오디오 그래프 게시됨"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "초기화 창(동기)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "창 준비"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "창 초기화 실패"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "창 초기화가 취소되었습니다."
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "코드 범위 낮음"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "코드 범위 높음"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI 채널(0=모두)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "반주 음량"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "송템포"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – 악기 / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW 스타일 편집기"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "OpenDAW 노래 저장"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "OpenDAW 노래 열기"
+    },
+    {
+      "key": "export.headings",
+      "text": "범위/내보내기 범위"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "슬롯 이름"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "식별자(메타데이터)"
+    },
+    {
+      "key": "error.none",
+      "text": "알았어"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "템포는 20~400BPM 사이여야 합니다."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "배치당 명령은 최대 64개입니다."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "결과 버퍼가 너무 작습니다."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "이름: 1–128 UTF-8 바이트, 제어 문자 없음."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "미터: 분자 1–32; 분모 1, 2, 4, 8, 16 또는 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "트랙 유형을 알 수 없습니다."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "트랙을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "클립을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI 클립에는 MIDI 트랙이 필요합니다."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "음악적 위치가 잘못되었습니다."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "클립 길이는 양수여야 하며 타임라인에 맞아야 합니다."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "프로젝트 크기 제한을 초과했습니다."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "더 이상 사용할 수 있는 개체 ID가 없습니다."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "실행취소할 항목이 없습니다."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "다시 실행할 작업이 없습니다."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "잘못된 페이지: 1~128개 항목; 오프셋이 유효해야 합니다."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "노래가 변경되었습니다. 새로고침하고 다시 시도하세요."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "프로젝트 파일을 읽거나 쓸 수 없습니다."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "형식이 잘못되었거나 일관성이 없는 OpenDAW 프로젝트입니다."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "지원되지 않는 프로젝트 형식 버전입니다."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "메모리가 부족합니다. 명령이 적용되지 않았습니다."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "명령이 예기치 않게 실패했습니다."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "볼륨: 0–2, 팬: -1–1, 음소거/솔로: 0 또는 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "잘못된 자동화 매개변수, 시간 또는 값입니다."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "이 틱에 자동화 포인트가 이미 존재합니다."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "자동화 포인트를 찾을 수 없습니다."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "효과 메타데이터 슬롯을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "잘못된 메모: 피치, 시간, 길이, 속도 및 채널을 확인하세요."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "이 클립에는 메모가 없습니다."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "배치에서 메모 ID가 두 번 이상 발생합니다."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "양자화 그리드가 유효한 범위를 벗어났습니다."
+    },
+    {
+      "key": "error.busy",
+      "text": "오디오 작업 대기열이 꽉 찼습니다."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "오디오 가져오기에는 오디오 트랙이 필요합니다."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "오디오 파일을 디코딩할 수 없습니다."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "오디오 장치 서비스를 사용할 수 없습니다."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "잘못된 MIDI 이벤트입니다."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI 이벤트를 찾을 수 없습니다."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "일괄적으로 MIDI 이벤트 ID가 중복되었습니다."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "템포 또는 미터 맵이 잘못되었습니다."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "MIDI 파일이 손상되었습니다."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "지원되지 않는 MIDI 파일 변형입니다."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "대상 PPQ는 메모 길이를 0으로 반올림합니다."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "패턴을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "그룹을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "사운드 슬롯을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "패턴 인스턴스를 찾을 수 없습니다."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "패턴/사운드가 여전히 참조됩니다. 먼저 참조를 제거하세요."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "잘못된 패턴 구성 또는 사운드 할당입니다."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "원자 배치의 중복 단계입니다."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont 참조를 찾을 수 없습니다."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont를 사용 중입니다. 사인 폴백을 사용하여 명시적으로 언로드합니다."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "기기 또는 사전 설정이 잘못되었습니다."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "장면을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "잘못된 장면, 트랙 할당 또는 양자화."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "실행 거부됨: 대기열이 가득 찼거나 버전이 오래되었습니다."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "VST3 설명 또는 할당이 잘못되었습니다."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "플러그인 슬롯을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "모노/스테레오 메인 버스만 지원됩니다."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "플러그인 매개변수에는 안정적인 ID와 0에서 1 사이의 값이 필요합니다."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "플러그인이 없거나 준비되지 않았거나 호스트를 사용할 수 없습니다."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "플러그인 상태가 너무 크거나 손상되었습니다."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "유효하지 않거나 지원되지 않는 SF2/SF3 파일입니다. 기존 악기는 그대로 유지됩니다."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont가 2GiB에서 1바이트를 뺀 크기를 초과합니다. 여러 개의 작은 은행을 사용하십시오."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "잘못된 사전 설정 ID입니다."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "기기 사전 설정을 찾을 수 없습니다."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "작업이 취소되었습니다."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 클래스 ID가 일치하지 않습니다."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "샘플러 사전 설정이 손상되었거나 유효하지 않습니다."
+    },
+    {
+      "key": "error.unknown",
+      "text": "알 수 없는 오류입니다."
+    },
+    {
+      "key": "style.library_search",
+      "text": "스타일 라이브러리 찾아보기"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "MIDI 클립 없음"
+    },
+    {
+      "key": "style.chord",
+      "text": "코드"
+    },
+    {
+      "key": "menu.tools",
+      "text": "도구"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "오디오 & 미디 분석기…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "오디오 및 MIDI 분석기 / 측정 및 음악적 결과"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "오디오 분석"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "MIDI 분석"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "둘 다 분석"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "오디오 파일…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON 보고서…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "마스터 믹스 포함"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "줄기별 마스터 효과"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "모노포닉 피치 추정"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "음표 범위 설정"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "전곡 : 트랙 + 마스터"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "마스터믹스만"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "외부 오디오 파일"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "자동으로 키 예측"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "마이너"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "전공"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "양자화된 타이밍"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "휴먼 타이밍"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "자유시간"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "타이밍 허용 오차(틱)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "미디 로우/하이"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "모든 카테고리"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "레벨"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "주파수"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "하모니"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "기기 문제"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "힌트"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "레벨 기록"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "음량 기록"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "주파수 스펙트럼"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "스테레오 밸런스"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "트랙 선택: Ctrl/Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "준비되었습니다. 분석 범위와 옵션을 선택하세요."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "안정적으로 측정할 수 없음"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "분석은 음표, 악기, 자동화 또는 믹스 매개변수를 변경하지 않습니다. 음악적 발견은 불확실한 제안입니다."
+    },
+    {
+      "key": "fx.add",
+      "text": "FX 추가"
+    },
+    {
+      "key": "fx.replace",
+      "text": "FX 교체"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "적용"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "새로고침"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "소형/확장형"
+    },
+    {
+      "key": "common.active",
+      "text": "활성화됨"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "포인트 삭제"
+    },
+    {
+      "key": "dj.mode",
+      "text": "디제이"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "분석하다"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "BPM 분석 중…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "수동으로 BPM 수정"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM이 수동으로 설정됨"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "BPM을 절반으로 줄였습니다."
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "더블 BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "템포"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "템포/피치 모드"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "속도 + 피치"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "피치 유지"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "템포마스터"
+    },
+    {
+      "key": "dj.sync",
+      "text": "동기화"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "비트 위상 정렬 중…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "여기"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "핫큐"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "핫큐 {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "루프"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "루프 길이(비트)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "종료"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "퀀타이즈"
+    },
+    {
+      "key": "dj.colour",
+      "text": "색상"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "핫큐 이름 바꾸기"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "추정치 : {bpm} BPM · 품질 {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "불확실함: {bpm} BPM · 품질 {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "신뢰할 수 있는 BPM이 없습니다. 수동으로 분석하거나 입력하세요."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed는 템포와 피치를 변경합니다. 피치 변경 템포를 유지하면서 피치를 최대한 안정적으로 유지합니다(75~150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ 설정을 저장할 수 없습니다. DJ 폴더에 대한 쓰기 권한을 확인하세요."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "템포/하프/더블 후보: {values} BPM. 품질은 주기성을 측정하며 음악적으로 정확한 템포를 보장하지 않습니다."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "피치 유지: 템포 75~150%, 출력 8~192kHz. BPM과 데크 값을 확인하세요."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "이 데크는 선택된 템포 마스터의 BPM과 비트 위상을 따릅니다. 올바른 상수 비트그리드가 필요합니다."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "비트그리드를 10ms 빠르게 이동"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "beatgrid를 10ms 뒤로 이동"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "현재 데크 위치를 첫 번째 비트로 설정"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "첫 번째 비트: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "현재 위치에 핫 큐를 설정하려면 클릭하세요. 큐 메뉴를 보려면 마우스 오른쪽 버튼을 클릭하세요."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "큐를 재생하려면 클릭하세요. 마우스 오른쪽 버튼을 클릭하면 설정, 삭제, 이름 변경, 색상 지정이 가능합니다."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "여기에 큐를 설정하세요"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "현재 데크 위치에서 루프 시작 설정"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "루프 종료 설정 및 루프 활성화"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "현재 데크 값으로는 이 작업을 사용할 수 없습니다."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "데크 상태가 변경되었습니다. 작업을 다시 엽니다."
+    },
+    {
+      "key": "dj.deck",
+      "text": "데크 {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "트랙 로드…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "데크 {deck}에 오디오 로드"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "WAV, FLAC 또는 MP3 파일 로드"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "트랙이 로드되지 않았습니다."
+    },
+    {
+      "key": "dj.pause",
+      "text": "일시정지"
+    },
+    {
+      "key": "dj.gain",
+      "text": "게인"
+    },
+    {
+      "key": "dj.low",
+      "text": "낮음"
+    },
+    {
+      "key": "dj.mid",
+      "text": "미드"
+    },
+    {
+      "key": "dj.high",
+      "text": "높음"
+    },
+    {
+      "key": "dj.kill",
+      "text": "죽여라"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "시간창"
+    },
+    {
+      "key": "dj.overview",
+      "text": "파형 개요"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "스크롤링 파형"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "백그라운드에서 파형을 계산하는 중…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "아직 파형을 사용할 수 없습니다."
+    },
+    {
+      "key": "dj.loading",
+      "text": "트랙 준비 중…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "오디오 파일을 로드하거나 디코딩할 수 없습니다."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "버퍼 언더런이 감지되었습니다. 오디오 성능을 확인하세요."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "크로스페이더 A ← B"
+    },
+    {
+      "key": "dj.master",
+      "text": "마스터 볼륨"
+    },
+    {
+      "key": "dj.curve",
+      "text": "크로스페이더 커브"
+    },
+    {
+      "key": "dj.linear",
+      "text": "선형"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "동등한 전력"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} 출력(DJ 마스터 + 미리듣기)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "오디오 준비 중…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "DAW로 돌아가기"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "2개의 독립된 데크. DAW 플레이헤드는 변경되지 않습니다. 검색할 파형을 클릭하세요."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "DJ 모드로 들어가기 전에 DAW 녹음을 중지하십시오."
+    },
+    {
+      "key": "dj.library",
+      "text": "뮤직 라이브러리"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "폴더 추가…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "데크 A에 로드"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "데크 B에 로드"
+    },
+    {
+      "key": "dj.duration",
+      "text": "기간"
+    },
+    {
+      "key": "dj.key",
+      "text": "키(태그 *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "스캔 중 · {count} 트랙"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} 트랙 · * 확인되지 않은 태그"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} 트랙 · 불완전한 인덱스"
+    },
+    {
+      "key": "dj.filter",
+      "text": "필터"
+    },
+    {
+      "key": "dj.delay",
+      "text": "지연"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "리버브"
+    },
+    {
+      "key": "dj.fx",
+      "text": "덱효과"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "효과 체인을 변경하려면 두 데크를 모두 일시 중지하세요."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "효과를 사용할 수 없습니다. 할당 및 대기 시간을 확인하세요."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "효과 준비 중…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "레이턴시 보상: {frames} 샘플 · 효과당 최대 64개의 컨트롤"
+    },
+    {
+      "key": "dj.routing",
+      "text": "출력 / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "마스터 출력"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "헤드폰 출력"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "사용할 수 없음"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "모든 MIDI 채널"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 비활성화"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "역방향"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "사용 가능한 고유한 스테레오 쌍을 선택합니다."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "오디오 장치 시작: 설정 → 오디오."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "독립 큐에는 최소 4개의 활성 출력이 필요합니다."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "사용할 수 없는 마스터 쌍: 첫 번째 쌍을 사용합니다."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "마스터와 큐는 별도의 출력을 사용합니다."
+    },
+    {
+      "key": "dj.phones",
+      "text": "헤드폰"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "미리듣기"
+    },
+    {
+      "key": "dj.cue",
+      "text": "큐"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "아웃"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ 세션"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "레코드 믹스…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "믹스 내보내기…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "녹음 : {seconds} s · {frames} 샘플 작성"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "파일작업 : {percent}%"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ 파일 작업에 실패했습니다. 경로, 권한 및 일시 중지된 데크를 확인하세요."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "저장되지 않은 DJ 설정을 취소하고 선택한 세션을 로드하시겠습니까?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "저장하거나 로드하려면 두 데크를 모두 일시 중지하세요."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "컷오프"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "고역 통과(0 = 저역 통과)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "웨트믹스"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "지연시간"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "피드백"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "방 크기"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "댐핑"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "오디오…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "오류로 인해 녹화가 종료되었습니다. WAV와 오디오 장치를 확인하세요."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ 세션에 저장되지 않은 설정이 있습니다. 삭제하고 닫으시겠습니까?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "삭제 및 닫기"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "창 크기 조정(화살표 키)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ 레이아웃"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "성능"
+    },
+    {
+      "key": "dj4.library",
+      "text": "라이브러리"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "믹스"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "클리핑"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "헤드룸"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "재생목록"
+    },
+    {
+      "key": "dj4.year",
+      "text": "연도"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "평가"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "코멘트"
+    },
+    {
+      "key": "dj4.path",
+      "text": "파일 경로"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "분석 상태"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "분석 필터"
+    },
+    {
+      "key": "dj4.all",
+      "text": "모든 트랙"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "분석됨"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "불확실함/보류 중"
+    },
+    {
+      "key": "dj4.new",
+      "text": "새 재생목록"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "중복"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "오토믹스"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "준비"
+    },
+    {
+      "key": "dj4.history",
+      "text": "연혁"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "트랙 컬렉션"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "추가…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "위로 이동"
+    },
+    {
+      "key": "dj4.down",
+      "text": "아래로 이동"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – 복사"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "편집 내용을 적용할 수 없습니다."
+    },
+    {
+      "key": "dj4.start",
+      "text": "오토믹스 시작"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "자동믹스 중지"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "이력서"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "다음 건너뛰기"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "인수"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "전환 프로필"
+    },
+    {
+      "key": "dj4.length",
+      "text": "전환 길이"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "단순 페이드"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "비트매치"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "아웃트로 → 인트로"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "루프 전환"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "에너지 전환"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} 비트"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "초"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "템포 맞추기"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "매치에너지"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "독립 믹스 미리보기를 사용할 수 없습니다."
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "자동믹스 꺼짐"
+    },
+    {
+      "key": "dj4.running",
+      "text": "재생 중"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "다음 트랙을 미리 로드하는 중"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "전환 준비 완료"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "전환 중"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "자동믹스가 일시중지되었습니다."
+    },
+    {
+      "key": "dj4.complete",
+      "text": "재생목록 완료"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix에 주의가 필요합니다."
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "현재: {current} / 다음: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "{point} s / {seconds} s / 신뢰도 {confidence}% / {progress}%에서 혼합"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "안전한 표준 페이드"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "수동 제어가 우선순위입니다."
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "데크를 수동으로 점유함"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "첫 번째 활성 필터 인서트의 컷오프; FX에 필터 추가"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "백4비트"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "4비트 앞으로"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "다음 재생"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "신뢰할 수 있는 오디오 분석 불가"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "불확실한 비트그리드"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "템포 차이가 너무 큼"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "쇼트 트랙 또는 믹스 포인트에 이미 도달했습니다."
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "동기화, 루프 또는 스트레치가 안전하게 준비되지 않았습니다."
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "트랙이 종료되었습니다."
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM 차이 {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "오토믹스 헤드룸"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "편곡자"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "믹서"
+    },
+    {
+      "key": "view.combined",
+      "text": "편곡가 + 믹서"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "채널 폭"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "보기 활성; 기본 설정을 저장할 수 없습니다."
+    },
+    {
+      "key": "piano.audition",
+      "text": "오디션"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "오디션 활동…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "오디션 속도"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "행 높이를 참고하세요. Alt + 마우스 휠"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "생성 중"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "이동 중"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "선택 시"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "오디션 불가: 오디오 및 악기를 확인하세요."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "오디션: 서스테인을 먼저 해제하세요."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "오디션: 이 음표는 이미 재생 중입니다."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "오디션: 음소거/솔로로 음소거된 트랙입니다."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont 편집기"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "사운드폰트 편집기…"
+    },
+    {
+      "key": "sf.export",
+      "text": "SF2 내보내기..."
+    },
+    {
+      "key": "sf.inspect",
+      "text": "SF2를 검사하다…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "편집으로 돌아가기"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "미리보기 준비"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI에서 SoundFont로 미리보기"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "계측기 및 구역"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "사전 설정"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2 검사"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "악기"
+    },
+    {
+      "key": "sf.sample",
+      "text": "샘플"
+    },
+    {
+      "key": "sf.preset",
+      "text": "프리셋"
+    },
+    {
+      "key": "sf.bank",
+      "text": "뱅크(0~128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI 프로그램(0~127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "루트키(MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "튜닝(반음)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "미세 조정(센트)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "게인(dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "샘플 시작"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "샘플 종료"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "루프 시작"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "루프 종료"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "지연(ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "공격(ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "보류(ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "감쇠(ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "서스테인 감쇠(dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "릴리스(ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "루프 모드"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "연속"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "키 릴리즈까지"
+    },
+    {
+      "key": "sf.generators",
+      "text": "추가 SF2 생성기(번호=값; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "기본 단위의 SF2 매개변수(예: 필터 8=12000; 공명 9=40. 유효하지 않거나 중복된 항목은 거부됩니다."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "잘못된 생성기: 숫자=값;을 사용하십시오."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "샘플 가져오기…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "사용 가능한 샘플이 없습니다."
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM 내장; 원본은 변경되지 않습니다."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Ctrl 키를 누른 채 클릭하고 적용하여 여러 기기를 선택합니다. MIDI 프로그램은 0부터 시작합니다. 뱅크 128은 GM 타악기 뱅크입니다. 각 프리셋에는 고유한 뱅크/프로그램 쌍이 필요합니다."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-클릭: 이 사전 설정에 대해 여러 악기를 선택합니다."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "SoundFont 편집 프로젝트에 저장되지 않은 변경 사항이 있습니다."
+    },
+    {
+      "key": "sf.discard",
+      "text": "변경 사항 취소"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "그동안 편집자가 바뀌었습니다. 다시 시도해 주세요."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2 검사: 읽기 전용"
+    },
+    {
+      "key": "sf.working",
+      "text": "SoundFont 준비 중…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont 미리보기 준비됨"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont 편집 프로젝트"
+    },
+    {
+      "key": "sf.error",
+      "text": "공지사항"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "SoundFont 편집 프로젝트가 저장되지 않았습니다. SoundFont 편집기로 돌아가서 저장하려면 취소하세요. 닫을 때 변경 사항을 취소하세요."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "삭제 및 닫기"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "이 출력 파일이 존재합니다. 명시적으로 교체하시겠습니까?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "사용하지 않은 샘플 제거"
+    },
+    {
+      "key": "parts.add",
+      "text": "부품 추가"
+    },
+    {
+      "key": "parts.up",
+      "text": "위로 이동"
+    },
+    {
+      "key": "parts.down",
+      "text": "아래로 이동"
+    },
+    {
+      "key": "parts.name",
+      "text": "반주 파트명"
+    },
+    {
+      "key": "parts.role",
+      "text": "화성 및 조옮김 역할"
+    },
+    {
+      "key": "parts.drums",
+      "text": "드럼/퍼커션"
+    },
+    {
+      "key": "parts.bass",
+      "text": "베이스"
+    },
+    {
+      "key": "parts.chord",
+      "text": "코드 반주"
+    },
+    {
+      "key": "parts.pad",
+      "text": "패드/서스테인"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "프레이즈 / 아르페지오"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "멜로디 반주"
+    },
+    {
+      "key": "parts.applied",
+      "text": "부품변경이 적용되었습니다."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · 샘플 피크 / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "게인 후, EQ 및 FX, 페이더 전. RMS: 300ms. 피크 홀드: 1.5초 빨간색: 과부하. 홀드 및 클립을 재설정하려면 클릭하세요."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "재생목록 열기…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "재생목록 저장"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "재생목록을 다른 이름으로 저장…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "재생목록을 대기열로 사용"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "재생목록 시작"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "새로운 Automix 대기열에 선택된 전체 재생 목록을 복사합니다. 재생목록이 보존됩니다."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "전체 재생 목록을 대기열에 복사하고 Automix를 시작합니다. 최소 2개의 타이틀, 활성 오디오 장치 및 사용 가능한 데크가 필요합니다."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Automix 대기열을 시작합니다. 먼저 \"재생 목록을 대기열로 사용\"을 사용하여 재생 목록을 복사하세요."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix를 시작할 수 없습니다. 대기열이 비어 있습니다. 재생목록을 복사하거나 제목을 추가하세요."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix를 시작할 수 없습니다. 활성화된 오디오 출력 장치가 없습니다. 오디오 엔진을 시작합니다."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix를 시작할 수 없습니다. 먼저 DJ 모드를 활성화하십시오."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix를 아직 시작할 수 없습니다. 데크 효과를 준비 중입니다. 잠시 기다렸다가 다시 시도해 보세요."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix가 이미 실행 중입니다. 새로운 달리기를 시작하기 전에 멈추십시오."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix를 닫는 중입니다. 지금은 새 실행을 시작할 수 없습니다."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "데크가 아직 로드 중입니다. 준비가 완료될 때까지 기다리십시오."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "필수 파일 폴더가 승인되지 않았습니다. 접근 권한을 확인하세요."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "타이틀을 로드할 수 없습니다. 경로, 가용성 및 오디오 형식을 확인하세요."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "대기열이 변경되었습니다. Automix를 중지하고 원하는 순서로 다시 시작합니다."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "오디오 전달이 중단되었습니다. 소스와 오디오 장치를 확인한 후 다시 시작하세요."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "먼저 재생목록을 선택하세요."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "재생 목록 Automix에는 최소 2개의 타이틀이 필요합니다. 제목을 더 추가하세요."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "대기열을 교체하기 전에 실행 중이거나 일시 중지된 Automix를 중지하십시오."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "전체 재생 목록이 순서대로 대기열에 복사되었습니다."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "재생목록이 복사되었습니다. 자동믹스 시작이 요청되었습니다."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "재생목록 파일이 저장되었습니다."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "재생 목록 파일이 열렸습니다. 데크와 재생은 귀하의 통제하에 있습니다."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "재생목록에 파일 경로가 없습니다"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "재생목록 파일 처리 중…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "재생 목록 파일을 읽을 수 없습니다. 경로와 액세스를 확인하세요."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "재생 목록 파일이 잘못되었거나 손상되었습니다. 현재 재생목록이 유지됩니다."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "이 재생 목록 파일 버전은 지원되지 않습니다."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "출력이 존재합니다. 교체를 명시적으로 확인하거나 다른 이름을 선택하세요."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "저장된 파일이 OpenDAW 외부에서 변경되었습니다. 다른 이름으로 다른 이름으로 저장을 사용하세요."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "파일 요청 중에 DJ 데이터가 변경되었습니다. 선택 항목을 확인하고 다시 시도하세요."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "먼저 이 재생 목록에 대해 다른 이름으로 저장을 사용하세요."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "재생 목록 또는 타이틀 제한에 도달했습니다. 재생 목록에는 최대 64개의 타이틀이 포함될 수 있습니다."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "출력 폴더 또는 경로를 사용할 수 없습니다. 쓰기 가능한 기존 폴더를 선택합니다."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "출력은 오디오 소스로 참조되며 덮어쓰이지 않습니다."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "재생 목록 파일 요청이 취소되었습니다."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "요청을 완료할 수 없습니다. 파일 경로와 현재 DJ 상태를 확인하세요."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "대기열: {count} 타이틀"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix가 일시 중지되었습니다. 오디오 출력을 더 이상 사용할 수 없습니다. 장치를 확인하고 다시 시작하십시오."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "현재 소스가 중단되었습니다. 자동믹스가 버퍼링된 다음 타이틀로 페이드됩니다."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "전환을 준비하거나 시작할 수 없습니다. 데크와 타이틀 경계를 확인한 다음 Automix를 다시 시작하세요."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "이 호스트는"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "다른 호스트 추가 | 호스트 LAN IP | 독립적으로 확인된 SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "연결된 호스트 / 네트워크 상태 측정"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "호스트 LAN IP"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "사용자가 독립적으로 확인하는 SHA-256 지문"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "상대방 호스트의 공개 JSON 페어링 카드"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "SHA-256 복사"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "페어링 JSON 복사"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "붙여넣기"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "JSON 붙여넣기"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "페어링 파일 열기…"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "인증서 확인"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "신뢰 호스트…"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "독립적이고 신뢰할 수 있는 채널을 통해 SHA-256을 비교했습니다."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "동일한 전송의 JSON 및 SHA-256은 독립적인 증거가 아닙니다. SHA-256을 다른 호스트에서 직접 비교하거나 별도의 신뢰할 수 있는 채널을 통해 비교하세요. 가져오기는 신뢰를 부여하지 않습니다."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "인증서가 확인되었습니다. 독립적인 SHA-256 비교를 확인한 다음 호스트를 신뢰하십시오."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "페어링 데이터가 12,288 UTF-8 바이트 제한을 초과했습니다."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON이 잘못되었습니다. 공개 UTF-8 페어링 카드를 선택합니다."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "지원되지 않는 페어링 형식 버전입니다."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "호스트 역할이 잘못되었습니다. 마스터에는 작업자 데이터가 필요합니다. 작업자에게는 마스터 데이터가 필요합니다."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "공개 페어링 필드와 공개 인증서만 허용됩니다. 개인 키나 알 수 없는 필드를 가져오지 마세요."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "인증서, 노드 ID 또는 SHA-256이 유효하지 않거나 일치하지 않습니다. 다른 호스트에 공개 페어링 카드를 다시 복사하세요."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "먼저 독립적인 SHA-256 비교를 명시적으로 확인합니다."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "독립적으로 확인된 SHA-256이 인증서와 일치하지 않습니다."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "정확한 개인 호스트 LAN IPv4 주소를 입력하세요."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "이 노드 ID는 다른 호스트로 추가할 수 없습니다."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "호스트가 이미 페어링되어 있습니다. IP 주소가 중복되었거나 호스트 제한에 도달했습니다."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "로컬에서 호스트 신뢰 확인"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "신뢰"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "취소"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "페어링 데이터, 역할 또는 권한이 변경되었습니다. 확인하고 다시 확인하세요."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "로컬 확인 후 호스트가 저장되었습니다. 별도로 연결을 활성화하십시오."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "현재 공용 호스트 인증서가 준비되지 않았거나 유효하지 않습니다."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256이 복사되었습니다."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "공개 페어링 JSON이 복사되었습니다."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256은 트리밍 후 정확히 64개의 16진수 문자를 포함해야 합니다."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256을 붙여넣었습니다. 여전히 독립적인 비교가 필요합니다."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "미리보기: {name} | 노드 ID: {id} | 역할: {role} | OS: {os}\nJSON:\n{hash}\n확인되지 않은 주소 제안에서 계산된 인증서 지문: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "읽기 위해 공용 로컬 .json 파일을 열 수 없습니다."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "클립보드가 비어 있거나 사용할 수 없습니다. 다시 시도하거나 페어링 파일을 사용하세요."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "페어링"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "호스트 및 작업"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "선택한 IP를 허용 목록에 추가…"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "로컬에서 정확한 피어 IP 허용"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "직접 연결할 수 있는 개인 IP만 /32로 추가하세요. 이렇게 하면 방화벽 규칙이 변경되지 않으며 호스트가 활성화되지 않습니다."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "이 IP를 허용하세요"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "직접 연결 가능한 사설 LAN IP와 허용 목록의 공간이 필요합니다."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "구성이 변경되었거나 업데이트가 보류 중입니다. 현재 상태를 검토하고 다시 시도하세요."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "변경 사항을 검증하고 원자적으로 적용합니다."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "호스트가 저장되었습니다. IP는 아직 허용되지 않습니다. 호스트 및 작업에서 로컬로 정확한 IP를 허용합니다."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "피어 편집은 다른 TLS 세션을 보존합니다. 글로벌 네트워크 편집으로 인해 세션이 다시 시작될 수 있습니다."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "허용 목록 또는 직접 LAN 경로에 의해 차단된 IP"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "연결되어 있고 호환 가능한 작업자를 선택하세요."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "페어링 파일 저장…"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "공개 페어링 파일이 저장되었습니다: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "페어링 파일을 안전하게 저장할 수 없습니다. 쓰기 가능한 폴더와 .json 파일을 선택하세요. 기존 파일에는 덮어쓰기 확인이 필요합니다."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "페어링 파일을 교체하시겠습니까?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "\"{name}\" 파일이 이미 존재합니다. 현재 공용 페어링 카드로 교체하시겠습니까?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "교체"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "확인된 호스트 역할 또는 공개 페어링 카드가 변경되었습니다. 저장 대화 상자를 다시 엽니다."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ 클러스터"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "클러스터 호스트 트랙"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "작업자 선택"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "자동 선택"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "로컬로 실행"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "작업자"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "연결됨"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "오프라인"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "작업자를 사용할 수 없습니다. 저장된 할당은 보존됩니다. 다른 작업자를 선택하거나 로컬에서 명시적으로 실행하세요."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "오프라인 소스파일 분석"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "소스 파일을 로컬에서 분석"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "저장된 프로젝트를 오프라인으로 렌더링…"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "작업상태"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "호스트 및 작업 열기"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "오프라인 작업을 위한 클러스터 호스트 선택…"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "호스트 할당 없음 - 로컬"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "아직 오프라인 작업이 없습니다. 모든 작업을 검사하려면 마우스 오른쪽 버튼을 클릭하세요."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "오류"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "닫기"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "오프라인 작업은 로컬 마스터 또는 독립 실행형 모드에서만 제출할 수 있습니다."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "호스트 트랙이 더 이상 현재 프로젝트에 속하지 않습니다."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 작업이 거부되었습니다. 작업자, 역할, 리소스 또는 대기열을 확인하세요."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 결과가 검증되었습니다. 분석에는 전체 소스 파일이 포함됩니다. 클립과 원본은 변경되지 않습니다."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "기록 결과: 제출 이후 클립이 변경되거나 제거되었습니다. 자동 적용이 되지 않습니다."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "대기 중"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "준비 중"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "전송 중"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "달리기"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "완료됨"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "실패"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "취소됨"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "작업자 분실"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "보류 중인 기능"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "인증됨"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "동기화 준비 완료"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "컴퓨팅 비호환"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "클러스터 마스터 트랙"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "워커 마스터 트랙"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "호스트 서브믹스"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "연결을 위한 호스트 마스터 트랙 제공"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "제공되는 호스트 마스터 트랙을 연결합니다..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "마스터 매개변수를 사용하십시오. 이전 상태를 로컬로 유지합니다."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "새 작업자 마스터 트랙 생성"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "매개변수 연결 해제(데이터 유지)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "개방형 자동화 레인"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "하위 트랙 축소"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "트랙 색상"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "공유 레벨: 0dB = 1; 게인은 작업자 서브믹스에 적용됩니다."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "볼륨 및 자동화 동기화"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "동기화 중"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "동기화 충돌 - 로컬 초안이 유지됨"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "작업자 연결 끊김 – 데이터 유지"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "매개변수 링크가 비활성화되었습니다."
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "작업자를 사용할 수 없거나 이 링크를 지원하지 않습니다."
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "연결된 피어가 필요한 라이브/렌더링 기능을 지원하지 않습니다."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "이 트랙 바인딩은 아직 확인되지 않았습니다. 기존 바인딩이 동기화되고 있습니다. 작업자에 대한 새로운 바인딩을 수락해야 합니다."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "마스터와 작업자는 서로 다른 오디오 엔진 개정판을 사용합니다. 두 컴퓨터 모두에서 동일한 릴리스 빌드를 시작합니다."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "바인딩이 유효하지만 작업자 오디오 처리를 시작할 수 없습니다. 작업자 플러그인과 오디오 소스를 확인한 후 Live를 다시 시작하세요."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "링크가 변경되었습니다 - 다시 선택하세요"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "로컬 제어 제스처 활성화 – 동기화 대기"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "잘못된 매개변수 링크가 거부되었습니다."
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "저장된 호스트 ID가 일치하지 않습니다."
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "이 호스트 역할에는 사용할 수 없습니다."
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "동시 호스트 링크 제한에 도달했습니다."
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "충돌을 유지할 수 없음 - 덮어쓰기가 차단됨"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "버전 제한에 도달했습니다 – 새 링크를 생성하세요"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "아직 라이브 모드를 사용할 수 없습니다."
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "렌더 모드 / 오프라인"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "오래된 렌더링"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "결합된 MIDI/오디오 트랙"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "더블클릭: 점 · 드래그: 시간/값 · Shift-드래그: 범위 · Ctrl/Cmd+C/X/V: 복사/잘라내기/붙여넣기"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "꺼짐"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "라이브"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "렌더"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "클러스터 재생"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – 두 번 클릭하면 피아노 롤이 열립니다."
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "오디오"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "오래된 렌더링"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "{progress}% 렌더링 중"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "라이브 버퍼 {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "이 연결에서는 아직 클러스터 재생을 사용할 수 없습니다."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "처리 실패 - 기존 오디오가 유지됩니다."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "인증서의 원격 호스트-LAN-IP / SHA-256(독립적인 증명 아님)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "인증서에서 계산된 SHA-256 지문"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "내보내기 전에 현재 IPv4 주소로 사용 가능한 물리적 LAN 인터페이스를 선택하십시오."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "로컬 물리적 LAN 인터페이스를 통해 이 피어 IP에 대한 직접 경로가 존재하지 않습니다. 피어 IP와 로컬 네트워크를 확인하세요."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "기존 Peer-IP/CIDR 항목이 잘못되었습니다. 가져오기 전에 수정하세요. 기존 항목은 유지됩니다."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Peer-IP/CIDR 목록이 가득 찼습니다. 필수 /32 제안은 추가할 수 없습니다. 기존 항목은 유지됩니다."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI/MCP - 이 앱 세션에 권한이 적용됩니다."
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "삭제/폐기/덮어쓰기 허용"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "폴더 추가..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "프로젝트는 저장된 악기/플러그인을 로드할 수 있습니다. 새 파일 대상은 선택한 폴더 내에 있어야 합니다. 쉘 명령이 없습니다."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "저장되지 않은 프로젝트 삭제 및 기존 파일 덮어쓰기를 포함한 파괴적인 MCP 작업에 대한 권한입니다."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "외부 프로젝트 및 MIDI 파일 액세스를 위한 폴더 승인"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "로컬 Unix 소켓은 이 사용자만 수신합니다."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "로컬 명명된 파이프가 이 Windows 사용자를 수신합니다."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI 클라이언트가 MCP 서버를 시작합니다. 영구 프로세스 모니터가 없습니다.\nClients = 요청된 라이브 연결이 아닌 최근 활성 로컬 서버 인스턴스입니다.\n권한 변경으로 인해 쓰기 임대 및 이전 요청 시대가 취소됩니다."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "피드백"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "선택한 호스트의 인스턴스 | 매개변수, 자동화 및 상태 사전 설정"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "상태 사전 설정 이름"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "대상 호스트에서 기본 플러그인 창을 엽니다. 원격 이미지/입력에는 명시적인 권한이 필요합니다. 지원되지 않는 렌더러에는 매개변수 컨트롤을 사용하세요."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "호스트/노래 개정판이 오래되었습니다. 피드백을 새로 고칩니다."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| 매개변수 컨트롤은 계속 사용할 수 있습니다."
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "원격 개정이 변경되었습니다. 초안은 여기에 보관됩니다. 다시 로드하면 명시적으로 삭제됩니다."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "가져오는 동안 호스트가 변경되었습니다. 초안은 유지됩니다. 다시 로드하면 삭제됩니다."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "오프라인 - 읽기 전용"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "호스트/승인 대기 중"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "마스터에서 클러스터 프로젝트 열기"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "열린 클러스터 노래"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "클러스터 노래 닫기"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "저장되지 않은 변경 사항이 있습니다. 다음 프로젝트 참가자는 모두 함께 전환됩니다."
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "변경 사항을 취소하고 계속"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "모든 참가자에 대한 삭제 확인"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "확인 후 자동"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "저장된 할당은 노래에 속합니다. 새로운 커플링을 선택하려면 선택이 필요합니다. 신뢰는 별개로 유지됩니다."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "과제 선택"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "할당 확인"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "선택 중 노래가 변경되었습니다. 커플링을 다시 선택합니다."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "신뢰할 수 있는 호스트에 대해 자동"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "새 플러그인 확인과 함께 자동"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "원격 창 자동 열기"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - 호스트 선택"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "사용 가능한 승인된 클러스터 호스트가 없습니다."
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "프로세스 종료가 확인되지 않았습니다."
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "취소 요청 - 종료 확인"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "검색 및 플러그인 로드는 독립적인 작업입니다."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "이 트랙 아래에 자동화 표시/숨기기"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "선택한 마스터가 자동 바인딩을 생성하도록 허용"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "모든 자동 바인딩 권한을 취소합니다."
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "자동 바인딩이 승인되지 않음: 작업자에서 로컬로 허용"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "읽기 전용"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "각 쓰기 확인"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "클라이언트 세션당 작업 그룹 승인"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "트랙 / 운송"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "미디/클립"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "믹서/자동화"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "악기/플러그인"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "클러스터"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "프로젝트/파일"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "선택한 세션에 대해 확인된 그룹 승인"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "선택한 작업을 한 번만 허용(60초)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "선택한 작업 거부"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP 연결: 읽기 전용"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP 연결: DAW 인증 필요"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| 호스트 변경"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "오프라인: 저장된 바인딩이 유지됩니다."
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "호스트 선택됨: 바인딩 보류 중"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "호스트 선택: 작업자 버스 없음"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "로컬에서 승인된 새로운 자동 바인딩"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "마스터 자동화"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "바인딩 보류 중: 작업자에서 수동으로 수락"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "쓰기 그룹 승인됨"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "쓰기 그룹이 승인되지 않았습니다."
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW 모드:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "호스트에 클러스터 액세스 권한이 부여되지 않았습니다."
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "바인딩 충돌: 작업자에 대한 검토"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "MCP를 통한 전체 제어 허용"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "시작 시 자동으로 연결"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "이전에 승인된 클러스터 바인딩을 자동으로 복원합니다."
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "저장 권한"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "저장된 권한 및 현재 권한을 취소합니다."
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "이 운영 체제 사용자의 확인된 프로그램에는 영구 권한 부여가 적용됩니다. 변경된 프로그램 파일에는 새로운 권한이 필요합니다. 호스트 권한은 TLS ID에 바인딩됩니다."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "페어링된 마스터 또는 워커 선택"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "모든 권한을 활성화하고 먼저 권한 그룹을 선택하세요."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "권한이 지속적으로 저장되었습니다."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "저장되지 않음: 확인된 쓰기 가능 클라이언트 또는 페어링된 호스트를 선택하세요."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "현재 및 저장된 권한이 취소되었습니다. 클러스터 제어 연결이 끊어졌습니다. 자동 연결이 비활성화되었습니다."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "현재 권한이 취소되었습니다. 영구 저장에 실패했습니다. 다시 시작하기 전에 다시 시도하세요."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "프로그램 신원 확인됨"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "세션 권한만 부여"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "저장됨: {clients} 클라이언트, {peers} 호스트"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "연결됨"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "연결이 끊어졌습니다."
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS 신원이 인증되었습니다"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "인증되지 않음"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI/MCP – 세션 부여 및 저장된 권한"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "다시 시작 시 저장된 권한 부여 복원"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "이 앱 세션에만 해당됩니다. 아직 저장된 영구 부여가 없습니다."
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "동기화됨"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "클러스터 바인딩"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "아직 클러스터 바인딩이 없습니다."
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "소유자 확인됨: 게이트웨이 {version}, 권한 그룹 {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "작업자 바인딩을 위해 5개 음악 그룹 모두를 부여합니다. 파일 권한은 별도로 유지됩니다."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "악기 및 SoundFont 편집"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "선택한 클라이언트 또는 호스트에 대해 명시적으로 저장합니다. 교체를 포함하여 카탈로그된 악기 및 사전 설정을 허용합니다. 파일 시스템 경로, 설치 및 삭제는 별도의 보호를 유지합니다."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "이 보기에는 트랙이 없습니다. 오디오 또는 MIDI 트랙을 추가합니다."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "이 작업자에는 확인된 프로젝트 상태의 트랙이 없습니다. 홈에는 마스터 배열이 표시됩니다. 클러스터 호스트 트랙은 별도의 바인딩입니다."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "작업자 상태가 로드 중이거나 확인되지 않았습니다. 위에서 연결 및 권한 상태를 확인하세요."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "작업자 보기: 이 호스트의 프로젝트 상태를 확인했습니다. 홈: 로컬 마스터 배열. 클러스터 호스트 트랙: 마스터에서 확인된 바인딩을 투영합니다."
+    },
+    {
+      "key": "language.search",
+      "text": "이름 또는 로케일로 언어 검색"
+    },
+    {
+      "key": "language.none",
+      "text": "일치하는 언어가 없습니다."
+    },
+    {
+      "key": "language.count",
+      "text": "{count} 설치 언어"
+    },
+    {
+      "key": "language.local",
+      "text": "표시 언어는 원격 보기를 포함하여 이 설치에 로컬입니다."
+    },
+    {
+      "key": "about.title",
+      "text": "OpenDAW 소개"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "분산형 디지털 오디오 워크스테이션"
+    },
+    {
+      "key": "about.version",
+      "text": "제품 버전"
+    },
+    {
+      "key": "about.build",
+      "text": "개발 빌드"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "이 빌드에서는 제공되지 않습니다."
+    },
+    {
+      "key": "about.platform",
+      "text": "플랫폼"
+    },
+    {
+      "key": "about.languages",
+      "text": "사용 가능한 언어"
+    },
+    {
+      "key": "about.features",
+      "text": "만들고, 정리하고, 연결하세요"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "편곡자와 피아노 롤을 사용한 오디오 및 MIDI 제작"
+    },
+    {
+      "key": "about.mixer",
+      "text": "믹서, 트랙 오토메이션, 마스터 오토메이션"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 악기 및 효과; SF2/SF3 사운드폰트"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Windows, Linux 및 macOS 호스트 전반에 걸친 분산 처리"
+    },
+    {
+      "key": "about.remote",
+      "text": "명시적인 대상-호스트 권한을 통한 양방향 원격 제어"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP 인터페이스, 메트로놈, 전송 및 중앙 플레이헤드가 이어집니다."
+    },
+    {
+      "key": "about.license_title",
+      "text": "라이센스 및 승인"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 또는 상업 용어. 구성 요소 라이선스는 전체 프로젝트에 대한 라이선스를 다시 부여하지 않습니다. 번들 라이센스 파일을 참조하십시오."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). 전체 고지 사항은 패키지에 포함되어 있습니다."
+    },
+    {
+      "key": "about.copy",
+      "text": "버전 및 진단 복사"
+    },
+    {
+      "key": "about.copied",
+      "text": "버전 및 진단이 복사되었습니다."
+    },
+    {
+      "key": "about.privacy",
+      "text": "진단에는 빌드, 플랫폼 및 언어 정보만 포함됩니다."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "메트로놈"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "클릭: 대상 호스트"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "클릭: 음소거"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "이 대상 호스트의 오디오 출력에서 클릭을 재생합니다. 네트워크 클릭이나 내보내기가 없습니다. 다른 호스트를 별도로 음소거합니다."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "따라가기 켜짐"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "따라가기 꺼짐"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "따라가기 재개"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "플레이헤드를 중앙에 놓습니다. 수동 탐색 일시 중지가 이어집니다. 여기서 재개하세요."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "템포"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "프로젝트 템포"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "플레이헤드에서 활성화된 템포 맵. 기본 템포가 잠겨 있습니다. MIDI 곡 정보를 참조하세요."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "프로젝트 기본 템포; 활성 템포 맵 없음"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "박자표 분자"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "박자표 분모"
+    },
+    {
+      "key": "transport.loop",
+      "text": "루프"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "루프 활성화 또는 비활성화"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = 위치"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = 위치"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT 및 탐색은 960 PPQ와 함께 Bar:Beat:Tick을 사용합니다."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "초"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "마디:비트:틱"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "시간 표시 형식"
+    },
+    {
+      "key": "transport.playing",
+      "text": "재생 중"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "중지됨"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "오디오 엔진이 닫혔습니다."
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "동기화됨"
+    },
+    {
+      "key": "transport.pending",
+      "text": "명령 보류 중"
+    },
+    {
+      "key": "transport.offline",
+      "text": "오프라인"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "충돌"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "재동기화 중"
+    },
+    {
+      "key": "remote.reload",
+      "text": "새로고침"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "편곡"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "악기"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "이 원격 보기는 읽기 전용입니다."
+    },
+    {
+      "key": "menu.language",
+      "text": "언어"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "모든 언어 검색…"
+    },
+    {
+      "key": "view.groups",
+      "text": "그룹"
+    },
+    {
+      "key": "view.session",
+      "text": "세션/장면"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "서브믹스 그룹 생성"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI/오디오 신호 진단"
+    },
+    {
+      "key": "signal.scope",
+      "text": "오프라인 복사본입니다. MIDI 데이터와 악기 할당은 변경되지 않습니다."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "읽기 전용|음악 편집|프로덕션|사용자 지정"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "승인된 폴더에 새 파일 만들기"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "기존 프로젝트 파일 덮어쓰기"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "선택한 클라이언트 권한 취소"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI 입력|악기 로드됨|유효한 프리셋|MIDI 처리됨|악기 오디오|믹서 오디오|마스터 오디오|오디오 장치"
+    },
+    {
+      "key": "help.manual",
+      "text": "사용자 설명서"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "사용자 설명서를 찾을 수 없습니다.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "기본 뷰어로 설명서를 열 수 없습니다.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "독일어 설명서가 없어 영어 설명서를 열었습니다.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "MCP 세션 유휴 시간 제한(분)"
+    }
+  ]
+}

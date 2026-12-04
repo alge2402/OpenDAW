@@ -1,0 +1,145 @@
+# key|en-US|de-DE
+language.search|Search languages by name or locale|Sprachen nach Name oder Kennung suchen
+language.none|No matching language|Keine passende Sprache
+language.count|{count} installed languages|{count} installierte Sprachen
+language.local|Display language is local to this installation, including remote views.|Die Anzeigesprache gilt lokal für diese Installation, auch in Remote-Ansichten.
+about.title|About OpenDAW|Über OpenDAW
+about.subtitle|Distributed Digital Audio Workstation|Verteilte digitale Audio-Workstation
+about.version|Product version|Produktversion
+about.build|Development build|Entwicklungsbuild
+about.build_unspecified|Not supplied by this build|In diesem Build nicht angegeben
+about.platform|Platform|Plattform
+about.languages|Available languages|Verfügbare Sprachen
+about.features|Create, arrange and connect|Produzieren, arrangieren und verbinden
+about.audio_midi|Audio and MIDI production with an arranger and piano roll|Audio- und MIDI-Produktion mit Arranger und Piano Roll
+about.mixer|Mixer, track automation and master automation|Mixer, Spurautomation und Master-Automation
+about.instruments|VST3 instruments and effects; SF2/SF3 SoundFonts|VST3-Instrumente und Effekte; SF2/SF3-SoundFonts
+about.cluster|Distributed processing across Windows, Linux and macOS hosts|Verteilte Verarbeitung auf Windows-, Linux- und macOS-Hosts
+about.remote|Bidirectional remote control with explicit target-host permissions|Bidirektionale Remote-Steuerung mit ausdrücklichen Zielhostrechten
+about.transport|MCP interface, metronome, transport and centered playhead follow|MCP-Schnittstelle, Metronom, Transport und zentrierte Abspiellinienverfolgung
+about.license_title|Licences and acknowledgements|Lizenzen und Danksagungen
+about.license|JUCE: AGPLv3 or commercial terms. Component licences do not relicense the entire project. See the bundled licence files.|JUCE: AGPLv3 oder kommerzielle Bedingungen. Komponentenlizenzen bestimmen keine neue Lizenz des Gesamtprojekts. Siehe die mitgelieferten Lizenzdateien.
+about.third_party|JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont, stb_vorbis and Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis and FLAC (BSD); LAME (LGPL). Full notices accompany the package.|JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont, stb_vorbis und Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis und FLAC (BSD); LAME (LGPL). Vollständige Hinweise liegen dem Paket bei.
+about.copy|Copy version and diagnostics|Version und Diagnose kopieren
+about.copied|Version and diagnostics copied.|Version und Diagnose kopiert.
+about.privacy|Diagnostics contain build, platform and language information only.|Die Diagnose enthält ausschließlich Build-, Plattform- und Sprachinformationen.
+transport.metronome|Metronome|Metronom
+transport.click_owner|Click: target host|Klick: Zielhost
+transport.click_muted|Click: muted|Klick: stumm
+transport.click_hint|Play the click at this target host's audio output. No network click or export. Mute other hosts separately.|Klick am Audioausgang dieses Zielhosts ausgeben. Kein Netzwerk-Klick und kein Export. Andere Hosts separat stummschalten.
+transport.follow_on|Follow on|Follow an
+transport.follow_off|Follow off|Follow aus
+transport.follow_resume|Resume follow|Follow fortsetzen
+transport.follow_hint|Center the playhead. Manual navigation pauses follow; resume here.|Abspiellinie zentrieren. Manuelle Navigation pausiert Follow; hier fortsetzen.
+transport.tempo|TEMPO|TEMPO
+transport.tempo_title|Project tempo|Projekttempo
+transport.tempo_map|Tempo map active at the playhead; base tempo is locked. See MIDI song information.|Tempo-Map an der Abspiellinie aktiv; Basistempo gesperrt. Siehe MIDI-Song-Informationen.
+transport.tempo_base|Project base tempo; no active tempo map|Basistempo des Projekts; keine aktive Tempo-Map
+transport.numerator|Time signature numerator|Taktart-Zähler
+transport.denominator|Time signature denominator|Taktart-Nenner
+transport.loop|Loop|Loop
+transport.loop_toggle|Enable or disable loop|Loop ein- oder ausschalten
+transport.set_in|IN = position|IN = Position
+transport.set_out|OUT = position|OUT = Position
+transport.region_hint|IN/OUT and seek use Bar:Beat:Tick, with 960 PPQ.|IN/OUT und Positionssprünge verwenden Takt:Beat:Tick mit 960 PPQ.
+transport.seconds|Seconds|Sekunden
+transport.bbt|Bar:Beat:Tick|Takt:Beat:Tick
+transport.display_format|Time display format|Zeitanzeigeformat
+transport.playing|Playing|Wiedergabe
+transport.stopped|Stopped|Gestoppt
+transport.engine_closed|Audio engine closed|Audio-Engine geschlossen
+transport.synchronized|Synchronized|Synchronisiert
+transport.pending|Command pending|Befehl ausstehend
+transport.offline|Offline|Offline
+transport.conflict|Conflict|Konflikt
+transport.resynchronizing|Resynchronizing|Resynchronisierung
+remote.reload|Reload|Neu laden
+remote.arrangement|Arrangement|Arrangement
+remote.instruments|Instruments|Instrumente
+remote.readonly|This remote view is read only.|Diese Remote-Ansicht ist schreibgeschützt.
+menu.language|Language|Sprache
+menu.language_more|Search all languages…|Alle Sprachen durchsuchen…
+view.groups|Groups|Gruppen
+view.session|Session / scenes|Session / Szenen
+track.add_submix|Create submix group|Submix-Gruppe erstellen
+mcp.permissions.general|General settings|Allgemeine Einstellungen
+mcp.permissions.session|Current session or selected host|Aktuelle Sitzung oder ausgewählter Host
+mcp.permissions.saved|Persistent permissions|Dauerhaft gespeicherte Freigaben
+mcp.permissions.group_mode|Allow grants by action group|Schreibfreigaben nach Aktionsgruppen erlauben
+mcp.permissions.group_mode_hint|Allows explicit group grants. Effective access depends on the session, transport, and authorization.|Erlaubt gezielte Gruppenfreigaben. Aktive Rechte hängen von Sitzung, Transport und Autorisierung ab.
+mcp.permissions.cluster_start|Reconnect paired cluster at startup|Gekoppelten Cluster beim Start verbinden
+mcp.permissions.save|Save settings and grant|Einstellungen und Freigabe speichern
+mcp.permissions.save_host|Save host grant|Hostfreigabe speichern
+mcp.permissions.revoke_host|Revoke host grant|Hostfreigabe widerrufen
+mcp.permissions.revoke_session|Revoke this session only|Nur diese Sitzung widerrufen
+mcp.permissions.legacy|Action groups with per-operation approvals|Aktionsgruppen mit Einzelbestätigung
+mcp.permissions.select_target|Select a client or host first|Zuerst einen Client oder Host auswählen
+mcp.permissions.select_client|Select a current MCP client session|Aktuelle MCP-Client-Sitzung auswählen
+mcp.permissions.select_to_save|For a permanent grant, select a verified local client or TLS-authenticated host.|Für eine dauerhafte Freigabe einen verifizierten lokalen Client oder per TLS authentifizierten Host auswählen.
+mcp.permissions.no_target|No client session or host selected.|Keine Client-Sitzung und kein Host ausgewählt.
+mcp.permissions.no_group_grant|No active group-based write grant for this session.|Keine aktive Schreibfreigabe nach Aktionsgruppen für diese Sitzung.
+mcp.permissions.active_saved|Active: saved write grant for this verified session.|Aktiv: gespeicherte Schreibfreigabe für diese verifizierte Sitzung.
+mcp.permissions.active_session|Active: temporary write grant for this session.|Aktiv: temporäre Schreibfreigabe für diese Sitzung.
+mcp.permissions.active_host|Active: saved write grant for this authenticated host.|Aktiv: gespeicherte Schreibfreigabe für diesen authentifizierten Host.
+mcp.permissions.inactive_host|Host grant saved and currently inactive.|Hostfreigabe gespeichert, aktuell inaktiv.
+mcp.permissions.no_host_grant|No saved grant for this host.|Keine gespeicherte Freigabe für diesen Host.
+mcp.permissions.inactive_client|A persistent grant is stored for this client identity.|Für diese Client-Identität ist eine dauerhafte Freigabe gespeichert.
+mcp.permissions.settings_saved|General settings saved.|Allgemeine Einstellungen gespeichert.
+mcp.permissions.settings_failed|Could not save general settings.|Allgemeine Einstellungen konnten nicht gespeichert werden.
+mcp.permissions.client_saved|Client grant saved permanently.|Clientfreigabe dauerhaft gespeichert.
+mcp.permissions.host_saved|Host grant saved permanently.|Hostfreigabe dauerhaft gespeichert.
+mcp.permissions.failed|Could not change permissions.|Freigabe konnte nicht geändert werden.
+mcp.permissions.session_granted|Grant applied to the current session.|Freigabe für die aktuelle Sitzung angewendet.
+mcp.permissions.session_revoked|Grant revoked for the current session.|Freigabe für die aktuelle Sitzung widerrufen.
+mcp.permissions.client_revoked|Persistent grant for this client revoked.|Freigabe dieses Clients dauerhaft widerrufen.
+mcp.permissions.host_revoked|Saved host grant revoked.|Gespeicherte Hostfreigabe widerrufen.
+mcp.permissions.session_unavailable|A current writable session in group mode is required.|Eine aktive, schreibfähige Sitzung im Gruppenmodus ist erforderlich.
+mcp.permissions.session_missing|The selected session has ended.|Die ausgewählte Sitzung ist abgelaufen.
+mcp.permissions.grant_session|Grant for session|Für Sitzung freigeben
+mcp.permissions.cluster_recovery|Recover cluster project at startup|Clusterprojekt beim Start wiederherstellen
+managed.loopback.groups|Loopback HTTP with a token: grant write groups in the DAW for the current session.|Loopback-HTTP mit Token: Schreibgruppen werden in der DAW für die aktive Sitzung freigegeben.
+managed.loopback.confirm|Loopback HTTP without a token: each write requires confirmation in the DAW.|Loopback-HTTP ohne Token: Jede Schreibaktion erfordert eine Bestätigung in der DAW.
+mcp.permissions.loopback_http_session|Loopback HTTP · session without a token|Loopback-HTTP · Sitzung ohne Token
+mcp.permissions.loopback_http_token|Loopback HTTP · bearer token verified|Loopback-HTTP · Bearer-Token geprüft
+mcp.permissions.lan_http|LAN HTTP · bearer token verified|LAN-HTTP · Bearer-Token geprüft
+mcp.permissions.https|HTTPS · bearer token verified|HTTPS · Bearer-Token geprüft
+mcp.permissions.exact|Writing requires one-time approval for each operation.|Schreiben nur mit Einmalbestätigung je Operation.
+mcp.permissions.session_time|Session expires after {seconds} s of inactivity|Bis Sitzungsablauf bei Inaktivität: {seconds} s
+mcp.http.select|Select a stored HTTP client|Gespeicherten HTTP-Client auswählen
+mcp.http.issue|Create HTTP client key|HTTP-Client-Schlüssel erstellen
+mcp.http.copy|Copy OpenCode config with client key|OpenCode mit Client-Schlüssel kopieren
+mcp.http.authorize|Authorize this client permanently|Dauerhaft für diesen Client freigeben
+mcp.http.edit|Edit persistent grant|Dauerhafte Freigabe bearbeiten
+mcp.http.revoke|Revoke persistent HTTP grant|Dauerhafte HTTP-Freigabe widerrufen
+mcp.http.external|HTTP client: external files in approved folders|HTTP-Client: externe Dateien in freigegebenen Ordnern
+mcp.http.destructive|HTTP client: delete, discard and overwrite|HTTP-Client: Löschen, Verwerfen und Überschreiben
+mcp.http.key_copied|Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client.|Client-Schlüssel einmalig kopiert. In OPENDAW_MCP_CLIENT_KEY hinterlegen und den Client neu verbinden.
+mcp.http.confirm|Save persistent permission for HTTP client {id}?|Dauerhafte Freigabe für HTTP-Client {id} speichern?
+mcp.http.folders_changed|Approved folders changed. Review the scope and confirm again.|Die freigegebenen Ordner haben sich geändert. Prüfe den Umfang und bestätige erneut.
+mcp.http.enable_listener|Start writable loopback HTTP with bearer authentication to issue keys.|Für neue Schlüssel schreibfähiges Loopback-HTTP mit Bearer-Token starten.
+mcp.http.use_controls|Persistent authorization requires a verified HTTP client key.|Dauerfreigabe erfordert einen verifizierten HTTP-Client-Schlüssel.
+mcp.http.stored_selection|Stored HTTP grant selected.|Gespeicherte HTTP-Freigabe ausgewählt.
+mcp.http.pending|Key issued. Connect the client and explicitly authorize it.|Schlüssel ausgestellt – mit dem Client verbinden und ausdrücklich freigeben
+mcp.http.active|Client key verified · persistent grant saved|Client-Schlüssel verifiziert · Dauerfreigabe gespeichert
+mcp.http.revoked|Persistent HTTP grant revoked|Dauerhafte HTTP-Freigabe widerrufen
+mcp.http.rotated|Server token rotated · issue a new client key|Server-Token gewechselt · neuen Schlüssel ausstellen
+mcp.http.expired|Enrollment expired · issue a new client key|Frist zur Ersteinrichtung abgelaufen · neuen Schlüssel ausstellen
+mcp.http.offline|Stored · matching loopback listener unavailable|Gespeichert · passender Loopback-Listener zurzeit nicht verfügbar
+mcp.http.unknown|Unknown HTTP client key|Unbekannter HTTP-Client-Schlüssel
+mcp.http.store_error|HTTP authorization store could not be read|HTTP-Freigabenspeicher konnte nicht gelesen werden
+mcp.http.group_mode|Enable action group mode|Gruppenmodus aktivieren
+mcp.http.pick_groups|Select at least one action group|Mindestens eine Aktionsgruppe auswählen
+mcp.client.select|Select a stored STDIO or HTTP client|Gespeicherten STDIO- oder HTTP-Client auswählen
+mcp.client.revoke|Revoke persistent grant|Dauerhafte Freigabe widerrufen
+mcp.client.external|Client: external files in approved folders|Client: externe Dateien in freigegebenen Ordnern
+mcp.client.destructive|Client: delete, discard and overwrite|Client: Löschen, Verwerfen und Überschreiben
+mcp.client.use_controls|Create a key, connect the client and confirm the grant.|Schlüssel erstellen, Client verbinden und Freigabe bestätigen.
+mcp.stdio.issue|Create STDIO client key|STDIO-Client-Schlüssel erstellen
+mcp.stdio.key_copied|Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect.|Schlüssel einmalig kopiert. OPENDAW_MCP_STDIO_CLIENT_KEY für diesen Worker setzen und neu verbinden.
+mcp.stdio.confirm|Save persistent permission for STDIO client {id}?|Dauerhafte Freigabe für STDIO-Client {id} speichern?
+mcp.stdio.revoked|Persistent STDIO grant revoked|Dauerhafte STDIO-Freigabe widerrufen
+mcp.stdio.unknown|Unknown STDIO client key|Unbekannter STDIO-Client-Schlüssel
+mcp.stdio.store_error|STDIO authorization store could not be read|STDIO-Freigabenspeicher konnte nicht gelesen werden
+mcp.stdio.stored_selection|Stored STDIO grant selected.|Gespeicherte STDIO-Freigabe ausgewählt.
+mcp.client.details|Session {session} · Client ID {id} · Current groups: {current} · Saved groups: {saved} · Last successful authentication: {used}|Sitzung {session} · Clientkennung {id} · Aktuelle Gruppen: {current} · Gespeicherte Gruppen: {saved} · Letzte erfolgreiche Authentifizierung: {used}
+mcp.stdio.key_verified|Client key verified|Client-Schlüssel geprüft

@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "nl-NL",
+  "nativeName": "Nederlands",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Bestand"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Bewerken"
+    },
+    {
+      "key": "menu.view",
+      "text": "Beeld"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Sporen"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Clips"
+    },
+    {
+      "key": "menu.options",
+      "text": "Opties"
+    },
+    {
+      "key": "menu.help",
+      "text": "Help"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Modus"
+    },
+    {
+      "key": "language.title",
+      "text": "Taal"
+    },
+    {
+      "key": "language.settings",
+      "text": "Instellingen / Taal…"
+    },
+    {
+      "key": "language.hint",
+      "text": "De taal wordt direct toegepast en voor deze gebruiker opgeslagen."
+    },
+    {
+      "key": "language.saved",
+      "text": "Taal opgeslagen."
+    },
+    {
+      "key": "language.error",
+      "text": "Taal actief; de voorkeur kon niet worden opgeslagen."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} van {total} teksten"
+    },
+    {
+      "key": "common.open",
+      "text": "Openen…"
+    },
+    {
+      "key": "common.save",
+      "text": "Opslaan"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Opslaan als…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Annuleren"
+    },
+    {
+      "key": "common.close",
+      "text": "Sluiten"
+    },
+    {
+      "key": "common.apply",
+      "text": "Toepassen"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Vernieuwen"
+    },
+    {
+      "key": "common.undo",
+      "text": "Ongedaan maken"
+    },
+    {
+      "key": "common.redo",
+      "text": "Opnieuw"
+    },
+    {
+      "key": "common.delete",
+      "text": "Verwijderen"
+    },
+    {
+      "key": "common.add",
+      "text": "Toevoegen"
+    },
+    {
+      "key": "common.remove",
+      "text": "Verwijderen"
+    },
+    {
+      "key": "common.copy",
+      "text": "Kopiëren"
+    },
+    {
+      "key": "common.paste",
+      "text": "Plakken"
+    },
+    {
+      "key": "common.rename",
+      "text": "Hernoemen"
+    },
+    {
+      "key": "common.name",
+      "text": "Naam"
+    },
+    {
+      "key": "common.title",
+      "text": "Titel"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Aan"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Uit"
+    },
+    {
+      "key": "common.none",
+      "text": "(geen)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automatisch"
+    },
+    {
+      "key": "common.start",
+      "text": "Starten"
+    },
+    {
+      "key": "common.stop",
+      "text": "Stoppen"
+    },
+    {
+      "key": "common.reset",
+      "text": "Herstellen"
+    },
+    {
+      "key": "common.settings",
+      "text": "Instellingen"
+    },
+    {
+      "key": "common.preview",
+      "text": "Voorbeeld"
+    },
+    {
+      "key": "common.load",
+      "text": "Laden"
+    },
+    {
+      "key": "common.import",
+      "text": "Importeren"
+    },
+    {
+      "key": "common.export",
+      "text": "Exporteren"
+    },
+    {
+      "key": "file.new",
+      "text": "Nieuw nummer  Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Openen…  Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Opslaan  Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "MIDI-bestand importeren…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "SMF type 0 exporteren…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "SMF type 1 exporteren…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Nummerinformatie…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Audio exporteren…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Ongedaan maken  Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Opnieuw  Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Afspeelcursor volgen"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Afspeelcursor volgen (gepauzeerd – hervatten)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Volgen: rechtermarge"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Mixer tonen"
+    },
+    {
+      "key": "view.compact",
+      "text": "Compacte mixer"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Uitgebreide mixer"
+    },
+    {
+      "key": "view.automation",
+      "text": "Spoorautomatisering bewerken…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Werkruimte"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klassiek"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Arranger afspelen activeren"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Sessieclips stoppen"
+    },
+    {
+      "key": "view.master",
+      "text": "Masterspoor in arranger"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Mixer zichtbaar"
+    },
+    {
+      "key": "view.piano",
+      "text": "Piano roll openen"
+    },
+    {
+      "key": "view.back",
+      "text": "Naar werkruimte schakelen"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Audiospoor maken"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "MIDI-spoor maken"
+    },
+    {
+      "key": "track.rename",
+      "text": "Spoornaam bewerken"
+    },
+    {
+      "key": "track.delete",
+      "text": "Spoor verwijderen"
+    },
+    {
+      "key": "clip.add",
+      "text": "MIDI-clip maken"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Clip kopiëren"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Clip kopiëren  Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Clip verwijderen"
+    },
+    {
+      "key": "clip.left",
+      "text": "Eén tel naar links"
+    },
+    {
+      "key": "clip.right",
+      "text": "Eén tel naar rechts"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Eén tel inkorten"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Eén tel verlengen"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Patrooninstantie onafhankelijk maken"
+    },
+    {
+      "key": "clip.link",
+      "text": "Aan patroon koppelen"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Alle noten selecteren"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Alle noten selecteren  Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Noten kopiëren  Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Noten plakken  Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Noten verwijderen  Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Noten kwantiseren  Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Noten één halve toon omhoog"
+    },
+    {
+      "key": "piano.down",
+      "text": "Noten één halve toon omlaag"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI-nummerinformatie…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Nummermarkeringen…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Audiobestand importeren…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Audio opnemen (gepland)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Instrumenten / SoundFonts…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Master-inserteffecten bewerken"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3-browser / Scannen / Instrumenten…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Audioapparaten…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP en clustervoorbereiding…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Systeemdiagnose…"
+    },
+    {
+      "key": "help.about",
+      "text": "Over OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Bewerken…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(geen slots)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Inserts (metadata)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Sends: gepland"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Volume op 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automatisering in arranger"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Insertmetadata bewerken"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Clipping / piek vasthouden herstellen"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Spoorkleur"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI Learn: volume"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI Learn: panorama"
+    },
+    {
+      "key": "audio.output",
+      "text": "Audio-uitgang"
+    },
+    {
+      "key": "audio.input",
+      "text": "Audio-ingang"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Uitgangskanalen"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Ingangskanalen"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Samplefrequentie (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Buffer (samples)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Engine starten"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Engine stoppen"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Uit (geen ingang)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Keyboard / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Geen hardware-MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI-poort kon niet worden geopend. Kies de muzikale poort in plaats van de DAW-poort."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Gestopt"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akkoord: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Begeleiding speelt"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Sync Start gereed"
+    },
+    {
+      "key": "style.editor",
+      "text": "Stijleditor…"
+    },
+    {
+      "key": "style.root",
+      "text": "Grondtoon"
+    },
+    {
+      "key": "style.third",
+      "text": "Terts"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Kwint"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Septiem"
+    },
+    {
+      "key": "style.octave",
+      "text": "Octaaf"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Chromatisch"
+    },
+    {
+      "key": "style.bar",
+      "text": "Maat"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Eigen partij"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Patroon gekopieerd"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Patroon bewerkt"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Voorbeeld gestart"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Project gewijzigd: sluit en heropen de editor."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Wachten op audio-engine/graaf. Controleer audio-instellingen; Stoppen annuleert."
+    },
+    {
+      "key": "export.title",
+      "text": "Audio-export – Mastermix / Aparte sporen"
+    },
+    {
+      "key": "export.song",
+      "text": "Volledig nummer"
+    },
+    {
+      "key": "export.between",
+      "text": "Tussen IN en OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Exportbereik"
+    },
+    {
+      "key": "export.scope",
+      "text": "Exportomvang"
+    },
+    {
+      "key": "export.master",
+      "text": "Mastermix"
+    },
+    {
+      "key": "export.stems",
+      "text": "Aparte sporen (stems)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Extra effectuitloop (seconden)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC-compressie"
+    },
+    {
+      "key": "export.format",
+      "text": "Audioformaat"
+    },
+    {
+      "key": "export.channels",
+      "text": "Exportkanalen"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (encoder ontbreekt)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Alle sporen"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Geselecteerde sporen"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Spoorselectie voor stems"
+    },
+    {
+      "key": "export.processing",
+      "text": "Stembewerking"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Bestandsextensie past niet bij het exportformaat."
+    },
+    {
+      "key": "export.exists",
+      "text": "Het doel bestaat. Kies een nieuwe bestands- of mapnaam."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Export voorbereiden…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Geen nummertitel"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Selecteer eerst minstens één stemspoor."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Artiest"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Genre"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Jaar"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Opmerking"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Componist"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Auteursrecht"
+    },
+    {
+      "key": "transport.play",
+      "text": "Afspelen"
+    },
+    {
+      "key": "transport.record",
+      "text": "Opnemen"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Vorige markering"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Volgende markering"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Markering toevoegen"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Ongeldige IN/OUT: maat:tel:tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Volume"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Panorama"
+    },
+    {
+      "key": "automation.read",
+      "text": "Lezen"
+    },
+    {
+      "key": "automation.write",
+      "text": "Schrijven"
+    },
+    {
+      "key": "automation.off",
+      "text": "Uit"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Omzeilen"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Leeg"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Omhoog"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Omlaag"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Editor openen"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Scannen"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Zoeken"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Fabrikant"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Status"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Pad"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Fout"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Scan annuleren"
+    },
+    {
+      "key": "common.new",
+      "text": "Nieuw"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Dupliceren"
+    },
+    {
+      "key": "common.all",
+      "text": "Alle"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Kopie"
+    },
+    {
+      "key": "common.description",
+      "text": "Beschrijving"
+    },
+    {
+      "key": "common.category",
+      "text": "Categorie"
+    },
+    {
+      "key": "common.author",
+      "text": "Auteur"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zone actief"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Zone"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Zone verwijderen"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Split leren"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Zone opnameklaar maken"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "MIDI vernieuwen"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Laagste noot (inclusief)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Hoogste noot (inclusief)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Halve tonen"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Minimale aanslagsterkte"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Maximale aanslagsterkte"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Vaste aanslagsterkte"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Ingang 0=alle"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Uitgang 0=als ingang"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "MIDI-splitnoot"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Aanslagcurve"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Lineair"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Zacht"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Hard"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Vast"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Zonenaam"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Instrumentzones (maximaal vier)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Laatste akkoord vasthouden"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Stoppen bij loslaten"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Starten met intro"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Sync Start bij activeren"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Stijl laden"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Stijlbestand…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Nieuwe begeleidingssporen"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Stijltempo"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Uitvoering opnemen"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Opname stoppen"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Naar MIDI-clips overzetten"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Take verwerpen"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Stijl bewerken…"
+    },
+    {
+      "key": "style.name",
+      "text": "Stijlnaam"
+    },
+    {
+      "key": "style.section",
+      "text": "Sectie"
+    },
+    {
+      "key": "style.part",
+      "text": "Begeleidingspartij"
+    },
+    {
+      "key": "style.bars",
+      "text": "Maten"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI-kanaal"
+    },
+    {
+      "key": "style.register",
+      "text": "Register"
+    },
+    {
+      "key": "style.low",
+      "text": "Laagste noot"
+    },
+    {
+      "key": "style.high",
+      "text": "Hoogste noot"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Doelvolume"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Doelpanorama"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Doelinstrument"
+    },
+    {
+      "key": "style.transition",
+      "text": "Overgang"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Volgende sectie"
+    },
+    {
+      "key": "style.grid",
+      "text": "Raster"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Testakkoord"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Nootaanslagsterkte"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Octaafligging"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Chromatiek 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Wisselraster"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmonische rol"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Partij actief"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Chromatische noten expliciet toestaan"
+    },
+    {
+      "key": "style.listen",
+      "text": "Beluisteren"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Stijltempo toepassen"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automatisch (Main / Einde)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Sectie herhalen"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Keyboard > Stijleditor"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Stijlformaat "
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Maat "
+    },
+    {
+      "key": "export.metadata",
+      "text": "Metadata bewerken…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Hoes kiezen…"
+    },
+    {
+      "key": "export.start",
+      "text": "Audio exporteren…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Export annuleren"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Bijna realtime renderen (plugincompatibiliteit)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Mute/Solo van project toepassen"
+    },
+    {
+      "key": "export.dry",
+      "text": "Droog: instrument/clip, zonder spoor- of masterbewerking"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Spoorinserts, mixer en automatisering; zonder master (standaard)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Spoor- en masterbewerking per stem"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Albumartiest"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Datum / Jaar"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Tracknummer"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Schijfnummer"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Hoes kiezen…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Hoes verwijderen"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Markeringslijst"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Selectie = gebied"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Mijn instrumentpresets"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Alles volledig opnieuw scannen"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Alleen favorieten"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Als instrument"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Plugin actief"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Standaard- en opgeslagen mappen scannen"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Map…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Pad scannen"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Item opnieuw controleren"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Favoriet"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Laden / Toewijzen"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Editor openen"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Toestand opslaan"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Nummerinformatie"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Audio exporteren"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Audioapparaten"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Systeemdiagnose"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Hernoemen"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Spoor verwijderen"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Kopiëren"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Clip verwijderen"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Audio-ingang"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Spoornaam"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "MIDI opnameklaar"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanaal"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Uitlijnen"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Kwant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Clip + maat"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Controllerbanen"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano roll – MIDI-noteneditor"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Plakken"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Verwijderen"
+    },
+    {
+      "key": "style.double",
+      "text": "Patroon verdubbelen"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kwantiseren"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Drummapping instellen"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Drumbaan tonen"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "MIDI-clip overnemen"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Bronnoot (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Doelnoot in drum-VSTi, -1 = uit"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Afspelen"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Opnemen"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Maat"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Pluginautomatisering"
+    },
+    {
+      "key": "automation.values",
+      "text": "Waarden instellen"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Alle typen"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Instrumenten"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Effecten"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Geen plugin op dit kanaal"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Parameter kiezen"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Plugin zoeken: naam / fabrikant / categorie"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Eigen VST3-map of los .vst3-bestand"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Handtekening controleren"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Cache gebruiken"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Overgeslagen"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Plugin valideren"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Register opslaan"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Voltooiing scan bevestigen"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Voltooid"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Geannuleerd"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Gereed"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Opdracht voorbereiden"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Geïsoleerde voorcontrole"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Initialisatie ingepland"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Plugin maken en initialiseren"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Aan audiograaf toevoegen"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Voltooid: audiograaf gepubliceerd"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Venster initialiseren (synchroon)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Venster gereed"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Vensterinitialisatie mislukt"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Vensterinitialisatie geannuleerd"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Ondergrens akkoordgebied"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Bovengrens akkoordgebied"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI-kanaal (0=alle)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Begeleidingsvolume"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Nummertempo"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Instrumenten / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW Stijleditor"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "OpenDAW-nummer opslaan"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "OpenDAW-nummer openen"
+    },
+    {
+      "key": "export.headings",
+      "text": "Bereik / Exportomvang"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Slotnaam"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identificatie (metadata)"
+    },
+    {
+      "key": "error.none",
+      "text": "OK"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempo moet tussen 20 en 400 BPM liggen."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Maximaal 64 opdrachten per batch."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Resultaatbuffer te klein."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Naam: 1–128 UTF-8-bytes, zonder besturingstekens."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Maatsoort: teller 1–32; noemer 1, 2, 4, 8, 16 of 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Onbekend spoortype."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Spoor niet gevonden."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Clip niet gevonden."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI-clips vereisen een MIDI-spoor."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Ongeldige muzikale positie."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Cliplengte moet positief zijn en in de tijdlijn passen."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Projectgroottelimiet overschreden."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Geen object-ID’s meer beschikbaar."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Niets om ongedaan te maken."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Niets om opnieuw uit te voeren."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Ongeldige pagina: 1–128 items; geldige offset vereist."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Nummer gewijzigd. Vernieuw en probeer opnieuw."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Projectbestand kon niet worden gelezen of geschreven."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Beschadigd of inconsistent OpenDAW-project."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Niet-ondersteunde projectformaatversie."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Onvoldoende geheugen; opdracht niet toegepast."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Opdracht onverwacht mislukt."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Volume: 0–2, panorama: -1–1, mute/solo: 0 of 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Ongeldige automatiseringsparameter, tijd of waarde."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Op deze tick bestaat al een automatiseringspunt."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Automatiseringspunt niet gevonden."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Slot voor effectmetadata niet gevonden."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Ongeldige noot: controleer toonhoogte, tijd, lengte, aanslag en kanaal."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Noot niet gevonden in deze clip."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Een noot-ID komt meermaals voor in de batch."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Kwantisatieraster buiten het geldige bereik."
+    },
+    {
+      "key": "error.busy",
+      "text": "Wachtrij voor audiotaken is vol."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Audio-import vereist een audiospoor."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Audiobestand kon niet worden gedecodeerd."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Audioapparaatservice niet beschikbaar."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Ongeldig MIDI-event."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI-event niet gevonden."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Dubbel MIDI-event-ID in batch."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Ongeldige tempo- of maatsoortkaart."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Beschadigd MIDI-bestand."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Niet-ondersteunde MIDI-bestandsvariant."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Doel-PPQ zou een noot tot lengte nul afronden."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Patroon niet gevonden."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Groep niet gevonden."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Soundslot niet gevonden."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Patrooninstantie niet gevonden."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Patroon/sound wordt nog gebruikt. Verwijder eerst verwijzingen."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Ongeldige patroonconfiguratie of soundtoewijzing."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Dubbele stap in atomaire batch."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "SoundFont-verwijzing niet gevonden."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont in gebruik. Ontlaad expliciet met sinusfallback."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Ongeldig instrument of preset."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Scene niet gevonden."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Ongeldige scene, spoortoewijzing of kwantisatie."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Start geweigerd: wachtrij vol of revisie verouderd."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Ongeldige VST3-beschrijving of toewijzing."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Pluginslot niet gevonden."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Alleen mono/stereo-hoofdbussen worden ondersteund."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Pluginparameter vereist een stabiele ID en een waarde van 0 tot 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Plugin ontbreekt, is niet gereed of de host is niet beschikbaar."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Plugintoestand te groot of beschadigd."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Ongeldig of niet-ondersteund SF2/SF3-bestand. Bestaand instrument blijft behouden."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont overschrijdt 2 GiB min 1 byte. Gebruik meerdere kleinere banken."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Ongeldige preset-ID."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Instrumentpreset niet gevonden."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Bewerking geannuleerd."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3-klasse-ID komt niet overeen."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Samplerpreset beschadigd of ongeldig."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Onbekende fout."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Stijlbibliotheek doorzoeken"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Geen MIDI-clip"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akkoord"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Hulpmiddelen"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Audio- en MIDI-analyzer…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Audio- en MIDI-analyzer / Metingen en muzikale bevindingen"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Audio analyseren"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "MIDI analyseren"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Beide analyseren"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Audiobestand…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON-rapport…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Mastermix meenemen"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Mastereffecten per stem"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Monofone toonhoogteschatting"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Nootbereik instellen"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Volledig nummer: sporen + master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Alleen mastermix"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Extern audiobestand"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Toonsoort automatisch schatten"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": " mineur"
+    },
+    {
+      "key": "analyzer.major",
+      "text": " majeur"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Gekwantiseerde timing"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Menselijke timing"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Vrije timing"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Timingtolerantie (ticks)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI laag / hoog"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Alle categorieën"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Niveau"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frequenties"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmonie"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Instrumentproblemen"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Aanwijzingen"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Niveauverloop"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Luidheidsverloop"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Frequentiespectrum"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereobalans"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Spoorselectie: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Gereed. Kies het analysebereik en de opties."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "niet betrouwbaar meetbaar"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "De analyse wijzigt geen noten, instrumenten, automatisering of mix. Muzikale bevindingen zijn onzekere aanwijzingen."
+    },
+    {
+      "key": "fx.add",
+      "text": "FX toevoegen"
+    },
+    {
+      "key": "fx.replace",
+      "text": "FX vervangen"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Toepassen"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Opnieuw laden"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Compact / Uitgebreid"
+    },
+    {
+      "key": "common.active",
+      "text": "Actief"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Punt verwijderen"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analyseren"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "BPM analyseren…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "BPM handmatig corrigeren"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM handmatig ingesteld"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "BPM halveren"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "BPM verdubbelen"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Tempo-/toonhoogtemodus"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Snelheid + toonhoogte"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Toonhoogte vast"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Tempomaster"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Sync"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Beatfase uitlijnen…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Hier"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Hotcues"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Hotcue {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Loop"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Looplengte (beats)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Verlaten"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Quantiseren"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Kleur"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Hotcue hernoemen"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Schatting: {bpm} BPM · Kwaliteit {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Onzeker: {bpm} BPM · Kwaliteit {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Geen betrouwbare BPM: analyseer of voer handmatig in."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed verandert tempo en toonhoogte. Toonhoogte vast verandert het tempo met een zo stabiel mogelijke toonhoogte (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ-instellingen konden niet worden opgeslagen. Controleer de schrijftoegang tot de DJ-map."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Tempo/half/dubbel-kandidaten: {values} BPM. Kwaliteit meet periodiciteit en garandeert niet het juiste muzikale tempo."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Toonhoogte vast: tempo 75–150%, uitvoer 8–192 kHz. Controleer BPM en decks."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Dit deck volgt BPM en beatfase van de gekozen tempomaster. Een correct constant beatgrid is vereist."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Beatgrid 10 ms vervroegen"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Beatgrid 10 ms vertragen"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Huidige deckpositie als eerste beat instellen"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Eerste beat: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Klik om hier een hotcue in te stellen. Rechtsklik voor het menu."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Klik om de cue af te spelen. Rechtsklik om in te stellen, verwijderen, hernoemen of kleuren."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Cue hier instellen"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Loopbegin op de huidige deckpositie instellen"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Loopeinde instellen en loop inschakelen"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Deze actie is niet mogelijk met de huidige deckwaarden."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "De deckstatus is gewijzigd. Open de actie opnieuw."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Deck {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Nummer laden…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Audio in deck {deck} laden"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Laad een WAV-, FLAC- of MP3-bestand"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Geen nummer geladen"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Pauze"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Gain"
+    },
+    {
+      "key": "dj.low",
+      "text": "Laag"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Midden"
+    },
+    {
+      "key": "dj.high",
+      "text": "Hoog"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Dempen"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Tijdvenster"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Golfvormoverzicht"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Scrollende golfvorm"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Golfvorm wordt op de achtergrond berekend…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Golfvorm nog niet beschikbaar"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Nummer voorbereiden…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Het audiobestand kon niet worden geladen of gedecodeerd."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Buffertekort gedetecteerd — controleer de audioprestaties."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Mastervolume"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Crossfadercurve"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Lineair"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Gelijk vermogen"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} uitgangen (DJ-master + voorbeluisteren)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Audio wordt voorbereid…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Terug naar DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Twee onafhankelijke decks. De DAW-afspeelpositie blijft gelijk. Klik op een golfvorm om te navigeren."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Stop de DAW-opname voordat u de DJ-modus opent."
+    },
+    {
+      "key": "dj.library",
+      "text": "Muziekbibliotheek"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Map toevoegen…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "In deck A laden"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "In deck B laden"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Duur"
+    },
+    {
+      "key": "dj.key",
+      "text": "Toonsoort (tag *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Zoeken · {count} nummers"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} nummers · * ongecontroleerde tag"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} nummers · onvolledige index"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filter"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Delay"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Galm"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Deckeffecten"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Pauzeer beide decks om de effectketen te wijzigen."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Effect niet beschikbaar — controleer toewijzing en latentie."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Effecten voorbereiden…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Compensatie: {frames} samples · tot 64 parameters per effect"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Uitgangen / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Masteruitgangen"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Hoofdtelefoonuitgangen"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Niet beschikbaar"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Alle MIDI-kanalen"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI-CC · -1 schakelt uit"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Richting omkeren"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Kies verschillende beschikbare stereoparen."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Start het audioapparaat: Instellingen → Audio."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Onafhankelijk voorbeluisteren vereist vier actieve uitgangen."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Masterpaar ontbreekt: uitvoer via het eerste paar."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master en voorbeluisteren gebruiken aparte uitgangen."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Hoofdtelefoon"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Voorbeluisteren"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Cue"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ-sessie"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Mix opnemen…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Mix exporteren…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Opname: {seconds} s · {frames} samples geschreven"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Bestandsbewerking: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ-bestandsbewerking mislukt. Controleer pad, rechten en gepauzeerde decks."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Niet-opgeslagen DJ-instellingen verwerpen en de gekozen sessie laden?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Pauzeer beide decks om op te slaan of te laden."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Afsnijfrequentie"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Hoogdoorlaat (0 = laagdoorlaat)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Effectaandeel"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Vertragingstijd"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Terugkoppeling"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Ruimtegrootte"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Demping"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Audio…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Opname beëindigd met een fout. Controleer WAV en audioapparaat."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "De DJ-sessie bevat niet-opgeslagen instellingen. Verwerpen en sluiten?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Verwerpen en sluiten"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Paneelgrootte (pijltjes)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ-weergave"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Performance"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Bibliotheek"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Mix"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Clipping"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Niveauruimte"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Afspeellijsten"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Jaar"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Beoordeling"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Opmerking"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Bestandspad"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Analysestatus"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Analysefilter"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Alle nummers"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Geanalyseerd"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Onzeker / in behandeling"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Nieuwe afspeellijst"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Dupliceren"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Voorbereiding"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Geschiedenis"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Nummercollectie"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Toevoegen aan…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Omhoog"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Omlaag"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – kopie"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Wijziging niet mogelijk"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Automix starten"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Automix stoppen"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Hervatten"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Volgende overslaan"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Overnemen"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Overgangsprofiel"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Overgangsduur"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Eenvoudige fade"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → intro"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Loopovergang"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Energieovergang"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} beats"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Seconden"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Tempo aanpassen"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Energie aanpassen"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Onafhankelijke mixpreview niet beschikbaar"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automix uit"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Afspelen"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Volgend nummer voorladen"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Overgang gereed"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Overgang bezig"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automix gepauzeerd"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Afspeellijst voltooid"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix vraagt aandacht"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Nu: {current} / Hierna: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Mix op {point} s / {seconds} s / vertrouwen {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Veilige standaardfade"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Handmatige bediening heeft voorrang"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Deck handmatig bezet"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Cutoff van eerste actieve filter; voeg een filter toe bij FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "4 beats terug"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "4 beats vooruit"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Hierna afspelen"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Betrouwbare audioanalyse niet beschikbaar"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Onzeker beatraster"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Tempoverschil te groot"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Kort nummer of mixpunt al bereikt"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Sync, loop of stretch niet veilig voorbereid"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Nummer afgelopen"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "BPM-verschil {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Automix-niveauruimte"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Arranger"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Mixer"
+    },
+    {
+      "key": "view.combined",
+      "text": "Arranger + Mixer"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Kanaalbreedte"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Weergave actief; voorkeur kon niet worden opgeslagen."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Voorbeluisteren"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Voorbeluisteracties…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Aanslag voorbeluisteren"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Noothoogte; Alt + muiswiel"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Bij aanmaken"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Bij verplaatsen"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Bij selecteren"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Voorbeluisteren niet beschikbaar: controleer audio en instrument."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Voorbeluisteren: laat het pedaal los."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Voorbeluisteren: deze noot klinkt al."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Voorbeluisteren: spoor stil door mute/solo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont-editor"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont-editor…"
+    },
+    {
+      "key": "sf.export",
+      "text": "SF2 exporteren…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "SF2 inspecteren…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Terug naar bewerken"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Voorbeeld voorbereiden"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI naar SoundFont-voorbeeld"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Instrumenten en zones"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Presets"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "SF2-inspectie"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Sample"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Preset"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Bank (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI-programma (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Grondtoon (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Stemming (halve tonen)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Fijnstemming (cent)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Gain (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Samplebegin"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Sample-einde"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Lusbegin"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Luseinde"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Vertraging (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Attack (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Vasthouden (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Decay (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Sustain-demping (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Release (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Lusmodus"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Doorlopend"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Tot toets loslaten"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Extra SF2-generatoren (nummer=waarde; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2-parameters in eigen eenheden, bijv. filter 8=12000; resonantie 9=40. Ongeldige of dubbele waarden worden geweigerd."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Ongeldige generator: gebruik nummer=waarde;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Samples importeren…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Geen sample beschikbaar"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM ingebed; origineel blijft ongewijzigd."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Kies meerdere instrumenten met Ctrl-klik en pas toe. MIDI-programma’s beginnen bij 0. Bank 128 is GM-percussie. Elk bank/programmapaar moet uniek zijn."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-klik: meerdere instrumenten voor deze preset."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "Het SoundFont-project heeft niet-opgeslagen wijzigingen."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Wijzigingen verwerpen"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "De editor is intussen gewijzigd. Probeer opnieuw."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "SF2-inspectie: alleen lezen"
+    },
+    {
+      "key": "sf.working",
+      "text": "SoundFont voorbereiden…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont-voorbeeld gereed"
+    },
+    {
+      "key": "sf.editing",
+      "text": "SoundFont-bewerkingsproject"
+    },
+    {
+      "key": "sf.error",
+      "text": "Melding"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "Het SoundFont-project is niet opgeslagen. Annuleer om terug te keren en op te slaan in de editor, of verwerp de wijzigingen bij afsluiten."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Verwerpen en sluiten"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Dit doelbestand bestaat. Expliciet vervangen?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Ongebruikte samples verwijderen"
+    },
+    {
+      "key": "parts.add",
+      "text": "Part toevoegen"
+    },
+    {
+      "key": "parts.up",
+      "text": "Omhoog"
+    },
+    {
+      "key": "parts.down",
+      "text": "Omlaag"
+    },
+    {
+      "key": "parts.name",
+      "text": "Naam van begeleidingspart"
+    },
+    {
+      "key": "parts.role",
+      "text": "Harmonische rol en transpositie"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Drums / percussie"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bas"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Akkoordbegeleiding"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Pad / aangehouden"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Frase / arpeggio"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melodische begeleiding"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Partwijziging toegepast."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Samplepiek / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Na gain, EQ en effecten, vóór de faders. RMS: 300 ms. Piekbehoud: 1,5 s. Rood: oversturing. Klik om te resetten."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Playlist openen…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Playlist opslaan"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Playlist opslaan als…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Playlist als wachtrij"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Playlist starten"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Kopieert de hele playlist op volgorde naar de Automix-wachtrij. De playlist blijft behouden."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Kopieert de playlist naar de wachtrij en start Automix. Vereist twee nummers, actieve audio en vrije decks."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Start de Automix-wachtrij. Kopieer eerst een playlist naar de wachtrij."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix kan niet starten: de wachtrij is leeg. Kopieer een playlist of voeg nummers toe."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix kan niet starten: geen actieve audio-uitvoer. Start de audio-engine."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix kan niet starten: schakel eerst de DJ-modus in."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix wacht op de effecten. Wacht even en probeer opnieuw."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix draait al. Stop vóór een nieuwe start."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix sluit af. Starten is nu niet mogelijk."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Een deck wordt nog geladen. Wacht tot het klaar is."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Een vereiste map is niet toegestaan. Controleer de toegang."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Een nummer kon niet worden geladen. Controleer pad, beschikbaarheid en formaat."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "De wachtrij is gewijzigd. Stop Automix en start met de gewenste volgorde."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "De audiotoevoer is onderbroken. Controleer bron en apparaat en start opnieuw."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Selecteer eerst een playlist."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Automix vereist minstens twee nummers. Voeg nummers toe."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Stop de actieve of gepauzeerde Automix vóór het vervangen van de wachtrij."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "De hele playlist is op volgorde naar de wachtrij gekopieerd."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Playlist gekopieerd; Automix-start aangevraagd."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Playlistbestand opgeslagen."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Playlist geopend. Decks en afspelen blijven onder uw controle."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Playlist zonder bestandspad"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Playlistbestand verwerken…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Playlistbestand onleesbaar. Controleer pad en toegang."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Het playlistbestand is ongeldig of beschadigd. De huidige blijft behouden."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Deze versie van het playlistbestand wordt niet ondersteund."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Het bestand bestaat. Bevestig vervangen of kies een andere naam."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Het bestand is buiten OpenDAW gewijzigd. Sla op onder een andere naam."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "De DJ-gegevens zijn tijdens de opdracht gewijzigd. Controleer de selectie en probeer opnieuw."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Gebruik eerst Opslaan als voor deze playlist."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Limiet bereikt. Een playlist bevat maximaal 64 nummers."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Doelmap of pad niet beschikbaar. Kies een bestaande schrijfbare map."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Het doel is een gebruikte audiobron en wordt niet overschreven."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Playlistopdracht geannuleerd."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "De opdracht kon niet worden voltooid. Controleer pad en DJ-status."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Wachtrij: {count} nummers"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix gepauzeerd: audio-uitvoer niet meer beschikbaar. Controleer het apparaat en start opnieuw."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "De bron is onderbroken. Automix gaat over naar het volgende gebufferde nummer."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "De overgang kon niet worden voorbereid of gestart. Controleer decks en nummergrenzen en start Automix opnieuw."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Deze host"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Andere host toevoegen | LAN-IP | onafhankelijk bevestigde SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Verbonden hosts / gemeten netwerkstatus"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "LAN-IP host"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256-vingerafdruk onafhankelijk bevestigd door de gebruiker"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Openbare JSON-koppelkaart van de andere host"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "SHA-256 kopiëren"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Koppel-JSON kopiëren"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Plakken"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "JSON plakken"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Koppelbestand openen …"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Certificaat controleren"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Host vertrouwen …"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Ik heb SHA-256 via een onafhankelijk, vertrouwd kanaal vergeleken."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON en SHA-256 uit dezelfde overdracht zijn geen onafhankelijk bewijs. Vergelijk SHA-256 op de andere host of via een apart vertrouwd kanaal. Importeren verleent geen vertrouwen."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Certificaat gecontroleerd. Bevestig de onafhankelijke SHA-256-vergelijking en vertrouw de host."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Koppelgegevens overschrijden de limiet van 12.288 UTF-8-bytes."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Ongeldige JSON. Selecteer een openbare UTF-8-koppelkaart."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Niet-ondersteunde versie van het koppelformaat."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Onjuiste hostrol. Een master vereist workergegevens; een worker mastergegevens."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Alleen openbare velden en een openbaar certificaat zijn toegestaan. Geen privésleutels of onbekende velden."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Certificaat, node-ID of SHA-256 ongeldig of afwijkend. Kopieer de kaart opnieuw op de andere host."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Bevestig eerst uitdrukkelijk de onafhankelijke SHA-256-vergelijking."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Onafhankelijk bevestigde SHA-256 komt niet overeen met het certificaat."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Voer het exacte privé-LAN-IPv4-adres van de host in."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "De eigen node-ID kan niet als andere host worden toegevoegd."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Host al gekoppeld, dubbel IP-adres of hostlimiet bereikt."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Hostvertrouwen lokaal bevestigen"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Vertrouwen"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Annuleren"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Gegevens, rol of rechten gewijzigd. Controleer en bevestig opnieuw."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Host opgeslagen na lokale bevestiging. Activeer de verbinding apart."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Huidig openbaar hostcertificaat is nog niet gereed of ongeldig."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 gekopieerd."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Openbare koppel-JSON gekopieerd."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 moet na het verwijderen van buitenste spaties precies 64 hexadecimale tekens bevatten."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 geplakt. Onafhankelijke vergelijking blijft vereist."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Voorbeeld: {name} | ID: {id} | Rol: {role} | OS: {os}\nCertificaatvingerafdruk berekend uit JSON:\n{hash}\nOngeverifieerde adressuggestie: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Kan een openbaar lokaal .json-bestand niet voor lezen openen."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Klembord is leeg of niet beschikbaar. Probeer opnieuw of gebruik een koppelbestand."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Koppelen"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Hosts en taken"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Geselecteerd IP aan toestemmingslijst toevoegen …"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Exact peer-IP lokaal toestaan"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Voeg alleen dit rechtstreeks bereikbare privé-IP als /32 toe. Dit wijzigt geen firewallregel en activeert de host niet."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Dit IP toestaan"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Een rechtstreeks bereikbaar privé-LAN-IP en ruimte op de lijst zijn vereist."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Configuratie gewijzigd of update bezig. Controleer de huidige status en probeer opnieuw."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Wijziging valideren en atomair toepassen."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Host opgeslagen; IP nog niet toegestaan. Sta het exacte IP toe onder Hosts en taken."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Peerwijzigingen behouden andere TLS-sessies. Algemene netwerkwijzigingen kunnen sessies herstarten."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP geblokkeerd door lijst of directe LAN-route"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Selecteer een verbonden, compatibele worker."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Koppelbestand opslaan …"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Openbaar koppelbestand opgeslagen: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Kan het koppelbestand niet veilig opslaan. Kies een beschrijfbare map en een .json-bestand; bevestig het overschrijven van bestaande bestanden."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Koppelbestand vervangen?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Het bestand ‘{name}’ bestaat al. Vervangen door de huidige openbare koppelkaart?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Vervangen"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "De bevestigde hostrol of openbare koppelkaart is gewijzigd. Open het opslagvenster opnieuw."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Cluster"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Clusterhostspoor"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Worker kiezen"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Automatisch kiezen"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Lokaal uitvoeren"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Worker"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Verbonden"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Worker niet beschikbaar. De opgeslagen toewijzing blijft behouden. Kies een andere worker of voer expliciet lokaal uit."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Offline analyse van bronbestand"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Bronbestand lokaal analyseren"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Opgeslagen project offline renderen …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Taakstatus"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Hosts en taken openen"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Clusterhost voor offline taken kiezen …"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Geen hosttoewijzing – lokaal"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Nog geen offline taken. Rechtsklik voor alle taken."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Fout"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Sluiten"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Offline taken vereisen de lokale master of zelfstandige modus."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Het hostspoor hoort niet meer bij het huidige project."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2-taak geweigerd. Controleer worker, rol, middelen of wachtrij."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2-resultaat gevalideerd. Analyse van het volledige bronbestand; clip en origineel blijven ongewijzigd."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Historisch resultaat: clip gewijzigd of verwijderd sinds indiening. Geen automatische toepassing."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "In wachtrij"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Voorbereiden"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Overdragen"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Actief"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Voltooid"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Mislukt"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Geannuleerd"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Workerverbinding verbroken"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Wachten op mogelijkheden"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Geverifieerd"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Synchronisatie gereed"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Compute incompatibel"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Clustermasterspoor"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Workermasterspoor"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Hostsubmix"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Hostmasterspoor aanbieden voor koppeling"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Aangeboden hostmasterspoor koppelen…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Masterparameters overnemen; vorige toestand lokaal bewaren."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Nieuw workermasterspoor maken"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Parameters ontkoppelen (gegevens behouden)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Automatiseringsspoor openen"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Onderliggende sporen inklappen"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Spoorkleur"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Gedeeld niveau: 0 dB = 1; gain wordt in de workersubmix toegepast."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Volume en automatisering gesynchroniseerd"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Synchronisatie bezig"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Synchronisatieconflict – lokaal concept bewaard"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Worker niet verbonden – gegevens bewaard"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Parameterkoppeling niet actief"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Worker niet beschikbaar of ondersteunt deze koppeling niet"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "De verbonden host ondersteunt de vereiste Live/Render-mogelijkheid niet."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Deze spoorbinding is nog niet bevestigd. Een bestaande binding wordt gesynchroniseerd; een nieuwe moet op de worker worden geaccepteerd."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Master en worker gebruiken verschillende revisies van de audio-engine. Start dezelfde releasebuild op beide computers."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "De binding is geldig, maar de audioverwerking op de worker kon niet starten. Controleer daar de plugins en audiobronnen en start Live opnieuw."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Koppeling gewijzigd – opnieuw kiezen"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Lokale bediening actief – synchronisatie wacht"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Ongeldige parameterkoppeling geweigerd"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Opgeslagen hostidentiteit komt niet overeen"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Niet beschikbaar voor deze hostrol"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Limiet voor gelijktijdige hostkoppelingen bereikt"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Conflict kan niet worden bewaard – overschrijven geblokkeerd"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Versielimiet bereikt – koppeling opnieuw maken"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Livemodus nog niet beschikbaar"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Rendermodus / offline"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Render verouderd"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Gecombineerd MIDI-/audiospoor"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Dubbelklik: punt · Slepen: tijd/waarde · Shift-slepen: bereik · Ctrl/Cmd+C/X/V: kopiëren/knippen/plakken"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Uit"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Live"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Renderen"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Clusterweergave"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – dubbelklik opent piano roll"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Audio"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Render verouderd"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Renderen {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Livebuffer {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Clusterweergave is nog niet beschikbaar voor deze verbinding."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Verwerking mislukt – bestaande audio blijft behouden."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "LAN-IP van externe host / SHA-256 uit certificaat (geen onafhankelijk bewijs)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "SHA-256-vingerafdruk berekend uit het certificaat"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Selecteer vóór export een beschikbare fysieke LAN-interface met het huidige IPv4-adres."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Er bestaat geen directe route naar dit IP via een lokale fysieke LAN-interface. Controleer het IP van de andere host en het lokale netwerk."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Een bestaande IP/CIDR-vermelding is ongeldig. Corrigeer deze vóór import; bestaande vermeldingen blijven behouden."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "De IP/CIDR-lijst is vol. Het vereiste /32-voorstel kan niet worden toegevoegd; bestaande vermeldingen blijven behouden."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP – rechten gelden voor deze app-sessie"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Verwijderen / verwerpen / overschrijven toestaan"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Map toevoegen..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projecten kunnen hun opgeslagen instrumenten/plugins laden. Nieuwe bestandsdoelen moeten in de geselecteerde map liggen. Geen shellopdrachten."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Recht voor destructieve MCP-acties, zoals onopgeslagen projecten verwerpen en bestaande bestanden overschrijven."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Een map autoriseren voor externe toegang tot project- en MIDI-bestanden"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "De lokale Unix-socket luistert alleen voor deze gebruiker.\n"
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "De lokale named pipe luistert voor deze Windows-gebruiker.\n"
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "De AI-client start de MCP-server; er is geen permanente procesbewaker.\nClients = recent actieve lokale serverinstanties, geen gegarandeerde liveverbinding.\nRechtenwijzigingen trekken de schrijflease en oude aanvraag-epochs in.\n"
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Terugkoppeling"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Instanties op de geselecteerde host · parameters, automatisering en statuspresets"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Naam van statuspreset"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Opent het native pluginvenster op de doelhost. Externe beelden/invoer vereisen daar expliciete toestemming. Gebruik parameterknoppen bij niet-ondersteunde renderers."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "De host-/songrevisie is verouderd. Vernieuw de terugkoppeling."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": " · Parameterbediening blijft beschikbaar"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "De externe revisie is gewijzigd. Het concept blijft hier behouden; Opnieuw laden verwerpt het expliciet."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "De host is gewijzigd tijdens import. Het concept blijft behouden; Opnieuw laden verwerpt het."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Offline – alleen-lezen"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Wachten op host / toestemming"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Clusterproject op de master openen"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Clustersong openen"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Clustersong sluiten"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Er zijn onopgeslagen wijzigingen. Alle volgende projectdeelnemers schakelen samen over:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Wijzigingen verwerpen en doorgaan"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Verwerpen voor alle deelnemers bevestigen"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automatisch met bevestiging"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Opgeslagen toewijzingen horen bij de song. Nieuwe koppelingen vereisen een keuze; vertrouwen blijft afzonderlijk."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Toewijzing kiezen"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Toewijzing bevestigen"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "De song is gewijzigd tijdens de keuze. Selecteer de koppeling opnieuw."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automatisch voor vertrouwde hosts"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automatisch met bevestiging voor nieuwe plugins"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Extern venster automatisch openen"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER – Host kiezen"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Geen geautoriseerde clusterhosts beschikbaar"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Procesbeëindiging niet bevestigd"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Annulering aangevraagd – beëindiging bevestigen"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Scannen en plugins laden zijn onafhankelijke bewerkingen."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Automatisering onder dit spoor tonen/verbergen"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "De geselecteerde master automatische bindingen laten maken"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Alle rechten voor automatische bindingen intrekken"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Automatische binding niet toegestaan: lokaal op de worker toestaan"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Alleen-lezen"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Elke schrijfactie bevestigen"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Actiegroepen per clientsessie autoriseren"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Sporen / transport"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / clips"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Mixer / automatisering"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Instrumenten / plugins"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Cluster"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projecten / bestanden"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Aangevinkte groepen voor de geselecteerde sessie autoriseren"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Geselecteerde actie eenmaal toestaan (60 seconden)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Geselecteerde actie weigeren"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP-verbinding: alleen-lezen"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP-verbinding: DAW-autorisatie vereist"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": " · Host wijzigen"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Offline: opgeslagen binding behouden"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Host geselecteerd: binding in behandeling"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Host geselecteerd: geen workerbus"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Nieuwe automatische bindingen lokaal toegestaan"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Masterautomatisering"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Binding in behandeling: handmatig op de worker accepteren"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Schrijfgroepen toegestaan"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Geen schrijfgroepen toegestaan"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW-modus: "
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Host niet geautoriseerd voor clustertoegang"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Conflicterende binding: op de worker controleren"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Volledige bediening via MCP toestaan"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Automatisch verbinden bij opstarten"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Eerder toegestane clusterbindingen automatisch herstellen"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Rechten opslaan"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Opgeslagen en huidige rechten intrekken"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Blijvende rechten gelden voor geverifieerde programma’s van deze systeemgebruiker. Gewijzigde programmabestanden vereisen nieuwe toestemming. Hostrechten zijn aan de TLS-identiteit gebonden."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Gekoppelde master of worker selecteren"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Schakel eerst volledige bediening in en selecteer rechtengroepen."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Rechten blijvend opgeslagen."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Niet opgeslagen: selecteer een geverifieerde schrijfclient of gekoppelde host."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Huidige en opgeslagen rechten ingetrokken. Clusterbediening losgekoppeld; automatisch verbinden uitgeschakeld."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Huidige rechten ingetrokken; blijvend opslaan mislukt. Probeer opnieuw vóór herstart."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Programma-identiteit geverifieerd"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Alleen toestemming voor deze sessie"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Opgeslagen: {clients} clients, {peers} hosts"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Verbonden"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Niet verbonden"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS-identiteit geauthenticeerd"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Niet geauthenticeerd"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – sessierechten en opgeslagen rechten"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Opgeslagen rechten bij herstart herstellen"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Alleen deze sessie; nog geen blijvende rechten opgeslagen"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Gesynchroniseerd"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Aan cluster gebonden"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Nog geen clusterbinding"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Eigenaar bevestigd: gateway {version}, rechtengroepen {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Sta alle vijf muziekgroepen toe voor een workerbinding. Bestandsrechten blijven afzonderlijk."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Instrumenten en SoundFonts bewerken"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Sla expliciet op voor de geselecteerde client of host. Staat gecatalogiseerde instrumenten en presets toe, inclusief vervanging. Paden, installaties en verwijderingen blijven afzonderlijk beschermd."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Deze weergave bevat geen sporen. Voeg een audio- of MIDI-spoor toe."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Deze worker heeft geen sporen in de bevestigde projectstatus. Home toont het masterarrangement; een clusterhostspoor is een afzonderlijke binding."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "De workerstatus wordt geladen of is niet bevestigd. Controleer hierboven verbinding en rechten."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Workerweergave: bevestigde projectstatus van deze host. Home: lokaal masterarrangement. Clusterhostspoor: projectie van een bevestigde binding in de master."
+    },
+    {
+      "key": "language.search",
+      "text": "Zoek talen op naam of taalcode"
+    },
+    {
+      "key": "language.none",
+      "text": "Geen overeenkomende taal"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} geïnstalleerde talen"
+    },
+    {
+      "key": "language.local",
+      "text": "De weergavetaal geldt lokaal voor deze installatie, ook in externe weergaven."
+    },
+    {
+      "key": "about.title",
+      "text": "Over OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Gedistribueerd digitaal audiowerkstation"
+    },
+    {
+      "key": "about.version",
+      "text": "Productversie"
+    },
+    {
+      "key": "about.build",
+      "text": "Ontwikkelbuild"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Niet opgegeven voor deze build"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platform"
+    },
+    {
+      "key": "about.languages",
+      "text": "Beschikbare talen"
+    },
+    {
+      "key": "about.features",
+      "text": "Creëren, arrangeren en verbinden"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Audio- en MIDI-productie met arranger en pianorol"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mixer, spoorautomatisering en masterautomatisering"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3-instrumenten en -effecten; SF2/SF3-SoundFonts"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Gedistribueerde verwerking op Windows-, Linux- en macOS-hosts"
+    },
+    {
+      "key": "about.remote",
+      "text": "Tweerichtingsbediening op afstand met expliciete rechten op de doelhost"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP-interface, metronoom, transport en gecentreerd volgen van de afspeelcursor"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Licenties en dankbetuigingen"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 of commerciële voorwaarden. Componentlicenties wijzigen de licentie van het gehele project niet. Zie de meegeleverde licentiebestanden."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). De volledige vermeldingen zijn bij het pakket gevoegd."
+    },
+    {
+      "key": "about.copy",
+      "text": "Versie en diagnose kopiëren"
+    },
+    {
+      "key": "about.copied",
+      "text": "Versie en diagnose gekopieerd."
+    },
+    {
+      "key": "about.privacy",
+      "text": "De diagnose bevat alleen informatie over build, platform en taal."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronoom"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Klik: doelhost"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Klik: gedempt"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Speel de klik af op de audio-uitgang van deze doelhost. Geen netwerkklik of export. Demp andere hosts afzonderlijk."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Volgen aan"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Volgen uit"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Volgen hervatten"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Centreer de afspeelcursor. Handmatige navigatie pauzeert het volgen; hervat het hier."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Projecttempo"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Tempomap actief bij de afspeelcursor; basistempo vergrendeld. Zie de MIDI-songinformatie."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Basistempo van het project; geen actieve tempomap"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Teller van de maatsoort"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Noemer van de maatsoort"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Loop"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Lus aan- of uitzetten"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = positie"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = positie"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT en zoeken gebruiken Maat:Tel:Tick, met 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Seconden"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Maat:Tel:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Tijdweergaveformaat"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Afspelen"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Gestopt"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Audio-engine gesloten"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Gesynchroniseerd"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Opdracht in behandeling"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Conflict"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Opnieuw synchroniseren"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Opnieuw laden"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Arrangement"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Instrumenten"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Deze externe weergave is alleen-lezen."
+    },
+    {
+      "key": "menu.language",
+      "text": "Taal"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Alle talen doorzoeken…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Groepen"
+    },
+    {
+      "key": "view.session",
+      "text": "Sessie / scènes"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Submixgroep maken"
+    },
+    {
+      "key": "signal.menu",
+      "text": "MIDI-/audiosignaaldiagnose"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Offlinekopie. MIDI en instrumenttoewijzingen blijven ongewijzigd."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Alleen lezen|Muziek bewerken|Productie|Aangepast"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Nieuwe bestanden in toegestane mappen maken"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Bestaande projectbestanden overschrijven"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Geselecteerde client intrekken"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI-invoer|Instrument geladen|Preset geldig|MIDI verwerkt|Instrumentaudio|Mixeraudio|Masteraudio|Audioapparaat"
+    },
+    {
+      "key": "help.manual",
+      "text": "Gebruikershandleiding"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "De gebruikershandleiding is niet gevonden.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "De handleiding kon niet worden geopend met de standaardtoepassing.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "De Duitse handleiding ontbreekt. De Engelse versie is geopend.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Time-out bij inactieve MCP-sessie (min)"
+    }
+  ]
+}

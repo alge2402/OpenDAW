@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "sr-Latn-RS",
+  "nativeName": "Srpski (latinica)",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Datoteka"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Uređivanje"
+    },
+    {
+      "key": "menu.view",
+      "text": "Prikaz"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Trake"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Klipovi"
+    },
+    {
+      "key": "menu.options",
+      "text": "Opcije"
+    },
+    {
+      "key": "menu.help",
+      "text": "Pomoć"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Režim"
+    },
+    {
+      "key": "language.title",
+      "text": "Jezik"
+    },
+    {
+      "key": "language.settings",
+      "text": "Podešavanja / Jezik…"
+    },
+    {
+      "key": "language.hint",
+      "text": "Jezik se odmah primenjuje i čuva za ovog korisnika."
+    },
+    {
+      "key": "language.saved",
+      "text": "Jezik je sačuvan."
+    },
+    {
+      "key": "language.error",
+      "text": "Jezik je aktivan; podešavanje nije moglo da se sačuva."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} od {total} poruka"
+    },
+    {
+      "key": "common.open",
+      "text": "Otvori…"
+    },
+    {
+      "key": "common.save",
+      "text": "Sačuvaj"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Sačuvaj kao…"
+    },
+    {
+      "key": "common.cancel",
+      "text": "Otkaži"
+    },
+    {
+      "key": "common.close",
+      "text": "Zatvori"
+    },
+    {
+      "key": "common.apply",
+      "text": "Primeni"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Osveži"
+    },
+    {
+      "key": "common.undo",
+      "text": "Opozovi"
+    },
+    {
+      "key": "common.redo",
+      "text": "Ponovi"
+    },
+    {
+      "key": "common.delete",
+      "text": "Izbriši"
+    },
+    {
+      "key": "common.add",
+      "text": "Dodaj"
+    },
+    {
+      "key": "common.remove",
+      "text": "Ukloni"
+    },
+    {
+      "key": "common.copy",
+      "text": "Kopiraj"
+    },
+    {
+      "key": "common.paste",
+      "text": "Nalepi"
+    },
+    {
+      "key": "common.rename",
+      "text": "Preimenuj"
+    },
+    {
+      "key": "common.name",
+      "text": "Naziv"
+    },
+    {
+      "key": "common.title",
+      "text": "Naslov"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Uključeno"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Isključeno"
+    },
+    {
+      "key": "common.none",
+      "text": "(nema)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automatski"
+    },
+    {
+      "key": "common.start",
+      "text": "Pokreni"
+    },
+    {
+      "key": "common.stop",
+      "text": "Zaustavi"
+    },
+    {
+      "key": "common.reset",
+      "text": "Vrati na početno"
+    },
+    {
+      "key": "common.settings",
+      "text": "Podešavanja"
+    },
+    {
+      "key": "common.preview",
+      "text": "Pregled"
+    },
+    {
+      "key": "common.load",
+      "text": "Učitaj"
+    },
+    {
+      "key": "common.import",
+      "text": "Uvezi"
+    },
+    {
+      "key": "common.export",
+      "text": "Izvezi"
+    },
+    {
+      "key": "file.new",
+      "text": "Nova pesma  Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Otvori…  Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Sačuvaj  Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Uvezi MIDI datoteku…"
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Izvezi SMF tipa 0…"
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Izvezi SMF tipa 1…"
+    },
+    {
+      "key": "file.metadata",
+      "text": "Podaci o pesmi…"
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Izvezi zvuk…"
+    },
+    {
+      "key": "edit.undo",
+      "text": "Opozovi  Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Ponovi  Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Prati kursor reprodukcije"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Prati kursor reprodukcije (pauzirano – nastavi)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Praćenje: desna margina"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Prikaži mikser"
+    },
+    {
+      "key": "view.compact",
+      "text": "Sažeti mikser"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Prošireni mikser"
+    },
+    {
+      "key": "view.automation",
+      "text": "Uredi automatizaciju trake…"
+    },
+    {
+      "key": "view.workspace",
+      "text": "Radni prostor"
+    },
+    {
+      "key": "view.classic",
+      "text": "Klasični"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Aktiviraj reprodukciju aranžmana"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Zaustavi klipove sesije"
+    },
+    {
+      "key": "view.master",
+      "text": "Glavna traka u aranžeru"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Mikser je vidljiv"
+    },
+    {
+      "key": "view.piano",
+      "text": "Otvori klavirski editor"
+    },
+    {
+      "key": "view.back",
+      "text": "Pređi na radni prostor"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Napravi audio-traku"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Napravi MIDI traku"
+    },
+    {
+      "key": "track.rename",
+      "text": "Uredi naziv trake"
+    },
+    {
+      "key": "track.delete",
+      "text": "Izbriši traku"
+    },
+    {
+      "key": "clip.add",
+      "text": "Napravi MIDI klip"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Kopiraj klip"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Kopiraj klip  Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Izbriši klip"
+    },
+    {
+      "key": "clip.left",
+      "text": "Pomeri ulevo za jedan udar"
+    },
+    {
+      "key": "clip.right",
+      "text": "Pomeri udesno za jedan udar"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Skrati za jedan udar"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Produži za jedan udar"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Odvoji instancu obrasca"
+    },
+    {
+      "key": "clip.link",
+      "text": "Poveži sa obrascem"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Izaberi sve note"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Izaberi sve note  Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Kopiraj note  Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Nalepi note  Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Izbriši note  Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Kvantizuj note  Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Transponuj note naviše za polustepen"
+    },
+    {
+      "key": "piano.down",
+      "text": "Transponuj note naniže za polustepen"
+    },
+    {
+      "key": "midi.information",
+      "text": "MIDI podaci o pesmi…"
+    },
+    {
+      "key": "midi.markers",
+      "text": "Markeri pesme…"
+    },
+    {
+      "key": "audio.import",
+      "text": "Uvezi audio-datoteku…"
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Snimanje zvuka (planirano)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Instrumenti / SoundFont banke…"
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Uredi insert efekte glavnog kanala"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "VST3 preglednik / skeniranje / instrumenti…"
+    },
+    {
+      "key": "options.audio",
+      "text": "Audio-uređaji…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP i priprema klastera…"
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Dijagnostika sistema…"
+    },
+    {
+      "key": "help.about",
+      "text": "O programu OpenDAW…"
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Uredi…"
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(nema mesta)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Inserti (metapodaci)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / slanja: planirano"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Postavi jačinu na 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automatizacija u aranžeru"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Uredi metapodatke inserta"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Poništi zadržavanje klipovanja / vrha"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Boja trake"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "MIDI učenje: jačina"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "MIDI učenje: panorama"
+    },
+    {
+      "key": "audio.output",
+      "text": "Audio-izlaz"
+    },
+    {
+      "key": "audio.input",
+      "text": "Audio-ulaz"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Izlazni kanali"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Ulazni kanali"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Frekvencija uzorkovanja (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Bafer (uzorci)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Pokreni audio-pogon"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Zaustavi audio-pogon"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Isključeno (bez ulaza)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Klavijatura / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Nema MIDI hardvera"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "MIDI port nije mogao da se otvori. Izaberite muzički port umesto DAW porta."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Zaustavljeno"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Akord: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Pratnja se reprodukuje"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Sinhronizovano pokretanje spremno"
+    },
+    {
+      "key": "style.editor",
+      "text": "Editor stilova…"
+    },
+    {
+      "key": "style.root",
+      "text": "Osnovni ton"
+    },
+    {
+      "key": "style.third",
+      "text": "Terca"
+    },
+    {
+      "key": "style.fifth",
+      "text": "Kvinta"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Septima"
+    },
+    {
+      "key": "style.octave",
+      "text": "Oktava"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Hromatski"
+    },
+    {
+      "key": "style.bar",
+      "text": "Takt"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Sopstvena deonica"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Obrazac je kopiran"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Obrazac je izmenjen"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Pregled je pokrenut"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Projekat je promenjen: zatvorite i ponovo otvorite editor."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Čeka se audio-pogon/graf. Proverite audio-podešavanja; Zaustavi otkazuje."
+    },
+    {
+      "key": "export.title",
+      "text": "Izvoz zvuka – glavni miks / odvojene trake"
+    },
+    {
+      "key": "export.song",
+      "text": "Cela pesma"
+    },
+    {
+      "key": "export.between",
+      "text": "Između IN i OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Opseg izvoza"
+    },
+    {
+      "key": "export.scope",
+      "text": "Obuhvat izvoza"
+    },
+    {
+      "key": "export.master",
+      "text": "Glavni miks"
+    },
+    {
+      "key": "export.stems",
+      "text": "Odvojene trake"
+    },
+    {
+      "key": "export.tail",
+      "text": "Dodatni rep efekta (sekunde)"
+    },
+    {
+      "key": "export.flac",
+      "text": "FLAC kompresija"
+    },
+    {
+      "key": "export.format",
+      "text": "Audio-format"
+    },
+    {
+      "key": "export.channels",
+      "text": "Kanali za izvoz"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (nedostaje enkoder)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Sve trake"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Izabrane trake"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Izbor traka za odvojeni izvoz"
+    },
+    {
+      "key": "export.processing",
+      "text": "Obrada odvojenih traka"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Ekstenzija datoteke ne odgovara formatu izvoza."
+    },
+    {
+      "key": "export.exists",
+      "text": "Odredište postoji. Izaberite nov naziv datoteke ili fascikle."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Priprema izvoza…"
+    },
+    {
+      "key": "export.no_title",
+      "text": "Pesma nema naslov"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Najpre izaberite bar jednu traku za izvoz."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Izvođač"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Žanr"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Godina"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Komentar"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Kompozitor"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Autorska prava"
+    },
+    {
+      "key": "transport.play",
+      "text": "Reprodukuj"
+    },
+    {
+      "key": "transport.record",
+      "text": "Snimi"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Prethodni marker"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Sledeći marker"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Dodaj marker"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "Nevažeći IN/OUT: Takt:Udar:Tik"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Jačina"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Panorama"
+    },
+    {
+      "key": "automation.read",
+      "text": "Čitanje"
+    },
+    {
+      "key": "automation.write",
+      "text": "Upis"
+    },
+    {
+      "key": "automation.off",
+      "text": "Isključeno"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Zaobiđi"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Prazno"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Pomeri nagore"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Pomeri nadole"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Otvori editor"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Skeniraj"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Pretraži"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Proizvođač"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Stanje"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Putanja"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Greška"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Otkaži skeniranje"
+    },
+    {
+      "key": "common.new",
+      "text": "Novo"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Udvostruči"
+    },
+    {
+      "key": "common.all",
+      "text": "Sve"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Kopiraj"
+    },
+    {
+      "key": "common.description",
+      "text": "Opis"
+    },
+    {
+      "key": "common.category",
+      "text": "Kategorija"
+    },
+    {
+      "key": "common.author",
+      "text": "Autor"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zona je uključena"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Zona"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Ukloni zonu"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Nauči tačku podele"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Pripremi zonu za snimanje"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Osveži MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Najniža nota (uključena)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Najviša nota (uključena)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Polustepeni"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Najmanja jačina udara"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Najveća jačina udara"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Fiksna jačina udara"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Ulaz 0=Svi"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Izlaz 0=Prati ulaz"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "MIDI nota podele"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Kriva jačine udara"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Linearno"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Blago"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Snažno"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Fiksno"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Naziv zone"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Zone instrumenata (do četiri)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Zadrži poslednji akord"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Zaustavi pri otpuštanju"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Počni uvodom"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Sinhronizovano pokretanje kada je uključeno"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Učitaj stil"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Datoteka stila…"
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Nove trake pratnje"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Tempo stila"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Snimi izvođenje"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Zaustavi snimanje"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Sačuvaj u MIDI klipove"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Odbaci snimak"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Uredi stil…"
+    },
+    {
+      "key": "style.name",
+      "text": "Naziv stila"
+    },
+    {
+      "key": "style.section",
+      "text": "Odeljak"
+    },
+    {
+      "key": "style.part",
+      "text": "Deonica pratnje"
+    },
+    {
+      "key": "style.bars",
+      "text": "Taktovi"
+    },
+    {
+      "key": "style.channel",
+      "text": "MIDI kanal"
+    },
+    {
+      "key": "style.register",
+      "text": "Registar"
+    },
+    {
+      "key": "style.low",
+      "text": "Najniža nota"
+    },
+    {
+      "key": "style.high",
+      "text": "Najviša nota"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Ciljna jačina"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Ciljna panorama"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Ciljni instrument"
+    },
+    {
+      "key": "style.transition",
+      "text": "Prelaz"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Sledeći odeljak"
+    },
+    {
+      "key": "style.grid",
+      "text": "Mreža"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Probni akord"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Jačina udara note"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Oktavni registar"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Hromatski 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Promeni mrežu"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Harmonska uloga"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Deonica je uključena"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Izričito dozvoli hromatske note"
+    },
+    {
+      "key": "style.listen",
+      "text": "Preslušaj"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Primeni tempo stila"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automatski (glavni deo / kraj)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Ponovi odeljak"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Klavijatura > Editor stilova"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Format stila "
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Takt "
+    },
+    {
+      "key": "export.metadata",
+      "text": "Uredi metapodatke…"
+    },
+    {
+      "key": "export.cover",
+      "text": "Izaberi omot…"
+    },
+    {
+      "key": "export.start",
+      "text": "Izvezi zvuk…"
+    },
+    {
+      "key": "export.cancel",
+      "text": "Otkaži izvoz"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Renderuj približno u realnom vremenu (kompatibilnost dodataka)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Primeni utišavanje/solo iz projekta"
+    },
+    {
+      "key": "export.dry",
+      "text": "Suvo: instrument/klip, bez obrade trake ili glavnog kanala"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Inserti trake, mikser i automatizacija; bez glavnog kanala (podrazumevano)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Obrada trake i glavnog kanala za svaku odvojenu traku"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Izvođač albuma"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Datum / godina"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Broj numere"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Broj diska"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Izaberi omot…"
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Ukloni omot"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Spisak markera"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Izbor = Opseg"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Moji predlošci instrumenata"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Ponovo potpuno skeniraj sve"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Samo omiljeni"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Kao instrument"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Dodatak je uključen"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Skeniraj podrazumevane i sačuvane fascikle"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Fascikla…"
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Putanja za skeniranje"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Ponovo skeniraj stavku"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Omiljeni"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Učitaj / dodeli"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Otvori editor"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Sačuvaj stanje"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Podaci o pesmi"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Izvoz zvuka"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Audio-uređaji"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Dijagnostika sistema"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Preimenuj"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Izbriši traku"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Kopiraj"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Izbriši klip"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Audio-ulaz"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Naziv trake"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Pripremi MIDI za snimanje"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Kanal"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Prijanjanje"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Kvant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Klip + takt"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Trake kontrolera"
+    },
+    {
+      "key": "piano.title",
+      "text": "Klavirski editor – editor MIDI nota"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Nalepi"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Izbriši"
+    },
+    {
+      "key": "style.double",
+      "text": "Udvostruči obrazac"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Kvantizuj"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Podesi mapiranje bubnjeva"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Prikaži traku bubnja"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Uvezi MIDI klip"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Izvorna nota (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Ciljna nota u bubnjarskom VSTi, -1 = Isključeno"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Reprodukuj"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Snimi"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Mera"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Automatizacija dodatka"
+    },
+    {
+      "key": "automation.values",
+      "text": "Podesi vrednosti"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Sve vrste"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Instrumenti"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Efekti"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Nema dodatka na ovom kanalu"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Izaberi parametar"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Pronađi dodatak: naziv / proizvođač / kategorija"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Prilagođena VST3 fascikla ili pojedinačna .vst3 datoteka"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Proveri potpis"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Koristi keš"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Preskočeno"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Proveri dodatak"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Sačuvaj registar"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Potvrdi završetak skeniranja"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Završeno"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Otkazano"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Spremno"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Pripremi zahtev"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Izdvojena prethodna provera"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Inicijalizacija je u redu čekanja"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Napravi i inicijalizuj dodatak"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Dodaj u audio-graf"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Završeno: audio-graf je objavljen"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Inicijalizuj prozor (sinhrono)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Prozor je spreman"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Inicijalizacija prozora nije uspela"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Inicijalizacija prozora je otkazana"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Donja granica akorda"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Gornja granica akorda"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "MIDI kanal (0=Svi)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Jačina pratnje"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Tempo pesme"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Instrumenti / SoundFont banke"
+    },
+    {
+      "key": "window.style",
+      "text": "OpenDAW editor stilova"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Sačuvaj OpenDAW pesmu"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Otvori OpenDAW pesmu"
+    },
+    {
+      "key": "export.headings",
+      "text": "Opseg / obuhvat izvoza"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Naziv mesta"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identifikator (metapodaci)"
+    },
+    {
+      "key": "error.none",
+      "text": "U redu"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempo mora biti između 20 i 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Najviše 64 komande po paketu."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Bafer rezultata je premali."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Naziv: 1–128 UTF-8 bajtova, bez kontrolnih znakova."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Mera: brojilac 1–32; imenilac 1, 2, 4, 8, 16 ili 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Nepoznata vrsta trake."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Traka nije pronađena."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Klip nije pronađen."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "MIDI klipovi zahtevaju MIDI traku."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Nevažeća muzička pozicija."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Dužina klipa mora biti pozitivna i stati u vremensku liniju."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Prekoračeno je ograničenje veličine projekta."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Nema više dostupnih identifikatora objekata."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Nema radnje za opoziv."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Nema radnje za ponavljanje."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Nevažeća stranica: 1–128 stavki; pomeraj mora biti važeći."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Pesma je promenjena. Osvežite i pokušajte ponovo."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Projektna datoteka nije mogla da se pročita ili upiše."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Neispravan ili nedosledan OpenDAW projekat."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Nepodržana verzija formata projekta."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Nedovoljno memorije; komanda nije primenjena."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Komanda je neočekivano otkazala."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Jačina: 0–2, panorama: -1–1, utišavanje/solo: 0 ili 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Nevažeći parametar, vreme ili vrednost automatizacije."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Tačka automatizacije već postoji na ovom tiku."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Tačka automatizacije nije pronađena."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Mesto metapodataka efekta nije pronađeno."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Nevažeća nota: proverite visinu, vreme, dužinu, jačinu udara i kanal."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Nota nije pronađena u ovom klipu."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Identifikator note se ponavlja u paketu."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Mreža kvantizacije je van važećeg opsega."
+    },
+    {
+      "key": "error.busy",
+      "text": "Red audio-poslova je pun."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Uvoz zvuka zahteva audio-traku."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Audio-datoteka nije mogla da se dekodira."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Servis audio-uređaja nije dostupan."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Nevažeći MIDI događaj."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "MIDI događaj nije pronađen."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "Ponovljen identifikator MIDI događaja u paketu."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Nevažeća mapa tempa ili mere."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Oštećena MIDI datoteka."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Nepodržana varijanta MIDI datoteke."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "Ciljni PPQ bi zaokružio notu na nultu dužinu."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Obrazac nije pronađen."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Grupa nije pronađena."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Mesto zvuka nije pronađeno."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Instanca obrasca nije pronađena."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Obrazac/zvuk se još koristi. Najpre uklonite reference."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Nevažeća konfiguracija obrasca ili dodela zvuka."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Ponovljen korak u atomskom paketu."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "Referenca na SoundFont nije pronađena."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont se koristi. Izričito ga uklonite uz sinusnu zamenu."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Nevažeći instrument ili predložak."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Scena nije pronađena."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Nevažeća scena, dodela trake ili kvantizacija."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Pokretanje odbijeno: red je pun ili je revizija zastarela."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Nevažeći VST3 opis ili dodela."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Mesto dodatka nije pronađeno."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Podržane su samo mono/stereo glavne magistrale."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Parametar dodatka zahteva stabilan identifikator i vrednost od 0 do 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Dodatak nedostaje, nije spreman ili host nije dostupan."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Stanje dodatka je preveliko ili oštećeno."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Nevažeća ili nepodržana SF2/SF3 datoteka. Postojeći instrument se zadržava."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont premašuje 2 GiB manje 1 bajt. Koristite više manjih banaka."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "Nevažeći identifikator predloška."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Predložak instrumenta nije pronađen."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Radnja je otkazana."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "VST3 identifikator klase se ne podudara."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Predložak semplera je oštećen ili nevažeći."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Nepoznata greška."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Pregledaj biblioteku stilova"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Nema MIDI klipa"
+    },
+    {
+      "key": "style.chord",
+      "text": "Akord"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Alatke"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Audio i MIDI analizator…"
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Audio i MIDI analizator / merenja i muzički nalazi"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analiziraj zvuk"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analiziraj MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analiziraj oba"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Audio-datoteka…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "JSON izveštaj…"
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Uključi glavni miks"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Glavni efekti za svaku odvojenu traku"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Procena visine jednoglasnog zvuka"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Podesi opseg nota"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Cela pesma: trake i glavni kanal"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Samo glavni miks"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Spoljna audio-datoteka"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Automatski proceni tonalitet"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": " Mol"
+    },
+    {
+      "key": "analyzer.major",
+      "text": " Dur"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Kvantizovano vreme"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Ljudski ritam"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Slobodan ritam"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Tolerancija vremena (tikovi)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "MIDI donja / gornja granica"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Sve kategorije"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Nivo"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frekvencije"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Harmonija"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Problemi sa instrumentima"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Saveti"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Istorija nivoa"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Istorija glasnoće"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Frekvencijski spektar"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Stereo-ravnoteža"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Izbor traka: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Spremno. Izaberite opseg i opcije analize."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "nije pouzdano merljivo"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analiza ne menja note, instrumente, automatizaciju ni parametre miksa. Muzički nalazi su nesigurni predlozi."
+    },
+    {
+      "key": "fx.add",
+      "text": "Dodaj efekat"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Zameni efekat"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Primeni"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Ponovo učitaj"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Sažeti / prošireni"
+    },
+    {
+      "key": "common.active",
+      "text": "Uključeno"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Izbriši tačku"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analiziraj"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Analiziranje BPM…"
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Ručno ispravi BPM"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM je ručno podešen"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Prepolovi BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "Udvostruči BPM"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Režim tempa/visine tona"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Brzina i visina tona"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Zadrži visinu tona"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Glavni izvor tempa"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Sinhronizuj"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Usklađivanje faze udara…"
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Ovde"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Brze tačke"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Brza tačka {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Petlja"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Dužina petlje (udari)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Izađi"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Kvantizuj"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Boja"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Preimenuj brzu tačku"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Procena: {bpm} BPM · Kvalitet {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Nesigurno: {bpm} BPM · Kvalitet {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Nema pouzdanog BPM: analizirajte ili unesite ručno."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Promenljiva brzina menja tempo i visinu tona. Zadržavanje visine menja tempo i održava visinu tona što stabilnijom (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "DJ podešavanja nisu mogla da se sačuvaju. Proverite pravo upisa u DJ fasciklu."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Kandidati za tempo/polovinu/dvostruki tempo: {values} BPM. Kvalitet meri periodičnost i ne garantuje muzički ispravan tempo."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Zadržavanje visine: tempo 75–150%, izlaz 8–192 kHz. Proverite BPM i vrednosti deka."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Ovaj dek prati BPM i fazu udara izabranog glavnog izvora tempa. Potrebna je ispravna, stalna mreža udara."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Pomeri mrežu udara 10 ms ranije"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Pomeri mrežu udara 10 ms kasnije"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Postavi trenutnu poziciju deka kao prvi udar"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Prvi udar: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Kliknite da postavite brzu tačku na trenutnu poziciju. Desni klik otvara meni tačke."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Kliknite za reprodukciju od tačke. Desnim klikom postavite, izbrišite, preimenujte ili obojite tačku."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Postavi tačku ovde"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Postavi početak petlje na trenutnu poziciju deka"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Postavi kraj petlje i uključi petlju"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Ova radnja nije dostupna sa trenutnim vrednostima deka."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Stanje deka je promenjeno. Ponovo otvorite radnju."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Dek {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Učitaj numeru…"
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Učitaj zvuk u dek {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Učitaj WAV, FLAC ili MP3 datoteku"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Nijedna numera nije učitana"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Pauza"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Pojačanje"
+    },
+    {
+      "key": "dj.low",
+      "text": "Niski"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Srednji"
+    },
+    {
+      "key": "dj.high",
+      "text": "Visoki"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Potpuno utišaj"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Vremenski prozor"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Pregled talasnog oblika"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Pokretni talasni oblik"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Izračunavanje talasnog oblika u pozadini…"
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Talasni oblik još nije dostupan"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Priprema numere…"
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Audio-datoteka nije mogla da se učita ili dekodira."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Otkriveno pražnjenje bafera — proverite audio-performanse."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Unakrsni fejder A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Glavna jačina"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Kriva unakrsnog fejdera"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Linearno"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Jednaka snaga"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "{count} izlaza (DJ glavni + preslušavanje)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Priprema zvuka…"
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Vrati se u DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Dva nezavisna deka. DAW kursor ostaje nepromenjen. Kliknite na talasni oblik za skok."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Zaustavite DAW snimanje pre ulaska u DJ režim."
+    },
+    {
+      "key": "dj.library",
+      "text": "Muzička biblioteka"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Dodaj fasciklu…"
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Učitaj u dek A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Učitaj u dek B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Trajanje"
+    },
+    {
+      "key": "dj.key",
+      "text": "Tonalitet (oznaka *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Skeniranje · {count} numera"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "{count} numera · * neproverena oznaka"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} numera · nepotpun indeks"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filter"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Eho"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Reverberacija"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Efekti deka"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Pauzirajte oba deka da biste izmenili lanac efekata."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Efekat nije dostupan — proverite dodelu i kašnjenje."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Priprema efekata…"
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Kompenzacija kašnjenja: {frames} uzoraka · do 64 kontrole po efektu"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Izlazi / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Glavni izlazi"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Izlazi za slušalice"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Nije dostupno"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Svi MIDI kanali"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "MIDI CC unakrsnog fejdera · -1 isključuje"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Obrni smer"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Izaberite različite dostupne stereo-parove."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Pokrenite audio-uređaj: Podešavanja → Audio."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Nezavisno preslušavanje zahteva bar četiri aktivna izlaza."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Glavni par nije dostupan: koristi se prvi par."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Glavni miks i preslušavanje koriste odvojene izlaze."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Slušalice"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Preslušavanje"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Tačka preslušavanja"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "DJ sesija"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Snimi miks…"
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Izvezi miks…"
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Snimanje: {seconds} s · upisano {frames} uzoraka"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Radnja nad datotekom: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "DJ radnja nad datotekom nije uspela. Proverite putanju, dozvole i pauzirane dekove."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Odbaciti nesačuvana DJ podešavanja i učitati izabranu sesiju?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Pauzirajte oba deka radi čuvanja ili učitavanja."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Granična frekvencija"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Visokopropusni (0 = niskopropusni)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Udeo obrađenog signala"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Vreme eha"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Povratna sprega"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Veličina prostorije"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Prigušenje"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Zvuk…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Snimanje je završeno sa greškom. Proverite WAV i audio-uređaj."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "DJ sesija ima nesačuvana podešavanja. Odbaciti i zatvoriti?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Odbaci i zatvori"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Promeni veličinu panela (tasteri sa strelicama)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "DJ raspored"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Izvođenje"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Biblioteka"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Miks"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Klipovanje"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Rezerva nivoa"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Plejliste"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Godina"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Ocena"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Komentar"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Putanja datoteke"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Stanje analize"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Filter analize"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Sve numere"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analizirano"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Nesigurno / na čekanju"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Nova plejlista"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Udvostruči"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automatsko miksovanje"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Priprema"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Istorija"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Zbirka numera"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Dodaj u…"
+    },
+    {
+      "key": "dj4.up",
+      "text": "Pomeri nagore"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Pomeri nadole"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – kopija"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Izmena se ne može primeniti"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Pokreni automatsko miksovanje"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Zaustavi automatsko miksovanje"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Nastavi"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Preskoči na sledeću"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Preuzmi kontrolu"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Profil prelaza"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Dužina prelaza"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Jednostavan prelaz jačine"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Usklađivanje udara"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Završetak → uvod"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Prelaz sa petljom"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Prelaz po energiji"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} udara"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Sekunde"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Uskladi tempo"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Uskladi energiju"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Nezavisan pregled miksa nije dostupan"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automatsko miksovanje je isključeno"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Reprodukcija"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Predučitavanje sledeće numere"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Prelaz je spreman"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Prelaz je u toku"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automatsko miksovanje je pauzirano"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Plejlista je završena"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automatsko miksovanje zahteva pažnju"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Sada: {current} / Sledeće: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Miks na {point} s / {seconds} s / pouzdanost {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Bezbedan standardni prelaz"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Ručne kontrole imaju prednost"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Dek se ručno koristi"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Granična frekvencija prvog aktivnog filter-inserta; dodajte filter u efekte"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Nazad 4 udara"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Napred 4 udara"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Reprodukuj sledeću"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Pouzdana audio-analiza nije dostupna"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Nesigurna mreža udara"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Razlika u tempu je prevelika"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Kratka numera ili je tačka miksa već dostignuta"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Sinhronizacija, petlja ili rastezanje nisu bezbedno pripremljeni"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Numera je završena"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "Razlika u BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Rezerva nivoa automatskog miksovanja"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Aranžer"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Mikser"
+    },
+    {
+      "key": "view.combined",
+      "text": "Aranžer i mikser"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Širina kanala"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Prikaz je aktivan; podešavanje nije moglo da se sačuva."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Preslušaj"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Radnje preslušavanja…"
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Jačina udara za preslušavanje"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Visina reda note; Alt + točkić miša"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "Pri pravljenju"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "Pri pomeranju"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "Pri izboru"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Preslušavanje nije dostupno: proverite zvuk i instrument."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Preslušavanje: najpre otpustite sustain."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Preslušavanje: ova nota se već reprodukuje."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Preslušavanje: traka je utišana preko mute/solo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "SoundFont editor"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "SoundFont editor…"
+    },
+    {
+      "key": "sf.export",
+      "text": "Izvezi SF2…"
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Pregledaj SF2…"
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Vrati se na uređivanje"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Pripremi preslušavanje"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "MIDI u SoundFont preslušavanje"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Instrumenti i zone"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Predlošci"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "Pregled SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Uzorak"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Predložak"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Banka (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "MIDI program (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Osnovna dirka (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Štimovanje (polustepeni)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Fino štimovanje (centi)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Pojačanje (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Početak uzorka"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Kraj uzorka"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Početak petlje"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Kraj petlje"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Odlaganje (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Napad (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Zadržavanje (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Opadanje (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Slabljenje održavanja (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Otpuštanje (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Režim petlje"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Neprekidno"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Do otpuštanja dirke"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Dodatni SF2 generatori (broj=vrednost; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "SF2 parametri u izvornim jedinicama, npr. filter 8=12000; rezonanca 9=40. Nevažeće ili ponovljene stavke se odbijaju."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Nevažeći generator: koristite broj=vrednost;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Uvezi uzorke…"
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Nema dostupnog uzorka"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM je ugrađen; original ostaje nepromenjen."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Izaberite više instrumenata uz Ctrl-klik i primenite. MIDI programi počinju od nule. Banka 128 je GM banka udaraljki. Svaki predložak zahteva jedinstven par banka/program."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-klik: izaberite više instrumenata za ovaj predložak."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "Projekat uređivanja SoundFont banke ima nesačuvane izmene."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Odbaci izmene"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Editor je u međuvremenu promenjen. Pokušajte ponovo."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "Pregled SF2: samo čitanje"
+    },
+    {
+      "key": "sf.working",
+      "text": "Priprema SoundFont banke…"
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "SoundFont preslušavanje je spremno"
+    },
+    {
+      "key": "sf.editing",
+      "text": "Projekat uređivanja SoundFont banke"
+    },
+    {
+      "key": "sf.error",
+      "text": "Obaveštenje"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "Projekat uređivanja SoundFont banke nije sačuvan. Otkažite da biste se vratili i sačuvali u editoru ili odbacite izmene pri zatvaranju."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Odbaci i zatvori"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Ova izlazna datoteka postoji. Izričito je zameniti?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Ukloni nekorišćene uzorke"
+    },
+    {
+      "key": "parts.add",
+      "text": "Dodaj deonicu"
+    },
+    {
+      "key": "parts.up",
+      "text": "Pomeri nagore"
+    },
+    {
+      "key": "parts.down",
+      "text": "Pomeri nadole"
+    },
+    {
+      "key": "parts.name",
+      "text": "Naziv deonice pratnje"
+    },
+    {
+      "key": "parts.role",
+      "text": "Uloga harmonije i transpozicije"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Bubnjevi / udaraljke"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bas"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Akordska pratnja"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Podloga / održavanje"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Fraza / arpeđo"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Melodijska pratnja"
+    },
+    {
+      "key": "parts.applied",
+      "text": "Izmena deonice je primenjena."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Vrh uzorka / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "Posle pojačanja, EQ i efekata, pre fejdera. RMS: 300 ms. Zadržavanje vrha: 1,5 s. Crveno: preopterećenje. Klik poništava vrh i klipovanje."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Otvori plejlistu…"
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Sačuvaj plejlistu"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Sačuvaj plejlistu kao…"
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Koristi plejlistu kao red"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Pokreni plejlistu"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Kopira celu izabranu plejlistu redom u novi red automatskog miksovanja. Plejlista se čuva."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Kopira celu plejlistu u red i pokreće automatsko miksovanje. Potrebni su bar dva naslova, aktivan audio-uređaj i dostupni dekovi."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Pokreće red automatskog miksovanja. Najpre upotrebite „Koristi plejlistu kao red“."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automatsko miksovanje ne može da počne: red je prazan. Kopirajte plejlistu ili dodajte naslove."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automatsko miksovanje ne može da počne: nijedan audio-izlaz nije aktivan. Pokrenite audio-pogon."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automatsko miksovanje ne može da počne: najpre uključite DJ režim."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automatsko miksovanje još ne može da počne: pripremaju se efekti deka. Sačekajte kratko i pokušajte ponovo."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automatsko miksovanje već radi. Zaustavite ga pre novog pokretanja."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automatsko miksovanje se zatvara. Novo pokretanje trenutno nije moguće."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "Dek se još učitava. Sačekajte kraj pripreme."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Potrebna fascikla sa datotekama nije odobrena. Proverite dozvole pristupa."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Naslov nije mogao da se učita. Proverite putanju, dostupnost i audio-format."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Red je promenjen. Zaustavite automatsko miksovanje i ponovo ga pokrenite sa željenim redosledom."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Dovod zvuka je zastao. Proverite izvor i audio-uređaj, pa ponovo pokrenite."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Najpre izaberite plejlistu."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Automatsko miksovanje plejliste zahteva bar dva naslova. Dodajte još naslova."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Zaustavite aktivno ili pauzirano automatsko miksovanje pre zamene reda."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Cela plejlista je redom kopirana u red."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Plejlista je kopirana; zatraženo pokretanje automatskog miksovanja."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Datoteka plejliste je sačuvana."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Datoteka plejliste je otvorena. Dekovi i reprodukcija ostaju pod vašom kontrolom."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Plejlista nema putanju datoteke"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Obrada datoteke plejliste…"
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Datoteka plejliste se ne može pročitati. Proverite putanju i pristup."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Datoteka plejliste je nevažeća ili oštećena. Trenutna plejlista se zadržava."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Ova verzija datoteke plejliste nije podržana."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Izlaz postoji. Izričito potvrdite zamenu ili izaberite drugi naziv."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Sačuvana datoteka je promenjena van programa OpenDAW. Upotrebite Sačuvaj kao sa drugim nazivom."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "DJ podaci su promenjeni tokom zahteva za datoteku. Proverite izbor i pokušajte ponovo."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Najpre upotrebite Sačuvaj kao za ovu plejlistu."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Dostignuto je ograničenje plejlista ili naslova. Plejlista može imati do 64 naslova."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Izlazna fascikla ili putanja nije dostupna. Izaberite postojeću upisivu fasciklu."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Izlaz se koristi kao audio-izvor i neće biti prepisan."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Zahtev za datoteku plejliste je otkazan."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Zahtev nije mogao da se završi. Proverite putanju datoteke i trenutno DJ stanje."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Red: {count} naslova"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automatsko miksovanje je pauzirano: audio-izlaz više nije dostupan. Proverite uređaj i ponovo pokrenite."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Trenutni izvor je prekinut. Automatsko miksovanje prelazi na sledeći baferovani naslov."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Prelaz nije mogao da se pripremi ili pokrene. Proverite dekove i granice naslova, pa ponovo pokrenite automatsko miksovanje."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Ovaj host"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Dodaj drugi host · LAN IP hosta · nezavisno potvrđen SHA-256"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Povezani hostovi / izmereno stanje mreže"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "LAN IP hosta"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "SHA-256 otisak koji je korisnik nezavisno potvrdio"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Javna JSON kartica za uparivanje drugog hosta"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Kopiraj SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Kopiraj JSON za uparivanje"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Nalepi"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Nalepi JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Otvori datoteku za uparivanje …"
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Proveri sertifikat"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Veruj hostu …"
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Uporedio sam SHA-256 preko nezavisnog, pouzdanog kanala."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON i SHA-256 iz istog prenosa nisu nezavisan dokaz. Uporedite SHA-256 direktno na drugom hostu ili preko odvojenog pouzdanog kanala. Uvoz ne daje poverenje."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Sertifikat je proveren. Potvrdite nezavisno poređenje SHA-256, pa ukažite poverenje hostu."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Podaci za uparivanje premašuju ograničenje od 12.288 UTF-8 bajtova."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "Nevažeći JSON. Izaberite javnu UTF-8 karticu za uparivanje."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Nepodržana verzija formata uparivanja."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Pogrešna uloga hosta. Glavnom hostu su potrebni podaci radnika; radniku podaci glavnog hosta."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Dozvoljena su samo javna polja za uparivanje i javni sertifikat. Ne uvozite privatne ključeve ni nepoznata polja."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Sertifikat, identifikator čvora ili SHA-256 je nevažeći ili se ne podudara. Ponovo kopirajte javnu karticu na drugom hostu."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Najpre izričito potvrdite nezavisno poređenje SHA-256."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "Nezavisno potvrđen SHA-256 se ne podudara sa sertifikatom."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Unesite tačnu privatnu LAN IPv4 adresu hosta."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Ovaj identifikator čvora se ne može dodati kao drugi host."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Host je već uparen, IP adresa je ponovljena ili je dostignuto ograničenje hostova."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Lokalno potvrdi poverenje hostu"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Veruj"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Otkaži"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Podaci za uparivanje, uloga ili dozvole su promenjeni. Ponovo proverite i potvrdite."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Host je sačuvan posle lokalne potvrde. Vezu omogućite odvojeno."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Trenutni javni sertifikat hosta nije spreman ili je nevažeći."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 je kopiran."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "Javni JSON za uparivanje je kopiran."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 posle uklanjanja okolnih razmaka mora imati tačno 64 heksadecimalna znaka."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 je nalepljen. Nezavisno poređenje je i dalje potrebno."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Pregled: {name} · ID čvora: {id} · Uloga: {role} · OS: {os}\nOtisak sertifikata izračunat iz JSON-a:\n{hash}\nNeproveren predlog adrese: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Nije moguće otvoriti javnu lokalnu .json datoteku za čitanje."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Ostava je prazna ili nedostupna. Pokušajte ponovo ili koristite datoteku za uparivanje."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Uparivanje"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Hostovi i poslovi"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Dodaj izabrani IP u listu dozvoljenih …"
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Lokalno dozvoli tačan IP drugog hosta"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Dodajte samo ovaj neposredno dostupan privatni IP kao /32. Ovo ne menja pravila zaštitnog zida i ne omogućava host."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Dozvoli ovaj IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Potreban je neposredno dostupan privatni LAN IP i slobodno mesto u listi dozvoljenih."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Konfiguracija je promenjena ili je ažuriranje na čekanju. Pregledajte trenutno stanje i pokušajte ponovo."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Provera i atomska primena izmene."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Host je sačuvan; IP još nije dozvoljen. Lokalno dozvolite tačan IP u odeljku Hostovi i poslovi."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Izmene drugog hosta čuvaju ostale TLS sesije. Globalne izmene mreže mogu ponovo pokrenuti sesije."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP blokiran listom dozvoljenih ili direktnom LAN rutom"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Izaberite povezanog, kompatibilnog radnika."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Sačuvaj datoteku za uparivanje …"
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Javna datoteka za uparivanje je sačuvana: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Datoteka za uparivanje se ne može bezbedno sačuvati. Izaberite upisivu fasciklu i .json datoteku; postojeće datoteke zahtevaju potvrdu prepisivanja."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Zameniti datoteku za uparivanje?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Datoteka „{name}“ već postoji. Zameniti je trenutnom javnom karticom za uparivanje?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Zameni"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Potvrđena uloga hosta ili javna kartica za uparivanje je promenjena. Ponovo otvorite dijalog za čuvanje."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Klaster"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Traka klaster-hosta"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Izaberi radnika"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Izaberi automatski"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Izvršavaj lokalno"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Radnik"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Povezano"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Van mreže"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Radnik nije dostupan. Sačuvana dodela se čuva. Izaberite drugog radnika ili izričito pokrenite lokalno."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Vanmrežna analiza izvorne datoteke"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Analiziraj izvornu datoteku lokalno"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Renderuj sačuvani projekat van mreže …"
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Stanje posla"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Otvori hostove i poslove"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Izaberi klaster-host za vanmrežne zadatke …"
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Nema dodele hosta – lokalno"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Još nema vanmrežnih poslova. Desni klik prikazuje sve poslove."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Greška"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Zatvori"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Vanmrežne poslove može poslati samo lokalni glavni host ili samostalni režim."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Traka hosta više ne pripada trenutnom projektu."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "C2 posao je odbijen. Proverite radnika, ulogu, resurse ili red."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "C2 rezultat je proveren. Analiza obuhvata celu izvornu datoteku; klip i original ostaju nepromenjeni."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Istorijski rezultat: klip je izmenjen ili uklonjen nakon slanja. Nema automatske primene."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "Na čekanju"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Priprema"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Prenos"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Izvršavanje"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Završeno"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Neuspešno"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Otkazano"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Veza sa radnikom je izgubljena"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Čekaju se mogućnosti"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Identitet potvrđen"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Sinhronizacija je spremna"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Nekompatibilna obrada"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Glavna traka klastera"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Glavna traka radnika"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Podmiks hosta"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Ponudi glavnu traku hosta za povezivanje"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Poveži ponuđenu glavnu traku hosta…"
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Koristi parametre glavnog hosta; prethodno stanje zadrži lokalno."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Napravi novu glavnu traku radnika"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Razveži parametre (zadrži podatke)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Otvori traku automatizacije"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Skupi podređene trake"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Boja trake"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Zajednički nivo: 0 dB = 1; pojačanje se primenjuje na podmiks radnika."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Jačina i automatizacija su sinhronizovane"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Sinhronizovanje"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Sukob sinhronizacije – lokalni nacrt je sačuvan"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Radnik je odvezan – podaci su sačuvani"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Veza parametara nije aktivna"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Radnik nije dostupan ili ne podržava ovu vezu"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Povezani host ne podržava potrebnu mogućnost Live/Render."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Ovo povezivanje trake još nije potvrđeno. Postojeća veza se sinhronizuje; nova veza mora biti prihvaćena na radniku."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Glavni host i radnik koriste različite revizije audio-pogona. Pokrenite isti izdati build na oba računara."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Veza je važeća, ali audio-obrada radnika nije mogla da počne. Proverite dodatke i audio-izvore radnika, pa ponovo pokrenite Live."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Veza je promenjena – izaberite ponovo"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Lokalno upravljanje je aktivno – sinhronizacija čeka"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Nevažeća veza parametara je odbijena"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Sačuvani identitet hosta se ne podudara"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Nije dostupno za ovu ulogu hosta"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "Dostignuto ograničenje istovremenih veza hostova"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Sukob se ne može sačuvati – prepisivanje je blokirano"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Dostignuto ograničenje verzije – napravite novu vezu"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Live režim još nije dostupan"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Render režim / van mreže"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Render je zastareo"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Kombinovana MIDI/audio-traka"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Dvoklik: tačka · Prevlačenje: vreme/vrednost · Shift-prevlačenje: opseg · Ctrl/Cmd+C/X/V: kopiraj/iseci/nalepi"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Isključeno"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Uživo"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Renderuj"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Reprodukcija klastera"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – dvoklik otvara klavirski editor"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Zvuk"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Render je zastareo"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Renderovanje {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Bafer uživo {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Klaster-reprodukcija još nije dostupna za ovu vezu."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Obrada nije uspela – postojeći zvuk je sačuvan."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "LAN IP udaljenog hosta / SHA-256 iz sertifikata (nije nezavisan dokaz)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "SHA-256 otisak izračunat iz sertifikata"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Pre izvoza izaberite dostupan fizički LAN interfejs sa njegovom trenutnom IPv4 adresom."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Ne postoji direktna ruta do ovog IP-a preko lokalnog fizičkog LAN interfejsa. Proverite IP drugog hosta i lokalnu mrežu."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "Postojeća stavka IP/CIDR drugog hosta je nevažeća. Ispravite je pre uvoza; postojeće stavke se čuvaju."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Lista IP/CIDR drugog hosta je puna. Potreban predlog /32 se ne može dodati; postojeće stavke se čuvaju."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP – dozvole važe za ovu sesiju aplikacije"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Dozvoli brisanje / odbacivanje / prepisivanje"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Dodaj fasciklu..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Projekti mogu učitati sačuvane instrumente/dodatke. Nova odredišta datoteka moraju biti u izabranoj fascikli. Nema komandi ljuske."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Dozvola za destruktivne MCP radnje, uključujući odbacivanje nesačuvanih projekata i prepisivanje postojećih datoteka."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Odobri fasciklu za spoljni pristup projektnim i MIDI datotekama"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Lokalni Unix soket osluškuje samo ovog korisnika.\n"
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Lokalna imenovana cev osluškuje ovog Windows korisnika.\n"
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "AI klijent pokreće MCP server; nema stalnog nadzornog procesa.\nKlijenti = nedavno aktivne lokalne instance servera, a ne tvrdnja o živoj vezi.\nIzmene dozvola opozivaju pravo upisa i stare epohe zahteva.\n"
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Povratna sprega"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Instance na izabranom hostu · parametri, automatizacija i predlošci stanja"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Naziv predloška stanja"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Otvara izvorni prozor dodatka na ciljnom hostu. Udaljena slika/unos zahtevaju izričitu dozvolu tamo. Koristite kontrole parametara za nepodržane prikazivače."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Revizija hosta/pesme je zastarela. Osvežite povratne informacije."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": " · Kontrole parametara ostaju dostupne"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Udaljena revizija je promenjena. Nacrt je zadržan ovde; Ponovo učitaj ga izričito odbacuje."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Host je promenjen tokom uvoza. Nacrt je zadržan; Ponovo učitaj ga odbacuje."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Van mreže – samo čitanje"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Čekanje hosta / odobrenja"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Otvori klaster-projekat na glavnom hostu"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Otvori klaster-pesmu"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Zatvori klaster-pesmu"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Postoje nesačuvane izmene. Svi sledeći učesnici projekta prelaze zajedno:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Odbaci izmene i nastavi"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Potvrdi odbacivanje za sve učesnike"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automatski uz potvrdu"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Sačuvane dodele pripadaju pesmi. Nova povezivanja zahtevaju izbor; poverenje ostaje odvojeno."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Izaberi dodelu"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Potvrdi dodelu"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Pesma je promenjena tokom izbora. Ponovo izaberite povezivanje."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automatski za pouzdane hostove"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automatski uz potvrdu za nove dodatke"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Automatski otvori udaljeni prozor"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "GLAVNI HOST – Izaberite host"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Nema dostupnih odobrenih klaster-hostova"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Završetak procesa nije potvrđen"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Otkazivanje zatraženo – potvrđivanje završetka"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Skeniranje i učitavanje dodataka su nezavisne radnje."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Prikaži/sakrij automatizaciju ispod ove trake"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Dozvoli izabranom glavnom hostu da pravi automatske veze"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Opozovi sve dozvole automatskog povezivanja"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Automatsko povezivanje nije odobreno: dozvolite lokalno na radniku"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Samo čitanje"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Potvrdi svaki upis"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Odobri grupe radnji po sesiji klijenta"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Trake / transport"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / klipovi"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Mikser / automatizacija"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Instrumenti / dodaci"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Klaster"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Projekti / datoteke"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Odobri označene grupe za izabranu sesiju"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Dozvoli izabranu radnju jednom (60 sekundi)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Odbij izabranu radnju"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "MCP veza: samo čitanje"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "MCP veza: potrebno DAW odobrenje"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": " · Promeni host"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Van mreže: sačuvana veza je zadržana"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Host je izabran: povezivanje na čekanju"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Host je izabran: nema radničke magistrale"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Nove automatske veze su lokalno odobrene"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Glavna automatizacija"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Povezivanje čeka: ručno prihvatite na radniku"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Grupe upisa su odobrene"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Nema odobrenih grupa upisa"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "DAW režim: "
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Host nije odobren za pristup klasteru"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Sukob veze: proverite na radniku"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Dozvoli potpunu kontrolu preko MCP-a"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Poveži automatski pri pokretanju"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Automatski obnovi prethodno odobrene veze klastera"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Sačuvaj dozvole"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Opozovi sačuvane i trenutne dozvole"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Trajne dozvole važe za proverene programe ovog korisnika operativnog sistema. Izmenjene programske datoteke zahtevaju novo odobrenje. Dozvole hosta vezane su za TLS identitet."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Izaberi upareni glavni host ili radnika"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Najpre uključite potpunu kontrolu i izaberite grupe dozvola."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Dozvole su trajno sačuvane."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Nije sačuvano: izaberite proverenog klijenta sa pravom upisa ili uparenog hosta."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Trenutne i sačuvane dozvole su opozvane. Kontrola klastera je prekinuta; automatsko povezivanje je isključeno."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Trenutne dozvole su opozvane; trajno čuvanje nije uspelo. Pokušajte ponovo pre ponovnog pokretanja."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Identitet programa je proveren"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Dozvola samo za sesiju"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Sačuvano: {clients} klijenata, {peers} hostova"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Povezano"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Nije povezano"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "TLS identitet je potvrđen"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Identitet nije potvrđen"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – dozvole sesije i sačuvane dozvole"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Obnovi sačuvane dozvole pri ponovnom pokretanju"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Samo ova sesija aplikacije; trajne dozvole još nisu sačuvane"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Sinhronizovano"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Povezano sa klasterom"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Još nema klaster-veze"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Vlasnik je potvrdio: mrežni prolaz {version}, grupe dozvola {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Odobrite svih pet muzičkih grupa za vezu radnika. Dozvole datoteka ostaju odvojene."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Uredi instrumente i SoundFont banke"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Izričito sačuvajte za izabranog klijenta ili hosta. Dozvoljava katalogizovane instrumente i predloške, uključujući zamenu. Putanje, instalacije i brisanja zadržavaju odvojenu zaštitu."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Ovaj prikaz nema trake. Dodajte audio ili MIDI traku."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Ovaj radnik nema trake u potvrđenom stanju projekta. Početni prikaz pokazuje glavni aranžman; traka klaster-hosta je odvojena veza."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Stanje radnika se učitava ili nije potvrđeno. Proverite vezu i dozvole iznad."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Prikaz radnika: potvrđeno stanje projekta ovog hosta. Početni prikaz: lokalni glavni aranžman. Traka klaster-hosta: projekcija potvrđene veze u glavnom hostu."
+    },
+    {
+      "key": "language.search",
+      "text": "Pretraži jezike po nazivu ili oznaci"
+    },
+    {
+      "key": "language.none",
+      "text": "Nema odgovarajućeg jezika"
+    },
+    {
+      "key": "language.count",
+      "text": "{count} instaliranih jezika"
+    },
+    {
+      "key": "language.local",
+      "text": "Jezik prikaza je lokalan za ovu instalaciju, uključujući udaljene prikaze."
+    },
+    {
+      "key": "about.title",
+      "text": "O programu OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Distribuirana digitalna audio-radna stanica"
+    },
+    {
+      "key": "about.version",
+      "text": "Verzija proizvoda"
+    },
+    {
+      "key": "about.build",
+      "text": "Razvojni build"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Nije navedeno u ovom buildu"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platforma"
+    },
+    {
+      "key": "about.languages",
+      "text": "Dostupni jezici"
+    },
+    {
+      "key": "about.features",
+      "text": "Stvarajte, aranžirajte i povezujte"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Audio i MIDI produkcija sa aranžerom i klavirskim editorom"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mikser, automatizacija traka i glavna automatizacija"
+    },
+    {
+      "key": "about.instruments",
+      "text": "VST3 instrumenti i efekti; SF2/SF3 SoundFont banke"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Distribuirana obrada na Windows, Linux i macOS hostovima"
+    },
+    {
+      "key": "about.remote",
+      "text": "Dvosmerna daljinska kontrola uz izričite dozvole ciljnog hosta"
+    },
+    {
+      "key": "about.transport",
+      "text": "MCP interfejs, metronom, transport i centrirano praćenje kursora reprodukcije"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Licence i zahvalnice"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 ili komercijalni uslovi. Licence komponenti ne menjaju licencu celog projekta. Pogledajte priložene datoteke licenci."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Potpune napomene dolaze uz paket."
+    },
+    {
+      "key": "about.copy",
+      "text": "Kopiraj verziju i dijagnostiku"
+    },
+    {
+      "key": "about.copied",
+      "text": "Verzija i dijagnostika su kopirane."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Dijagnostika sadrži samo podatke o buildu, platformi i jeziku."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronom"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Klik: ciljni host"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Klik: utišan"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Reprodukuj klik na audio-izlazu ovog ciljnog hosta. Bez mrežnog klika ili izvoza. Ostale hostove utišajte odvojeno."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Praćenje uključeno"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Praćenje isključeno"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Nastavi praćenje"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Centriraj kursor reprodukcije. Ručna navigacija pauzira praćenje; nastavite ovde."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Tempo projekta"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Mapa tempa je aktivna na kursoru; osnovni tempo je zaključan. Pogledajte MIDI podatke o pesmi."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Osnovni tempo projekta; nema aktivne mape tempa"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Brojilac mere"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Imenilac mere"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Petlja"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Uključi ili isključi petlju"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = pozicija"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = pozicija"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT i skok koriste Takt:Udar:Tik, sa 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Sekunde"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Takt:Udar:Tik"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Format prikaza vremena"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Reprodukcija"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Zaustavljeno"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Audio-pogon je zatvoren"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Sinhronizovano"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Komanda na čekanju"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Van mreže"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Sukob"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Ponovna sinhronizacija"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Ponovo učitaj"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Aranžman"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Instrumenti"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Ovaj udaljeni prikaz je samo za čitanje."
+    },
+    {
+      "key": "menu.language",
+      "text": "Jezik"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Pretraži sve jezike…"
+    },
+    {
+      "key": "view.groups",
+      "text": "Grupe"
+    },
+    {
+      "key": "view.session",
+      "text": "Sesija / scene"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Napravi podmiks-grupu"
+    },
+    {
+      "key": "signal.menu",
+      "text": "Dijagnostika MIDI/audio signala"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Oflajn kopija. MIDI podaci i dodele instrumenata ostaju nepromenjeni."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Samo čitanje|Uređivanje muzike|Produkcija|Prilagođeno"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Kreiraj nove datoteke u odobrenim fasciklama"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Prepiši postojeće projektne datoteke"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Opozovi izabranog klijenta"
+    },
+    {
+      "key": "signal.stages",
+      "text": "MIDI ulaz|Instrument učitan|Ispravna postavka|MIDI obrađen|Zvuk instrumenta|Zvuk miksera|Zvuk mastera|Audio uređaj"
+    },
+    {
+      "key": "help.manual",
+      "text": "Korisničko uputstvo"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Korisničko uputstvo nije pronađeno.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Uputstvo nije moglo da se otvori u podrazumevanoj aplikaciji.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Nema nemačkog uputstva. Otvorena je engleska verzija.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Neaktivnost MCP sesije (min)"
+    }
+  ]
+}

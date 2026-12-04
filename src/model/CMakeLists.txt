@@ -1,0 +1,10 @@
+add_library(opendaw_model STATIC DirectoryAccess.cpp Arranger.cpp SongMetadata.cpp SongRegion.cpp Song.cpp Automation.cpp PatternPlayback.cpp MidiTimeline.cpp Timecode.cpp Plugins.cpp Diagnostics.cpp InputDiagnostics.cpp)
+
+if(WIN32)
+    target_link_libraries(opendaw_model PRIVATE user32)
+endif()
+target_include_directories(opendaw_model PUBLIC include)
+target_compile_features(opendaw_model PUBLIC cxx_std_20)
+if(MSVC)
+    target_compile_options(opendaw_model PUBLIC /EHsc)
+endif()

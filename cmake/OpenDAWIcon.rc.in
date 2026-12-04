@@ -1,0 +1,4 @@
+#pragma code_page(65001)
+
+// JUCE supplies VERSIONINFO separately. This is the sole application icon group.
+101 ICON DISCARDABLE "@OPENDAW_WINDOWS_ICON@"

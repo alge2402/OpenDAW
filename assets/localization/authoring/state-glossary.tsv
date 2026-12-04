@@ -1,0 +1,33 @@
+# locale|on|off|follow on|follow off|resume follow
+en-GB|On|Off|Follow on|Follow off|Resume follow
+pt-PT|Ligado|Desligado|Seguimento ligado|Seguimento desligado|Retomar seguimento
+ja-JP|オン|オフ|追従オン|追従オフ|追従を再開
+zh-CN|开启|关闭|跟随开启|跟随关闭|恢复跟随
+zh-TW|開啟|關閉|跟隨開啟|跟隨關閉|恢復跟隨
+ko-KR|켜짐|꺼짐|따라가기 켜짐|따라가기 꺼짐|따라가기 재개
+ru-RU|Включено|Выключено|Слежение включено|Слежение выключено|Возобновить слежение
+uk-UA|Увімкнено|Вимкнено|Стеження увімкнено|Стеження вимкнено|Відновити стеження
+tr-TR|Açık|Kapalı|İzleme açık|İzleme kapalı|İzlemeyi sürdür
+cs-CZ|Zapnuto|Vypnuto|Sledování zapnuto|Sledování vypnuto|Obnovit sledování
+sk-SK|Zapnuté|Vypnuté|Sledovanie zapnuté|Sledovanie vypnuté|Obnoviť sledovanie
+hu-HU|Be|Ki|Követés bekapcsolva|Követés kikapcsolva|Követés folytatása
+ro-RO|Pornit|Oprit|Urmărire pornită|Urmărire oprită|Reia urmărirea
+el-GR|Ενεργό|Ανενεργό|Παρακολούθηση ενεργή|Παρακολούθηση ανενεργή|Συνέχιση παρακολούθησης
+sv-SE|På|Av|Följning på|Följning av|Återuppta följning
+da-DK|Til|Fra|Følgning til|Følgning fra|Genoptag følgning
+nb-NO|På|Av|Følging på|Følging av|Gjenoppta følging
+fi-FI|Päällä|Pois|Seuranta päällä|Seuranta pois|Jatka seurantaa
+is-IS|Kveikt|Slökkt|Fylgni virk|Fylgni óvirk|Halda fylgni áfram
+et-EE|Sees|Väljas|Jälgimine sees|Jälgimine väljas|Jätka jälgimist
+lv-LV|Ieslēgts|Izslēgts|Sekošana ieslēgta|Sekošana izslēgta|Atsākt sekošanu
+lt-LT|Įjungta|Išjungta|Sekimas įjungtas|Sekimas išjungtas|Tęsti sekimą
+hr-HR|Uključeno|Isključeno|Praćenje uključeno|Praćenje isključeno|Nastavi praćenje
+sr-Latn-RS|Uključeno|Isključeno|Praćenje uključeno|Praćenje isključeno|Nastavi praćenje
+sl-SI|Vklopljeno|Izklopljeno|Sledenje vklopljeno|Sledenje izklopljeno|Nadaljuj sledenje
+bg-BG|Включено|Изключено|Следването е включено|Следването е изключено|Продължи следването
+ar-SA|مفعّل|متوقف|التتبّع مفعّل|التتبّع متوقف|استئناف التتبّع
+he-IL|פעיל|כבוי|מעקב פעיל|מעקב כבוי|המשך מעקב
+hi-IN|चालू|बंद|अनुसरण चालू|अनुसरण बंद|अनुसरण फिर शुरू करें
+th-TH|เปิด|ปิด|เปิดการติดตาม|ปิดการติดตาม|ติดตามต่อ
+vi-VN|Bật|Tắt|Bật theo dõi|Tắt theo dõi|Tiếp tục theo dõi
+id-ID|Aktif|Nonaktif|Pelacakan aktif|Pelacakan nonaktif|Lanjutkan pelacakan

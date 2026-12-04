@@ -1,0 +1,5111 @@
+{
+  "version": 1,
+  "locale": "ro-RO",
+  "nativeName": "Română",
+  "messages": [
+    {
+      "key": "menu.file",
+      "text": "Fișier"
+    },
+    {
+      "key": "menu.edit",
+      "text": "Editare"
+    },
+    {
+      "key": "menu.view",
+      "text": "Vizualizare"
+    },
+    {
+      "key": "menu.tracks",
+      "text": "Piese"
+    },
+    {
+      "key": "menu.clips",
+      "text": "Clipuri"
+    },
+    {
+      "key": "menu.options",
+      "text": "Opțiuni"
+    },
+    {
+      "key": "menu.help",
+      "text": "Ajutor"
+    },
+    {
+      "key": "menu.mode",
+      "text": "Mod"
+    },
+    {
+      "key": "language.title",
+      "text": "Limbă"
+    },
+    {
+      "key": "language.settings",
+      "text": "Setări / Limbă..."
+    },
+    {
+      "key": "language.hint",
+      "text": "Limba se aplică imediat și este salvată pentru acest utilizator."
+    },
+    {
+      "key": "language.saved",
+      "text": "Limba salvată."
+    },
+    {
+      "key": "language.error",
+      "text": "Limbaj activ; preferința nu a putut fi salvată."
+    },
+    {
+      "key": "language.coverage",
+      "text": "{translated} din mesajele {total}"
+    },
+    {
+      "key": "common.open",
+      "text": "Deschide..."
+    },
+    {
+      "key": "common.save",
+      "text": "Salvați"
+    },
+    {
+      "key": "common.save_as",
+      "text": "Salvați ca..."
+    },
+    {
+      "key": "common.cancel",
+      "text": "Anulează"
+    },
+    {
+      "key": "common.close",
+      "text": "Închide"
+    },
+    {
+      "key": "common.apply",
+      "text": "Aplicați"
+    },
+    {
+      "key": "common.refresh",
+      "text": "Reîmprospătare"
+    },
+    {
+      "key": "common.undo",
+      "text": "Anulați"
+    },
+    {
+      "key": "common.redo",
+      "text": "Reface"
+    },
+    {
+      "key": "common.delete",
+      "text": "Ștergeți"
+    },
+    {
+      "key": "common.add",
+      "text": "Adăugați"
+    },
+    {
+      "key": "common.remove",
+      "text": "Îndepărtați"
+    },
+    {
+      "key": "common.copy",
+      "text": "Copie"
+    },
+    {
+      "key": "common.paste",
+      "text": "Pastă"
+    },
+    {
+      "key": "common.rename",
+      "text": "Redenumiți"
+    },
+    {
+      "key": "common.name",
+      "text": "Nume"
+    },
+    {
+      "key": "common.title",
+      "text": "Titlu"
+    },
+    {
+      "key": "common.enabled",
+      "text": "Pornit"
+    },
+    {
+      "key": "common.disabled",
+      "text": "Oprit"
+    },
+    {
+      "key": "common.none",
+      "text": "(niciunul)"
+    },
+    {
+      "key": "common.automatic",
+      "text": "Automat"
+    },
+    {
+      "key": "common.start",
+      "text": "Începe"
+    },
+    {
+      "key": "common.stop",
+      "text": "Oprire"
+    },
+    {
+      "key": "common.reset",
+      "text": "Resetare"
+    },
+    {
+      "key": "common.settings",
+      "text": "Setări"
+    },
+    {
+      "key": "common.preview",
+      "text": "Previzualizare"
+    },
+    {
+      "key": "common.load",
+      "text": "Încărcare"
+    },
+    {
+      "key": "common.import",
+      "text": "Import"
+    },
+    {
+      "key": "common.export",
+      "text": "Export"
+    },
+    {
+      "key": "file.new",
+      "text": "Cântec nou Ctrl+N"
+    },
+    {
+      "key": "file.open",
+      "text": "Deschide... Ctrl+O"
+    },
+    {
+      "key": "file.save",
+      "text": "Salvați Ctrl+S"
+    },
+    {
+      "key": "file.import_midi",
+      "text": "Import MIDI File..."
+    },
+    {
+      "key": "file.export_midi0",
+      "text": "Export SMF tip 0..."
+    },
+    {
+      "key": "file.export_midi1",
+      "text": "Export SMF tip 1..."
+    },
+    {
+      "key": "file.metadata",
+      "text": "Informații despre melodie..."
+    },
+    {
+      "key": "file.export_audio",
+      "text": "Export audio..."
+    },
+    {
+      "key": "edit.undo",
+      "text": "Anulați Ctrl+Z"
+    },
+    {
+      "key": "edit.redo",
+      "text": "Refaceți Ctrl+Y"
+    },
+    {
+      "key": "view.follow",
+      "text": "Urmărire cursor redare"
+    },
+    {
+      "key": "view.follow_paused",
+      "text": "Urmăriți capul de redare (în pauză – reluare)"
+    },
+    {
+      "key": "view.margin",
+      "text": "Urmărire: marginea dreaptă"
+    },
+    {
+      "key": "view.mixer",
+      "text": "Afișează mixerul"
+    },
+    {
+      "key": "view.compact",
+      "text": "Mixer compact"
+    },
+    {
+      "key": "view.expanded",
+      "text": "Mixer extins"
+    },
+    {
+      "key": "view.automation",
+      "text": "Editați automatizarea pistei..."
+    },
+    {
+      "key": "view.workspace",
+      "text": "Spațiu de lucru"
+    },
+    {
+      "key": "view.classic",
+      "text": "Clasic"
+    },
+    {
+      "key": "view.arranger_play",
+      "text": "Activați redarea aranjatorului"
+    },
+    {
+      "key": "view.session_stop",
+      "text": "Opriți clipurile de sesiune"
+    },
+    {
+      "key": "view.master",
+      "text": "Master Track în Aranjar"
+    },
+    {
+      "key": "view.mixer_visible",
+      "text": "Mixer vizibil"
+    },
+    {
+      "key": "view.piano",
+      "text": "Deschideți Piano Roll"
+    },
+    {
+      "key": "view.back",
+      "text": "Comutați la spațiul de lucru"
+    },
+    {
+      "key": "track.add_audio",
+      "text": "Creați o pistă audio"
+    },
+    {
+      "key": "track.add_midi",
+      "text": "Creați piesa MIDI"
+    },
+    {
+      "key": "track.rename",
+      "text": "Editați numele piesei"
+    },
+    {
+      "key": "track.delete",
+      "text": "Ștergeți piesa"
+    },
+    {
+      "key": "clip.add",
+      "text": "Creați clip MIDI"
+    },
+    {
+      "key": "clip.copy",
+      "text": "Copiere clip"
+    },
+    {
+      "key": "clip.copy_shortcut",
+      "text": "Copiați clipul Ctrl+D"
+    },
+    {
+      "key": "clip.delete",
+      "text": "Ștergeți clipul"
+    },
+    {
+      "key": "clip.left",
+      "text": "Mutare la stânga cu o bataie"
+    },
+    {
+      "key": "clip.right",
+      "text": "Mutare dreapta o bataie"
+    },
+    {
+      "key": "clip.shorten",
+      "text": "Scurtați o bataie"
+    },
+    {
+      "key": "clip.lengthen",
+      "text": "Prelungiți o bătaie"
+    },
+    {
+      "key": "clip.independent",
+      "text": "Faceți o instanță de model independentă"
+    },
+    {
+      "key": "clip.link",
+      "text": "Link către model"
+    },
+    {
+      "key": "piano.select_all",
+      "text": "Selectați Toate notele"
+    },
+    {
+      "key": "piano.select_shortcut",
+      "text": "Selectați Toate notele Ctrl+A"
+    },
+    {
+      "key": "piano.copy",
+      "text": "Copiați notele Ctrl+C"
+    },
+    {
+      "key": "piano.paste",
+      "text": "Lipiți Note Ctrl+V"
+    },
+    {
+      "key": "piano.delete",
+      "text": "Delete Notes Del"
+    },
+    {
+      "key": "piano.quantize",
+      "text": "Cuantizare Note Q"
+    },
+    {
+      "key": "piano.up",
+      "text": "Transpune note mai sus cu un semiton"
+    },
+    {
+      "key": "piano.down",
+      "text": "Transpune notele în jos cu un semiton"
+    },
+    {
+      "key": "midi.information",
+      "text": "Informații despre melodia MIDI..."
+    },
+    {
+      "key": "midi.markers",
+      "text": "Marcatori de cântec..."
+    },
+    {
+      "key": "audio.import",
+      "text": "Importați fișier audio..."
+    },
+    {
+      "key": "audio.record_planned",
+      "text": "Înregistrare audio (planificat)"
+    },
+    {
+      "key": "plugins.instruments",
+      "text": "Instrumente / Fonturi sunet..."
+    },
+    {
+      "key": "plugins.master_fx",
+      "text": "Editați efectele de inserare master"
+    },
+    {
+      "key": "plugins.browser",
+      "text": "Browser VST3 / Scanare / Instrumente..."
+    },
+    {
+      "key": "options.audio",
+      "text": "Dispozitive audio…"
+    },
+    {
+      "key": "options.ai",
+      "text": "AI / MCP și pregătirea clusterelor..."
+    },
+    {
+      "key": "help.diagnostics",
+      "text": "Diagnosticare sistem..."
+    },
+    {
+      "key": "help.about",
+      "text": "Despre OpenDAW..."
+    },
+    {
+      "key": "mixer.edit",
+      "text": "Editați..."
+    },
+    {
+      "key": "mixer.no_slots",
+      "text": "(fără sloturi)"
+    },
+    {
+      "key": "mixer.inserts",
+      "text": "Inserții (Metadate)"
+    },
+    {
+      "key": "mixer.eq_planned",
+      "text": "EQ / Trimiteri: planificat"
+    },
+    {
+      "key": "mixer.volume_reset",
+      "text": "Setați Volumul la 0 dB"
+    },
+    {
+      "key": "mixer.automation",
+      "text": "Automatizare în Arranger"
+    },
+    {
+      "key": "mixer.insert_metadata",
+      "text": "Editare Insert Metadate"
+    },
+    {
+      "key": "mixer.reset_peak",
+      "text": "Resetare Clip / Peak Hold"
+    },
+    {
+      "key": "mixer.track_colour",
+      "text": "Culoare pista"
+    },
+    {
+      "key": "mixer.learn_volume",
+      "text": "Învățare MIDI: volum"
+    },
+    {
+      "key": "mixer.learn_pan",
+      "text": "Învățare MIDI: panoramare"
+    },
+    {
+      "key": "audio.output",
+      "text": "Ieșire audio"
+    },
+    {
+      "key": "audio.input",
+      "text": "Intrare audio"
+    },
+    {
+      "key": "audio.output_channels",
+      "text": "Canale de ieșire"
+    },
+    {
+      "key": "audio.input_channels",
+      "text": "Canale de intrare"
+    },
+    {
+      "key": "audio.rate",
+      "text": "Frecvența de eșantionare (Hz)"
+    },
+    {
+      "key": "audio.buffer",
+      "text": "Tampon (Probe)"
+    },
+    {
+      "key": "audio.start_engine",
+      "text": "Porniți motorul"
+    },
+    {
+      "key": "audio.stop_engine",
+      "text": "Opriți motorul"
+    },
+    {
+      "key": "audio.no_input",
+      "text": "Dezactivat (Fără intrare)"
+    },
+    {
+      "key": "keyboard.mode",
+      "text": "Tastatură / DAW"
+    },
+    {
+      "key": "keyboard.no_midi",
+      "text": "Fără hardware MIDI"
+    },
+    {
+      "key": "keyboard.port_error",
+      "text": "Portul MIDI nu a putut fi deschis. Selectați portul muzical în loc de portul DAW."
+    },
+    {
+      "key": "keyboard.stopped",
+      "text": "Oprit"
+    },
+    {
+      "key": "keyboard.chord_none",
+      "text": "Coardă: --"
+    },
+    {
+      "key": "keyboard.running",
+      "text": "Redare de acompaniament"
+    },
+    {
+      "key": "keyboard.sync_ready",
+      "text": "Sincronizare Start gata"
+    },
+    {
+      "key": "style.editor",
+      "text": "Editor de stil..."
+    },
+    {
+      "key": "style.root",
+      "text": "Rădăcină"
+    },
+    {
+      "key": "style.third",
+      "text": "În al treilea rând"
+    },
+    {
+      "key": "style.fifth",
+      "text": "A cincea"
+    },
+    {
+      "key": "style.seventh",
+      "text": "Al șaptelea"
+    },
+    {
+      "key": "style.octave",
+      "text": "Octave"
+    },
+    {
+      "key": "style.chromatic",
+      "text": "Cromatic"
+    },
+    {
+      "key": "style.bar",
+      "text": "Măsură"
+    },
+    {
+      "key": "style.own_part",
+      "text": "Partea proprie"
+    },
+    {
+      "key": "style.pattern_copied",
+      "text": "Model copiat"
+    },
+    {
+      "key": "style.pattern_edited",
+      "text": "Model editat"
+    },
+    {
+      "key": "style.preview_started",
+      "text": "Previzualizarea a început"
+    },
+    {
+      "key": "style.project_changed",
+      "text": "Proiect modificat: închideți și redeschideți editorul."
+    },
+    {
+      "key": "style.wait_engine",
+      "text": "Se așteaptă motorul/graficul audio. Verificați setările audio; Opriți anulări."
+    },
+    {
+      "key": "export.title",
+      "text": "Export audio – mix principal / piste separate"
+    },
+    {
+      "key": "export.song",
+      "text": "Cântec întreg"
+    },
+    {
+      "key": "export.between",
+      "text": "Între IN și OUT"
+    },
+    {
+      "key": "export.range",
+      "text": "Interval de export"
+    },
+    {
+      "key": "export.scope",
+      "text": "Domeniu de export"
+    },
+    {
+      "key": "export.master",
+      "text": "Mix principal"
+    },
+    {
+      "key": "export.stems",
+      "text": "Trasee separate (tulpini)"
+    },
+    {
+      "key": "export.tail",
+      "text": "Coadă de efect suplimentar (secunde)"
+    },
+    {
+      "key": "export.flac",
+      "text": "Compresie FLAC"
+    },
+    {
+      "key": "export.format",
+      "text": "Format audio"
+    },
+    {
+      "key": "export.channels",
+      "text": "Canale de export"
+    },
+    {
+      "key": "export.no_encoder",
+      "text": "MP3 (Coder lipsă)"
+    },
+    {
+      "key": "export.all_tracks",
+      "text": "Toate melodiile"
+    },
+    {
+      "key": "export.selected_tracks",
+      "text": "Piese selectate"
+    },
+    {
+      "key": "export.track_selection",
+      "text": "Selectarea piesei tijei"
+    },
+    {
+      "key": "export.processing",
+      "text": "Procesarea tulpinilor"
+    },
+    {
+      "key": "export.extension_error",
+      "text": "Extensia fișierului nu se potrivește cu formatul de export."
+    },
+    {
+      "key": "export.exists",
+      "text": "Destinația există. Alegeți un nou nume de fișier sau folder."
+    },
+    {
+      "key": "export.preparing",
+      "text": "Se pregătește exportul..."
+    },
+    {
+      "key": "export.no_title",
+      "text": "Fără titlu de cântec"
+    },
+    {
+      "key": "export.select_first",
+      "text": "Selectați mai întâi cel puțin o pistă stem."
+    },
+    {
+      "key": "metadata.artist",
+      "text": "Artist"
+    },
+    {
+      "key": "metadata.album",
+      "text": "Album"
+    },
+    {
+      "key": "metadata.genre",
+      "text": "Gen"
+    },
+    {
+      "key": "metadata.year",
+      "text": "Anul"
+    },
+    {
+      "key": "metadata.comment",
+      "text": "Comentariu"
+    },
+    {
+      "key": "metadata.composer",
+      "text": "Compozitor"
+    },
+    {
+      "key": "metadata.copyright",
+      "text": "Drepturi de autor"
+    },
+    {
+      "key": "transport.play",
+      "text": "Redare"
+    },
+    {
+      "key": "transport.record",
+      "text": "Înregistrare"
+    },
+    {
+      "key": "transport.previous_marker",
+      "text": "Marker anterior"
+    },
+    {
+      "key": "transport.next_marker",
+      "text": "Marker următor"
+    },
+    {
+      "key": "transport.add_marker",
+      "text": "Adăugați Marker"
+    },
+    {
+      "key": "transport.invalid_region",
+      "text": "IN/OUT nevalid: Măsură:Bătaie:Tick"
+    },
+    {
+      "key": "automation.volume",
+      "text": "Volum"
+    },
+    {
+      "key": "automation.pan",
+      "text": "Pan"
+    },
+    {
+      "key": "automation.read",
+      "text": "Citiți"
+    },
+    {
+      "key": "automation.write",
+      "text": "Scrieți"
+    },
+    {
+      "key": "automation.off",
+      "text": "Dezactivat"
+    },
+    {
+      "key": "fx.bypass",
+      "text": "Ocolire"
+    },
+    {
+      "key": "fx.empty",
+      "text": "Gol"
+    },
+    {
+      "key": "fx.move_up",
+      "text": "Mutare în sus"
+    },
+    {
+      "key": "fx.move_down",
+      "text": "Mutare în jos"
+    },
+    {
+      "key": "fx.editor",
+      "text": "Deschideți Editor"
+    },
+    {
+      "key": "plugins.scan",
+      "text": "Scanare"
+    },
+    {
+      "key": "plugins.search",
+      "text": "Căutare"
+    },
+    {
+      "key": "plugins.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "plugins.vendor",
+      "text": "Furnizor"
+    },
+    {
+      "key": "plugins.status",
+      "text": "Stare"
+    },
+    {
+      "key": "plugins.path",
+      "text": "Calea"
+    },
+    {
+      "key": "plugins.error",
+      "text": "Eroare"
+    },
+    {
+      "key": "plugins.scan_cancel",
+      "text": "Anulați scanarea"
+    },
+    {
+      "key": "common.new",
+      "text": "Nou"
+    },
+    {
+      "key": "common.duplicate",
+      "text": "Duplicat"
+    },
+    {
+      "key": "common.all",
+      "text": "Toate"
+    },
+    {
+      "key": "common.copy_short",
+      "text": "Copie"
+    },
+    {
+      "key": "common.description",
+      "text": "Descriere"
+    },
+    {
+      "key": "common.category",
+      "text": "Categorie"
+    },
+    {
+      "key": "common.author",
+      "text": "Autor"
+    },
+    {
+      "key": "keyboard.zone_active",
+      "text": "Zona activată"
+    },
+    {
+      "key": "keyboard.add_zone",
+      "text": "+ Zona"
+    },
+    {
+      "key": "keyboard.remove_zone",
+      "text": "Eliminați zona"
+    },
+    {
+      "key": "keyboard.learn_split",
+      "text": "Învață Split"
+    },
+    {
+      "key": "keyboard.record_zone",
+      "text": "Zona de armare"
+    },
+    {
+      "key": "keyboard.refresh_midi",
+      "text": "Actualizează MIDI"
+    },
+    {
+      "key": "keyboard.low",
+      "text": "Nota cea mai mică (inclusiv)"
+    },
+    {
+      "key": "keyboard.high",
+      "text": "Nota cea mai mare (inclusiv)"
+    },
+    {
+      "key": "keyboard.semitones",
+      "text": "Semitonuri"
+    },
+    {
+      "key": "keyboard.velocity_low",
+      "text": "Viteză minimă"
+    },
+    {
+      "key": "keyboard.velocity_high",
+      "text": "Viteza maximă"
+    },
+    {
+      "key": "keyboard.fixed_velocity",
+      "text": "Viteză fixă"
+    },
+    {
+      "key": "keyboard.input_channel",
+      "text": "Intrare 0=Toate"
+    },
+    {
+      "key": "keyboard.output_channel",
+      "text": "Ieșire 0=Potrivire intrare"
+    },
+    {
+      "key": "keyboard.split_note",
+      "text": "Notă MIDI împărțită"
+    },
+    {
+      "key": "keyboard.velocity_curve",
+      "text": "Curba de viteză"
+    },
+    {
+      "key": "keyboard.linear",
+      "text": "Linear"
+    },
+    {
+      "key": "keyboard.soft",
+      "text": "Moale"
+    },
+    {
+      "key": "keyboard.hard",
+      "text": "Greu"
+    },
+    {
+      "key": "keyboard.fixed",
+      "text": "Fixat"
+    },
+    {
+      "key": "keyboard.zone_name",
+      "text": "Nume zonă"
+    },
+    {
+      "key": "keyboard.zones",
+      "text": "Zone de instrumente (până la patru)"
+    },
+    {
+      "key": "keyboard.hold",
+      "text": "Menține ultimul acord"
+    },
+    {
+      "key": "keyboard.release_stop",
+      "text": "Opriți la lansare"
+    },
+    {
+      "key": "keyboard.start_intro",
+      "text": "Începeți cu introducerea"
+    },
+    {
+      "key": "keyboard.sync_default",
+      "text": "Pornire sincronizare când este activată"
+    },
+    {
+      "key": "keyboard.load_style",
+      "text": "Stilul de încărcare"
+    },
+    {
+      "key": "keyboard.style_file",
+      "text": "Fișier de stil..."
+    },
+    {
+      "key": "keyboard.new_tracks",
+      "text": "Piese noi de acompaniament"
+    },
+    {
+      "key": "keyboard.style_tempo",
+      "text": "Tempoul stilului"
+    },
+    {
+      "key": "keyboard.record_performance",
+      "text": "Performanță de înregistrare"
+    },
+    {
+      "key": "keyboard.stop_recording",
+      "text": "Opriți înregistrarea"
+    },
+    {
+      "key": "keyboard.commit_take",
+      "text": "Se angajează la Clipuri MIDI"
+    },
+    {
+      "key": "keyboard.discard_take",
+      "text": "Renunțați la luare"
+    },
+    {
+      "key": "keyboard.edit_style",
+      "text": "Editați stilul..."
+    },
+    {
+      "key": "style.name",
+      "text": "Nume stil"
+    },
+    {
+      "key": "style.section",
+      "text": "Secțiunea"
+    },
+    {
+      "key": "style.part",
+      "text": "Partea de acompaniament"
+    },
+    {
+      "key": "style.bars",
+      "text": "Bare"
+    },
+    {
+      "key": "style.channel",
+      "text": "Canal MIDI"
+    },
+    {
+      "key": "style.register",
+      "text": "Înregistrare"
+    },
+    {
+      "key": "style.low",
+      "text": "Nota cea mai mică"
+    },
+    {
+      "key": "style.high",
+      "text": "Nota cea mai mare"
+    },
+    {
+      "key": "style.target_volume",
+      "text": "Volumul țintă"
+    },
+    {
+      "key": "style.target_pan",
+      "text": "Panoramare țintă"
+    },
+    {
+      "key": "style.target_instrument",
+      "text": "Instrument țintă"
+    },
+    {
+      "key": "style.transition",
+      "text": "Tranziție"
+    },
+    {
+      "key": "style.next_section",
+      "text": "Secțiunea următoare"
+    },
+    {
+      "key": "style.grid",
+      "text": "Grilă"
+    },
+    {
+      "key": "style.test_chord",
+      "text": "Acord de test"
+    },
+    {
+      "key": "style.note_velocity",
+      "text": "Notați Viteza"
+    },
+    {
+      "key": "style.octave_register",
+      "text": "Registrul de octave"
+    },
+    {
+      "key": "style.chromatic_range",
+      "text": "Cromatic 0–11"
+    },
+    {
+      "key": "style.change_grid",
+      "text": "Schimbați grila"
+    },
+    {
+      "key": "style.harmonic_role",
+      "text": "Rol armonic"
+    },
+    {
+      "key": "style.part_active",
+      "text": "Partea activată"
+    },
+    {
+      "key": "style.allow_chromatic",
+      "text": "Permite în mod explicit notele cromatice"
+    },
+    {
+      "key": "style.listen",
+      "text": "Audiție"
+    },
+    {
+      "key": "style.apply_tempo",
+      "text": "Aplică Style Tempo"
+    },
+    {
+      "key": "style.auto_transition",
+      "text": "Automat (principal / sfârșit)"
+    },
+    {
+      "key": "style.repeat",
+      "text": "Repetați secțiunea"
+    },
+    {
+      "key": "style.editor_heading",
+      "text": "Tastatură > Editor de stil"
+    },
+    {
+      "key": "style.format_prefix",
+      "text": "Format de stil"
+    },
+    {
+      "key": "style.bar_prefix",
+      "text": "Bar"
+    },
+    {
+      "key": "export.metadata",
+      "text": "Editați metadatele..."
+    },
+    {
+      "key": "export.cover",
+      "text": "Selectați coperta..."
+    },
+    {
+      "key": "export.start",
+      "text": "Export audio..."
+    },
+    {
+      "key": "export.cancel",
+      "text": "Anulați exportul"
+    },
+    {
+      "key": "export.near_realtime",
+      "text": "Redare aproape în timp real (Compatibilitate cu pluginuri)"
+    },
+    {
+      "key": "export.mute_solo",
+      "text": "Aplicați Project Mute/Solo"
+    },
+    {
+      "key": "export.dry",
+      "text": "Uscat: Instrument/Clip, Fără pistă sau procesare master"
+    },
+    {
+      "key": "export.track_fx",
+      "text": "Inserții de piesă, mixer și automatizare; Fără master (implicit)"
+    },
+    {
+      "key": "export.master_fx",
+      "text": "Procesare de urmărire și master per tulpină"
+    },
+    {
+      "key": "metadata.album_artist",
+      "text": "Artist album"
+    },
+    {
+      "key": "metadata.date",
+      "text": "Data / Anul"
+    },
+    {
+      "key": "metadata.track_number",
+      "text": "Numărul piesei"
+    },
+    {
+      "key": "metadata.disc_number",
+      "text": "Numărul discului"
+    },
+    {
+      "key": "metadata.choose_cover",
+      "text": "Alegeți Coperta..."
+    },
+    {
+      "key": "metadata.clear_cover",
+      "text": "Scoateți capacul"
+    },
+    {
+      "key": "transport.marker_list",
+      "text": "Lista de marcatori"
+    },
+    {
+      "key": "transport.selection_region",
+      "text": "Selecție = Regiune"
+    },
+    {
+      "key": "plugins.my_presets",
+      "text": "Presetări ale instrumentului meu"
+    },
+    {
+      "key": "plugins.full_scan",
+      "text": "Rescanați complet toate"
+    },
+    {
+      "key": "plugins.favourites",
+      "text": "Numai favorite"
+    },
+    {
+      "key": "plugins.as_instrument",
+      "text": "Ca instrument"
+    },
+    {
+      "key": "plugins.enabled",
+      "text": "Plugin activat"
+    },
+    {
+      "key": "plugins.scan_default",
+      "text": "Scanare implicită + foldere salvate"
+    },
+    {
+      "key": "plugins.folder",
+      "text": "Dosar..."
+    },
+    {
+      "key": "plugins.scan_path",
+      "text": "Cale de scanare"
+    },
+    {
+      "key": "plugins.rescan",
+      "text": "Rescanare intrare"
+    },
+    {
+      "key": "plugins.favourite",
+      "text": "Favorit"
+    },
+    {
+      "key": "plugins.assign",
+      "text": "Încărcare / Atribuire"
+    },
+    {
+      "key": "plugins.open_editor",
+      "text": "Deschideți Editor"
+    },
+    {
+      "key": "plugins.save_state",
+      "text": "Salvare stare"
+    },
+    {
+      "key": "window.metadata",
+      "text": "OpenDAW – Informații despre melodie"
+    },
+    {
+      "key": "window.export",
+      "text": "OpenDAW – Export audio"
+    },
+    {
+      "key": "window.audio",
+      "text": "OpenDAW – Dispozitive audio"
+    },
+    {
+      "key": "window.diagnostics",
+      "text": "OpenDAW – Diagnosticare sistem"
+    },
+    {
+      "key": "arranger.rename",
+      "text": "Redenumiți"
+    },
+    {
+      "key": "arranger.delete_track",
+      "text": "Ștergeți piesa"
+    },
+    {
+      "key": "arranger.copy",
+      "text": "Copie"
+    },
+    {
+      "key": "arranger.delete_clip",
+      "text": "Ștergeți clipul"
+    },
+    {
+      "key": "arranger.input",
+      "text": "Intrare audio"
+    },
+    {
+      "key": "arranger.name_hint",
+      "text": "Numele piesei"
+    },
+    {
+      "key": "arranger.arm",
+      "text": "Pregătește înregistrarea MIDI"
+    },
+    {
+      "key": "piano.channel",
+      "text": "Canal"
+    },
+    {
+      "key": "piano.snap",
+      "text": "Aliniere la grilă"
+    },
+    {
+      "key": "piano.quantize_short",
+      "text": "Cant."
+    },
+    {
+      "key": "piano.add_bar",
+      "text": "Clip + măsură"
+    },
+    {
+      "key": "piano.controllers",
+      "text": "Benzi de control"
+    },
+    {
+      "key": "piano.title",
+      "text": "Piano Roll – Editor de note MIDI"
+    },
+    {
+      "key": "style.paste_ascii",
+      "text": "Pastă"
+    },
+    {
+      "key": "style.clear_ascii",
+      "text": "Ștergeți"
+    },
+    {
+      "key": "style.double",
+      "text": "Model dublu"
+    },
+    {
+      "key": "style.quantize",
+      "text": "Cuantizare"
+    },
+    {
+      "key": "style.drum_map",
+      "text": "Setați maparea tamburului"
+    },
+    {
+      "key": "style.drum_lane",
+      "text": "Afișează banda de tobe"
+    },
+    {
+      "key": "style.import_clip",
+      "text": "Importă clip MIDI"
+    },
+    {
+      "key": "style.source_note",
+      "text": "Nota sursă (GM), 0–127"
+    },
+    {
+      "key": "style.destination_note",
+      "text": "Nota țintă în Drum VSTi, -1 = Off"
+    },
+    {
+      "key": "transport.play_button",
+      "text": "Redare"
+    },
+    {
+      "key": "transport.record_button",
+      "text": "Înregistrare"
+    },
+    {
+      "key": "transport.meter",
+      "text": "Contor"
+    },
+    {
+      "key": "automation.plugin",
+      "text": "Automatizare plugin"
+    },
+    {
+      "key": "automation.values",
+      "text": "Stabilește valorile"
+    },
+    {
+      "key": "plugins.all_types",
+      "text": "Toate tipurile"
+    },
+    {
+      "key": "plugins.instruments_type",
+      "text": "Instrumente"
+    },
+    {
+      "key": "plugins.effects_type",
+      "text": "Efecte"
+    },
+    {
+      "key": "plugins.none_channel",
+      "text": "Niciun plugin pe acest canal"
+    },
+    {
+      "key": "plugins.choose_parameter",
+      "text": "Selectați parametrul"
+    },
+    {
+      "key": "plugins.search_hint",
+      "text": "Găsiți pluginul: Nume / Furnizor / Categorie"
+    },
+    {
+      "key": "plugins.path_hint",
+      "text": "Folder VST3 personalizat sau Fișier .vst3 unic"
+    },
+    {
+      "key": "plugins.signature",
+      "text": "Verificați semnătura"
+    },
+    {
+      "key": "plugins.cache",
+      "text": "Utilizați cache"
+    },
+    {
+      "key": "plugins.skipped",
+      "text": "Omis"
+    },
+    {
+      "key": "plugins.validate",
+      "text": "Validați pluginul"
+    },
+    {
+      "key": "plugins.registry",
+      "text": "Salvare registru"
+    },
+    {
+      "key": "plugins.finalizing",
+      "text": "Confirmați finalizarea scanării"
+    },
+    {
+      "key": "plugins.completed",
+      "text": "Finalizat"
+    },
+    {
+      "key": "plugins.cancelled",
+      "text": "Anulat"
+    },
+    {
+      "key": "plugins.ready",
+      "text": "Gata"
+    },
+    {
+      "key": "plugins.prepare",
+      "text": "1/5 Pregătiți cererea"
+    },
+    {
+      "key": "plugins.preflight",
+      "text": "2/5 Preflight izolat"
+    },
+    {
+      "key": "plugins.queued",
+      "text": "3/5 Cozi de inițializare"
+    },
+    {
+      "key": "plugins.creating",
+      "text": "3/5 Creați și inițializați pluginul"
+    },
+    {
+      "key": "plugins.graph_handoff",
+      "text": "5/5 Adaugă la graficul audio"
+    },
+    {
+      "key": "plugins.graph_ready",
+      "text": "Finalizat: Graficul audio publicat"
+    },
+    {
+      "key": "plugins.editor_start",
+      "text": "Fereastra de inițializare (sincronă)"
+    },
+    {
+      "key": "plugins.editor_ready",
+      "text": "Fereastra gata"
+    },
+    {
+      "key": "plugins.editor_failed",
+      "text": "Inițializarea ferestrei a eșuat"
+    },
+    {
+      "key": "plugins.editor_cancelled",
+      "text": "Inițializarea ferestrei a fost anulată"
+    },
+    {
+      "key": "keyboard.chord_low",
+      "text": "Gama de acorduri scăzută"
+    },
+    {
+      "key": "keyboard.chord_high",
+      "text": "Gama de acorduri înaltă"
+    },
+    {
+      "key": "keyboard.all_channels",
+      "text": "Canal MIDI (0=Toate)"
+    },
+    {
+      "key": "keyboard.accompaniment_volume",
+      "text": "Volum de acompaniament"
+    },
+    {
+      "key": "keyboard.song_tempo",
+      "text": "Tempo cântec"
+    },
+    {
+      "key": "window.instruments",
+      "text": "OpenDAW – Instrumente / SoundFonts"
+    },
+    {
+      "key": "window.style",
+      "text": "Editor de stil OpenDAW"
+    },
+    {
+      "key": "file.save_dialog",
+      "text": "Salvați melodia OpenDAW"
+    },
+    {
+      "key": "file.open_dialog",
+      "text": "Deschideți melodia OpenDAW"
+    },
+    {
+      "key": "export.headings",
+      "text": "Domeniu / Domeniu de export"
+    },
+    {
+      "key": "fx.name_hint",
+      "text": "Nume slot"
+    },
+    {
+      "key": "fx.id_hint",
+      "text": "Identificator (Metadate)"
+    },
+    {
+      "key": "error.none",
+      "text": "OK"
+    },
+    {
+      "key": "error.invalidTempo",
+      "text": "Tempo trebuie să fie între 20 și 400 BPM."
+    },
+    {
+      "key": "error.batchTooLarge",
+      "text": "Cel mult 64 de comenzi per lot."
+    },
+    {
+      "key": "error.resultBufferTooSmall",
+      "text": "Buffer de rezultate prea mic."
+    },
+    {
+      "key": "error.invalidName",
+      "text": "Nume: 1–128 UTF-8 octeți, fără caractere de control."
+    },
+    {
+      "key": "error.invalidTimeSignature",
+      "text": "Contor: numărător 1–32; numitorul 1, 2, 4, 8, 16 sau 32."
+    },
+    {
+      "key": "error.invalidTrackKind",
+      "text": "Tip de pistă necunoscut."
+    },
+    {
+      "key": "error.trackNotFound",
+      "text": "Piesa nu a fost găsită."
+    },
+    {
+      "key": "error.clipNotFound",
+      "text": "Clipul nu a fost găsit."
+    },
+    {
+      "key": "error.midiTrackRequired",
+      "text": "Clipurile MIDI necesită o pistă MIDI."
+    },
+    {
+      "key": "error.invalidPosition",
+      "text": "Poziție muzicală nevalidă."
+    },
+    {
+      "key": "error.invalidLength",
+      "text": "Lungimea clipului trebuie să fie pozitivă și să se potrivească cu cronologia."
+    },
+    {
+      "key": "error.limitExceeded",
+      "text": "Limita de dimensiune a proiectului a fost depășită."
+    },
+    {
+      "key": "error.idExhausted",
+      "text": "Nu mai sunt disponibile ID-uri de obiect."
+    },
+    {
+      "key": "error.nothingToUndo",
+      "text": "Nimic de anulat."
+    },
+    {
+      "key": "error.nothingToRedo",
+      "text": "Nimic de refăcut."
+    },
+    {
+      "key": "error.invalidPage",
+      "text": "Pagina nevalidă: 1–128 intrări; compensarea trebuie să fie validă."
+    },
+    {
+      "key": "error.staleRevision",
+      "text": "Cântecul schimbat. Reîmprospătați și reîncercați."
+    },
+    {
+      "key": "error.ioFailure",
+      "text": "Nu s-a putut citi sau scrie fișierul proiect."
+    },
+    {
+      "key": "error.invalidProject",
+      "text": "Proiect OpenDAW incorect sau inconsecvent."
+    },
+    {
+      "key": "error.unsupportedVersion",
+      "text": "Versiune în format de proiect neacceptată."
+    },
+    {
+      "key": "error.allocationFailure",
+      "text": "Memoria insuficientă; comanda nu a fost aplicată."
+    },
+    {
+      "key": "error.internalFailure",
+      "text": "Comanda a eșuat în mod neașteptat."
+    },
+    {
+      "key": "error.invalidMixerParameter",
+      "text": "Volum: 0–2, pan: -1–1, mute/solo: 0 sau 1."
+    },
+    {
+      "key": "error.invalidAutomationPoint",
+      "text": "Parametru, timp sau valoare de automatizare nevalid."
+    },
+    {
+      "key": "error.automationConflict",
+      "text": "Un punct de automatizare există deja la această bifă."
+    },
+    {
+      "key": "error.pointNotFound",
+      "text": "Punctul de automatizare nu a fost găsit."
+    },
+    {
+      "key": "error.effectNotFound",
+      "text": "Slot pentru metadatele efectului nu a fost găsit."
+    },
+    {
+      "key": "error.invalidNote",
+      "text": "Notă nevalidă: verificați pasul, timpul, lungimea, viteza și canalul."
+    },
+    {
+      "key": "error.noteNotFound",
+      "text": "Notă nu a fost găsită în acest clip."
+    },
+    {
+      "key": "error.duplicateNoteId",
+      "text": "Un ID de notă apare de mai multe ori în lot."
+    },
+    {
+      "key": "error.invalidQuantization",
+      "text": "Grilă de cuantizare în afara intervalului valid."
+    },
+    {
+      "key": "error.busy",
+      "text": "Coada de joburi audio este plină."
+    },
+    {
+      "key": "error.audioTrackRequired",
+      "text": "Importul audio necesită o pistă audio."
+    },
+    {
+      "key": "error.invalidAudioFile",
+      "text": "Fișierul audio nu a putut fi decodat."
+    },
+    {
+      "key": "error.engineUnavailable",
+      "text": "Serviciul dispozitiv audio nu este disponibil."
+    },
+    {
+      "key": "error.invalidMidiEvent",
+      "text": "Eveniment MIDI nevalid."
+    },
+    {
+      "key": "error.midiEventNotFound",
+      "text": "Evenimentul MIDI nu a fost găsit."
+    },
+    {
+      "key": "error.duplicateMidiEventId",
+      "text": "ID-ul evenimentului MIDI duplicat în lot."
+    },
+    {
+      "key": "error.invalidTempoMap",
+      "text": "Hartă de tempo sau contor nevalidă."
+    },
+    {
+      "key": "error.invalidMidiFile",
+      "text": "Fișier MIDI corupt."
+    },
+    {
+      "key": "error.unsupportedMidiFile",
+      "text": "Varianta de fișier MIDI neacceptată."
+    },
+    {
+      "key": "error.midiQuantizationFailure",
+      "text": "PPQ țintă ar rotunji o notă la lungimea zero."
+    },
+    {
+      "key": "error.patternNotFound",
+      "text": "Modelul nu a fost găsit."
+    },
+    {
+      "key": "error.groupNotFound",
+      "text": "Grupul nu a fost găsit."
+    },
+    {
+      "key": "error.slotNotFound",
+      "text": "Slot de sunet nu a fost găsit."
+    },
+    {
+      "key": "error.instanceNotFound",
+      "text": "Instanța de model nu a fost găsită."
+    },
+    {
+      "key": "error.patternInUse",
+      "text": "Modelul/sunetul este încă referit. Eliminați mai întâi referințele."
+    },
+    {
+      "key": "error.invalidPattern",
+      "text": "Configurare model sau atribuire sunet nevalidă."
+    },
+    {
+      "key": "error.duplicateStep",
+      "text": "Etapa duplicată în lot atomic."
+    },
+    {
+      "key": "error.fontNotFound",
+      "text": "Referința SoundFont nu a fost găsită."
+    },
+    {
+      "key": "error.fontInUse",
+      "text": "SoundFont este în uz. Descărcați explicit cu fallback sinus."
+    },
+    {
+      "key": "error.invalidInstrument",
+      "text": "Instrument sau presetare nevalidă."
+    },
+    {
+      "key": "error.sceneNotFound",
+      "text": "Scena nu a fost găsită."
+    },
+    {
+      "key": "error.invalidScene",
+      "text": "Scena, alocarea pieselor sau cuantificarea nevalidă."
+    },
+    {
+      "key": "error.launchRejected",
+      "text": "Lansare respinsă: coadă plină sau revizuire învechită."
+    },
+    {
+      "key": "error.invalidPlugin",
+      "text": "Descriere sau atribuire VST3 nevalidă."
+    },
+    {
+      "key": "error.pluginNotFound",
+      "text": "Slotul pentru plugin nu a fost găsit."
+    },
+    {
+      "key": "error.unsupportedPluginBus",
+      "text": "Sunt acceptate numai magistralele principale mono/stereo."
+    },
+    {
+      "key": "error.invalidPluginParameter",
+      "text": "Parametrul pluginului necesită un ID stabil și o valoare de la 0 la 1."
+    },
+    {
+      "key": "error.pluginUnavailable",
+      "text": "Plugin-ul lipsește, nu este gata sau gazda este indisponibilă."
+    },
+    {
+      "key": "error.pluginStateInvalid",
+      "text": "Starea pluginului este prea mare sau coruptă."
+    },
+    {
+      "key": "error.invalidSoundFont",
+      "text": "Fișier SF2/SF3 nevalid sau neacceptat. Instrumentul existent este păstrat."
+    },
+    {
+      "key": "error.soundFontTooLarge",
+      "text": "SoundFont depășește 2 GiB minus 1 octet. Utilizați mai multe bănci mai mici."
+    },
+    {
+      "key": "error.invalidPresetId",
+      "text": "ID presetat nevalid."
+    },
+    {
+      "key": "error.presetNotFound",
+      "text": "Presetarea instrumentului nu a fost găsită."
+    },
+    {
+      "key": "error.operationCancelled",
+      "text": "Operațiune anulată."
+    },
+    {
+      "key": "error.pluginIdentityMismatch",
+      "text": "ID-ul clasei VST3 nu se potrivește."
+    },
+    {
+      "key": "error.invalidSamplerPreset",
+      "text": "Presetarea eșantionului este coruptă sau invalidă."
+    },
+    {
+      "key": "error.unknown",
+      "text": "Eroare necunoscută."
+    },
+    {
+      "key": "style.library_search",
+      "text": "Răsfoiți biblioteca de stiluri"
+    },
+    {
+      "key": "style.no_midi",
+      "text": "Fără clip MIDI"
+    },
+    {
+      "key": "style.chord",
+      "text": "Acord"
+    },
+    {
+      "key": "menu.tools",
+      "text": "Instrumente"
+    },
+    {
+      "key": "analyzer.menu",
+      "text": "Analizor audio și MIDI..."
+    },
+    {
+      "key": "analyzer.title",
+      "text": "Analizor audio și MIDI / Măsurări și constatări muzicale"
+    },
+    {
+      "key": "analyzer.audio",
+      "text": "Analizați audio"
+    },
+    {
+      "key": "analyzer.midi",
+      "text": "Analizați MIDI"
+    },
+    {
+      "key": "analyzer.combined",
+      "text": "Analizați ambele"
+    },
+    {
+      "key": "analyzer.external_button",
+      "text": "Fișier audio…"
+    },
+    {
+      "key": "analyzer.report_button",
+      "text": "Raport JSON..."
+    },
+    {
+      "key": "analyzer.extra_master",
+      "text": "Include mixul principal"
+    },
+    {
+      "key": "analyzer.master_fx",
+      "text": "Efecte principale pentru fiecare pistă separată"
+    },
+    {
+      "key": "analyzer.pitch",
+      "text": "Estimarea înălțimii monofonice"
+    },
+    {
+      "key": "analyzer.register",
+      "text": "Setați intervalul de note"
+    },
+    {
+      "key": "analyzer.entire_song",
+      "text": "Cântec întreg: piese + master"
+    },
+    {
+      "key": "analyzer.master_only",
+      "text": "Numai Master Mix"
+    },
+    {
+      "key": "analyzer.external_scope",
+      "text": "Fișier audio extern"
+    },
+    {
+      "key": "analyzer.key_auto",
+      "text": "Cheie de estimare automat"
+    },
+    {
+      "key": "analyzer.minor",
+      "text": "Minor"
+    },
+    {
+      "key": "analyzer.major",
+      "text": "Maior"
+    },
+    {
+      "key": "analyzer.quantized",
+      "text": "Timing cuantizat"
+    },
+    {
+      "key": "analyzer.human",
+      "text": "Timing uman"
+    },
+    {
+      "key": "analyzer.free",
+      "text": "Timing liber"
+    },
+    {
+      "key": "analyzer.tolerance",
+      "text": "Toleranță de sincronizare (căpușe)"
+    },
+    {
+      "key": "analyzer.midi_range",
+      "text": "Limită MIDI inferioară / superioară"
+    },
+    {
+      "key": "analyzer.all_categories",
+      "text": "Toate categoriile"
+    },
+    {
+      "key": "analyzer.level",
+      "text": "Nivel"
+    },
+    {
+      "key": "analyzer.frequencies",
+      "text": "Frecvenţe"
+    },
+    {
+      "key": "analyzer.harmony",
+      "text": "Armonie"
+    },
+    {
+      "key": "analyzer.instrument_problems",
+      "text": "Probleme cu instrumentele"
+    },
+    {
+      "key": "analyzer.hints",
+      "text": "Sugestii"
+    },
+    {
+      "key": "analyzer.level_plot",
+      "text": "Istoricul nivelului"
+    },
+    {
+      "key": "analyzer.loudness_plot",
+      "text": "Istoricul sonorității"
+    },
+    {
+      "key": "analyzer.spectrum",
+      "text": "Spectrul de frecvenţă"
+    },
+    {
+      "key": "analyzer.stereo",
+      "text": "Echilibru stereo"
+    },
+    {
+      "key": "analyzer.track_selection",
+      "text": "Selectarea piesei: Ctrl / Shift"
+    },
+    {
+      "key": "analyzer.ready",
+      "text": "Gata. Selectați intervalul de analiză și opțiunile."
+    },
+    {
+      "key": "analyzer.not_reliable",
+      "text": "nu poate fi măsurat în mod fiabil"
+    },
+    {
+      "key": "analyzer.readonly_info",
+      "text": "Analiza nu modifică notele, instrumentele, parametrii de automatizare sau de amestecare. Descoperirile muzicale sunt sugestii incerte."
+    },
+    {
+      "key": "fx.add",
+      "text": "Adăugați FX"
+    },
+    {
+      "key": "fx.replace",
+      "text": "Înlocuiți FX"
+    },
+    {
+      "key": "midi_learn.assign",
+      "text": "Aplicați"
+    },
+    {
+      "key": "midi_learn.reload",
+      "text": "Reîncărcați"
+    },
+    {
+      "key": "mixer.layout",
+      "text": "Compact/Extins"
+    },
+    {
+      "key": "common.active",
+      "text": "Activat"
+    },
+    {
+      "key": "automation.delete_point",
+      "text": "Șterge punct"
+    },
+    {
+      "key": "dj.mode",
+      "text": "DJ"
+    },
+    {
+      "key": "dj.analyze",
+      "text": "Analizați"
+    },
+    {
+      "key": "dj.analyzing",
+      "text": "Se analizează BPM..."
+    },
+    {
+      "key": "dj.manual_bpm",
+      "text": "Corectați manual BPM"
+    },
+    {
+      "key": "dj.bpm_manual",
+      "text": "BPM setat manual"
+    },
+    {
+      "key": "dj.half_bpm",
+      "text": "Înjumătățire BPM"
+    },
+    {
+      "key": "dj.double_bpm",
+      "text": "BPM dublu"
+    },
+    {
+      "key": "dj.tempo",
+      "text": "Tempo"
+    },
+    {
+      "key": "dj.tempo_mode",
+      "text": "Mod tempo/pitch"
+    },
+    {
+      "key": "dj.varispeed",
+      "text": "Viteză + pas"
+    },
+    {
+      "key": "dj.preserve_pitch",
+      "text": "Păstrează pitch"
+    },
+    {
+      "key": "dj.tempo_master",
+      "text": "Sursă principală de tempo"
+    },
+    {
+      "key": "dj.sync",
+      "text": "Sincronizare"
+    },
+    {
+      "key": "dj.sync_acquiring",
+      "text": "Se aliniază faza de ritm..."
+    },
+    {
+      "key": "dj.grid_here",
+      "text": "Aici"
+    },
+    {
+      "key": "dj.hot_cues",
+      "text": "Indici fierbinți"
+    },
+    {
+      "key": "dj.hot_cue",
+      "text": "Hot cue {slot}"
+    },
+    {
+      "key": "dj.loop",
+      "text": "Buclă"
+    },
+    {
+      "key": "dj.loop_beats",
+      "text": "Lungimea buclei (bătăi)"
+    },
+    {
+      "key": "dj.loop_exit",
+      "text": "Ieșire"
+    },
+    {
+      "key": "dj.quantize",
+      "text": "Cuantizare"
+    },
+    {
+      "key": "dj.colour",
+      "text": "Culoare"
+    },
+    {
+      "key": "dj.rename_cue",
+      "text": "Redenumiți hot cue"
+    },
+    {
+      "key": "dj.analysis_estimate",
+      "text": "Estimare: {bpm} BPM · Calitate {score}%"
+    },
+    {
+      "key": "dj.analysis_uncertain",
+      "text": "Nesigur: {bpm} BPM · Calitate {score}%"
+    },
+    {
+      "key": "dj.no_bpm",
+      "text": "Fără BPM de încredere: analizați sau introduceți manual."
+    },
+    {
+      "key": "dj.tempo_mode_hint",
+      "text": "Varispeed modifică tempo-ul și înălțimea. Păstrează înălțimea modificărilor tempo-ului, menținând tonul cât mai stabil posibil (75–150%)."
+    },
+    {
+      "key": "dj.cache_error",
+      "text": "Setările DJ nu au putut fi salvate. Verificați accesul de scriere la folderul DJ."
+    },
+    {
+      "key": "dj.bpm_candidates",
+      "text": "Candidați tempo/jumătate/dublu: {values} BPM. Calitatea măsoară periodicitatea și nu garantează tempo-ul corect din punct de vedere muzical."
+    },
+    {
+      "key": "dj.tempo_limits",
+      "text": "Păstrează înălțimea: tempo 75–150%, ieșire 8–192 kHz. Verificați valorile BPM și ale punții."
+    },
+    {
+      "key": "dj.sync_hint",
+      "text": "Acest deck urmează BPM-ul și faza de ritm ale masterului de tempo selectat. Este necesară o grilă de ritm constantă corectă."
+    },
+    {
+      "key": "dj.grid_earlier",
+      "text": "Mutați beatgrid cu 10 ms mai devreme"
+    },
+    {
+      "key": "dj.grid_later",
+      "text": "Mutați beatgrid 10 ms mai târziu"
+    },
+    {
+      "key": "dj.first_beat_here",
+      "text": "Setați poziția curentă a pachetului ca primă bătaie"
+    },
+    {
+      "key": "dj.grid_origin",
+      "text": "Prima ritm: {seconds} s"
+    },
+    {
+      "key": "dj.cue_empty_hint",
+      "text": "Faceți clic pentru a seta un hot cue la poziția curentă. Faceți clic dreapta pentru meniul cue."
+    },
+    {
+      "key": "dj.cue_menu_hint",
+      "text": "Faceți clic pentru a reda tacul. Faceți clic dreapta pentru a seta, șterge, redenumi sau colora."
+    },
+    {
+      "key": "dj.cue_set_here",
+      "text": "Setați tacul aici"
+    },
+    {
+      "key": "dj.loop_in_hint",
+      "text": "Setați pornirea buclei la poziția curentă a punții"
+    },
+    {
+      "key": "dj.loop_out_hint",
+      "text": "Setați sfârșitul buclei și activați bucla"
+    },
+    {
+      "key": "dj.invalid_parameter",
+      "text": "Această acțiune nu este disponibilă cu valorile actuale ale punții."
+    },
+    {
+      "key": "dj.state_changed",
+      "text": "Starea punții sa schimbat. Deschideți acțiunea din nou."
+    },
+    {
+      "key": "dj.deck",
+      "text": "Platan {deck}"
+    },
+    {
+      "key": "dj.load",
+      "text": "Încărcați piesa..."
+    },
+    {
+      "key": "dj.load_dialog",
+      "text": "Încărcați sunetul în Deck {deck}"
+    },
+    {
+      "key": "dj.load_hint",
+      "text": "Încărcați un fișier WAV, FLAC sau MP3"
+    },
+    {
+      "key": "dj.no_track",
+      "text": "Nicio piesă încărcată"
+    },
+    {
+      "key": "dj.pause",
+      "text": "Pauză"
+    },
+    {
+      "key": "dj.gain",
+      "text": "Câștig"
+    },
+    {
+      "key": "dj.low",
+      "text": "Scăzut"
+    },
+    {
+      "key": "dj.mid",
+      "text": "Medii"
+    },
+    {
+      "key": "dj.high",
+      "text": "Ridicat"
+    },
+    {
+      "key": "dj.kill",
+      "text": "Ucide"
+    },
+    {
+      "key": "dj.zoom",
+      "text": "Fereastra de timp"
+    },
+    {
+      "key": "dj.overview",
+      "text": "Prezentare generală a formei de undă"
+    },
+    {
+      "key": "dj.running_waveform",
+      "text": "Formă de undă de defilare"
+    },
+    {
+      "key": "dj.waveform_loading",
+      "text": "Se calculează forma de undă în fundal..."
+    },
+    {
+      "key": "dj.waveform_waiting",
+      "text": "Forma de undă nu este încă disponibilă"
+    },
+    {
+      "key": "dj.loading",
+      "text": "Se pregătește piesa..."
+    },
+    {
+      "key": "dj.load_failed",
+      "text": "Fișierul audio nu a putut fi încărcat sau decodat."
+    },
+    {
+      "key": "dj.underrun",
+      "text": "Buffer underrun detected — verificați performanța audio."
+    },
+    {
+      "key": "dj.crossfader",
+      "text": "Crossfader A ↔ B"
+    },
+    {
+      "key": "dj.master",
+      "text": "Volum principal"
+    },
+    {
+      "key": "dj.curve",
+      "text": "Curba crossfader"
+    },
+    {
+      "key": "dj.linear",
+      "text": "Linear"
+    },
+    {
+      "key": "dj.equal_power",
+      "text": "Putere egală"
+    },
+    {
+      "key": "audio.multi_outputs",
+      "text": "Ieșiri {count} (DJ master + preascultare)"
+    },
+    {
+      "key": "dj.preparing_audio",
+      "text": "Se pregătește sunetul..."
+    },
+    {
+      "key": "dj.return_daw",
+      "text": "Reveniți la DAW"
+    },
+    {
+      "key": "dj.transport_hint",
+      "text": "Două punți independente. Capul de redare DAW rămâne neschimbat. Faceți clic pe o formă de undă pentru a căuta."
+    },
+    {
+      "key": "dj.stop_recording_first",
+      "text": "Opriți înregistrarea DAW înainte de a intra în modul DJ."
+    },
+    {
+      "key": "dj.library",
+      "text": "Biblioteca muzicală"
+    },
+    {
+      "key": "dj.add_folder",
+      "text": "Adăugați dosar..."
+    },
+    {
+      "key": "dj.load_a",
+      "text": "Încărcați în puntea A"
+    },
+    {
+      "key": "dj.load_b",
+      "text": "Încărcați în puntea B"
+    },
+    {
+      "key": "dj.duration",
+      "text": "Durată"
+    },
+    {
+      "key": "dj.key",
+      "text": "Cheie (etichetă *)"
+    },
+    {
+      "key": "dj.library_scanning",
+      "text": "Scanare · piese {count}"
+    },
+    {
+      "key": "dj.library_count",
+      "text": "Piese {count} · * etichetă neverificată"
+    },
+    {
+      "key": "dj.library_partial",
+      "text": "{count} piste · index incomplet"
+    },
+    {
+      "key": "dj.filter",
+      "text": "Filtru"
+    },
+    {
+      "key": "dj.delay",
+      "text": "Întârziere"
+    },
+    {
+      "key": "dj.reverb",
+      "text": "Reverb"
+    },
+    {
+      "key": "dj.fx",
+      "text": "Efecte deck"
+    },
+    {
+      "key": "dj.fx_pause_required",
+      "text": "Întrerupeți ambele pachete pentru a schimba lanțul de efecte."
+    },
+    {
+      "key": "dj.fx_failed",
+      "text": "Efect indisponibil — verificați atribuirea și latența."
+    },
+    {
+      "key": "dj.fx_preparing",
+      "text": "Se pregătesc efecte..."
+    },
+    {
+      "key": "dj.fx_latency",
+      "text": "Compensarea latenței: mostre {frames} · până la 64 de controale per efect"
+    },
+    {
+      "key": "dj.routing",
+      "text": "Ieșiri / MIDI"
+    },
+    {
+      "key": "dj.master_outputs",
+      "text": "Ieșiri master"
+    },
+    {
+      "key": "dj.cue_outputs",
+      "text": "Ieșiri pentru căști"
+    },
+    {
+      "key": "dj.unavailable",
+      "text": "Indisponibil"
+    },
+    {
+      "key": "dj.midi_omni",
+      "text": "Toate canalele MIDI"
+    },
+    {
+      "key": "dj.midi_cc",
+      "text": "Crossfader MIDI CC · -1 dezactivează"
+    },
+    {
+      "key": "dj.midi_reverse",
+      "text": "Direcție inversă"
+    },
+    {
+      "key": "dj.routing_invalid",
+      "text": "Alegeți perechi stereo disponibile distincte."
+    },
+    {
+      "key": "dj.device_required",
+      "text": "Porniți dispozitivul audio: Setări → Audio."
+    },
+    {
+      "key": "dj.cue_stereo_limit",
+      "text": "Cue independent are nevoie de cel puțin patru ieșiri active."
+    },
+    {
+      "key": "dj.routing_fallback",
+      "text": "Perechea principală indisponibilă: se utilizează prima pereche."
+    },
+    {
+      "key": "dj.routing_ready",
+      "text": "Master și cue folosesc ieșiri separate."
+    },
+    {
+      "key": "dj.phones",
+      "text": "Căști"
+    },
+    {
+      "key": "dj.prelisten",
+      "text": "Ascultați înainte"
+    },
+    {
+      "key": "dj.cue",
+      "text": "Tac"
+    },
+    {
+      "key": "dj.loop_in",
+      "text": "IN"
+    },
+    {
+      "key": "dj.loop_out",
+      "text": "OUT"
+    },
+    {
+      "key": "dj.session",
+      "text": "Sesiune DJ"
+    },
+    {
+      "key": "dj.record_mix",
+      "text": "Mix de înregistrare..."
+    },
+    {
+      "key": "dj.export_mix",
+      "text": "Export mix..."
+    },
+    {
+      "key": "dj.record_status",
+      "text": "Înregistrare: {seconds} s · {frames} mostre scrise"
+    },
+    {
+      "key": "dj.job_running",
+      "text": "Operațiune cu fișierul: {percent} %"
+    },
+    {
+      "key": "dj.job_failed",
+      "text": "Operarea fișierului DJ a eșuat. Verificați calea, permisiunile și pachetele întrerupte."
+    },
+    {
+      "key": "dj.session_replace",
+      "text": "Renunțați la setările DJ nesalvate și încărcați sesiunea selectată?"
+    },
+    {
+      "key": "dj.session_pause",
+      "text": "Întrerupeți ambele pachete pentru a salva sau a încărca."
+    },
+    {
+      "key": "dj.fx_param_cutoff",
+      "text": "Decupare"
+    },
+    {
+      "key": "dj.fx_param_highpass",
+      "text": "Trece-înalt (0 = trece-jos)"
+    },
+    {
+      "key": "dj.fx_param_mix",
+      "text": "Amestec umed"
+    },
+    {
+      "key": "dj.fx_param_time",
+      "text": "Timp de întârziere"
+    },
+    {
+      "key": "dj.fx_param_feedback",
+      "text": "Reacție"
+    },
+    {
+      "key": "dj.fx_param_room",
+      "text": "Dimensiunea camerei"
+    },
+    {
+      "key": "dj.fx_param_damping",
+      "text": "Amortire"
+    },
+    {
+      "key": "dj.audio_settings",
+      "text": "Audio…"
+    },
+    {
+      "key": "dj.record_failed",
+      "text": "Înregistrarea sa încheiat cu o eroare. Verificați WAV și dispozitivul audio."
+    },
+    {
+      "key": "dj.close_unsaved",
+      "text": "Sesiunea DJ are setări nesalvate. Renunțați și închideți?"
+    },
+    {
+      "key": "dj.discard_close",
+      "text": "Aruncă și închide"
+    },
+    {
+      "key": "dj.bpm",
+      "text": "BPM"
+    },
+    {
+      "key": "dj4.resize",
+      "text": "Redimensionați panoul (tastele săgeți)"
+    },
+    {
+      "key": "dj4.layout",
+      "text": "Aspect DJ"
+    },
+    {
+      "key": "dj4.performance",
+      "text": "Performanță"
+    },
+    {
+      "key": "dj4.library",
+      "text": "Biblioteca"
+    },
+    {
+      "key": "dj4.mix",
+      "text": "Se amestecă"
+    },
+    {
+      "key": "dj4.clipping",
+      "text": "Tăiere"
+    },
+    {
+      "key": "dj4.headroom",
+      "text": "Înălțime la cap"
+    },
+    {
+      "key": "dj4.playlists",
+      "text": "Liste de redare"
+    },
+    {
+      "key": "dj4.year",
+      "text": "Anul"
+    },
+    {
+      "key": "dj4.rating",
+      "text": "Evaluare"
+    },
+    {
+      "key": "dj4.comment",
+      "text": "Comentariu"
+    },
+    {
+      "key": "dj4.path",
+      "text": "Calea fișierului"
+    },
+    {
+      "key": "dj4.analysis",
+      "text": "Stare de analiză"
+    },
+    {
+      "key": "dj4.filter",
+      "text": "Filtru de analiză"
+    },
+    {
+      "key": "dj4.all",
+      "text": "Toate piesele"
+    },
+    {
+      "key": "dj4.analyzed",
+      "text": "Analizat"
+    },
+    {
+      "key": "dj4.uncertain",
+      "text": "Nesigur / în așteptare"
+    },
+    {
+      "key": "dj4.new",
+      "text": "Listă de redare nouă"
+    },
+    {
+      "key": "dj4.duplicate",
+      "text": "Duplicat"
+    },
+    {
+      "key": "dj4.automix",
+      "text": "Automix"
+    },
+    {
+      "key": "dj4.preparation",
+      "text": "Preparare"
+    },
+    {
+      "key": "dj4.history",
+      "text": "Istoric"
+    },
+    {
+      "key": "dj4.collection",
+      "text": "Colectare de piese"
+    },
+    {
+      "key": "dj4.add_to",
+      "text": "Adăugați la..."
+    },
+    {
+      "key": "dj4.up",
+      "text": "Deplasați-vă în sus"
+    },
+    {
+      "key": "dj4.down",
+      "text": "Deplasați-vă în jos"
+    },
+    {
+      "key": "dj4.copy",
+      "text": "{name} – copie"
+    },
+    {
+      "key": "dj4.edit_failed",
+      "text": "Nu se poate aplica editarea"
+    },
+    {
+      "key": "dj4.start",
+      "text": "Porniți automix"
+    },
+    {
+      "key": "dj4.stop",
+      "text": "Opriți automixul"
+    },
+    {
+      "key": "dj4.resume",
+      "text": "Reluați"
+    },
+    {
+      "key": "dj4.skip",
+      "text": "Sari peste următorul"
+    },
+    {
+      "key": "dj4.takeover",
+      "text": "Preia"
+    },
+    {
+      "key": "dj4.profile",
+      "text": "Profil de tranziție"
+    },
+    {
+      "key": "dj4.length",
+      "text": "Lungimea tranziției"
+    },
+    {
+      "key": "dj4.simple_fade",
+      "text": "Fade simplu"
+    },
+    {
+      "key": "dj4.beatmatch",
+      "text": "Beatmatch"
+    },
+    {
+      "key": "dj4.outro_intro",
+      "text": "Outro → intro"
+    },
+    {
+      "key": "dj4.loop_transition",
+      "text": "Tranziție în buclă"
+    },
+    {
+      "key": "dj4.energy_transition",
+      "text": "Tranziție energetică"
+    },
+    {
+      "key": "dj4.beats",
+      "text": "{count} bate"
+    },
+    {
+      "key": "dj4.seconds",
+      "text": "Secunde"
+    },
+    {
+      "key": "dj4.match_tempo",
+      "text": "Se potrivește tempo-ul"
+    },
+    {
+      "key": "dj4.match_energy",
+      "text": "Potriviți energia"
+    },
+    {
+      "key": "dj4.preview_limit",
+      "text": "Previzualizarea mixului independent nu este disponibilă"
+    },
+    {
+      "key": "dj4.stopped",
+      "text": "Automix dezactivat"
+    },
+    {
+      "key": "dj4.running",
+      "text": "Se joacă"
+    },
+    {
+      "key": "dj4.preloading",
+      "text": "Se preîncarcă piesa următoare"
+    },
+    {
+      "key": "dj4.armed",
+      "text": "Tranziție gata"
+    },
+    {
+      "key": "dj4.transitioning",
+      "text": "Tranziție"
+    },
+    {
+      "key": "dj4.paused",
+      "text": "Automix a fost întrerupt"
+    },
+    {
+      "key": "dj4.complete",
+      "text": "Lista de redare finalizată"
+    },
+    {
+      "key": "dj4.failed",
+      "text": "Automix necesită atenție"
+    },
+    {
+      "key": "dj4.now_next",
+      "text": "Acum: {current} / Următorul: {next}"
+    },
+    {
+      "key": "dj4.plan",
+      "text": "Se amestecă la {point} s / {seconds} s / încredere {confidence}% / {progress}%"
+    },
+    {
+      "key": "dj4.fallback",
+      "text": "Fade standard sigur"
+    },
+    {
+      "key": "dj4.manual_priority",
+      "text": "Comenzile manuale au prioritate"
+    },
+    {
+      "key": "dj4.deck_occupied",
+      "text": "Puntea ocupată manual"
+    },
+    {
+      "key": "dj4.filter_slot",
+      "text": "Întreruperea primului filtru inserat activ; adăugați un filtru în FX"
+    },
+    {
+      "key": "dj4.jump_back",
+      "text": "Înapoi 4 bătăi"
+    },
+    {
+      "key": "dj4.jump_forward",
+      "text": "Înainte 4 bătăi"
+    },
+    {
+      "key": "dj4.select_next",
+      "text": "Joacă în continuare"
+    },
+    {
+      "key": "dj4.fallback_analysis",
+      "text": "Analiză audio de încredere indisponibilă"
+    },
+    {
+      "key": "dj4.fallback_grid",
+      "text": "Grilă de ritm incertă"
+    },
+    {
+      "key": "dj4.fallback_tempo",
+      "text": "Diferența de tempo este prea mare"
+    },
+    {
+      "key": "dj4.fallback_short",
+      "text": "Pista scurtă sau punctul de mixare deja atins"
+    },
+    {
+      "key": "dj4.fallback_audio",
+      "text": "Sincronizarea, bucla sau întinderea nu sunt pregătite în siguranță"
+    },
+    {
+      "key": "dj4.track_ended",
+      "text": "Piesa sa încheiat"
+    },
+    {
+      "key": "dj4.bpm_difference",
+      "text": "Diferență BPM {bpm}"
+    },
+    {
+      "key": "dj4.automix_headroom",
+      "text": "Rezervă de nivel pentru mixare automată"
+    },
+    {
+      "key": "view.arranger_only",
+      "text": "Aranjator"
+    },
+    {
+      "key": "view.mixer_only",
+      "text": "Mixer"
+    },
+    {
+      "key": "view.combined",
+      "text": "Aranjator + Mixer"
+    },
+    {
+      "key": "view.channel_width",
+      "text": "Lățimea canalului"
+    },
+    {
+      "key": "view.save_failed",
+      "text": "Vizualizare activă; preferința nu a putut fi salvată."
+    },
+    {
+      "key": "piano.audition",
+      "text": "Audiție"
+    },
+    {
+      "key": "piano.audition_options",
+      "text": "Acțiuni de audiție..."
+    },
+    {
+      "key": "piano.audition_velocity",
+      "text": "Viteza audiției"
+    },
+    {
+      "key": "piano.vertical_zoom",
+      "text": "Notați înălțimea rândului; Alt + rotița mouse-ului"
+    },
+    {
+      "key": "piano.audition_create",
+      "text": "La creare"
+    },
+    {
+      "key": "piano.audition_move",
+      "text": "În mișcare"
+    },
+    {
+      "key": "piano.audition_select",
+      "text": "La selecție"
+    },
+    {
+      "key": "piano.audition_unavailable",
+      "text": "Audiție indisponibilă: verificați sunetul și instrumentul."
+    },
+    {
+      "key": "piano.audition_sustain",
+      "text": "Audiție: eliberați sustain mai întâi."
+    },
+    {
+      "key": "piano.audition_occupied",
+      "text": "Audiție: această notă este deja redată."
+    },
+    {
+      "key": "piano.audition_muted",
+      "text": "Audiție: piesă dezactivată de mute/solo."
+    },
+    {
+      "key": "sf.editor",
+      "text": "Editor SoundFont"
+    },
+    {
+      "key": "sf.editor_menu",
+      "text": "Editor SoundFont..."
+    },
+    {
+      "key": "sf.export",
+      "text": "Export SF2..."
+    },
+    {
+      "key": "sf.inspect",
+      "text": "Inspectați SF2..."
+    },
+    {
+      "key": "sf.return_editing",
+      "text": "Reveniți la editare"
+    },
+    {
+      "key": "sf.prepare_preview",
+      "text": "Pregătiți previzualizarea"
+    },
+    {
+      "key": "sf.midi_preview",
+      "text": "Previzualizare MIDI către SoundFont"
+    },
+    {
+      "key": "sf.zones_tab",
+      "text": "Instrumente și zone"
+    },
+    {
+      "key": "sf.presets_tab",
+      "text": "Presetari"
+    },
+    {
+      "key": "sf.inspection_tab",
+      "text": "Inspecție SF2"
+    },
+    {
+      "key": "sf.instrument",
+      "text": "Instrument"
+    },
+    {
+      "key": "sf.sample",
+      "text": "Probă"
+    },
+    {
+      "key": "sf.preset",
+      "text": "Presetat"
+    },
+    {
+      "key": "sf.bank",
+      "text": "Banca (0–128)"
+    },
+    {
+      "key": "sf.program",
+      "text": "Program MIDI (0–127)"
+    },
+    {
+      "key": "sf.root",
+      "text": "Tasta rădăcină (MIDI)"
+    },
+    {
+      "key": "sf.coarse",
+      "text": "Acordare (semitonuri)"
+    },
+    {
+      "key": "sf.fine",
+      "text": "Reglare fină (cenți)"
+    },
+    {
+      "key": "sf.gain",
+      "text": "Câștig (dB)"
+    },
+    {
+      "key": "sf.sample_start",
+      "text": "Pornirea probei"
+    },
+    {
+      "key": "sf.sample_end",
+      "text": "Sfârșitul probei"
+    },
+    {
+      "key": "sf.loop_start",
+      "text": "Pornire buclă"
+    },
+    {
+      "key": "sf.loop_end",
+      "text": "Capătul buclei"
+    },
+    {
+      "key": "sf.env_delay",
+      "text": "Întârziere (ms)"
+    },
+    {
+      "key": "sf.env_attack",
+      "text": "Atac (ms)"
+    },
+    {
+      "key": "sf.env_hold",
+      "text": "Menține (ms)"
+    },
+    {
+      "key": "sf.env_decay",
+      "text": "Decădere (ms)"
+    },
+    {
+      "key": "sf.env_sustain",
+      "text": "Susține atenuarea (dB)"
+    },
+    {
+      "key": "sf.env_release",
+      "text": "Eliberare (ms)"
+    },
+    {
+      "key": "sf.loop",
+      "text": "Mod buclă"
+    },
+    {
+      "key": "sf.loop_continuous",
+      "text": "Continuă"
+    },
+    {
+      "key": "sf.loop_release",
+      "text": "Până la eliberarea tastei"
+    },
+    {
+      "key": "sf.generators",
+      "text": "Generatoare suplimentare de SF2 (număr=valoare; …)"
+    },
+    {
+      "key": "sf.generator_help",
+      "text": "Parametrii SF2 în unități native, de ex. filtru 8=12000; rezonanta 9=40. Intrările nevalide sau duplicate sunt respinse."
+    },
+    {
+      "key": "sf.invalid_generator",
+      "text": "Generator nevalid: folosiți număr=valoare;."
+    },
+    {
+      "key": "sf.import_samples",
+      "text": "Importați mostre..."
+    },
+    {
+      "key": "sf.no_sample",
+      "text": "Nicio mostră disponibilă"
+    },
+    {
+      "key": "sf.embedded_sample",
+      "text": "PCM încorporat; originalul rămâne neschimbat."
+    },
+    {
+      "key": "sf.preset_help",
+      "text": "Selectați mai multe instrumente cu Ctrl-clic și aplicați. Programele MIDI sunt bazate pe zero. Bank 128 este banca de percuții GM. Fiecare presetare are nevoie de o pereche unică de bancă/program."
+    },
+    {
+      "key": "sf.assignment_help",
+      "text": "Ctrl-clic: selectați mai multe instrumente pentru această presetare."
+    },
+    {
+      "key": "sf.unsaved",
+      "text": "Proiectul de editare SoundFont are modificări nesalvate."
+    },
+    {
+      "key": "sf.discard",
+      "text": "Renunțați la modificări"
+    },
+    {
+      "key": "sf.changed_again",
+      "text": "Editorul s-a schimbat între timp. Vă rugăm să încercați din nou."
+    },
+    {
+      "key": "sf.read_only",
+      "text": "Inspecție SF2: numai citire"
+    },
+    {
+      "key": "sf.working",
+      "text": "Se pregătește SoundFont..."
+    },
+    {
+      "key": "sf.preview_ready",
+      "text": "Previzualizare SoundFont gata"
+    },
+    {
+      "key": "sf.editing",
+      "text": "Proiect de editare SoundFont"
+    },
+    {
+      "key": "sf.error",
+      "text": "Notă"
+    },
+    {
+      "key": "sf.close_unsaved",
+      "text": "Proiectul de editare SoundFont nu este salvat. Anulați pentru a reveni și a salva în editorul SoundFont sau renunțați la modificările la închidere."
+    },
+    {
+      "key": "sf.discard_close",
+      "text": "Aruncă și închide"
+    },
+    {
+      "key": "sf.confirm_replace",
+      "text": "Acest fișier de ieșire există. Îl înlocuiți în mod explicit?"
+    },
+    {
+      "key": "sf.purge_samples",
+      "text": "Îndepărtați mostrele neutilizate"
+    },
+    {
+      "key": "parts.add",
+      "text": "Adăugați o parte"
+    },
+    {
+      "key": "parts.up",
+      "text": "Deplasați-vă în sus"
+    },
+    {
+      "key": "parts.down",
+      "text": "Deplasați-vă în jos"
+    },
+    {
+      "key": "parts.name",
+      "text": "Numele piesei de acompaniament"
+    },
+    {
+      "key": "parts.role",
+      "text": "Armonie și rol de transpunere"
+    },
+    {
+      "key": "parts.drums",
+      "text": "Tobe/percuție"
+    },
+    {
+      "key": "parts.bass",
+      "text": "Bas"
+    },
+    {
+      "key": "parts.chord",
+      "text": "Acompaniament de acorduri"
+    },
+    {
+      "key": "parts.pad",
+      "text": "Fond sonor / susținere"
+    },
+    {
+      "key": "parts.phrase",
+      "text": "Expresie/arpegiu"
+    },
+    {
+      "key": "parts.melodic",
+      "text": "Acompaniament melodic"
+    },
+    {
+      "key": "parts.applied",
+      "text": "S-a aplicat modificarea piesei."
+    },
+    {
+      "key": "dj5.meter_title",
+      "text": "PFL · Vârf eșantion / RMS · dBFS"
+    },
+    {
+      "key": "dj5.meter_hint",
+      "text": "După câștig, EQ și FX, înainte de fadere. RMS: 300 ms. Reținere maximă: 1,5 s. Roșu: suprasarcină. Faceți clic pentru a reseta hold și clip."
+    },
+    {
+      "key": "dj5.open_playlist",
+      "text": "Deschide lista de redare..."
+    },
+    {
+      "key": "dj5.save_playlist",
+      "text": "Salvați lista de redare"
+    },
+    {
+      "key": "dj5.save_playlist_as",
+      "text": "Salvați lista de redare ca..."
+    },
+    {
+      "key": "dj5.use_queue",
+      "text": "Folosiți lista de redare ca coadă"
+    },
+    {
+      "key": "dj5.start_playlist",
+      "text": "Porniți lista de redare"
+    },
+    {
+      "key": "dj5.use_queue_hint",
+      "text": "Copiază întreaga listă de redare selectată într-o nouă coadă Automix. Lista de redare este păstrată."
+    },
+    {
+      "key": "dj5.start_playlist_hint",
+      "text": "Copiază întreaga listă de redare în coadă și pornește Automix. Necesită cel puțin două titluri, un dispozitiv audio activ și pachete disponibile."
+    },
+    {
+      "key": "dj5.start_queue_hint",
+      "text": "Pornește coada Automix. Mai întâi folosiți „Utilizați lista de redare ca coadă” pentru a copia o listă de redare."
+    },
+    {
+      "key": "dj5.empty_queue",
+      "text": "Automix nu poate porni: coada este goală. Copiați o listă de redare sau adăugați titluri."
+    },
+    {
+      "key": "dj5.audio_not_ready",
+      "text": "Automix nu poate porni: nu este activ niciun dispozitiv de ieșire audio. Porniți motorul audio."
+    },
+    {
+      "key": "dj5.dj_mode_required",
+      "text": "Automix nu poate porni: activați mai întâi modul DJ."
+    },
+    {
+      "key": "dj5.effects_not_ready",
+      "text": "Automix nu poate începe încă: efectele deck se pregătesc. Așteptați scurt și încercați din nou."
+    },
+    {
+      "key": "dj5.already_running",
+      "text": "Automix rulează deja. Opriți-vă înainte de a începe o nouă rulare."
+    },
+    {
+      "key": "dj5.closing",
+      "text": "Automix se închide. O nouă rulare nu poate începe acum."
+    },
+    {
+      "key": "dj5.loading",
+      "text": "O punte încă se încarcă. Așteptați până se termină pregătirea."
+    },
+    {
+      "key": "dj5.path_denied",
+      "text": "Un folder de fișiere necesar nu este aprobat. Verificați permisiunile de acces."
+    },
+    {
+      "key": "dj5.load_failed",
+      "text": "Nu a putut fi încărcat un titlu. Verificați calea, disponibilitatea și formatul audio."
+    },
+    {
+      "key": "dj5.queue_changed",
+      "text": "Coada s-a schimbat. Opriți Automix și reporniți cu ordinea dorită."
+    },
+    {
+      "key": "dj5.streaming_stall",
+      "text": "Livrarea audio a blocat. Verificați sursa și dispozitivul audio, apoi reporniți."
+    },
+    {
+      "key": "dj5.playlist_select",
+      "text": "Selectați mai întâi o listă de redare."
+    },
+    {
+      "key": "dj5.playlist_short",
+      "text": "Lista de redare Automix are nevoie de cel puțin două titluri. Adăugați mai multe titluri."
+    },
+    {
+      "key": "dj5.queue_busy",
+      "text": "Opriți rularea sau întreruperea Automix înainte de a-și înlocui coada."
+    },
+    {
+      "key": "dj5.queued",
+      "text": "Întreaga listă de redare a fost copiată în coadă în ordine."
+    },
+    {
+      "key": "dj5.playlist_started",
+      "text": "Lista de redare a fost copiată; Este solicitat pornirea automixului."
+    },
+    {
+      "key": "dj5.playlist_saved",
+      "text": "Fișierul listei de redare a fost salvat."
+    },
+    {
+      "key": "dj5.playlist_opened",
+      "text": "Fișierul listei de redare a fost deschis. Deck-urile și redarea rămân sub controlul dvs."
+    },
+    {
+      "key": "dj5.unsaved_playlist",
+      "text": "Lista de redare nu are o cale de fișier"
+    },
+    {
+      "key": "dj5.playlist_working",
+      "text": "Se procesează fișierul listei de redare..."
+    },
+    {
+      "key": "dj5.playlist_read",
+      "text": "Nu se poate citi fișierul playlist. Verificați calea și accesul."
+    },
+    {
+      "key": "dj5.playlist_invalid",
+      "text": "Fișierul listei de redare este invalid sau deteriorat. Lista de redare curentă este păstrată."
+    },
+    {
+      "key": "dj5.playlist_version",
+      "text": "Această versiune a fișierului playlist nu este acceptată."
+    },
+    {
+      "key": "dj5.playlist_exists",
+      "text": "Ieșirea există. Confirmați în mod explicit înlocuirea sau alegeți un alt nume."
+    },
+    {
+      "key": "dj5.playlist_external_change",
+      "text": "Fișierul salvat sa schimbat în afara OpenDAW. Utilizați Salvare ca cu alt nume."
+    },
+    {
+      "key": "dj5.playlist_changed",
+      "text": "Datele DJ au fost modificate în timpul solicitării fișierului. Verificați selecția și încercați din nou."
+    },
+    {
+      "key": "dj5.playlist_no_path",
+      "text": "Utilizați mai întâi Salvare ca pentru această listă de redare."
+    },
+    {
+      "key": "dj5.playlist_limit",
+      "text": "Limita pentru lista de redare sau titlu atinsă. O listă de redare poate conține până la 64 de titluri."
+    },
+    {
+      "key": "dj5.playlist_path",
+      "text": "Dosarul sau calea de ieșire nu sunt disponibile. Alegeți un folder inscriptibil existent."
+    },
+    {
+      "key": "dj5.playlist_source",
+      "text": "Ieșirea este referită ca sursă audio și nu va fi suprascrisă."
+    },
+    {
+      "key": "dj5.cancelled",
+      "text": "Solicitarea fișierului playlist anulată."
+    },
+    {
+      "key": "dj5.operation_failed",
+      "text": "Solicitarea nu s-a putut finaliza. Verificați calea fișierului și starea curentă a DJ-ului."
+    },
+    {
+      "key": "dj5.queue_count",
+      "text": "Coada: titluri {count}"
+    },
+    {
+      "key": "dj5.device_unavailable",
+      "text": "Automix întrerupt: ieșirea audio nu mai este disponibilă. Verificați dispozitivul și reporniți."
+    },
+    {
+      "key": "dj5.streaming_recovery",
+      "text": "Sursa curentă a fost întreruptă. Automix se estompează la următorul titlu tamponat."
+    },
+    {
+      "key": "dj5.transition_failed",
+      "text": "Tranziția nu a putut fi pregătită sau începută. Verificați pachetele și limitele titlurilor, apoi reporniți Automix."
+    },
+    {
+      "key": "cluster.pairing.own",
+      "text": "Această gazdă"
+    },
+    {
+      "key": "cluster.pairing.other",
+      "text": "Adăugați o altă gazdă | IP LAN gazdă | SHA-256 confirmat independent"
+    },
+    {
+      "key": "cluster.pairing.connected",
+      "text": "Gazde conectate / starea rețelei măsurată"
+    },
+    {
+      "key": "cluster.pairing.address",
+      "text": "IP LAN gazdă"
+    },
+    {
+      "key": "cluster.pairing.independentHash",
+      "text": "Amprenta digitală SHA-256 confirmată independent de utilizator"
+    },
+    {
+      "key": "cluster.pairing.jsonHint",
+      "text": "Cartelă de asociere JSON publică a celeilalte gazde"
+    },
+    {
+      "key": "cluster.pairing.copyHash",
+      "text": "Copiați SHA-256"
+    },
+    {
+      "key": "cluster.pairing.copyJson",
+      "text": "Copiați împerecherea JSON"
+    },
+    {
+      "key": "cluster.pairing.paste",
+      "text": "Pastă"
+    },
+    {
+      "key": "cluster.pairing.pasteJson",
+      "text": "Lipiți JSON"
+    },
+    {
+      "key": "cluster.pairing.open",
+      "text": "Deschideți fișierul de asociere..."
+    },
+    {
+      "key": "cluster.pairing.verify",
+      "text": "Verificați certificatul"
+    },
+    {
+      "key": "cluster.pairing.trust",
+      "text": "Gazdă de încredere..."
+    },
+    {
+      "key": "cluster.pairing.independent",
+      "text": "Am comparat SHA-256 printr-un canal independent, de încredere."
+    },
+    {
+      "key": "cluster.pairing.warning",
+      "text": "JSON și SHA-256 din același transfer nu sunt dovezi independente. Comparați SHA-256 direct pe cealaltă gazdă sau printr-un canal separat de încredere. Importul nu acordă încredere."
+    },
+    {
+      "key": "cluster.pairing.checked",
+      "text": "Certificat verificat. Confirmați comparația independentă SHA-256, apoi aveți încredere în gazdă."
+    },
+    {
+      "key": "cluster.pairing.tooLarge",
+      "text": "Datele de împerechere depășesc limita de 12.288 UTF-8 octeți."
+    },
+    {
+      "key": "cluster.pairing.invalidJson",
+      "text": "JSON nevalid. Selectați un card public de asociere UTF-8."
+    },
+    {
+      "key": "cluster.pairing.invalidVersion",
+      "text": "Versiunea formatului de asociere neacceptată."
+    },
+    {
+      "key": "cluster.pairing.invalidRole",
+      "text": "Rol gazdă greșit. Un master necesită date despre lucrător; un lucrător necesită date de bază."
+    },
+    {
+      "key": "cluster.pairing.publicOnly",
+      "text": "Sunt permise numai câmpurile de asociere publice și un certificat public. Nu importați chei private sau câmpuri necunoscute."
+    },
+    {
+      "key": "cluster.pairing.invalidCertificate",
+      "text": "Certificatul, ID-ul nodului sau SHA-256 sunt nevalide sau nepotrivite. Copiați cardul public de asociere din nou pe cealaltă gazdă."
+    },
+    {
+      "key": "cluster.pairing.confirmIndependent",
+      "text": "Confirmați în mod explicit mai întâi comparația independentă SHA-256."
+    },
+    {
+      "key": "cluster.pairing.hashMismatch",
+      "text": "SHA-256 confirmat independent nu se potrivește cu certificatul."
+    },
+    {
+      "key": "cluster.pairing.invalidAddress",
+      "text": "Introduceți adresa IPv4 LAN privată exactă a gazdei."
+    },
+    {
+      "key": "cluster.pairing.self",
+      "text": "Acest ID de nod nu poate fi adăugat ca altă gazdă."
+    },
+    {
+      "key": "cluster.pairing.duplicate",
+      "text": "Gazdă deja asociată, adresă IP duplicată sau limita gazdă atinsă."
+    },
+    {
+      "key": "cluster.pairing.trustTitle",
+      "text": "Confirmați încrederea gazdei la nivel local"
+    },
+    {
+      "key": "cluster.pairing.trustAction",
+      "text": "Încredere"
+    },
+    {
+      "key": "cluster.pairing.cancel",
+      "text": "Anulează"
+    },
+    {
+      "key": "cluster.pairing.changed",
+      "text": "Datele de asociere, rolul sau permisiunile au fost modificate. Verificați și confirmați din nou."
+    },
+    {
+      "key": "cluster.pairing.trusted",
+      "text": "Gazdă salvată după confirmarea locală. Activați conexiunea separat."
+    },
+    {
+      "key": "cluster.pairing.notReady",
+      "text": "Certificatul de gazdă public curent nu este gata sau este invalid."
+    },
+    {
+      "key": "cluster.pairing.hashCopied",
+      "text": "SHA-256 copiat."
+    },
+    {
+      "key": "cluster.pairing.jsonCopied",
+      "text": "JSON de asociere publică a fost copiat."
+    },
+    {
+      "key": "cluster.pairing.invalidHash",
+      "text": "SHA-256 trebuie să conțină exact 64 de caractere hexazecimale după tăiere."
+    },
+    {
+      "key": "cluster.pairing.hashPasted",
+      "text": "SHA-256 lipit. Comparația independentă este încă necesară."
+    },
+    {
+      "key": "cluster.pairing.preview",
+      "text": "Previzualizare: {name} | ID nod: {id} | Rol: {role} | Sistem de operare: {os}\nAmprenta digitală de certificat calculată din JSON:\n{hash}\nSugestie de adresă neverificată: {address}"
+    },
+    {
+      "key": "cluster.pairing.fileError",
+      "text": "Nu s-a putut deschide un fișier .json local public pentru citire."
+    },
+    {
+      "key": "cluster.pairing.clipboardError",
+      "text": "Clipboard-ul este gol sau indisponibil. Încercați din nou sau utilizați un fișier de asociere."
+    },
+    {
+      "key": "cluster.pairing.pairingTab",
+      "text": "Împerechere"
+    },
+    {
+      "key": "cluster.pairing.operationsTab",
+      "text": "Gazde și locuri de muncă"
+    },
+    {
+      "key": "cluster.multi.allow",
+      "text": "Adăugați IP-ul selectat la lista de permise..."
+    },
+    {
+      "key": "cluster.multi.allowTitle",
+      "text": "Permiteți IP exact peer la nivel local"
+    },
+    {
+      "key": "cluster.multi.allowMessage",
+      "text": "Adăugați numai acest IP privat accesibil direct ca /32. Acest lucru nu schimbă nicio regulă de firewall și nu activează gazda."
+    },
+    {
+      "key": "cluster.multi.allowAction",
+      "text": "Permiteți acest IP"
+    },
+    {
+      "key": "cluster.multi.allowDenied",
+      "text": "Sunt necesare un IP LAN privat accesibil direct și o cameră din lista de permise."
+    },
+    {
+      "key": "cluster.multi.stale",
+      "text": "Configurație schimbată sau actualizare în așteptare. Examinați starea curentă și încercați din nou."
+    },
+    {
+      "key": "cluster.multi.queued",
+      "text": "Validarea și aplicarea atomică a modificării."
+    },
+    {
+      "key": "cluster.multi.trustedBlocked",
+      "text": "Gazdă salvată; IP nu este încă permis. Permiteți IP-ul exact la nivel local sub Gazde și locuri de muncă."
+    },
+    {
+      "key": "cluster.multi.restartNotice",
+      "text": "Editările peer păstrează alte sesiuni TLS. Editările rețelei globale pot reporni sesiunile."
+    },
+    {
+      "key": "cluster.multi.notAllowed",
+      "text": "IP blocat de lista de permise sau ruta LAN directă"
+    },
+    {
+      "key": "cluster.multi.selectPeer",
+      "text": "Selectați un lucrător conectat, compatibil."
+    },
+    {
+      "key": "cluster.pairing.save",
+      "text": "Salvați fișierul de asociere..."
+    },
+    {
+      "key": "cluster.pairing.saved",
+      "text": "Fișier public de asociere salvat: {path}"
+    },
+    {
+      "key": "cluster.pairing.saveError",
+      "text": "Nu s-a putut salva în siguranță fișierul de asociere. Alegeți un folder care poate fi scris și un fișier .json; fișierele existente necesită confirmare de suprascriere."
+    },
+    {
+      "key": "cluster.pairing.overwriteTitle",
+      "text": "Înlocuiți fișierul de asociere?"
+    },
+    {
+      "key": "cluster.pairing.overwriteMessage",
+      "text": "Fișierul „{name}” există deja. Îl înlocuiți cu cardul de asociere public actual?"
+    },
+    {
+      "key": "cluster.pairing.overwrite",
+      "text": "Înlocuiți"
+    },
+    {
+      "key": "cluster.pairing.exportChanged",
+      "text": "Rolul gazdă confirmat sau cardul public de asociere s-a schimbat. Deschideți din nou dialogul de salvare."
+    },
+    {
+      "key": "cluster.arranger.add",
+      "text": "+ Cluster"
+    },
+    {
+      "key": "cluster.arranger.host",
+      "text": "Pista gazdă cluster"
+    },
+    {
+      "key": "cluster.arranger.selectWorker",
+      "text": "Selectați lucrător"
+    },
+    {
+      "key": "cluster.arranger.automatic",
+      "text": "Selectați automat"
+    },
+    {
+      "key": "cluster.arranger.local",
+      "text": "Rulați local"
+    },
+    {
+      "key": "cluster.arranger.worker",
+      "text": "Muncitor"
+    },
+    {
+      "key": "cluster.arranger.connected",
+      "text": "Conectat"
+    },
+    {
+      "key": "cluster.arranger.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "cluster.arranger.unavailable",
+      "text": "Lucrător indisponibil. Misiunea salvată este păstrată. Selectați un alt lucrător sau rulați în mod explicit local."
+    },
+    {
+      "key": "cluster.arranger.analysis",
+      "text": "Analiză offline fișier sursă"
+    },
+    {
+      "key": "cluster.arranger.analysisLocal",
+      "text": "Analizați fișierul sursă local"
+    },
+    {
+      "key": "cluster.arranger.render",
+      "text": "Redați proiectul salvat offline..."
+    },
+    {
+      "key": "cluster.arranger.jobs",
+      "text": "Starea lucrării"
+    },
+    {
+      "key": "cluster.arranger.details",
+      "text": "Deschideți gazde și locuri de muncă"
+    },
+    {
+      "key": "cluster.arranger.link",
+      "text": "Alegeți gazda cluster pentru sarcini offline..."
+    },
+    {
+      "key": "cluster.arranger.noHost",
+      "text": "Fără atribuire gazdă – local"
+    },
+    {
+      "key": "cluster.arranger.noJobs",
+      "text": "Nu există încă locuri de muncă offline. Faceți clic dreapta pentru a inspecta toate lucrările."
+    },
+    {
+      "key": "cluster.arranger.error",
+      "text": "Eroare"
+    },
+    {
+      "key": "cluster.arranger.close",
+      "text": "Închide"
+    },
+    {
+      "key": "cluster.arranger.masterOnly",
+      "text": "Lucrările offline pot fi trimise numai de către comandantul local sau în modul independent."
+    },
+    {
+      "key": "cluster.arranger.stale",
+      "text": "Track-ul gazdă nu mai aparține proiectului curent."
+    },
+    {
+      "key": "cluster.arranger.rejected",
+      "text": "Lucrarea C2 a fost respinsă. Verificați lucrătorul, rolul, resursele sau coada."
+    },
+    {
+      "key": "cluster.arranger.validated",
+      "text": "Rezultat C2 validat. Analiza acoperă întregul fișier sursă; clipul și originalul rămân neschimbate."
+    },
+    {
+      "key": "cluster.arranger.staleResult",
+      "text": "Rezultat istoric: clipul s-a schimbat sau a fost eliminat de la trimitere. Nicio aplicație automată."
+    },
+    {
+      "key": "cluster.arranger.stateQueued",
+      "text": "În coadă"
+    },
+    {
+      "key": "cluster.arranger.statePreparing",
+      "text": "Pregătire"
+    },
+    {
+      "key": "cluster.arranger.stateTransferring",
+      "text": "Transfer"
+    },
+    {
+      "key": "cluster.arranger.stateRunning",
+      "text": "Alergă"
+    },
+    {
+      "key": "cluster.arranger.stateCompleted",
+      "text": "Finalizat"
+    },
+    {
+      "key": "cluster.arranger.stateFailed",
+      "text": "Eșuat"
+    },
+    {
+      "key": "cluster.arranger.stateCancelled",
+      "text": "Anulat"
+    },
+    {
+      "key": "cluster.arranger.stateWorkerLost",
+      "text": "Muncitor pierdut"
+    },
+    {
+      "key": "cluster.arranger.capabilitiesPending",
+      "text": "Capabilități în așteptare"
+    },
+    {
+      "key": "cluster.arranger.authenticated",
+      "text": "Autentificat"
+    },
+    {
+      "key": "cluster.arranger.syncReady",
+      "text": "Sincronizare gata"
+    },
+    {
+      "key": "cluster.arranger.incompatible",
+      "text": "Calculul este incompatibil"
+    },
+    {
+      "key": "cluster.sync.masterTrack",
+      "text": "Pistă principală a clusterului"
+    },
+    {
+      "key": "cluster.sync.workerTrack",
+      "text": "Piesă principală muncitor"
+    },
+    {
+      "key": "cluster.sync.hostSubmix",
+      "text": "Submix gazdă"
+    },
+    {
+      "key": "cluster.sync.offer",
+      "text": "Oferiți pistă principală gazdă pentru conectare"
+    },
+    {
+      "key": "cluster.sync.accept",
+      "text": "Conectați o pistă principală gazdă oferită..."
+    },
+    {
+      "key": "cluster.sync.acceptWarning",
+      "text": "Utilizați parametri principali; păstrează la nivel local starea anterioară."
+    },
+    {
+      "key": "cluster.sync.newSubmix",
+      "text": "Creați o nouă pistă master worker"
+    },
+    {
+      "key": "cluster.sync.detach",
+      "text": "Deconectați parametrii (păstrați datele)"
+    },
+    {
+      "key": "cluster.sync.automation",
+      "text": "Bandă de automatizare deschisă"
+    },
+    {
+      "key": "cluster.sync.collapse",
+      "text": "Restrânge urmele copil"
+    },
+    {
+      "key": "cluster.sync.colour",
+      "text": "Culoarea pistei"
+    },
+    {
+      "key": "cluster.sync.fader",
+      "text": "Nivel comun: 0 dB = 1; câștigul se aplică la submixul lucrător."
+    },
+    {
+      "key": "cluster.sync.synchronized",
+      "text": "Volum și automatizare sincronizate"
+    },
+    {
+      "key": "cluster.sync.syncing",
+      "text": "Sincronizare"
+    },
+    {
+      "key": "cluster.sync.conflict",
+      "text": "Conflict de sincronizare – draft local reținut"
+    },
+    {
+      "key": "cluster.sync.offline",
+      "text": "Lucrător deconectat – datele păstrate"
+    },
+    {
+      "key": "cluster.sync.inactive",
+      "text": "Legătura parametrilor inactivă"
+    },
+    {
+      "key": "cluster.sync.unavailable",
+      "text": "Lucrător indisponibil sau nu acceptă acest link"
+    },
+    {
+      "key": "cluster.sync.missingCapability",
+      "text": "Peer-ul conectat nu acceptă capacitatea necesară Live/Render."
+    },
+    {
+      "key": "cluster.sync.bindingUnconfirmed",
+      "text": "Această legare a piesei nu este confirmată încă. O legare existentă este în curs de sincronizare; trebuie acceptată o nouă obligație asupra lucrătorului."
+    },
+    {
+      "key": "cluster.sync.incompatibleRevision",
+      "text": "Maestrul și lucrătorul folosesc diferite revizuiri ale motorului audio. Porniți aceeași versiune de versiune pe ambele computere."
+    },
+    {
+      "key": "cluster.sync.audioStartFailed",
+      "text": "Legarea este validă, dar procesarea audio a lucrătorului nu a putut începe. Verificați pluginurile pentru lucrători și sursele audio, apoi porniți Live din nou."
+    },
+    {
+      "key": "cluster.sync.stale",
+      "text": "Link schimbat – selectați din nou"
+    },
+    {
+      "key": "cluster.sync.busy",
+      "text": "Gest de control local activ – sincronizarea așteaptă"
+    },
+    {
+      "key": "cluster.sync.invalid",
+      "text": "Legătura de parametru nevalidă a fost respinsă"
+    },
+    {
+      "key": "cluster.sync.identity",
+      "text": "Identitatea gazdă salvată nu se potrivește"
+    },
+    {
+      "key": "cluster.sync.role",
+      "text": "Indisponibil pentru acest rol de gazdă"
+    },
+    {
+      "key": "cluster.sync.limit",
+      "text": "A fost atinsă limita de legătură gazdă simultană"
+    },
+    {
+      "key": "cluster.sync.conflictStorage",
+      "text": "Nu se poate păstra conflictul – suprascrierea blocată"
+    },
+    {
+      "key": "cluster.sync.versionLimit",
+      "text": "Limita de versiune a fost atinsă – creați un link nou"
+    },
+    {
+      "key": "cluster.sync.liveUnavailable",
+      "text": "Modul live nu este încă disponibil"
+    },
+    {
+      "key": "cluster.sync.renderMode",
+      "text": "Mod de redare / offline"
+    },
+    {
+      "key": "cluster.sync.renderStale",
+      "text": "Redare învechită"
+    },
+    {
+      "key": "cluster.sync.combinedTrack",
+      "text": "Pista MIDI/audio combinată"
+    },
+    {
+      "key": "cluster.sync.rangeHint",
+      "text": "Faceți dublu clic: punct · Trageți: timp/valoare · Glisați Shift: interval · Ctrl/Cmd+C/X/V: copiați/tăiați/lipiți"
+    },
+    {
+      "key": "cluster.playback.off",
+      "text": "Dezactivat"
+    },
+    {
+      "key": "cluster.playback.live",
+      "text": "Live"
+    },
+    {
+      "key": "cluster.playback.render",
+      "text": "Redare"
+    },
+    {
+      "key": "cluster.playback.mode",
+      "text": "Redare în cluster"
+    },
+    {
+      "key": "cluster.playback.midi",
+      "text": "MIDI – dublu clic deschide rola de pian"
+    },
+    {
+      "key": "cluster.playback.audio",
+      "text": "Audio"
+    },
+    {
+      "key": "cluster.playback.stale",
+      "text": "Redare învechită"
+    },
+    {
+      "key": "cluster.playback.rendering",
+      "text": "Redare {progress}%"
+    },
+    {
+      "key": "cluster.playback.buffer",
+      "text": "Buffer live {milliseconds} ms"
+    },
+    {
+      "key": "cluster.playback.unavailable",
+      "text": "Redarea în cluster nu este încă disponibilă pentru această conexiune."
+    },
+    {
+      "key": "cluster.playback.failed",
+      "text": "Procesarea nu a reușit – sunetul existent este reținut."
+    },
+    {
+      "key": "cluster.pairing.remoteFields",
+      "text": "Host-LAN-IP la distanță / SHA-256 din certificat (nu este o dovadă independentă)"
+    },
+    {
+      "key": "cluster.pairing.computedHash",
+      "text": "Amprenta digitală SHA-256 calculată din certificat"
+    },
+    {
+      "key": "cluster.pairing.selectInterface",
+      "text": "Selectați o interfață LAN fizică disponibilă cu adresa sa IPv4 curentă înainte de a exporta."
+    },
+    {
+      "key": "cluster.pairing.noRoute",
+      "text": "Nu există nicio rută directă către acest IP peer printr-o interfață LAN fizică locală. Verificați IP-ul de la egal la egal și rețeaua locală."
+    },
+    {
+      "key": "cluster.pairing.invalidCidrs",
+      "text": "O intrare Peer-IP/CIDR existentă este nevalidă. Corectați-l înainte de a importa; înregistrările existente sunt păstrate."
+    },
+    {
+      "key": "cluster.pairing.cidrLimit",
+      "text": "Lista Peer-IP/CIDR este plină. Sugestia /32 necesară nu poate fi adăugată; înregistrările existente sunt păstrate."
+    },
+    {
+      "key": "mcp.session_heading",
+      "text": "AI / MCP - permisiunile se aplică acestei sesiuni de aplicație"
+    },
+    {
+      "key": "mcp.destructive",
+      "text": "Permite ștergerea / eliminarea / suprascrierea"
+    },
+    {
+      "key": "mcp.add_directory",
+      "text": "Adăugați dosar..."
+    },
+    {
+      "key": "mcp.external_hint",
+      "text": "Proiectele își pot încărca instrumentele/plugin-urile salvate. Noile destinații ale fișierelor trebuie să fie în dosarul selectat. Fără comenzi shell."
+    },
+    {
+      "key": "mcp.destructive_hint",
+      "text": "Permisiune pentru acțiuni MCP distructive, inclusiv eliminarea proiectelor nesalvate și suprascrierea fișierelor existente."
+    },
+    {
+      "key": "mcp.choose_directory",
+      "text": "Autorizați un folder pentru accesul la proiecte externe și fișiere MIDI"
+    },
+    {
+      "key": "mcp.unix_listening",
+      "text": "Socket-ul Unix local ascultă numai acest utilizator."
+    },
+    {
+      "key": "mcp.windows_listening",
+      "text": "Tubul numit local ascultă acest utilizator Windows."
+    },
+    {
+      "key": "mcp.lifecycle_hint",
+      "text": "Clientul AI pornește serverul MCP; nu există un monitor de proces permanent.\nClients = instanțe de server local active recent, nu o conexiune live revendicată.\nModificările permisiunii revocă contractul de închiriere de scriere și epocile de solicitare veche."
+    },
+    {
+      "key": "remote.feedback",
+      "text": "Stare returnată"
+    },
+    {
+      "key": "remote.instances_heading",
+      "text": "Instanțe pe gazda selectată | Parametri, automatizări și presetări de stare"
+    },
+    {
+      "key": "remote.preset_name",
+      "text": "Stați numele presetat"
+    },
+    {
+      "key": "remote.editor_hint",
+      "text": "Deschide fereastra de plugin nativ pe gazda țintă. Imaginile/intrarea de la distanță necesită permisiunea explicită acolo. Utilizați controalele parametrilor pentru randarele neacceptate."
+    },
+    {
+      "key": "remote.stale_revision",
+      "text": "Revizuirea gazdei/melodiei este învechită. Actualizează feedback-ul."
+    },
+    {
+      "key": "remote.parameter_available",
+      "text": "| Controalele parametrilor rămân disponibile"
+    },
+    {
+      "key": "remote.draft_revision",
+      "text": "Versiune de la distanță schimbată. Proiectul este reținut aici; Reîncărcare îl elimină în mod explicit."
+    },
+    {
+      "key": "remote.draft_import",
+      "text": "Gazda s-a schimbat în timpul importului. Proiectul este reținut; Reîncărcare îl elimină."
+    },
+    {
+      "key": "remote.offline_readonly",
+      "text": "Offline - numai citire"
+    },
+    {
+      "key": "remote.wait_approval",
+      "text": "Se așteaptă gazda/aprobarea"
+    },
+    {
+      "key": "cluster.song.open_master",
+      "text": "Deschideți proiectul cluster pe master"
+    },
+    {
+      "key": "cluster.song.open",
+      "text": "Deschide cântecul cluster"
+    },
+    {
+      "key": "cluster.song.close",
+      "text": "Închide cântecul cluster"
+    },
+    {
+      "key": "cluster.song.unsaved",
+      "text": "Există modificări nesalvate. Toți următorii participanți la proiect comută împreună:"
+    },
+    {
+      "key": "cluster.song.discard_continue",
+      "text": "Renunțați la modificări și continuați"
+    },
+    {
+      "key": "cluster.song.confirm_discard",
+      "text": "Confirmați eliminarea pentru toți participanții"
+    },
+    {
+      "key": "cluster.binding.auto_confirm",
+      "text": "Automat cu confirmare"
+    },
+    {
+      "key": "cluster.binding.assignment_hint",
+      "text": "Atribuțiile salvate aparțin melodiei. Noile cuplaje necesită o selecție; încrederea rămâne separată."
+    },
+    {
+      "key": "cluster.binding.choose",
+      "text": "Selectați atribuirea"
+    },
+    {
+      "key": "cluster.binding.confirm",
+      "text": "Confirmați atribuirea"
+    },
+    {
+      "key": "cluster.binding.stale",
+      "text": "Cântecul s-a schimbat în timpul selecției. Selectați din nou cuplajul."
+    },
+    {
+      "key": "cluster.remote.auto_trusted",
+      "text": "Automat pentru gazdele de încredere"
+    },
+    {
+      "key": "cluster.remote.auto_confirm",
+      "text": "Automat cu confirmare pentru pluginuri noi"
+    },
+    {
+      "key": "cluster.remote.auto_open",
+      "text": "Deschide automat fereastra de la distanță"
+    },
+    {
+      "key": "cluster.home.choose_host",
+      "text": "MASTER - Selectați gazda"
+    },
+    {
+      "key": "cluster.home.no_hosts",
+      "text": "Nu sunt disponibile gazde de cluster autorizate"
+    },
+    {
+      "key": "plugins.termination_unconfirmed",
+      "text": "Încheierea procesului neconfirmată"
+    },
+    {
+      "key": "plugins.cancel_confirming",
+      "text": "Anulare solicitată - confirmarea rezilierii"
+    },
+    {
+      "key": "plugins.independent_operations",
+      "text": "Scanarea și încărcarea pluginului sunt operațiuni independente."
+    },
+    {
+      "key": "hotfix.automation.toggle",
+      "text": "Afișați/ascundeți automatizarea sub această piesă"
+    },
+    {
+      "key": "hotfix.binding.allow",
+      "text": "Permite masterului selectat să creeze legături automate"
+    },
+    {
+      "key": "hotfix.binding.revoke",
+      "text": "Revocați toate permisiunile de legare automată"
+    },
+    {
+      "key": "cluster.sync.automaticBindingPermissionRequired",
+      "text": "Legarea automată nu este autorizată: permiteți local pe lucrător"
+    },
+    {
+      "key": "hotfix.mcp.read",
+      "text": "Numai citire"
+    },
+    {
+      "key": "hotfix.mcp.confirm",
+      "text": "Confirmați fiecare scriere"
+    },
+    {
+      "key": "hotfix.mcp.groups",
+      "text": "Autorizați grupuri de acțiuni per sesiune client"
+    },
+    {
+      "key": "hotfix.mcp.tracks",
+      "text": "Trasee / transport"
+    },
+    {
+      "key": "hotfix.mcp.midi",
+      "text": "MIDI / clipuri"
+    },
+    {
+      "key": "hotfix.mcp.mixer",
+      "text": "Mixer / automatizare"
+    },
+    {
+      "key": "hotfix.mcp.instruments",
+      "text": "Instrumente / pluginuri"
+    },
+    {
+      "key": "hotfix.mcp.cluster",
+      "text": "Cluster"
+    },
+    {
+      "key": "hotfix.mcp.files",
+      "text": "Proiecte / dosare"
+    },
+    {
+      "key": "hotfix.mcp.grant",
+      "text": "Autorizați grupurile verificate pentru sesiunea selectată"
+    },
+    {
+      "key": "hotfix.mcp.approve",
+      "text": "Permite acțiunea selectată o dată (60 de secunde)"
+    },
+    {
+      "key": "hotfix.mcp.reject",
+      "text": "Respingeți acțiunea selectată"
+    },
+    {
+      "key": "hotfix.mcp.transport_read",
+      "text": "Conexiune MCP: numai citire"
+    },
+    {
+      "key": "hotfix.mcp.transport_write",
+      "text": "Conexiune MCP: este necesară autorizarea DAW"
+    },
+    {
+      "key": "hotfix.host.change",
+      "text": "| Schimbați gazda"
+    },
+    {
+      "key": "hotfix.binding.offline",
+      "text": "Offline: legarea salvată a fost păstrată"
+    },
+    {
+      "key": "hotfix.binding.pending",
+      "text": "Gazdă selectată: legarea în așteptare"
+    },
+    {
+      "key": "hotfix.binding.none",
+      "text": "Gazdă selectată: nicio magistrală de lucru"
+    },
+    {
+      "key": "hotfix.binding.authorized",
+      "text": "Legături automate noi autorizate local"
+    },
+    {
+      "key": "hotfix.automation.master",
+      "text": "Automatizare principală"
+    },
+    {
+      "key": "cluster.sync.manualBindingRequired",
+      "text": "Legarea în așteptare: acceptați manual pe lucrător"
+    },
+    {
+      "key": "hotfix.mcp.session_authorized",
+      "text": "Grupuri de scriere autorizate"
+    },
+    {
+      "key": "hotfix.mcp.session_denied",
+      "text": "Nu sunt autorizate grupuri de scriere"
+    },
+    {
+      "key": "hotfix.mcp.mode_label",
+      "text": "Modul DAW:"
+    },
+    {
+      "key": "hotfix.binding.unauthorized",
+      "text": "Gazda nu este autorizată pentru acces la cluster"
+    },
+    {
+      "key": "cluster.sync.duplicate",
+      "text": "Legături conflictuale: revizuire asupra lucrătorului"
+    },
+    {
+      "key": "h2.mcp.full",
+      "text": "Permite controlul deplin prin MCP"
+    },
+    {
+      "key": "h2.mcp.automatic",
+      "text": "Conectați automat la pornire"
+    },
+    {
+      "key": "h2.mcp.bindings",
+      "text": "Restaurați automat legăturile de cluster autorizate anterior"
+    },
+    {
+      "key": "h2.mcp.save",
+      "text": "Salvează permisiunile"
+    },
+    {
+      "key": "h2.mcp.revoke",
+      "text": "Revocați permisiunile salvate și actuale"
+    },
+    {
+      "key": "h2.mcp.identity_hint",
+      "text": "Acordările persistente se aplică programelor verificate ale acestui utilizator de sistem de operare. Fișierele de program modificate necesită o nouă subvenție. Permisiunile gazdei sunt legate de identitatea TLS."
+    },
+    {
+      "key": "h2.mcp.select_peer",
+      "text": "Selectați master sau lucrător asociat"
+    },
+    {
+      "key": "h2.mcp.enable_first",
+      "text": "Activați controlul complet și selectați mai întâi grupurile de permisiuni."
+    },
+    {
+      "key": "h2.mcp.saved",
+      "text": "Permisiunile salvate în mod persistent."
+    },
+    {
+      "key": "h2.mcp.save_failed",
+      "text": "Nesalvat: selectați un client care poate fi scris verificat sau o gazdă asociată."
+    },
+    {
+      "key": "h2.mcp.revoked",
+      "text": "Permisiunile actuale și salvate au fost revocate. Controlul clusterului deconectat; conexiune automată dezactivată."
+    },
+    {
+      "key": "h2.mcp.revoke_failed",
+      "text": "Permisiunile curente au fost revocate; salvarea persistentă a eșuat. Reîncercați înainte de a reporni."
+    },
+    {
+      "key": "h2.mcp.verified",
+      "text": "Identitatea programului a fost verificată"
+    },
+    {
+      "key": "h2.mcp.unverified",
+      "text": "Numai acordarea sesiunii"
+    },
+    {
+      "key": "h2.mcp.summary",
+      "text": "Salvat: clienți {clients}, gazde {peers}"
+    },
+    {
+      "key": "h2.mcp.connected",
+      "text": "Conectat"
+    },
+    {
+      "key": "h2.mcp.offline",
+      "text": "Deconectat"
+    },
+    {
+      "key": "h2.mcp.authenticated",
+      "text": "Identitate TLS autentificată"
+    },
+    {
+      "key": "h2.mcp.not_authenticated",
+      "text": "Nu este autentificat"
+    },
+    {
+      "key": "h2.mcp.heading",
+      "text": "AI / MCP – acorduri de sesiune și permisiuni salvate"
+    },
+    {
+      "key": "h2.mcp.persistent_scope",
+      "text": "Restabiliți acordările salvate la repornire"
+    },
+    {
+      "key": "h2.mcp.session_scope",
+      "text": "Numai această sesiune de aplicație; nicio subvenție persistentă salvată încă"
+    },
+    {
+      "key": "h2.mcp.synchronized",
+      "text": "Sincronizat"
+    },
+    {
+      "key": "h2.mcp.coupled",
+      "text": "Cluster legat"
+    },
+    {
+      "key": "h2.mcp.not_coupled",
+      "text": "Încă nu există legare de cluster"
+    },
+    {
+      "key": "h2.mcp.owner_status",
+      "text": "Proprietarul a confirmat: gateway {version}, grupuri de permisiuni {groups}"
+    },
+    {
+      "key": "h2.mcp.worker_groups",
+      "text": "Acordați toate cele cinci grupuri muzicale pentru o legătură de lucrător. Permisiunile pentru fișiere rămân separate."
+    },
+    {
+      "key": "h3.mcp.instrument_edit",
+      "text": "Editați instrumente și SoundFonts"
+    },
+    {
+      "key": "h3.mcp.instrument_edit_hint",
+      "text": "Salvați explicit pentru clientul sau gazda selectat. Permite instrumente catalogate și presetări, inclusiv înlocuirea. Căile sistemului de fișiere, instalările și ștergerile păstrează protecție separată."
+    },
+    {
+      "key": "h3.arranger.empty",
+      "text": "Această vizualizare nu conține piese. Adăugați o pistă audio sau MIDI."
+    },
+    {
+      "key": "h3.remote.empty",
+      "text": "Acest lucrător nu are urme în starea de proiect confirmată. Acasă arată aranjamentul principal; o pistă gazdă cluster este o legare separată."
+    },
+    {
+      "key": "h3.remote.waiting",
+      "text": "Starea lucrătorului se încarcă sau este neconfirmată. Verificați mai sus starea conexiunii și a permisiunii."
+    },
+    {
+      "key": "h3.remote.scope",
+      "text": "Vizualizare lucrător: starea proiectului confirmată a acestei gazde. Acasă: aranjament principal local. Pista gazdă cluster: proiecția unei legături confirmate în master."
+    },
+    {
+      "key": "language.search",
+      "text": "Căutați limbi după nume sau localitate"
+    },
+    {
+      "key": "language.none",
+      "text": "Nicio limbă care se potrivește"
+    },
+    {
+      "key": "language.count",
+      "text": "Limbi instalate {count}"
+    },
+    {
+      "key": "language.local",
+      "text": "Limba de afișare este locală pentru această instalare, inclusiv vizualizările de la distanță."
+    },
+    {
+      "key": "about.title",
+      "text": "Despre OpenDAW"
+    },
+    {
+      "key": "about.subtitle",
+      "text": "Stație de lucru audio digitală distribuită"
+    },
+    {
+      "key": "about.version",
+      "text": "Versiunea produsului"
+    },
+    {
+      "key": "about.build",
+      "text": "Construcție de dezvoltare"
+    },
+    {
+      "key": "about.build_unspecified",
+      "text": "Nu este furnizat de această versiune"
+    },
+    {
+      "key": "about.platform",
+      "text": "Platformă"
+    },
+    {
+      "key": "about.languages",
+      "text": "Limbi disponibile"
+    },
+    {
+      "key": "about.features",
+      "text": "Creați, aranjați și conectați"
+    },
+    {
+      "key": "about.audio_midi",
+      "text": "Producție audio și MIDI cu aranjator și rolă de pian"
+    },
+    {
+      "key": "about.mixer",
+      "text": "Mixer, automatizare piste și automatizare master"
+    },
+    {
+      "key": "about.instruments",
+      "text": "Instrumente și efecte VST3; Fonturi de sunet SF2/SF3"
+    },
+    {
+      "key": "about.cluster",
+      "text": "Procesare distribuită pe gazde Windows, Linux și macOS"
+    },
+    {
+      "key": "about.remote",
+      "text": "Telecomandă bidirecțională cu permisiuni explicite pentru gazdă țintă"
+    },
+    {
+      "key": "about.transport",
+      "text": "Urmează interfața MCP, metronomul, transportul și capul de redare centrat"
+    },
+    {
+      "key": "about.license_title",
+      "text": "Licențe și recunoașteri"
+    },
+    {
+      "key": "about.license",
+      "text": "JUCE: AGPLv3 sau termeni comerciali. Licențele pentru componente nu relicențează întregul proiect. Vedeți fișierele de licență incluse."
+    },
+    {
+      "key": "about.third_party",
+      "text": "JUCE; Steinberg VST3 SDK (MIT); Mbed TLS (Apache-2.0); TinySoundFont (MIT); stb_vorbis (MIT); Signalsmith (MIT); dr_mp3 (MIT-0/CC0); Ogg/Vorbis (BSD); FLAC (BSD); LAME (LGPL); Noto (SIL OFL 1.1). Notificările complete însoțesc pachetul."
+    },
+    {
+      "key": "about.copy",
+      "text": "Copiați versiunea și diagnosticarea"
+    },
+    {
+      "key": "about.copied",
+      "text": "Versiune și diagnosticare copiate."
+    },
+    {
+      "key": "about.privacy",
+      "text": "Diagnosticarea conține doar informații despre versiune, platformă și limbă."
+    },
+    {
+      "key": "transport.metronome",
+      "text": "Metronom"
+    },
+    {
+      "key": "transport.click_owner",
+      "text": "Faceți clic pe: gazdă țintă"
+    },
+    {
+      "key": "transport.click_muted",
+      "text": "Faceți clic: dezactivat"
+    },
+    {
+      "key": "transport.click_hint",
+      "text": "Redați clicul la ieșirea audio a acestei gazde țintă. Fără clic sau export în rețea. Dezactivați sunetul altor gazde separat."
+    },
+    {
+      "key": "transport.follow_on",
+      "text": "Urmărire pornită"
+    },
+    {
+      "key": "transport.follow_off",
+      "text": "Urmărire oprită"
+    },
+    {
+      "key": "transport.follow_resume",
+      "text": "Reia urmărirea"
+    },
+    {
+      "key": "transport.follow_hint",
+      "text": "Centrați capul de redare. Urmează pauze de navigare manuală; relua aici."
+    },
+    {
+      "key": "transport.tempo",
+      "text": "TEMPO"
+    },
+    {
+      "key": "transport.tempo_title",
+      "text": "Tempo proiect"
+    },
+    {
+      "key": "transport.tempo_map",
+      "text": "Harta de tempo activă la capul de redare; tempo-ul de bază este blocat. Consultați informații despre melodia MIDI."
+    },
+    {
+      "key": "transport.tempo_base",
+      "text": "Tempo de bază al proiectului; nicio hartă de tempo activă"
+    },
+    {
+      "key": "transport.numerator",
+      "text": "Numărător de semnătură de timp"
+    },
+    {
+      "key": "transport.denominator",
+      "text": "Numitorul semnăturii de timp"
+    },
+    {
+      "key": "transport.loop",
+      "text": "Buclă"
+    },
+    {
+      "key": "transport.loop_toggle",
+      "text": "Activați sau dezactivați bucla"
+    },
+    {
+      "key": "transport.set_in",
+      "text": "IN = poziție"
+    },
+    {
+      "key": "transport.set_out",
+      "text": "OUT = poziție"
+    },
+    {
+      "key": "transport.region_hint",
+      "text": "IN/OUT și căutare folosiți Bar:Beat:Tick, cu 960 PPQ."
+    },
+    {
+      "key": "transport.seconds",
+      "text": "Secunde"
+    },
+    {
+      "key": "transport.bbt",
+      "text": "Măsură:Bătaie:Tick"
+    },
+    {
+      "key": "transport.display_format",
+      "text": "Format de afișare a timpului"
+    },
+    {
+      "key": "transport.playing",
+      "text": "Se joacă"
+    },
+    {
+      "key": "transport.stopped",
+      "text": "Oprit"
+    },
+    {
+      "key": "transport.engine_closed",
+      "text": "Motor audio închis"
+    },
+    {
+      "key": "transport.synchronized",
+      "text": "Sincronizat"
+    },
+    {
+      "key": "transport.pending",
+      "text": "Comanda în așteptare"
+    },
+    {
+      "key": "transport.offline",
+      "text": "Offline"
+    },
+    {
+      "key": "transport.conflict",
+      "text": "Conflict"
+    },
+    {
+      "key": "transport.resynchronizing",
+      "text": "Resincronizare"
+    },
+    {
+      "key": "remote.reload",
+      "text": "Reîncărcați"
+    },
+    {
+      "key": "remote.arrangement",
+      "text": "Aranjament"
+    },
+    {
+      "key": "remote.instruments",
+      "text": "Instrumente"
+    },
+    {
+      "key": "remote.readonly",
+      "text": "Această vizualizare de la distanță este numai pentru citire."
+    },
+    {
+      "key": "menu.language",
+      "text": "Limbă"
+    },
+    {
+      "key": "menu.language_more",
+      "text": "Căutați în toate limbile..."
+    },
+    {
+      "key": "view.groups",
+      "text": "Grupuri"
+    },
+    {
+      "key": "view.session",
+      "text": "Sesiune / scene"
+    },
+    {
+      "key": "track.add_submix",
+      "text": "Creați grup de submix"
+    },
+    {
+      "key": "signal.menu",
+      "text": "Diagnostic semnal MIDI/audio"
+    },
+    {
+      "key": "signal.scope",
+      "text": "Copie offline. Datele MIDI și atribuirile instrumentelor rămân neschimbate."
+    },
+    {
+      "key": "mcp.profile.names",
+      "text": "Doar citire|Editare muzicală|Producție|Personalizat"
+    },
+    {
+      "key": "mcp.profile.create",
+      "text": "Creează fișiere noi în folderele aprobate"
+    },
+    {
+      "key": "mcp.profile.overwrite",
+      "text": "Suprascrie fișierele de proiect existente"
+    },
+    {
+      "key": "mcp.profile.revoke",
+      "text": "Revocă clientul selectat"
+    },
+    {
+      "key": "signal.stages",
+      "text": "Intrare MIDI|Instrument încărcat|Preset valid|MIDI procesat|Audio instrument|Audio mixer|Audio master|Dispozitiv audio"
+    },
+    {
+      "key": "help.manual",
+      "text": "Manual de utilizare"
+    },
+    {
+      "key": "help.manual_missing",
+      "text": "Manualul de utilizare nu a fost găsit.\n{path}"
+    },
+    {
+      "key": "help.manual_open_failed",
+      "text": "Manualul nu a putut fi deschis cu aplicația implicită.\n{path}"
+    },
+    {
+      "key": "help.manual_fallback",
+      "text": "Manualul în germană lipsește. A fost deschisă versiunea în engleză.\n{path}"
+    },
+    {
+      "key": "managed.title",
+      "text": "MCP Server"
+    },
+    {
+      "key": "managed.starting",
+      "text": "Starting"
+    },
+    {
+      "key": "managed.active",
+      "text": "Active"
+    },
+    {
+      "key": "managed.stopping",
+      "text": "Stopping"
+    },
+    {
+      "key": "managed.error",
+      "text": "Error"
+    },
+    {
+      "key": "managed.disabled",
+      "text": "Disabled"
+    },
+    {
+      "key": "managed.no_error",
+      "text": "No error reported."
+    },
+    {
+      "key": "managed.auth",
+      "text": "Token authentication"
+    },
+    {
+      "key": "managed.auto_start",
+      "text": "Start with OpenDAW"
+    },
+    {
+      "key": "managed.writable",
+      "text": "Allow write requests"
+    },
+    {
+      "key": "managed.generate",
+      "text": "Generate token"
+    },
+    {
+      "key": "managed.copy_token",
+      "text": "Copy token"
+    },
+    {
+      "key": "managed.browse",
+      "text": "Choose file…"
+    },
+    {
+      "key": "managed.check",
+      "text": "Check certificate"
+    },
+    {
+      "key": "managed.copy",
+      "text": "Copy connection details"
+    },
+    {
+      "key": "managed.copy_stdio",
+      "text": "Copy OpenCode stdio"
+    },
+    {
+      "key": "managed.settings",
+      "text": "Open MCP Server settings"
+    },
+    {
+      "key": "managed.details",
+      "text": "Show connection details"
+    },
+    {
+      "key": "managed.diagnostics",
+      "text": "Show diagnostics"
+    },
+    {
+      "key": "managed.mode",
+      "text": "Mode"
+    },
+    {
+      "key": "managed.transport",
+      "text": "Protocol"
+    },
+    {
+      "key": "managed.bind",
+      "text": "Bind address (IPv4)"
+    },
+    {
+      "key": "managed.host",
+      "text": "Client hostname (optional)"
+    },
+    {
+      "key": "managed.port",
+      "text": "TCP port"
+    },
+    {
+      "key": "managed.token",
+      "text": "Access token"
+    },
+    {
+      "key": "managed.cert",
+      "text": "PEM certificate"
+    },
+    {
+      "key": "managed.key",
+      "text": "Private PEM key"
+    },
+    {
+      "key": "managed.local",
+      "text": "Local"
+    },
+    {
+      "key": "managed.lan",
+      "text": "LAN"
+    },
+    {
+      "key": "managed.remote",
+      "text": "Remote"
+    },
+    {
+      "key": "managed.automatic",
+      "text": "Automatic"
+    },
+    {
+      "key": "managed.https",
+      "text": "HTTPS + certificate"
+    },
+    {
+      "key": "managed.start",
+      "text": "Start MCP Server"
+    },
+    {
+      "key": "managed.stop",
+      "text": "Stop MCP Server"
+    },
+    {
+      "key": "managed.show",
+      "text": "Show"
+    },
+    {
+      "key": "managed.hide",
+      "text": "Hide"
+    },
+    {
+      "key": "managed.checking",
+      "text": "Checking certificate"
+    },
+    {
+      "key": "managed.token_saved",
+      "text": "Saved token"
+    },
+    {
+      "key": "managed.expiry",
+      "text": "Certificate expires: {date}"
+    },
+    {
+      "key": "managed.rotation",
+      "text": "Update existing clients after applying or starting with the new token."
+    },
+    {
+      "key": "managed.token_copied",
+      "text": "Token copied. Treat the clipboard as sensitive."
+    },
+    {
+      "key": "managed.copied",
+      "text": "OpenCode configuration copied without the token."
+    },
+    {
+      "key": "managed.plain_warning",
+      "text": "HTTP sends the token and data unencrypted. Use a trusted LAN."
+    },
+    {
+      "key": "managed.no_token",
+      "text": "Available without a token to local processes (loopback, read only)."
+    },
+    {
+      "key": "managed.bridge_note",
+      "text": "DAW permissions still apply. HTTPS clients must trust the issuing CA."
+    },
+    {
+      "key": "managed.problem.CONFIG",
+      "text": "Invalid mode, protocol, or port (1–65535)."
+    },
+    {
+      "key": "managed.problem.ADDRESS",
+      "text": "Enter a suitable private IPv4 address and a valid client hostname."
+    },
+    {
+      "key": "managed.problem.AUTH_REQUIRED",
+      "text": "Token authentication is required except for local HTTP."
+    },
+    {
+      "key": "managed.problem.TLS_REQUIRED",
+      "text": "Remote mode requires HTTPS."
+    },
+    {
+      "key": "managed.problem.WRITES_TLS",
+      "text": "Write requests outside loopback require HTTPS with a token."
+    },
+    {
+      "key": "managed.problem.TLS_FILES",
+      "text": "Choose both certificate and key files using absolute local paths."
+    },
+    {
+      "key": "managed.problem.TOKEN",
+      "text": "Enter 64 lowercase hexadecimal characters or generate a token."
+    },
+    {
+      "key": "managed.problem.CERT_LOAD",
+      "text": "Could not read the PEM certificate."
+    },
+    {
+      "key": "managed.problem.KEY_LOAD",
+      "text": "Could not read the private PEM key."
+    },
+    {
+      "key": "managed.problem.CERT_PAIR",
+      "text": "The certificate and private key do not match."
+    },
+    {
+      "key": "managed.problem.CERT_EXPIRED",
+      "text": "The certificate has expired."
+    },
+    {
+      "key": "managed.problem.CERT_FUTURE",
+      "text": "The certificate is not yet valid. Check the system clock."
+    },
+    {
+      "key": "managed.problem.CERT_NAME",
+      "text": "The certificate name does not match the client hostname or IP."
+    },
+    {
+      "key": "managed.problem.PORT_BUSY",
+      "text": "The TCP port is in use. Choose a free port."
+    },
+    {
+      "key": "managed.problem.BIND",
+      "text": "Could not open the TCP listener. Check the local address and port."
+    },
+    {
+      "key": "managed.problem.IPC",
+      "text": "The local AI/MCP bridge is unavailable. Check its setting and other OpenDAW instances."
+    },
+    {
+      "key": "managed.problem.INTERNAL",
+      "text": "Internal MCP server error."
+    },
+    {
+      "key": "managed.problem.EXIT",
+      "text": "The managed worker exited unexpectedly."
+    },
+    {
+      "key": "managed.problem.TIMEOUT",
+      "text": "The worker did not report readiness within the startup deadline."
+    },
+    {
+      "key": "managed.problem.SAVE",
+      "text": "Could not save MCP settings or the protected token."
+    },
+    {
+      "key": "managed.problem.LOAD",
+      "text": "Could not load MCP settings or the token safely."
+    },
+    {
+      "key": "managed.problem.SPAWN",
+      "text": "Could not start the bundled MCP worker."
+    },
+    {
+      "key": "managed.problem.MISSING",
+      "text": "The MCP worker is missing next to the OpenDAW executable."
+    },
+    {
+      "key": "managed.problem.ENTROPY",
+      "text": "Secure randomness is unavailable."
+    },
+    {
+      "key": "mcp.permissions.general",
+      "text": "General settings"
+    },
+    {
+      "key": "mcp.permissions.session",
+      "text": "Current session or selected host"
+    },
+    {
+      "key": "mcp.permissions.saved",
+      "text": "Persistent permissions"
+    },
+    {
+      "key": "mcp.permissions.group_mode",
+      "text": "Allow grants by action group"
+    },
+    {
+      "key": "mcp.permissions.group_mode_hint",
+      "text": "Allows explicit group grants. Effective access depends on the session, transport, and authorization."
+    },
+    {
+      "key": "mcp.permissions.cluster_start",
+      "text": "Reconnect paired cluster at startup"
+    },
+    {
+      "key": "mcp.permissions.save",
+      "text": "Save settings and grant"
+    },
+    {
+      "key": "mcp.permissions.save_host",
+      "text": "Save host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_host",
+      "text": "Revoke host grant"
+    },
+    {
+      "key": "mcp.permissions.revoke_session",
+      "text": "Revoke this session only"
+    },
+    {
+      "key": "mcp.permissions.legacy",
+      "text": "Action groups with per-operation approvals"
+    },
+    {
+      "key": "mcp.permissions.select_target",
+      "text": "Select a client or host first"
+    },
+    {
+      "key": "mcp.permissions.select_client",
+      "text": "Select a current MCP client session"
+    },
+    {
+      "key": "mcp.permissions.select_to_save",
+      "text": "For a permanent grant, select a verified local client or TLS-authenticated host."
+    },
+    {
+      "key": "mcp.permissions.no_target",
+      "text": "No client session or host selected."
+    },
+    {
+      "key": "mcp.permissions.no_group_grant",
+      "text": "No active group-based write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_saved",
+      "text": "Active: saved write grant for this verified session."
+    },
+    {
+      "key": "mcp.permissions.active_session",
+      "text": "Active: temporary write grant for this session."
+    },
+    {
+      "key": "mcp.permissions.active_host",
+      "text": "Active: saved write grant for this authenticated host."
+    },
+    {
+      "key": "mcp.permissions.inactive_host",
+      "text": "Host grant saved and currently inactive."
+    },
+    {
+      "key": "mcp.permissions.no_host_grant",
+      "text": "No saved grant for this host."
+    },
+    {
+      "key": "mcp.permissions.inactive_client",
+      "text": "A persistent grant is stored for this client identity."
+    },
+    {
+      "key": "mcp.permissions.settings_saved",
+      "text": "General settings saved."
+    },
+    {
+      "key": "mcp.permissions.settings_failed",
+      "text": "Could not save general settings."
+    },
+    {
+      "key": "mcp.permissions.client_saved",
+      "text": "Client grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.host_saved",
+      "text": "Host grant saved permanently."
+    },
+    {
+      "key": "mcp.permissions.failed",
+      "text": "Could not change permissions."
+    },
+    {
+      "key": "mcp.permissions.session_granted",
+      "text": "Grant applied to the current session."
+    },
+    {
+      "key": "mcp.permissions.session_revoked",
+      "text": "Grant revoked for the current session."
+    },
+    {
+      "key": "mcp.permissions.client_revoked",
+      "text": "Persistent grant for this client revoked."
+    },
+    {
+      "key": "mcp.permissions.host_revoked",
+      "text": "Saved host grant revoked."
+    },
+    {
+      "key": "mcp.permissions.session_unavailable",
+      "text": "A current writable session in group mode is required."
+    },
+    {
+      "key": "mcp.permissions.session_missing",
+      "text": "The selected session has ended."
+    },
+    {
+      "key": "mcp.permissions.grant_session",
+      "text": "Grant for session"
+    },
+    {
+      "key": "mcp.permissions.cluster_recovery",
+      "text": "Recover cluster project at startup"
+    },
+    {
+      "key": "managed.loopback.groups",
+      "text": "Loopback HTTP with a token: grant write groups in the DAW for the current session."
+    },
+    {
+      "key": "managed.loopback.confirm",
+      "text": "Loopback HTTP without a token: each write requires confirmation in the DAW."
+    },
+    {
+      "key": "mcp.permissions.loopback_http_session",
+      "text": "Loopback HTTP · session without a token"
+    },
+    {
+      "key": "mcp.permissions.loopback_http_token",
+      "text": "Loopback HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.lan_http",
+      "text": "LAN HTTP · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.https",
+      "text": "HTTPS · bearer token verified"
+    },
+    {
+      "key": "mcp.permissions.exact",
+      "text": "Writing requires one-time approval for each operation."
+    },
+    {
+      "key": "mcp.permissions.session_time",
+      "text": "Session expires after {seconds} s of inactivity"
+    },
+    {
+      "key": "mcp.http.select",
+      "text": "Select a stored HTTP client"
+    },
+    {
+      "key": "mcp.http.issue",
+      "text": "Create HTTP client key"
+    },
+    {
+      "key": "mcp.http.copy",
+      "text": "Copy OpenCode config with client key"
+    },
+    {
+      "key": "mcp.http.authorize",
+      "text": "Authorize this client permanently"
+    },
+    {
+      "key": "mcp.http.edit",
+      "text": "Edit persistent grant"
+    },
+    {
+      "key": "mcp.http.revoke",
+      "text": "Revoke persistent HTTP grant"
+    },
+    {
+      "key": "mcp.http.external",
+      "text": "HTTP client: external files in approved folders"
+    },
+    {
+      "key": "mcp.http.destructive",
+      "text": "HTTP client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.http.key_copied",
+      "text": "Client key copied once. Set OPENDAW_MCP_CLIENT_KEY and reconnect the client."
+    },
+    {
+      "key": "mcp.http.confirm",
+      "text": "Save persistent permission for HTTP client {id}?"
+    },
+    {
+      "key": "mcp.http.folders_changed",
+      "text": "Approved folders changed. Review the scope and confirm again."
+    },
+    {
+      "key": "mcp.http.enable_listener",
+      "text": "Start writable loopback HTTP with bearer authentication to issue keys."
+    },
+    {
+      "key": "mcp.http.use_controls",
+      "text": "Persistent authorization requires a verified HTTP client key."
+    },
+    {
+      "key": "mcp.http.stored_selection",
+      "text": "Stored HTTP grant selected."
+    },
+    {
+      "key": "mcp.http.pending",
+      "text": "Key issued. Connect the client and explicitly authorize it."
+    },
+    {
+      "key": "mcp.http.active",
+      "text": "Client key verified · persistent grant saved"
+    },
+    {
+      "key": "mcp.http.revoked",
+      "text": "Persistent HTTP grant revoked"
+    },
+    {
+      "key": "mcp.http.rotated",
+      "text": "Server token rotated · issue a new client key"
+    },
+    {
+      "key": "mcp.http.expired",
+      "text": "Enrollment expired · issue a new client key"
+    },
+    {
+      "key": "mcp.http.offline",
+      "text": "Stored · matching loopback listener unavailable"
+    },
+    {
+      "key": "mcp.http.unknown",
+      "text": "Unknown HTTP client key"
+    },
+    {
+      "key": "mcp.http.store_error",
+      "text": "HTTP authorization store could not be read"
+    },
+    {
+      "key": "mcp.http.group_mode",
+      "text": "Enable action group mode"
+    },
+    {
+      "key": "mcp.http.pick_groups",
+      "text": "Select at least one action group"
+    },
+    {
+      "key": "mcp.client.select",
+      "text": "Select a stored STDIO or HTTP client"
+    },
+    {
+      "key": "mcp.client.revoke",
+      "text": "Revoke persistent grant"
+    },
+    {
+      "key": "mcp.client.external",
+      "text": "Client: external files in approved folders"
+    },
+    {
+      "key": "mcp.client.destructive",
+      "text": "Client: delete, discard and overwrite"
+    },
+    {
+      "key": "mcp.client.use_controls",
+      "text": "Create a key, connect the client and confirm the grant."
+    },
+    {
+      "key": "mcp.stdio.issue",
+      "text": "Create STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.key_copied",
+      "text": "Key copied once. Set OPENDAW_MCP_STDIO_CLIENT_KEY for this worker and reconnect."
+    },
+    {
+      "key": "mcp.stdio.confirm",
+      "text": "Save persistent permission for STDIO client {id}?"
+    },
+    {
+      "key": "mcp.stdio.revoked",
+      "text": "Persistent STDIO grant revoked"
+    },
+    {
+      "key": "mcp.stdio.unknown",
+      "text": "Unknown STDIO client key"
+    },
+    {
+      "key": "mcp.stdio.store_error",
+      "text": "STDIO authorization store could not be read"
+    },
+    {
+      "key": "mcp.stdio.stored_selection",
+      "text": "Stored STDIO grant selected."
+    },
+    {
+      "key": "mcp.client.details",
+      "text": "Session {session} | Client ID {id}\nCurrent groups: {current}\nSaved groups: {saved}\nLast successful authentication: {used}"
+    },
+    {
+      "key": "mcp.stdio.key_verified",
+      "text": "Client key verified"
+    },
+    {
+      "key": "mcp.permissions.idle_minutes",
+      "text": "Durata de inactivitate a sesiunii MCP (min)"
+    }
+  ]
+}

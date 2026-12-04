@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=OpenDAW
+GenericName=Digital Audio Workstation
+Comment=Compose, arrange and mix music locally
+Exec=OpenDAW
+Icon=opendaw
+Terminal=false
+Categories=AudioVideo;Audio;Midi;Sequencer;
+StartupNotify=false
+StartupWMClass=OpenDAW
