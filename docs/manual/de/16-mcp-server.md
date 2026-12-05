@@ -1,6 +1,6 @@
 # 16 MCP-Server – Einrichtung und Verwaltung
 
-[Zurück](15-referenz.md) · [Inhaltsverzeichnis](README.md) · [English](../en/16-mcp-server.md)
+[Zurück](15-referenz.md) · [Inhaltsverzeichnis](README.md) · [Weiter](17-keyboard.md) · [English](../en/16-mcp-server.md)
 
 ## Server starten und stoppen
 
@@ -317,4 +317,4 @@ Bei `window_input_rejected` enthält `reason` die konkrete Ursache. Nach der asy
 
 Kann ein Client den MCP-Bildblock nicht auswerten, nutze einen Client, der `ImageContent` dekodiert, oder den eingebauten Remote-Editor. Mit `plugin_remote_window_frame_info` lassen sich Abmessungen und Sequenzen prüfen. Diese Metadaten belegen keinen visuellen Ende-zu-Ende-Erfolg in ChatGPT Desktop.
 
-[Zurück](15-referenz.md) · [Inhaltsverzeichnis](README.md) · [English](../en/16-mcp-server.md)
+[Zurück](15-referenz.md) · [Inhaltsverzeichnis](README.md) · [Weiter](17-keyboard.md) · [English](../en/16-mcp-server.md)

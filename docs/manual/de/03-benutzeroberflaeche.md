@@ -17,7 +17,7 @@
 | Optionen | **Audiogeräte**, **MIDI**, **Sprache**, **KI / MCP und Cluster-Vorbereitung** und **Cluster**. |
 | Werkzeuge und Hilfe | Werkzeuge für Signaldiagnose, Audio-/MIDI-Analyse und SoundFont-Editor. **Hilfe** enthält Systemdiagnose und Versionsdialog. |
 
-Im Menü **Ansicht → Arbeitsbereich** findest du den klassischen Arbeitsbereich, Pattern, Gruppen und Session. Pattern-Instanzen können ihre Quelle teilen. Session-Clips lassen sich unabhängig vom Arranger starten. Mit **Arranger-Wiedergabe aktivieren** wechselst du zurück. Unter **Modus** stehen DAW, Keyboard Performance, Keyboard Arranger und DJ zur Auswahl. Die folgenden Editierabläufe beziehen sich auf den DAW-Modus.
+Im Menü **Ansicht → Arbeitsbereich** findest du den klassischen Arbeitsbereich, Pattern, Gruppen und Session. Pattern-Instanzen können ihre Quelle teilen. Session-Clips lassen sich unabhängig vom Arranger starten. Mit **Arranger-Wiedergabe aktivieren** wechselst du zurück. Unter **Modus** stehen DAW, [Keyboard Performance und Keyboard Arranger](17-keyboard.md) sowie [DJ](18-dj.md) zur Auswahl. Die folgenden Editierabläufe beziehen sich auf den DAW-Modus.
 
 ## Tastatur
 

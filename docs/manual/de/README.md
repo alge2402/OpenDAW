@@ -2,7 +2,7 @@
 
 [Weiter](01-installation.md) · [English](../en/README.md)
 
-Kapitel 1 bis 16 begleiten **OpenDAW 1.0.0** für Windows x64 und Ubuntu Linux x64. In **Hilfe → Über OpenDAW** steht die Produktversion **1.0.0**.
+Kapitel 1 bis 18 begleiten **OpenDAW 1.0.0** für Windows x64 und Ubuntu Linux x64. In **Hilfe → Über OpenDAW** steht die Produktversion **1.0.0**.
 
 Für das erste eigene Musikstück beginne mit [Erste Schritte](02-erste-schritte.md). Die Schritte funktionieren mit dem eingebauten Sinus-Instrument. Für externe MIDI-Geräte, eigene Instrumente und verteilte Projekte gibt es eigene Kapitel.
 
@@ -24,6 +24,8 @@ Für das erste eigene Musikstück beginne mit [Erste Schritte](02-erste-schritte
 14. [Fehlerbehebung](14-fehlerbehebung.md)
 15. [Referenz](15-referenz.md)
 16. [MCP-Server – Einrichtung und Verwaltung](16-mcp-server.md)
+17. [Keyboard Performance und Keyboard Arranger](17-keyboard.md)
+18. [DJ-Modus](18-dj.md)
 
 ## Lesen und nachschlagen
 

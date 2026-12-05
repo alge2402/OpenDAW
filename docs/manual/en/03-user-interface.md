@@ -17,7 +17,7 @@
 | Options | **Audio Devices**, **MIDI**, **Language**, **AI / MCP and Cluster Preparation**, and **Cluster**. |
 | Tools and Help | Tools include signal diagnostics, audio/MIDI analysis, and the SoundFont editor. **Help** includes system diagnostics and build information. |
 
-**View → Workspace** offers Classic, Pattern, Groups, and Session. Pattern instances can share their source. Session clips can launch independently of the Arranger. Choose **Activate Arranger Playback** to return. **Mode** offers DAW, Keyboard Performance, Keyboard Arranger, and DJ. The editing workflows below use DAW mode.
+**View → Workspace** offers Classic, Pattern, Groups, and Session. Pattern instances can share their source. Session clips can launch independently of the Arranger. Choose **Activate Arranger Playback** to return. **Mode** offers DAW, [Keyboard Performance and Keyboard Arranger](17-keyboard.md), and [DJ](18-dj.md). The editing workflows below use DAW mode.
 
 ## Keyboard shortcuts
 

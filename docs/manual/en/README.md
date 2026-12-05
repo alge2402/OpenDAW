@@ -2,7 +2,7 @@
 
 [Next](01-installation.md) · [Deutsch](../de/README.md)
 
-Chapters 1–16 cover **OpenDAW 1.0.0** for Windows x64 and Ubuntu Linux x64. **Help → About OpenDAW** shows product version **1.0.0**.
+Chapters 1–18 cover **OpenDAW 1.0.0** for Windows x64 and Ubuntu Linux x64. **Help → About OpenDAW** shows product version **1.0.0**.
 
 Start with [Getting started](02-getting-started.md) to make your first piece of music. The steps work with the built-in sine instrument. Separate chapters cover external MIDI devices, your own instruments, and distributed projects.
 
@@ -24,6 +24,8 @@ Start with [Getting started](02-getting-started.md) to make your first piece of 
 14. [Troubleshooting](14-troubleshooting.md)
 15. [Reference](15-reference.md)
 16. [MCP Server – Setup and management](16-mcp-server.md)
+17. [Keyboard Performance and Keyboard Arranger](17-keyboard.md)
+18. [DJ mode](18-dj.md)
 
 ## Reading the manual
 
