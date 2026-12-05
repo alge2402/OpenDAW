@@ -2,7 +2,7 @@
 
 ## OpenDAW 1.0.0
 
-F?r den eigenen OpenDAW-Quellcode gilt AGPL-3.0-only. F?r die in OpenDAW 1.0.0 verwendeten JUCE-Module gilt AGPLv3. Die Lizenztexte und Hinweise der eingebundenen Komponenten gelten weiterhin. Die OpenDAW-Lizenz steht in [LICENSE](../LICENSE). Die mit JUCE gelieferten ASIO- und AAX-SDK-Quellen werden, soweit sie in diesem Quellarchiv enthalten sind, unter den jeweiligen GPLv3-Alternativen weitergegeben.
+Für den eigenen OpenDAW-Quellcode gilt AGPL-3.0-only. Für die in OpenDAW 1.0.0 verwendeten JUCE-Module gilt AGPLv3. Die Lizenztexte und Hinweise der eingebundenen Komponenten gelten weiterhin. Die OpenDAW-Lizenz steht in [LICENSE](../LICENSE). Die mit JUCE gelieferten ASIO- und AAX-SDK-Quellen werden, soweit sie in diesem Quellarchiv enthalten sind, unter den jeweiligen GPLv3-Alternativen weitergegeben.
 
 ## Eingebundene Quellen
 

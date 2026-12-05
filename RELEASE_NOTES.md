@@ -14,6 +14,6 @@ OpenDAW 1.0.0 basiert auf C3.12 und erscheint als Installer für Windows x64 und
 
 ## Quellcode
 
-Der zugeh?rige Quellcode f?r beide Installer ist unter GNU AGPL-3.0-only verf?gbar. Das Archiv enth?lt die Build- und Installationsskripte f?r Windows und Ubuntu.
+Der zugehörige Quellcode für beide Installer ist unter GNU AGPL-3.0-only verfügbar. Das Archiv enthält die Build- und Installationsskripte für Windows und Ubuntu.
 
-[Quellcode v1.0.0 (ZIP)](https://github.com/alge2402/OpenDAW/archive/refs/tags/v1.0.0.zip) ? [Build-Anleitung](https://github.com/alge2402/OpenDAW/blob/v1.0.0/README.md#build)
+[Quellcode v1.0.0 (ZIP)](https://github.com/alge2402/OpenDAW/archive/refs/tags/v1.0.0.zip) · [Build-Anleitung](https://github.com/alge2402/OpenDAW/blob/main/README.md#build)
