@@ -1,6 +1,6 @@
 # OpenDAW · Changelog
 
-## 1.0.1 Final · Veröffentlichung ausstehend / Publication pending
+## 1.0.1 Final · 2026-12-25 (UTC)
 
 ### Deutsch
 
