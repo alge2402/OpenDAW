@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>15 Reference</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="15-reference">15 Reference</h1>
+<p><a href="14-troubleshooting.html">Previous</a> · <a href="README.html">Contents</a> · <a href="16-mcp-server.html">Next</a> · <a href="../DE/15-referenz.html">Deutsch</a></p>
+<h2 id="file-formats-and-executables">File formats and executables</h2>
+<table>
+<thead>
+<tr>
+<th>Format or file</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.opendaw</code></td>
+<td>Song project. OpenDAW writes up to format 35. <a href="04-projects.html">Projects</a></td>
+</tr>
+<tr>
+<td><code>.mid</code>, <code>.midi</code></td>
+<td>Standard MIDI file for notes, controllers, and timing. Import and export of types 0 and 1. <a href="06-midi-and-piano-roll.html">MIDI</a></td>
+</tr>
+<tr>
+<td><code>.sf2</code>, <code>.sf3</code></td>
+<td>SoundFont instruments and banks. <a href="07-instruments-and-plugins.html">Instruments</a></td>
+</tr>
+<tr>
+<td><code>.vst3</code></td>
+<td>Installed VST3 bundle for the host's operating system and architecture. <a href="07-instruments-and-plugins.html">Plugins</a></td>
+</tr>
+<tr>
+<td><code>.wav</code>, <code>.flac</code>, <code>.mp3</code></td>
+<td>Export formats with their respective channel, rate, and bit depth choices. <a href="10-audio-export.html">Audio export</a></td>
+</tr>
+<tr>
+<td><code>.json</code></td>
+<td>Public cluster pairing card when exported from the pairing dialog. Also the OpenCode configuration format. <a href="11-cluster.html">Cluster</a> · <a href="12-mcp-and-opencode.html">MCP</a></td>
+</tr>
+<tr>
+<td><code>OpenDAW-MCP-Server</code> or <code>OpenDAW-MCP-Server.exe</code></td>
+<td>Separate process for stdio or the TLS gateway. <a href="12-mcp-and-opencode.html">MCP</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="terms">Terms</h2>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arranger, playhead</td>
+<td>The sequence of tracks and clips over time, with a marker at the current playback position.</td>
+</tr>
+<tr>
+<td>PCM</td>
+<td>Digital audio sample values. In Live mode the cluster sends PCM from worker to master.</td>
+</tr>
+<tr>
+<td>PPQ</td>
+<td>Ticks per quarter note. Each tick describes a position on the musical grid.</td>
+</tr>
+<tr>
+<td>Velocity, keyswitch</td>
+<td>How hard a MIDI note is played. A keyswitch is a note that a particular instrument treats as a change of articulation.</td>
+</tr>
+<tr>
+<td>SMF</td>
+<td>Standard MIDI File. Type 0 uses one MIDI track and type 1 uses multiple tracks in the file.</td>
+</tr>
+<tr>
+<td>SoundFont, bank, program</td>
+<td>Instrument data with samples and presets. Bank and program identify a preset.</td>
+</tr>
+<tr>
+<td>Submix, stem</td>
+<td>A submix combines multiple tracks in a bus. A stem is a separately exported audio file.</td>
+</tr>
+<tr>
+<td>VST3</td>
+<td>Interface for instruments and effects. OpenDAW loads a plugin built for its platform.</td>
+</tr>
+<tr>
+<td>Master, worker, peer</td>
+<td>The master coordinates the project. The worker processes its part. A connected counterpart is a peer.</td>
+</tr>
+<tr>
+<td>TLS, SHA-256, CIDR</td>
+<td>TLS secures the connection. SHA-256 supplies the certificate fingerprint. A CIDR of <code>/32</code> identifies one IPv4 address.</td>
+</tr>
+<tr>
+<td>MCP, stdio, IPC</td>
+<td>Model Context Protocol, local input/output streams of the server process, and local inter-process communication between the server and DAW.</td>
+</tr>
+<tr>
+<td>Bridge epoch, revision</td>
+<td>Values that tie a request to the running instance and the project state it has read. Use current values from the target host.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="further-references">Further references</h2>
+<ul>
+<li><a href="../reference/README.html">All 461 MCP tools and input schemas</a></li>
+<li><a href="12-mcp-and-opencode.html">OpenCode configuration examples</a></li>
+<li><a href="03-user-interface.html">Keyboard shortcuts and interface areas</a></li>
+<li><a href="../assets/README.html">Screenshots and their sources</a></li>
+</ul>
+<p><a href="14-troubleshooting.html">Previous</a> · <a href="README.html">Contents</a> · <a href="16-mcp-server.html">Next</a> · <a href="../DE/15-referenz.html">Deutsch</a></p>
+
+</main></body></html>

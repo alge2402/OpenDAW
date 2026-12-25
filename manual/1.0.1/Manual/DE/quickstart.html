@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OpenDAW 1.0.1 Schnellstart</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="opendaw-101-schnellstart">OpenDAW 1.0.1 Schnellstart</h1>
+<p><a href="README.html">Handbuch</a> · <a href="../EN/quickstart.html">English</a></p>
+<h2 id="1-installieren-und-starten">1. Installieren und starten</h2>
+<p>Starte unter Windows den NSIS-Vollinstaller und wähle das Installationsverzeichnis. Unter Ubuntu installierst du das lokale DEB mit <code>sudo apt install ./OpenDAW-1.0.1-Linux-x86_64.deb</code>. Entpacke eine Portable-Ausgabe vollständig und verwende den mitgelieferten Starter. In OpenDAW öffnet <strong>Hilfe → Benutzerhandbuch</strong> die lokale HTML-Ausgabe.</p>
+<h2 id="2-audio-und-projekt-vorbereiten">2. Audio und Projekt vorbereiten</h2>
+<ol>
+<li>Wähle unter <strong>Optionen → Audiogeräte</strong> Backend, Ausgang, verfügbare Abtastrate und Puffer. Prüfe den Pegel am Gerät und im Mixer. Unter Ubuntu setzt hörbare Wiedergabe ein tatsächlich verfügbares Ausgabegerät voraus.</li>
+<li>Lege über <strong>Datei → Neuer Song</strong> ein getrenntes Testprojekt an oder öffne eine Kopie eines vorhandenen Projekts. Für vorhandene Audiodateien lege eine Audiospur an und importiere die Datei. Für MIDI füge einen Clip hinzu und öffne seine Piano Roll.</li>
+<li>Wähle auf der MIDI-Spur ein vorhandenes Instrument. SoundFonts werden mit Bank und Programm zugewiesen. Externe VST3-Plugins werden auf dem ausführenden Rechner installiert und gescannt.</li>
+<li>Starte die Wiedergabe, halte an und speichere das Projekt. Teste ausgehend von IN den automatischen Stopp an OUT. Ist Loop aktiv, prüfe zuerst die gewünschte Loop- und Marker-Einstellung.</li>
+</ol>
+<p><img alt="Arranger mit MIDI-Clips" src="../assets/arranger.png"/></p>
+<h2 id="3-exportieren-und-verbinden">3. Exportieren und verbinden</h2>
+<p>Wähle für den Stereoexport das gewünschte WAV-Format und den Bereich. Bei Cluster-Projekten rendere zuvor die benötigten Cluster-Spuren und warte auf einen aktuellen vollständigen Render. <a href="10-audioexport.html">Audioexport</a> · <a href="11-cluster.html">Windows-Linux-Cluster</a></p>
+<p>Für OpenCode aktiviere die lokale KI-/MCP-Bridge und verwende den mitgelieferten STDIO-Server. Lade die lokale OpenCode-Konfiguration neu und prüfe <strong>/mcps</strong> beziehungsweise <code>opencode mcp list</code>. Beginne mit <code>get_application_info</code>. Schreibzugriffe erfordern eine lokale Freigabe. <a href="12-mcp-und-opencode.html">MCP und OpenCode</a> · <a href="19-dsp.html">Multicore-DSP</a></p>
+
+</main></body></html>

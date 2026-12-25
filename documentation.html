@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b121a">
+  <meta name="color-scheme" content="dark">
+  <title>Documentation | OpenDAW 1.0.1 Final</title>
+  <meta name="description" content="Arrange audio and MIDI, mix with VST3 plugins, work with samples and SoundFonts, and use multicore DSP, distributed processing and MCP.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Documentation | OpenDAW 1.0.1 Final">
+  <meta property="og:description" content="Arrange audio and MIDI, mix with VST3 plugins, work with samples and SoundFonts, and use multicore DSP, distributed processing and MCP.">
+  <meta property="og:url" content="https://alge2402.github.io/OpenDAW/documentation.html">
+  <meta property="og:image" content="https://alge2402.github.io/OpenDAW/assets/arranger.webp">
+  <meta property="og:image:alt" content="OpenDAW arranger">
+  <meta property="og:locale" content="en_US">
+  <link rel="canonical" href="https://alge2402.github.io/OpenDAW/documentation.html">
+  <link rel="alternate" hreflang="de" href="https://alge2402.github.io/OpenDAW/de/documentation.html">
+  <link rel="icon" href="assets/opendaw.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner"><a class="brand" href="index.html"><img src="assets/opendaw.ico" width="36" height="36" alt="">OpenDAW</a><a class="language" href="de/documentation.html" lang="de" hreflang="de">Deutsch</a></div>
+    <nav class="wrap site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="whats-new.html">What’s new</a>
+      <a href="manual.html">Manual</a>
+      <a href="documentation.html" aria-current="page">Documentation</a>
+      <a href="mcp.html">MCP and OpenCode</a>
+      <a href="cluster.html">Cluster</a>
+      <a href="system-requirements.html">System requirements</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="https://github.com/alge2402/OpenDAW">GitHub</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"><div class="wrap page"><header class="page-heading"><h1>Documentation</h1></header><div class="tile-grid"><section class="panel" id="install"><h2>Installation and rollback instructions</h2><ul class="link-list"><li><a href="manual/1.0.1/Manual/EN/01-installation.html">Install on Windows and Ubuntu</a></li><li><a href="guides/en-update.html">Update and rollback</a></li><li><a href="manual/1.0.1/Manual/EN/14-troubleshooting.html">Troubleshooting</a></li><li><a href="manual/1.0.1/Manual/EN/15-reference.html">Keyboard shortcuts</a></li></ul></section>
+ <section class="panel"><h2>Source and builds</h2><ul class="link-list"><li><a href="https://github.com/alge2402/OpenDAW/blob/main/README.md">Build instructions</a></li><li><a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.1/OpenDAW-1.0.1-Source.tar.gz">OpenDAW source archive</a></li><li><a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.1/JUCE-8.0.16-OpenDAW-Source.tar.gz">JUCE</a></li><li><a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.1/LAME-4.0-OpenDAW-source.zip">LAME</a></li><li><a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.1/OpenDAW-1.0.1-Licenses.zip">License texts</a></li><li><a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.1/BUILD-PROVENANCE.md">Build provenance</a></li></ul></section>
+ <section class="panel"><h2>MCP and OpenCode</h2><ul class="link-list"><li><a href="manual/1.0.1/Manual/EN/mcp-reference.html">Tool reference</a></li><li><a href="manual/1.0.1/Manual/reference/tools.json">MCP catalogue and schemas</a></li><li><a href="manual/1.0.1/Manual/EN/16-mcp-server.html">MCP server setup</a></li></ul></section></div>
+ <div class="spaced"><section class="panel" id="validation"><h2>Validation and known limits</h2><p>Historical validation of the original candidate: six successful builds (MSVC, GCC and Clang in Debug and Release). Confirmed regressions after retesting: Windows Release 1,831/1,839, Windows Debug 1,833/1,839 and Ubuntu GCC Release 1,690/1,696. Physical cluster acceptance passed 20/20 steps. Install, update and rollback were verified in isolated test environments.</p><p>Large native submix and insert configurations can miss worker and callback deadlines. The manual describes remaining regressions and coverage for desktop MCP, bidirectional VM clusters, audio, drivers and third-party plugins. Installers are unsigned. Render cluster tracks before WAV export.</p><p><a href="manual/1.0.1/Manual/EN/20-validation.html">Manual validation and limitations</a></p></section></div></div></main>
+  <footer class="wrap site-footer"><strong>OpenDAW</strong> <a href="https://github.com/alge2402/OpenDAW/blob/main/LICENSE">GNU AGPLv3</a> <a href="https://github.com/alge2402/OpenDAW/issues">Issues</a> <a href="changelog.html">Changelog</a></footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>06 MIDI und Piano Roll</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="06-midi-und-piano-roll">06 MIDI und Piano Roll</h1>
+<p><a href="05-spuren-und-clips.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="07-instrumente-und-plugins.html">Weiter</a> · <a href="../EN/06-midi-and-piano-roll.html">English</a></p>
+<h2 id="noten-und-ereignisse">Noten und Ereignisse</h2>
+<p><img alt="Piano Roll aus dem QA-Testprojekt" src="../assets/piano-roll.png"/></p>
+<p>Wähle einen MIDI-Clip und öffne die Piano Roll. Ein Klick ins leere Gitter erstellt eine Note mit Rasterlänge und aktueller Velocity. Ziehe den Körper zum Verschieben und den rechten Rand für die Länge. Ziehe mit Umschalt im freien Bereich ein Auswahlrechteck. <strong>Velocity</strong> reicht von 1 bis 127 und wirkt auf die Auswahl oder auf neue Noten. In der unteren Velocity-Spur kannst du die Werte ziehen. Der MIDI-Kanal wird pro Note geführt. Quantisiere ausgewählte Noten mit <strong>Q</strong> und prüfe die Übergänge im Loop. Die Controller-Ansicht dient der Bearbeitung unterstützter MIDI-Ereignisse.</p>
+<h2 id="midi-eingang-und-aufnahme">MIDI-Eingang und Aufnahme</h2>
+<ol>
+<li>Öffne <strong>Optionen → MIDI</strong>. Wähle den Hardware-MIDI-Eingang oder die virtuelle Tastatur als Aufnahmeeingang. Ordne im Zielmenü eine MIDI-Spur zu.</li>
+<li>Lade ein hörbares Instrument. Wenn du den MIDI-Monitor nutzt, vergewissere dich für musikalisches Spiel, dass <strong>Nur Diagnose: kein Instrument / keine Aufnahme</strong> ausgeschaltet ist.</li>
+<li>Markiere im Arranger die Zielspur und schalte sie für Aufnahme bereit. Setze den Playhead und klicke <strong>Record</strong>.</li>
+<li>Spiele die Noten und beende den Take mit <strong>Stop</strong>. Der fertige Take erscheint als MIDI-Clip. Öffne ihn in der Piano Roll zur Kontrolle. Ein Gerätewechsel während der Aufnahme kann gesperrt sein.</li>
+<li>Bei hängenden Noten verwende <strong>Panic</strong> im MIDI-Fenster. Der Befehl beendet aktive Live-Noten. Prüfe den Eingang und den Aufnahmezustand vor dem nächsten Take.</li>
+</ol>
+<p>OpenDAW sendet MIDI in den internen Instrumenten-, Plugin- oder Clusterpfad und exportiert SMF. Im MIDI-Dialog gibt es keine zuweisbare externe Hardware-MIDI-Ausgabe pro Spur.</p>
+<h2 id="oktaven-transposition-und-keyswitches">Oktaven, Transposition und Keyswitches</h2>
+<p><strong>MIDI-Note 60</strong> ist die verlässliche Referenz. In OpenDAW kannst du dafür <strong>C4</strong> (Standard) oder <strong>C3</strong> anzeigen. Die Anzeige lässt MIDI-Notennummern, gespeicherte Noten, MIDI-Dateien und erklingende Tonhöhe unverändert. Ein Plugin kann dieselbe Note anders beschriften. Vergleiche deshalb die MIDI-Nummer. Spur- und Plugin-Transposition ändern den gespielten Ton. Beide Offsets können sich addieren.</p>
+<p>Ein Keyswitch ist eine Note, die ein bestimmtes Instrument auf seinem Kanal als Artikulationswechsel interpretiert. Zeichne die vom Instrument verlangte Nummer kurz vor der musikalischen Note und prüfe das Ergebnis beim Abspielen. OpenDAW verwendet dafür den normalen MIDI-Notenpfad. Eine allgemeine Artikulationszuordnung für beliebige Plugins ist in der Oberfläche nicht vorhanden.</p>
+<h2 id="midi-dateien">MIDI-Dateien</h2>
+<p>Importiere über <strong>Datei → MIDI-Datei importieren</strong>. Die MIDI-Song-Information hilft beim Prüfen von Spuren, Kanälen, Tempo- und Taktartwechseln. MIDI-Dateien enthalten keine Audioaufnahme. Ordne Klänge nach dem Import bei Bedarf zu. <strong>SMF Typ 0 exportieren</strong> schreibt eine gemeinsame MIDI-Spur, <strong>SMF Typ 1 exportieren</strong> mehrere Spuren in die Datei.</p>
+<p><a href="05-spuren-und-clips.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="07-instrumente-und-plugins.html">Weiter</a> · <a href="../EN/06-midi-and-piano-roll.html">English</a></p>
+
+</main></body></html>

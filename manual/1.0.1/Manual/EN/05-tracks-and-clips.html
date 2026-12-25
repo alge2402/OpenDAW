@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>05 Tracks and clips</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="05-tracks-and-clips">05 Tracks and clips</h1>
+<p><a href="04-projects.html">Previous</a> · <a href="README.html">Contents</a> · <a href="06-midi-and-piano-roll.html">Next</a> · <a href="../DE/05-spuren-und-clips.html">Deutsch</a></p>
+<h2 id="track-types">Track types</h2>
+<table>
+<thead>
+<tr>
+<th>Track</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MIDI</td>
+<td>Holds clips with notes and MIDI events. Its internal sound source, SoundFont, sampler, or VST3 instrument generates audio.</td>
+</tr>
+<tr>
+<td>Audio</td>
+<td>Holds imported or recorded audio clips. Each clip references a range in an audio file.</td>
+</tr>
+<tr>
+<td>Submix</td>
+<td>Combines assigned tracks and routes them through a group channel to the master. Use <strong>Tracks → Create submix group</strong> and the assignment in the track header.</td>
+</tr>
+<tr>
+<td>Cluster</td>
+<td>Represents a worker return on the master or acts as a linked bus. Choosing the host and linking the bus are separate actions. <a href="11-cluster.html">Cluster</a></td>
+</tr>
+</tbody>
+</table>
+<p>The master output is a separate mixer channel for processing the summed signal.</p>
+<h2 id="editing-clips">Editing clips</h2>
+<ol>
+<li>Double-click an empty MIDI lane to create a one-bar clip at the clicked grid position. <strong>Clips → Create MIDI Clip</strong> places a clip at the start of the visible timeline.</li>
+<li>For audio, select a suitable audio track and use the import command in <strong>Audio</strong>, or drop a supported file on a suitable track. The file import covers WAV, RF64, FLAC, OGG/Vorbis, MP3, and the AIFF family. Use <a href="09-audio-recording.html">Audio recording</a> for your own takes.</li>
+<li>Drag the clip body to move it. Vertical moves require compatible tracks. Hold <strong>Alt</strong> while dragging to bypass snapping. Drag an edge to shorten or extend the visible range. Left trimming changes the starting offset into the source.</li>
+<li><strong>Ctrl-click</strong> adds or removes an item from the selection. <strong>Shift-click</strong> selects a range. Use <strong>Ctrl+C</strong> then <strong>Ctrl+V</strong> to paste at the playhead, <strong>Ctrl+D</strong> to duplicate, and <strong>Delete</strong> to remove the selection. The context menu helps select overlapping clips.</li>
+<li>Use the linking command in <strong>Clips</strong> for pattern instances that share a source. <strong>Make Independent</strong> gives you a separately editable instance.</li>
+</ol>
+<h2 id="transport-tempo-and-repeat-playback">Transport, tempo, and repeat playback</h2>
+<p>Place the playhead in the ruler. Use <strong>IN = position</strong> and <strong>OUT = position</strong> to set the boundaries, and <strong>Loop</strong> to turn repeat playback on. <strong>Selection = Region</strong> uses a suitable clip selection. The start must precede the end. Bar:Beat:Tick uses 960 PPQ. Base tempo accepts 20 to 400 BPM. When a tempo map is active, the transport displays the tempo at the playhead and locks base tempo entry.</p>
+<p><a href="04-projects.html">Previous</a> · <a href="README.html">Contents</a> · <a href="06-midi-and-piano-roll.html">Next</a> · <a href="../DE/05-spuren-und-clips.html">Deutsch</a></p>
+
+</main></body></html>

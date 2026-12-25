@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>01 Installation</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="01-installation">01 Installation</h1>
+<p><a href="README.html">Previous</a> · <a href="README.html">Contents</a> · <a href="02-getting-started.html">Next</a> · <a href="../DE/01-installation.html">Deutsch</a></p>
+<h2 id="packages-and-requirements">Packages and requirements</h2>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Verified environment and launcher</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows x64</td>
+<td>Native x64 build with Microsoft Visual C++ and bundled runtime DLLs. Windows audio was tested with WASAPI. Launch with <code>Start-OpenDAW.cmd</code> or the Start menu shortcut.</td>
+</tr>
+<tr>
+<td>Linux x64</td>
+<td>Native build on Ubuntu 24.04 with GCC 13 and glibc 2.39. The DEB declares dependencies including ALSA, X11, OpenGL, FreeType, and Fontconfig. Launch with <code>opendaw</code> or from the applications menu.</td>
+</tr>
+</tbody>
+</table>
+<p>The editor needs a graphical session. Select an audio device provided by your operating system. Your own VST3 plugins must match the operating system and x64 architecture. <strong>OPEN:</strong> Older Windows versions and Linux distributions outside the verified environment have not been systematically qualified for these packages.</p>
+<h2 id="windows-setupexe">Windows Setup.exe</h2>
+<ol>
+<li>Check the SHA-256 digest against the list supplied with the download. The Setup.exe is unsigned.</li>
+<li>Close OpenDAW and run <code>OpenDAW-1.0.1-Windows-x64-Setup.exe</code>. Setup runs in the current user's context. The default destination is <code>%LOCALAPPDATA%\Programs\OpenDAW</code>.</li>
+<li>Start <strong>OpenDAW</strong> from the Start menu. In the install folder, the manuals are at <code>docs\manual\de\README.html</code> and <code>docs\manual\en\README.html</code>.</li>
+<li><a href="../../../../guides/en-update.html">Windows update and rollback</a></li>
+<li>Uninstall through <strong>Installed apps</strong> or <code>Uninstall.exe</code>. The uninstaller removes package files and their shortcuts. Manage personal projects and the user profile separately.</li>
+</ol>
+<pre><code class="language-powershell">Get-FileHash -Algorithm SHA256 .\OpenDAW-1.0.1-Windows-x64-Setup.exe
+</code></pre>
+<h2 id="linux-deb">Linux DEB</h2>
+<p>Open a terminal in your download directory. APT installs the declared dependencies and requests administrator privileges when required.</p>
+<pre><code class="language-sh">sha256sum OpenDAW-1.0.1-Linux-x86_64.deb
+sudo apt install ./OpenDAW-1.0.1-Linux-x86_64.deb
+opendaw
+</code></pre>
+<p>The application is installed in <code>/opt/opendaw</code> and the manuals are in <code>/opt/opendaw/docs/manual</code>. The launcher is also available in the application menu. For a new DEB with the same package version, add <code>--reinstall</code> to the <code>apt install</code> command. The release DEB is version 1.0.1-1. The installer and update downloads contain the same bytes.</p>
+<pre><code class="language-sh">sudo apt remove opendaw
+</code></pre>
+<h2 id="profile-and-version-check">Profile and version check</h2>
+<p>The launchers use <code>%APPDATA%\OpenDAW</code> on Windows and <code>$XDG_CONFIG_HOME/OpenDAW</code> or <code>~/.config/OpenDAW</code> on Ubuntu. Check the product version in <strong>Help → About OpenDAW</strong>.</p>
+<p><a href="README.html">Previous</a> · <a href="README.html">Contents</a> · <a href="02-getting-started.html">Next</a> · <a href="../DE/01-installation.html">Deutsch</a></p>
+
+<p><a href="../../../../guides/en-update.html">Windows update and rollback</a></p></main></body></html>

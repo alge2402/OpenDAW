@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>08 Mixer und Automation</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="08-mixer-und-automation">08 Mixer und Automation</h1>
+<p><a href="07-instrumente-und-plugins.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="09-audioaufnahme.html">Weiter</a> · <a href="../EN/08-mixer-and-automation.html">English</a></p>
+<h2 id="mischen-und-routen">Mischen und routen</h2>
+<p><img alt="Mixer mit Submix und Master" src="../assets/mixer.png"/></p>
+<table>
+<thead>
+<tr>
+<th>Regler</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lautstärke</td>
+<td>Ändert den Kanalpegel. Ein Doppelklick auf den Mixer-Fader setzt ihn auf 0 dB. Den Zahlenwert kannst du im Mixer eingeben.</td>
+</tr>
+<tr>
+<td>Panorama</td>
+<td>Links bis rechts, Mittelstellung 0. Ein Doppelklick zentriert den Regler.</td>
+</tr>
+<tr>
+<td>Mute und Solo</td>
+<td><strong>M</strong> schaltet den Kanal stumm. <strong>S</strong> hebt ihn für die Solo-Wiedergabe hervor. Achte beim Abhören und Export auf aktive Solo- und Mute-Zustände.</td>
+</tr>
+<tr>
+<td>Submix</td>
+<td>Zugewiesene Kanäle summieren sich im Gruppenkanal. Dessen Fader und Inserts wirken auf die Gruppe. Der Master verarbeitet die Summe.</td>
+</tr>
+<tr>
+<td>Pegel</td>
+<td>Peak zeigt Spitzen, RMS beschreibt einen mittleren Pegel. Die Anzeige im Mixer liegt hinter dem Fader.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="automation-zeichnen-und-schreiben">Automation zeichnen und schreiben</h2>
+<ol>
+<li>Wähle einen Kanal und <strong>Ansicht → Spurautomation bearbeiten</strong>. Wähle <strong>Volume</strong>, Panorama, <strong>Mute</strong> oder eine angebotene Plugin-Automationsspur.</li>
+<li>Doppelklicke in die gewünschte Spur, um einen Punkt anzulegen. Ziehe ihn auf Zeit und Wert. Wähle ein Segment für die angebotene Kurvenform. Mute ist ein diskreter Schaltwert.</li>
+<li>Aktiviere die Kurve und setze den Kanal auf <strong>Read</strong>. Die Kurve steuert den Parameter beim Abspielen. <strong>Off</strong> verwendet die Basiswerte. Sichtbarkeit und Kurvenaktivierung sind getrennte Einstellungen.</li>
+<li>Wähle <strong>Write</strong> und starte den Transport. Bewege einen unterstützten Regler bewusst. Beende die Bewegung und kontrolliere die geschriebenen Punkte. Schalte auf <strong>Read</strong>, wenn du die Kurve abspielen willst. Solo ist kein schreibbarer Automationsparameter.</li>
+</ol>
+<p><img alt="Automationskurve aus dem QA-Test" src="../assets/automation.png"/></p>
+<h2 id="cluster-fader">Cluster-Fader</h2>
+<p>Auf dem Master bearbeitet der Fader der Cluster-Spur den Signalweg des gekoppelten Rückkanals. Der Worker mischt seine eigenen Spuren in den zugeordneten Bus. Die Regler der einzelnen Worker-Spuren erreichst du im autorisierten Host-Kontext. Prüfe vor dem Editieren, ob du den Master-Rückkanal oder den Worker-Mixer siehst. Der <a href="11-cluster.html">Cluster-Ablauf</a> erklärt Live- und Render-Betrieb.</p>
+<p><a href="07-instrumente-und-plugins.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="09-audioaufnahme.html">Weiter</a> · <a href="../EN/08-mixer-and-automation.html">English</a></p>
+
+</main></body></html>

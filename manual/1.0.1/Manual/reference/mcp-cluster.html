@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cluster und Hosts / Cluster and hosts</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="cluster-und-hosts-cluster-and-hosts">Cluster und Hosts / Cluster and hosts</h1>
+<p><a href="README.html">Werkzeugreferenz / Tool reference</a> · <a href="tools.json">JSON-Schemas</a></p>
+<h2 id="werkzeuge-tools">Werkzeuge / Tools</h2>
+<ul>
+<li><a href="#cancel_cluster_job"><code>cancel_cluster_job</code></a></li>
+<li><a href="#cluster_assign_host"><code>cluster_assign_host</code></a></li>
+<li><a href="#cluster_get_audio_status"><code>cluster_get_audio_status</code></a></li>
+<li><a href="#cluster_get_connections"><code>cluster_get_connections</code></a></li>
+<li><a href="#cluster_get_gateway_status"><code>cluster_get_gateway_status</code></a></li>
+<li><a href="#cluster_get_host_status"><code>cluster_get_host_status</code></a></li>
+<li><a href="#cluster_get_operation"><code>cluster_get_operation</code></a></li>
+<li><a href="#cluster_get_sync_status"><code>cluster_get_sync_status</code></a></li>
+<li><a href="#cluster_get_transfer_progress"><code>cluster_get_transfer_progress</code></a></li>
+<li><a href="#cluster_list_bindings"><code>cluster_list_bindings</code></a></li>
+<li><a href="#cluster_list_hosts"><code>cluster_list_hosts</code></a></li>
+<li><a href="#cluster_list_tracks"><code>cluster_list_tracks</code></a></li>
+<li><a href="#cluster_request_binding"><code>cluster_request_binding</code></a></li>
+<li><a href="#cluster_select_host"><code>cluster_select_host</code></a></li>
+<li><a href="#cluster_set_playback"><code>cluster_set_playback</code></a></li>
+<li><a href="#get_cluster_job"><code>get_cluster_job</code></a></li>
+<li><a href="#get_cluster_job_result"><code>get_cluster_job_result</code></a></li>
+<li><a href="#get_cluster_worker_capabilities"><code>get_cluster_worker_capabilities</code></a></li>
+<li><a href="#list_cluster_jobs"><code>list_cluster_jobs</code></a></li>
+<li><a href="#retry_cluster_job_locally"><code>retry_cluster_job_locally</code></a></li>
+<li><a href="#submit_cluster_analysis"><code>submit_cluster_analysis</code></a></li>
+<li><a href="#submit_cluster_render"><code>submit_cluster_render</code></a></li>
+</ul>
+<h3 id="cancel_cluster_job">cancel_cluster_job</h3>
+<p>Cancel this client's offline job and its isolated computation; late results are rejected.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>job_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cluster_assign_host">cluster_assign_host</h3>
+<p>Assign an unbound controller cluster track to an explicit paired online worker, then request the existing binding workflow. A pending offer is not an accepted binding. Never changes a live binding or migrates content implicitly.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>worker_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cluster_get_audio_status">cluster_get_audio_status</h3>
+<p>Read authenticated cluster state. Stable node IDs; no pairing, trust or permission changes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="cluster_get_connections">cluster_get_connections</h3>
+<p>Read authenticated cluster state. Stable node IDs; no pairing, trust or permission changes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="cluster_get_gateway_status">cluster_get_gateway_status</h3>
+<p>Read the central MCP entry, authenticated peers, locally saved rights and known actual worker authorization state. Unknown remote rights remain unknown until an owner view is ready. No private keys, permission changes or capability tokens.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="cluster_get_host_status">cluster_get_host_status</h3>
+<p>Read one exact local or paired host identity and current connection state.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cluster_get_operation">cluster_get_operation</h3>
+<p>Poll this client's C3.9 host edit, resource, editor or coordinated song operation. Pending is never completed success.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>operation_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cluster_get_sync_status">cluster_get_sync_status</h3>
+<p>Read authenticated cluster state. Stable node IDs; no pairing, trust or permission changes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="cluster_get_transfer_progress">cluster_get_transfer_progress</h3>
+<p>Read authenticated cluster state. Stable node IDs; no pairing, trust or permission changes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="cluster_list_bindings">cluster_list_bindings</h3>
+<p>Read authenticated cluster state. Stable node IDs; no pairing, trust or permission changes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="cluster_list_hosts">cluster_list_hosts</h3>
+<p>Read authenticated cluster state. Stable node IDs; no pairing, trust or permission changes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="cluster_list_tracks">cluster_list_tracks</h3>
+<p>Read bounded host-owned track catalog with revision, generation and song ID. Use refresh once then poll without refresh until busy is false.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>refresh</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cluster_request_binding">cluster_request_binding</h3>
+<p>Request the existing GUI master-track binding, or accept the supplied current offer. Existing host authorization applies.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offer_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>offer_generation</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cluster_select_host">cluster_select_host</h3>
+<p>Select the same remote editing replica as the GUI. Use the exact local ID to return Home. No implicit local fallback.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cluster_set_playback">cluster_set_playback</h3>
+<p>Set a controller cluster track's existing live/render/off mode. Render remains asynchronous; read sync/render status, never assume cached audio is ready.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>mode</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get_cluster_job">get_cluster_job</h3>
+<p>Read one job owned by this client and permission epoch.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>job_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get_cluster_job_result">get_cluster_job_result</h3>
+<p>Read a completed independently validated result description/metrics for this client; no arbitrary worker path is accepted.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>job_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get_cluster_worker_capabilities">get_cluster_worker_capabilities</h3>
+<p>Read authenticated paired offline worker capabilities, slots and budgets; never grants trust.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="list_cluster_jobs">list_cluster_jobs</h3>
+<p>Read bounded offline C2 job status pages; no trust or network configuration changes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="retry_cluster_job_locally">retry_cluster_job_locally</h3>
+<p>Retry a failed/cancelled/lost job locally with a fresh ID and staging destination, preserving existing exports.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=true</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>job_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="submit_cluster_analysis">submit_cluster_analysis</h3>
+<p>Analyze one approved local audio file with the existing analyzer. execution: local, auto or worker; worker requires worker_id. Auto may fall back locally. No project edits or output overwrite.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=true</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>execution</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>worker_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>pitch</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>timeout_seconds</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>priority</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="submit_cluster_render">submit_cluster_render</h3>
+<p>Render an approved saved .opendaw snapshot with all approved SoundFont/sample dependencies. Explicit WAV/FLAC, pcm16/pcm24/float32, rate, channels, range and tail. Unsupported plugins/shared FX reject distribution. Result stays in private staging.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=true</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>execution</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>worker_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>format</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>encoding</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>sample_rate</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channels</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>region</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>tail_seconds</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>timeout_seconds</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>priority</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+
+</main></body></html>

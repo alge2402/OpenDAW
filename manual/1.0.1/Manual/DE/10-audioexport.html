@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>10 Audioexport</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="10-audioexport">10 Audioexport</h1>
+<p><a href="09-audioaufnahme.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="11-cluster.html">Weiter</a> · <a href="../EN/10-audio-export.html">English</a></p>
+<h2 id="mastermix-oder-stems-exportieren">Mastermix oder Stems exportieren</h2>
+<p><img alt="QA-Dialog für den Audioexport" src="../assets/audio-export-de.png"/></p>
+<ol>
+<li>Beende Aufnahmen und öffne <strong>Datei → Audio exportieren</strong>.</li>
+<li>Wähle <strong>Gesamter Song</strong> oder <strong>Zwischen IN und OUT</strong>. Prüfe für einen Bereich vorher die Transportgrenzen. Die <strong>Loop</strong>-Schaltfläche steuert die Wiedergabe. Die Bereichsauswahl im Exportdialog steuert die Datei.</li>
+<li>Wähle <strong>Mastermix</strong> für eine Summendatei oder <strong>Einzelspuren (Stems)</strong>. Bei Stems kannst du die Spuren auswählen und die Bearbeitung einstellen. Prüfe Mute/Solo und gruppierte Spuren vor dem Start.</li>
+<li>Wähle Format, Rate, Kanalzahl und PCM-Bittiefe beziehungsweise MP3-Qualität. Setze den <strong>zusätzlichen Effekt-Nachlauf</strong> zwischen 0 und 60 s. Er verlängert das ausgegebene Audio nach dem gewählten Bereich, damit beispielsweise ein Hall ausklingen kann.</li>
+<li>Wenn ein VST3-Plugin mehr Verarbeitungszeit braucht, aktiviere <strong>Echtzeitnah rendern (Plugin-Kompatibilität)</strong>. Die Option bremst die Offline-Berechnung. Klicke <strong>Audio exportieren...</strong>. Wähle für den Mastermix einen Dateinamen und für Stems einen neuen Zielordner. Warte auf den Abschluss und öffne die erzeugte Datei oder die einzelnen Stems.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Rate</th>
+<th>Kodierung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WAV</td>
+<td>44,1 / 48 / 96 kHz</td>
+<td>16- oder 24-Bit PCM mit TPDF-Dither oder 32-Bit Float</td>
+</tr>
+<tr>
+<td>FLAC</td>
+<td>44,1 / 48 / 96 kHz</td>
+<td>16- oder 24-Bit PCM mit TPDF-Dither. Kompression im Dialog einstellbar.</td>
+</tr>
+<tr>
+<td>MP3, wenn der LAME-Encoder verfügbar ist</td>
+<td>44,1 / 48 kHz</td>
+<td>CBR 128/192/256/320 kbit/s oder VBR Q0–Q9. Nur Stereo.</td>
+</tr>
+</tbody>
+</table>
+<p>WAV und FLAC lassen sich in Mono oder Stereo exportieren. Bei Stems stehen je nach Auswahl unbearbeitete Spuren, Spurbearbeitung oder Spur- und Masterbearbeitung pro Stem zur Verfügung. Masterbearbeitung pro Stem kann bei nichtlinearen Effekten abweichen, wenn du Stems später wieder summierst. WAV unterstützt Song-Informationen im RIFF-INFO-Block. FLAC und MP3 unterstützen Song-Informationen und ein Cover. Wähle einen freien Zielnamen oder Ordner, um den Export zu starten.</p>
+<h2 id="cluster-und-offline-export">Cluster und Offline-Export</h2>
+<p><strong>Live</strong> liefert PCM vom Worker für die Wiedergabe. Für den Cluster-Export stelle die betreffende Cluster-Spur auf <strong>Rendern</strong>, starte dort <strong>Rendern</strong> und warte auf einen aktuellen Render. Neuere Änderungen können den Render veralten lassen. Rendere ihn dann erneut. Wähle danach die Summen- oder Stem-Ausgabe auf dem Master. Ein Render des Worker-Busses ist der Eingang für den abschließenden Audioexport. Siehe <a href="11-cluster.html">Cluster-Workflow</a>.</p>
+<p><a href="09-audioaufnahme.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="11-cluster.html">Weiter</a> · <a href="../EN/10-audio-export.html">English</a></p>
+
+</main></body></html>

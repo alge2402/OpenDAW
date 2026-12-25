@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OpenDAW 1.0.1 Quickstart</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="opendaw-101-quickstart">OpenDAW 1.0.1 Quickstart</h1>
+<p><a href="README.html">Manual</a> · <a href="../DE/quickstart.html">Deutsch</a></p>
+<h2 id="1-install-and-start">1. Install and start</h2>
+<p>Run the Windows NSIS setup and choose an installation directory. On Ubuntu, install the local DEB with <code>sudo apt install ./OpenDAW-1.0.1-Linux-x86_64.deb</code>. Extract a portable edition completely and run the included launcher. <strong>Help → User Manual</strong> opens the local HTML manual.</p>
+<h2 id="2-prepare-audio-and-a-project">2. Prepare audio and a project</h2>
+<ol>
+<li>Under <strong>Options → Audio Devices</strong>, select the backend, output, a supported sample rate, and the buffer. Check the device and mixer meters. Audible playback on Ubuntu requires an available output device.</li>
+<li>Create a test project through <strong>File → New Song</strong>, or open a copy of an existing project. To use an existing audio file, add an audio track and import it. For MIDI, add a clip and open its Piano Roll.</li>
+<li>Choose an available instrument for the MIDI track. Select the bank and program for a SoundFont. Install and scan external VST3 plugins on the host that runs them.</li>
+<li>Start and stop transport, then save the project. Test automatic stop at the OUT marker from IN. If Loop is enabled, first check the selected loop and marker settings.</li>
+</ol>
+<p><img alt="Arranger with MIDI clips" src="../assets/arranger.png"/></p>
+<h2 id="3-export-and-connect">3. Export and connect</h2>
+<p>Select your WAV format and export range for a stereo mix. In a cluster project, render the cluster tracks first and check that their renders are current and complete. <a href="10-audio-export.html">Audio export</a> · <a href="11-cluster.html">Windows-Linux cluster</a></p>
+<p>To connect OpenCode, enable the local AI/MCP bridge and use the bundled STDIO server. Reload the local OpenCode configuration and check <strong>/mcps</strong> or <code>opencode mcp list</code>. Start with <code>get_application_info</code>. Write requests require local authorization. <a href="12-mcp-and-opencode.html">MCP and OpenCode</a> · <a href="19-dsp.html">Multicore DSP</a></p>
+
+</main></body></html>

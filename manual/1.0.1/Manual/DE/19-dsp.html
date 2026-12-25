@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>19 Multicore-DSP und Leistungsmonitor</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="19-multicore-dsp-und-leistungsmonitor">19 Multicore-DSP und Leistungsmonitor</h1>
+<p><a href="README.html">Inhaltsverzeichnis</a> · <a href="../EN/19-dsp.html">English</a></p>
+<p>Öffne <strong>Ansicht → DSP-Leistungsmonitor</strong> oder klick auf die DSP-Anzeige im Hauptfenster. Vergleiche den gewünschten Modus mit dem angewendeten Modus und der effektiven Worker-Zahl. Das Echtzeitgerät und der unabhängige Offline-Export können verschiedene Einstellungen verwenden.</p>
+<table>
+<thead>
+<tr>
+<th>Modus</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SERIAL</code></td>
+<td>Verarbeitet den Rendergraphen ohne parallele DSP-Worker. Geeignet als Diagnosevergleich.</td>
+</tr>
+<tr>
+<td><code>AUTO</code></td>
+<td>OpenDAW bestimmt die Worker-Zahl aus der Prozesssicht auf CPU und Graph.</td>
+</tr>
+<tr>
+<td><code>MANUAL</code></td>
+<td>Die Worker-Zahl wird vorgegeben und an den jeweils verfügbaren Grenzen geprüft. Serielle Inserts desselben Busses behalten die Signalreihenfolge.</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Öffne die DSP-Einstellungen über den Monitor. Wähle Echtzeit oder Offline und prüfe die angebotene Worker-Grenze. Wende die Auswahl im Stillstand an, wenn ein Wechsel während der Wiedergabe zurückgestellt wird.</li>
+<li>Beobachte bei einer Projektkopie die Fristverletzungen, die Gerätecallback-Zeit, den Schutzstatus und verworfene Frames. Erhöhe den Audiopuffer bei Zeitproblemen schrittweise und prüfe erneut. Die angezeigte Worker-Zahl kann nach einer Schutzreaktion sinken.</li>
+<li>Vergleiche mit <code>SERIAL</code>, einem anderen Puffer oder einer kontrollierten isolierten Plugin-Konfiguration. Der Offline-Export kann trotz Echtzeitproblemen erfolgreich sein. Eine längere Einzelkette gewinnt durch mehr Worker wenig, weil die Inserts aufeinander aufbauen.</li>
+</ol>
+<p>In der Ubuntu-QA-VM mit acht sichtbaren logischen CPUs meldete die Anwendung maximal sechs Echtzeit- und sieben Offline-Worker. Das ist eine Messung dieser VM. Auf AtomMan verwarf die native Testkonfiguration mit 64 Submix-Inserts bei 48 kHz, 2.048 Frames und MANUAL 4 insgesamt 1.024 Frames und meldete zwei Worker-Fristverletzungen. Diese Last ist ungeeignet für eine verlässliche Echtzeitfreigabe. Der isolierte 65-Sekunden-Vergleich meldete keine Fristverletzungen. <a href="20-validation.html">Abnahme und Einschränkungen</a></p>
+<p>Die <a href="../reference/mcp-dsp.html">13 DSP-Werkzeuge</a> liefern Topologie, Einstellungen, Moduswechsel, Worker-Zustand, Leistung und Diagnose. Änderungen benötigen lokale Freigabe und die aktuelle DSP-Einstellungsrevision.</p>
+
+</main></body></html>

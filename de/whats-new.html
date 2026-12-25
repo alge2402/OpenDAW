@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b121a">
+  <meta name="color-scheme" content="dark">
+  <title>Was ist neu in OpenDAW 1.0.1? | OpenDAW 1.0.1 Final</title>
+  <meta name="description" content="Änderungen von 1.0.0 zu 1.0.1 mit technischen Abnahmeergebnissen.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Was ist neu in OpenDAW 1.0.1? | OpenDAW 1.0.1 Final">
+  <meta property="og:description" content="Änderungen von 1.0.0 zu 1.0.1 mit technischen Abnahmeergebnissen.">
+  <meta property="og:url" content="https://alge2402.github.io/OpenDAW/de/whats-new.html">
+  <meta property="og:image" content="https://alge2402.github.io/OpenDAW/assets/arranger.webp">
+  <meta property="og:image:alt" content="OpenDAW Arranger">
+  <meta property="og:locale" content="de_DE">
+  <link rel="canonical" href="https://alge2402.github.io/OpenDAW/de/whats-new.html">
+  <link rel="alternate" hreflang="en" href="https://alge2402.github.io/OpenDAW/whats-new.html">
+  <link rel="icon" href="../assets/opendaw.ico">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="site-header">
+    <div class="wrap header-inner"><a class="brand" href="index.html"><img src="../assets/opendaw.ico" width="36" height="36" alt="">OpenDAW</a><a class="language" href="../whats-new.html" lang="en" hreflang="en">English</a></div>
+    <nav class="wrap site-nav" aria-label="Hauptnavigation">
+      <a href="index.html">Startseite</a>
+      <a href="features.html">Funktionen</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="whats-new.html" aria-current="page">Neu in 1.0.1</a>
+      <a href="manual.html">Handbuch</a>
+      <a href="documentation.html">Dokumentation</a>
+      <a href="mcp.html">MCP und OpenCode</a>
+      <a href="cluster.html">Cluster</a>
+      <a href="system-requirements.html">Systemvoraussetzungen</a>
+      <a href="changelog.html">Versionshistorie</a>
+      <a href="https://github.com/alge2402/OpenDAW">GitHub</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"><div class="wrap page"><header class="page-heading"><h1>Was ist neu in OpenDAW 1.0.1?</h1></header><div class="tile-grid"><section class="panel"><h2>Audio-Engine und Performance</h2><p>Lokale DSP-Worker können unabhängige Spuren und geeignete Submix-Busse parallel berechnen. Abhängigkeiten, Plugin-Zugriffe und Bus-Summation folgen einer festen Reihenfolge. Die Callback-Last hängt von Gerät, Puffer und Routing ab.</p></section><section class="panel"><h2>Multicore-DSP</h2><p>SERIAL, AUTO oder MANUAL getrennt für Wiedergabe und Export wählen. Einstellungsdialog und Leistungsmonitor zeigen Worker-Nutzung und Laufzeiten. MCP bietet 13 DSP-Werkzeuge.</p></section><section class="panel"><h2>Cluster</h2><p>Abgleich zwischen Master und Worker, Wiederherstellung und Wiederverbindung wurden weiterentwickelt. Der ursprüngliche Kandidat bestand im physischen Windows-/Ubuntu-Cluster 20/20 Anwenderprüfungen. Vor dem Master-WAV-Export die Cluster-Spuren rendern.</p></section><section class="panel"><h2>VST3-Kompatibilität</h2><p>Scanner-Timeouts, Prozessbereinigung, Zustandswiederherstellung und lokale Pfadauflösung wurden verbessert. Geeignete Slots können isoliert verarbeitet werden. Die Kompatibilität hängt von VST3-Klasse, Version und Betriebssystem ab.</p></section><section class="panel"><h2>MIDI und Transport</h2><p>Lineare Wiedergabe kann automatisch am OUT-Marker stoppen. Die Stoppbehandlung räumt gehaltene MIDI-Noten und Plugin-Töne auf und berücksichtigt Loop- und Projektwechsel.</p></section><section class="panel"><h2>Sampler und SoundFonts</h2><p>Indizierte Sample-Bibliotheken durchsuchen und analysieren. Der Sampler bietet Zonen, Mapping und Presets. Der vorhandene SoundFont-Editor erhält Mehrfachimport, fortlaufende Drum-Zuordnung und MIDI-Vorschau über MCP.</p></section><section class="panel"><h2>MCP und KI-Steuerung</h2><p>461 registrierte Werkzeuge decken Projekte, Transport, Cluster, Sampler, SoundFonts, Sample-Suche und DSP ab. Die OpenCode-CLI wurde unter Windows und Ubuntu geprüft. Vier ältere Werkzeuge melden not_supported.</p></section><section class="panel"><h2>Projektverwaltung</h2><p>Projektformat 35 ergänzt die optionale VST3-Versionsidentität. OpenDAW 1.0.1 liest die Formate 1–35. Projektwechsel und das Speichern von Kopien behandeln Fehler und Abbrüche gezielter.</p></section><section class="panel"><h2>Installation</h2><p>Für beide Plattformen stehen Erstinstallation, Update und Portable bereit. Windows-Setup und -Update verwenden NSIS. Ubuntu verwendet dieselben DEB-Inhalte für Erstinstallation und Update.</p></section><section class="panel"><h2>Dokumentation</h2><p>Deutsche und englische HTML- und Markdown-Handbücher, Schnellstarts und vollständige MCP-Referenzen ergänzen die sechs PDF-Dateien.</p></section></div><section class="panel"><h2>Abnahme und bekannte Einschränkungen</h2><p>Historische Abnahme des ursprünglichen Kandidaten: sechs erfolgreiche Build-Konfigurationen (MSVC, GCC und Clang, jeweils Debug und Release). Bestätigte Regressionen nach Wiederholung: Windows Release 1.831/1.839, Windows Debug 1.833/1.839 und Ubuntu GCC Release 1.690/1.696. Die physische Cluster-Anwenderabnahme bestand 20/20 Schritte. Installation, Updates und Rollback wurden in getrennten Testumgebungen geprüft.</p><p>Hohe native Submix- und Insert-Last kann Worker- und Callback-Fristen überschreiten. Offene Regressionen und die Abdeckung von Desktop-MCP, bidirektionalem VM-Cluster, Audio, Treibern und Drittanbieter-Plugins sind im Handbuch eingegrenzt. Installationspakete sind unsigniert. Für den Cluster-WAV-Export zuerst die Cluster-Spuren rendern.</p><p><a href="../manual/1.0.1/Manual/DE/20-validation.html">Abnahme und Einschränkungen im Handbuch</a></p><p><a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.1/OpenDAW-1.0.0-zu-1.0.1-Aenderungsbericht.md">Vollständiger technischer Änderungsbericht</a> · <a href="changelog.html">Versionshistorie</a></p></section></div></main>
+  <footer class="wrap site-footer"><strong>OpenDAW</strong> <a href="https://github.com/alge2402/OpenDAW/blob/main/LICENSE">GNU AGPLv3</a> <a href="https://github.com/alge2402/OpenDAW/issues">Fehler melden</a> <a href="changelog.html">Versionshistorie</a></footer>
+</body>
+</html>

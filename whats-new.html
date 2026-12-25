@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b121a">
+  <meta name="color-scheme" content="dark">
+  <title>What’s new in OpenDAW 1.0.1? | OpenDAW 1.0.1 Final</title>
+  <meta name="description" content="Changes from 1.0.0 to 1.0.1 with technical validation results.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="What’s new in OpenDAW 1.0.1? | OpenDAW 1.0.1 Final">
+  <meta property="og:description" content="Changes from 1.0.0 to 1.0.1 with technical validation results.">
+  <meta property="og:url" content="https://alge2402.github.io/OpenDAW/whats-new.html">
+  <meta property="og:image" content="https://alge2402.github.io/OpenDAW/assets/arranger.webp">
+  <meta property="og:image:alt" content="OpenDAW arranger">
+  <meta property="og:locale" content="en_US">
+  <link rel="canonical" href="https://alge2402.github.io/OpenDAW/whats-new.html">
+  <link rel="alternate" hreflang="de" href="https://alge2402.github.io/OpenDAW/de/whats-new.html">
+  <link rel="icon" href="assets/opendaw.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner"><a class="brand" href="index.html"><img src="assets/opendaw.ico" width="36" height="36" alt="">OpenDAW</a><a class="language" href="de/whats-new.html" lang="de" hreflang="de">Deutsch</a></div>
+    <nav class="wrap site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="whats-new.html" aria-current="page">What’s new</a>
+      <a href="manual.html">Manual</a>
+      <a href="documentation.html">Documentation</a>
+      <a href="mcp.html">MCP and OpenCode</a>
+      <a href="cluster.html">Cluster</a>
+      <a href="system-requirements.html">System requirements</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="https://github.com/alge2402/OpenDAW">GitHub</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"><div class="wrap page"><header class="page-heading"><h1>What’s new in OpenDAW 1.0.1?</h1></header><div class="tile-grid"><section class="panel"><h2>Audio engine and performance</h2><p>Local DSP workers can process independent tracks and eligible submixes in parallel. Dependencies, plugin access and bus summation remain ordered. Callback load depends on the device, buffer and routing.</p></section><section class="panel"><h2>Multicore DSP</h2><p>Select SERIAL, AUTO or MANUAL for playback and export. Use the settings dialogue and performance monitor to inspect worker use and timing. MCP exposes 13 DSP tools.</p></section><section class="panel"><h2>Cluster</h2><p>Master and worker synchronization, recovery and reconnection were refined. The original candidate passed 20/20 user checks on a physical Windows/Ubuntu cluster. Render cluster tracks before exporting the master WAV.</p></section><section class="panel"><h2>VST3 compatibility</h2><p>Scanner timeout handling, lifecycle cleanup, state restoration and local plugin path resolution were improved. Eligible slots can use isolated processing. Compatibility depends on the installed VST3 class, version and operating system.</p></section><section class="panel"><h2>MIDI and transport</h2><p>Linear playback can stop automatically at the OUT marker. Stop handling cleans up held MIDI notes and plugin tones and coordinates loop and project transitions.</p></section><section class="panel"><h2>Sampler and SoundFonts</h2><p>Search, browse and analyze indexed sample libraries. Sampler controls cover zones, mapping and presets. The existing SoundFont editor adds batch import, sequential drum assignment and MIDI preview through MCP.</p></section><section class="panel"><h2>MCP and AI control</h2><p>461 registered tools cover project operations, transport, cluster, sampler, SoundFonts, sample search and DSP. OpenCode CLI was verified on Windows and Ubuntu. Four legacy tool entries report not_supported.</p></section><section class="panel"><h2>Project management</h2><p>Project format 35 adds optional VST3 version identity. OpenDAW 1.0.1 reads formats 1–35. Project switching and saving copies have more explicit failure and cancellation handling.</p></section><section class="panel"><h2>Installation</h2><p>Choose full installation, update or portable for each supported platform. Windows setup and update use NSIS. Ubuntu uses one DEB payload for both installation and update.</p></section><section class="panel"><h2>Documentation</h2><p>German and English HTML and Markdown manuals, quickstarts and complete MCP references accompany six PDF files.</p></section></div><section class="panel"><h2>Validation and known limits</h2><p>Historical validation of the original candidate: six successful builds (MSVC, GCC and Clang in Debug and Release). Confirmed regressions after retesting: Windows Release 1,831/1,839, Windows Debug 1,833/1,839 and Ubuntu GCC Release 1,690/1,696. Physical cluster acceptance passed 20/20 steps. Install, update and rollback were verified in isolated test environments.</p><p>Large native submix and insert configurations can miss worker and callback deadlines. The manual describes remaining regressions and coverage for desktop MCP, bidirectional VM clusters, audio, drivers and third-party plugins. Installers are unsigned. Render cluster tracks before WAV export.</p><p><a href="manual/1.0.1/Manual/EN/20-validation.html">Manual validation and limitations</a></p><p><a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.1/OpenDAW-1.0.0-to-1.0.1-Change-Report.md">Full technical change report</a> · <a href="changelog.html">Changelog</a></p></section></div></main>
+  <footer class="wrap site-footer"><strong>OpenDAW</strong> <a href="https://github.com/alge2402/OpenDAW/blob/main/LICENSE">GNU AGPLv3</a> <a href="https://github.com/alge2402/OpenDAW/issues">Issues</a> <a href="changelog.html">Changelog</a></footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>08 Mixer and automation</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="08-mixer-and-automation">08 Mixer and automation</h1>
+<p><a href="07-instruments-and-plugins.html">Previous</a> · <a href="README.html">Contents</a> · <a href="09-audio-recording.html">Next</a> · <a href="../DE/08-mixer-und-automation.html">Deutsch</a></p>
+<h2 id="mixing-and-routing">Mixing and routing</h2>
+<p><img alt="Mixer with a submix and the master" src="../assets/mixer.png"/></p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Volume</td>
+<td>Changes the channel level. Double-click a mixer fader to reset it to 0 dB. You can enter the numeric value in the mixer.</td>
+</tr>
+<tr>
+<td>Pan</td>
+<td>Left to right, with 0 in the centre. Double-click to centre the control.</td>
+</tr>
+<tr>
+<td>Mute and solo</td>
+<td><strong>M</strong> mutes the channel. <strong>S</strong> selects it for solo playback. Check active solo and mute states when monitoring or exporting.</td>
+</tr>
+<tr>
+<td>Submix</td>
+<td>Assigned channels sum into the group channel. Its fader and inserts affect the group. The master processes the sum.</td>
+</tr>
+<tr>
+<td>Meters</td>
+<td>Peak shows the highest levels, and RMS describes an average level. Mixer meters are post-fader.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="drawing-and-writing-automation">Drawing and writing automation</h2>
+<ol>
+<li>Select a channel and choose <strong>View → Edit Track Automation</strong>. Choose <strong>Volume</strong>, Pan, <strong>Mute</strong>, or an available plugin automation lane.</li>
+<li>Double-click the lane to add a point. Drag it to adjust time and value. Select a segment to choose one of the available curve shapes. Mute is a discrete switch value.</li>
+<li>Enable the curve and set the channel to <strong>Read</strong>. Playback follows the curve. <strong>Off</strong> uses the base values. Lane visibility and curve activation are separate.</li>
+<li>Set <strong>Write</strong> and start the transport. Deliberately move a supported control. Finish the gesture and inspect the written points. Switch to <strong>Read</strong> to play the curve. Solo is not a writable automation parameter.</li>
+</ol>
+<p><img alt="Automation curve from OpenDAW 1.0.1 QA" src="../assets/automation.png"/></p>
+<h2 id="cluster-faders">Cluster faders</h2>
+<p>On the master, the cluster track fader changes the signal path of the linked return. The worker mixes its own tracks into the assigned bus. Individual worker controls are available in the authorized host context. Before editing, check whether you are looking at the master return or the worker mixer. The <a href="11-cluster.html">cluster workflow</a> describes Live and Render playback.</p>
+<p><a href="07-instruments-and-plugins.html">Previous</a> · <a href="README.html">Contents</a> · <a href="09-audio-recording.html">Next</a> · <a href="../DE/08-mixer-und-automation.html">Deutsch</a></p>
+
+</main></body></html>

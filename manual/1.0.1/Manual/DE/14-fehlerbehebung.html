@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>14 Fehlerbehebung</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="14-fehlerbehebung">14 Fehlerbehebung</h1>
+<p><a href="13-einstellungen.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="15-referenz.html">Weiter</a> · <a href="../EN/14-troubleshooting.html">English</a></p>
+<h2 id="probleme-mit-audio-midi-und-projekten">Probleme mit Audio, MIDI und Projekten</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Schritte zur Diagnose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kein Ton</td>
+<td>Prüfe <strong>Optionen → Audiogeräte...</strong>, laufende Engine, Backend, Ausgabekanäle und Aktionsstatus. Spiele den Clip ab und folge den Pegelanzeigen von der Spur über Submix bis zur Summe. Kontrolliere Mute und Solo.</td>
+</tr>
+<tr>
+<td>Instrument reagiert nicht</td>
+<td>Prüfe Zuweisung und MIDI-Kanal, MIDI-Zielspur, Diagnosemodus und die Eingangsaktivität. Bei VST3 prüfe den Scan und die Verfügbarkeit auf dem Host, der das Instrument ausführt.</td>
+</tr>
+<tr>
+<td>Andere Oktavnummer im Plugin</td>
+<td>Vergleiche die MIDI-Notennummer. Prüfe für klingende Abweichungen die Transposition an Spur und Instrument. Bei Keyswitches kontrolliere Kanal, Timing und Instrument-Mapping.</td>
+</tr>
+<tr>
+<td>Aufnahme bleibt leer</td>
+<td>Prüfe Arm, Eingangsquelle, Kanal, Pegel und Transport. <strong>Stop</strong> schreibt den Take fertig. Bei Audioaufnahme prüfe freien Speicher und den Medienpfad.</td>
+</tr>
+<tr>
+<td>Knackser oder stockender Ton</td>
+<td>Prüfe Sample-Rate, Puffer, Gerätewechsel und Aussetzer in <strong>Systemdiagnose...</strong>. Teste eine größere Puffergröße. Bei Bluetooth kann das Freisprechprofil Gerät und Qualität ändern.</td>
+</tr>
+<tr>
+<td>Projekt oder Plugin klingt anders nach dem Öffnen</td>
+<td>Prüfe Dateiverweise, verfügbare VST3-Version und SoundFont-Bank/Programm. Öffne eine Kopie in OpenDAW 1.0.1. Frühere Builds können neue Projektformate ablehnen.</td>
+</tr>
+<tr>
+<td>Export unvollständig oder stumm</td>
+<td>Prüfe IN/OUT gegen <strong>Gesamter Song</strong>, Nachlauf, Kanalzahl, Mute/Solo, ausgewählte Stems, Exportziel und freien Speicher. Bei Cluster-Spuren prüfe einen aktuellen Render. Bei fehlendem MP3-Encoder verwende WAV oder FLAC.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="09-audioaufnahme.html">Audioaufnahme</a> · <a href="06-midi-und-pianoroll.html">MIDI und Piano Roll</a> · <a href="07-instrumente-und-plugins.html">Instrumente und Plugins</a> · <a href="10-audioexport.html">Audioexport</a></p>
+<h2 id="cluster-und-mcp">Cluster und MCP</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Schritte zur Diagnose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Host offline oder TLS-Verbindung fehlgeschlagen</td>
+<td>Prüfe an beiden Enden physische LAN-Schnittstelle, Route, Port, Allowlist und eng begrenzte Betriebssystem-Regeln. Vergleiche den Fingerabdruck unabhängig.</td>
+</tr>
+<tr>
+<td>Host verbunden, aber Worker liefert keinen Ton</td>
+<td>Prüfe Kopplung, Synchronisierung, Worker-Bus, Instrument und <strong>Live</strong> auf dem Master. Warte nach <strong>Wiederverbinden</strong> auf einen vollständigen Zustand.</td>
+</tr>
+<tr>
+<td>OpenCode ist verbunden, aber die DAW antwortet nicht</td>
+<td>Prüfe aktive Bridge, denselben Benutzer, das IPC-Suffix und unter Linux <code>XDG_RUNTIME_DIR</code>. Bei HTTPS zuerst die Gateway-Verbindung testen, danach Cluster und Zielhost getrennt prüfen.</td>
+</tr>
+<tr>
+<td>HTTPS fehlgeschlagen</td>
+<td>Bei <strong>401</strong> vergleiche die Token-Bereitstellung für die Prozesse. Bei <strong>403</strong> prüfe Host-Header und Origin. Bei Zertifikatsfehlern prüfe Kette und SAN. Gib weder Token noch Schlüssel in Diagnoseausgaben aus.</td>
+</tr>
+<tr>
+<td>Änderungsauftrag verweigert</td>
+<td>Prüfe die richtige Sitzung, den Transportmodus, die DAW-Berechtigungsgruppe, Zielhost und die angezeigte Einzelgenehmigung. Bei veralteten Revisionen zuerst den aktuellen Zustand lesen.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="11-cluster.html">Cluster</a> · <a href="12-mcp-und-opencode.html">MCP und OpenCode</a></p>
+<h2 id="angaben-für-eine-reproduzierbare-fehlermeldung">Angaben für eine reproduzierbare Fehlermeldung</h2>
+<p>Öffne <strong>Hilfe → Über OpenDAW</strong> für die genaue Version und <strong>Hilfe → Systemdiagnose...</strong> für Audiogeräte und Engine-Status. Halte Betriebssystem, Paketformat, Backend, Sample-Rate, Puffer und kurze Reproduktionsschritte fest. Bei Clusterfehlern ergänze die Rollen, ob TLS und Kopplung erfolgreich sind, und den betroffenen Jobstatus. Teile für die Reproduktion nur ein bereinigtes Projekt, bereinigte Protokolle oder Bilder. Prüfe darin persönliche Pfade, geheime Daten und private Schlüssel.</p>
+<p><a href="13-einstellungen.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="15-referenz.html">Weiter</a> · <a href="../EN/14-troubleshooting.html">English</a></p>
+
+</main></body></html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>14 Troubleshooting</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="14-troubleshooting">14 Troubleshooting</h1>
+<p><a href="13-settings.html">Previous</a> · <a href="README.html">Contents</a> · <a href="15-reference.html">Next</a> · <a href="../DE/14-fehlerbehebung.html">Deutsch</a></p>
+<h2 id="audio-midi-and-project-problems">Audio, MIDI, and project problems</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Diagnostic steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No sound</td>
+<td>Check <strong>Options → Audio Devices…</strong>, the running engine, backend, output channels, and operation status. Play the clip and follow the meters from track through submix to master. Check mute and solo.</td>
+</tr>
+<tr>
+<td>Instrument does not respond</td>
+<td>Check the assignment, MIDI channel, target track, diagnostics mode, and input activity. For VST3, check the scan and availability on the host that runs the plugin.</td>
+</tr>
+<tr>
+<td>Different octave number in the plugin</td>
+<td>Compare the MIDI note number. For sounding differences, check track and instrument transposition. For keyswitches, check channel, timing, and the instrument mapping.</td>
+</tr>
+<tr>
+<td>Empty recording</td>
+<td>Check arm, input source, channel, meter, and transport. <strong>Stop</strong> finalizes the take. For audio, check free disk space and the media path.</td>
+</tr>
+<tr>
+<td>Clicks or interrupted audio</td>
+<td>Check sample rate, buffer, device changes, and dropouts in <strong>System Diagnostics…</strong>. Try a larger buffer. A Bluetooth hands-free profile can change the active device and sound quality.</td>
+</tr>
+<tr>
+<td>Project or plugin sounds different after reopening</td>
+<td>Check file references, the available VST3 version, and SoundFont bank/program. Open a copy in OpenDAW 1.0.1. Earlier builds may reject newer project formats.</td>
+</tr>
+<tr>
+<td>Export incomplete or silent</td>
+<td>Check IN/OUT versus <strong>Entire song</strong>, tail, channels, mute/solo, selected stems, destination, and free space. For cluster tracks, check for a current render. If MP3 encoding is unavailable, choose WAV or FLAC.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="09-audio-recording.html">Audio recording</a> · <a href="06-midi-and-piano-roll.html">MIDI and piano roll</a> · <a href="07-instruments-and-plugins.html">Instruments and plugins</a> · <a href="10-audio-export.html">Audio export</a></p>
+<h2 id="cluster-and-mcp">Cluster and MCP</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Diagnostic steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Host offline or TLS connection failed</td>
+<td>At both ends, check the physical LAN interface, route, port, allowlist, and narrowly scoped operating system rules. Verify the fingerprint independently.</td>
+</tr>
+<tr>
+<td>Host connected but worker audio is missing</td>
+<td>Check track linking, synchronization, the worker bus, the instrument, and <strong>Live</strong> on the master. After reconnecting, wait for the full state to return.</td>
+</tr>
+<tr>
+<td>OpenCode is connected but the DAW is unavailable</td>
+<td>Check that the bridge is active and both run as the same user. Check the IPC suffix and on Linux <code>XDG_RUNTIME_DIR</code>. With HTTPS, test the gateway connection first, then inspect the cluster and target host separately.</td>
+</tr>
+<tr>
+<td>HTTPS failed</td>
+<td>For <strong>401</strong>, verify how each process gets the token. For <strong>403</strong>, check the Host header and Origin. For TLS errors, check the certificate chain and SAN. Keep tokens and private keys out of diagnostics.</td>
+</tr>
+<tr>
+<td>Mutation denied</td>
+<td>Check the intended session, transport mode, DAW permission group, target host, and pending individual approval. If revision information is stale, read the current state first.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="11-cluster.html">Cluster</a> · <a href="12-mcp-and-opencode.html">MCP and OpenCode</a></p>
+<h2 id="what-to-include-in-a-reproducible-report">What to include in a reproducible report</h2>
+<p>Open <strong>Help → About OpenDAW</strong> for the exact build and <strong>Help → System Diagnostics…</strong> for device and engine state. Record the operating system, package format, backend, sample rate, buffer, and short reproduction steps. For cluster problems, include roles, TLS and linking status, and the relevant job state. Share only a sanitized sample project, logs, or images. Check them for personal paths, credentials, and private keys.</p>
+<p><a href="13-settings.html">Previous</a> · <a href="README.html">Contents</a> · <a href="15-reference.html">Next</a> · <a href="../DE/14-fehlerbehebung.html">Deutsch</a></p>
+
+</main></body></html>

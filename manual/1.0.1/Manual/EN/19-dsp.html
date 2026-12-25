@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>19 Multicore DSP and the performance monitor</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="19-multicore-dsp-and-the-performance-monitor">19 Multicore DSP and the performance monitor</h1>
+<p><a href="README.html">Contents</a> · <a href="../DE/19-dsp.html">Deutsch</a></p>
+<p>Open <strong>View → DSP Performance Monitor</strong> or click the DSP indicator in the main window. Compare the requested and applied mode with the effective worker count. Realtime playback and the independent offline renderer can use different settings.</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SERIAL</code></td>
+<td>Processes the graph without parallel DSP workers. Use it as a troubleshooting baseline.</td>
+</tr>
+<tr>
+<td><code>AUTO</code></td>
+<td>OpenDAW selects a worker count from the process-visible CPU topology and graph.</td>
+</tr>
+<tr>
+<td><code>MANUAL</code></td>
+<td>The requested worker count is checked against the current limits. Serial inserts on one bus retain their signal order.</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Open DSP settings from the monitor. Select realtime or offline processing and check the worker limit. Stop transport before applying a change if activation has been deferred during playback.</li>
+<li>On a project copy, watch deadline misses, device callback time, protection state, and dropped frames. Increase the device buffer gradually when audio cannot meet its deadline. Protection can reduce the effective worker count.</li>
+<li>Compare <code>SERIAL</code>, another buffer size, or a controlled isolated plugin configuration. Offline export can succeed when realtime playback misses deadlines. A long individual insert chain gains little from extra workers because each insert depends on the one before it.</li>
+</ol>
+<p>The Ubuntu QA VM exposed eight logical CPUs and reported a limit of six realtime and seven offline workers. On AtomMan, the native test with 64 submix inserts at 48 kHz, 2,048 frames, and MANUAL 4 dropped 1,024 frames and missed two worker deadlines. This workload has no realtime approval. The corresponding 65-second isolated run recorded no missed deadlines. <a href="20-validation.html">Validation and limitations</a></p>
+<p>The <a href="../reference/mcp-dsp.html">13 DSP tools</a> provide topology, settings, transitions, worker status, performance, and diagnostics. Changing settings requires local approval and the current DSP settings revision.</p>
+
+</main></body></html>

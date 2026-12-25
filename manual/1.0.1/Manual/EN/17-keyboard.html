@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>17 Keyboard Performance and Keyboard Arranger</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="17-keyboard-performance-and-keyboard-arranger">17 Keyboard Performance and Keyboard Arranger</h1>
+<p><a href="16-mcp-server.html">Previous</a> · <a href="README.html">Contents</a> · <a href="18-dj.html">Next</a> · <a href="../DE/17-keyboard.html">Deutsch</a></p>
+<p><strong>Keyboard Performance</strong> routes what you play to instrument zones. <strong>Keyboard Arranger</strong> adds automatic accompaniment that follows the chords it detects. Both are available from the <strong>Mode</strong> menu.</p>
+<h2 id="play-an-instrument-live">Play an instrument live</h2>
+<ol>
+<li>Open <strong>Mode → Keyboard Performance</strong> and select your keyboard’s MIDI input. If your controller offers several ports, choose the one that sends notes from the keys. Use the on-screen keyboard to play without hardware.</li>
+<li>Click <strong>+ Zone</strong>. Each zone controls its own MIDI track. You can set up to four zones.</li>
+<li>Select the zone and load an instrument through <strong>SoundFont / Presets</strong>, <strong>Sampler</strong>, or <strong>VST3</strong>. Check that the instrument is ready and play a note.</li>
+<li>Set the zone’s volume and pan. Each zone also has settings for note range, octave, semitone transposition, velocity response, and MIDI channels.</li>
+</ol>
+<h2 id="splits-and-layers">Splits and layers</h2>
+<table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Setting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bass on the left and piano on the right</td>
+<td>Add two zones. Select <strong>Learn Split</strong> and play the first note of the upper zone.</td>
+</tr>
+<tr>
+<td>Piano and strings on the same keys</td>
+<td>Give the zones overlapping note ranges. A key in the shared range triggers both instruments.</td>
+</tr>
+<tr>
+<td>Trigger a zone with a harder strike</td>
+<td>Raise the zone’s minimum velocity. Use the velocity curve to adjust its response.</td>
+</tr>
+</tbody>
+</table>
+<p>The ranges include both endpoints. OpenDAW checks the input range before applying transposition. <strong>Panic</strong> releases stuck live notes and sustain.</p>
+<h2 id="save-or-record-a-performance">Save or record a performance</h2>
+<p>Use <strong>Save</strong> in the performance panel to create a performance preset. It stores the zones and their instrument configuration. The preset references external SoundFonts and samples. To record onto an instrument track, select its zone and click <strong>Arm Zone</strong>. Then start MIDI recording from the transport. <a href="06-midi-and-piano-roll.html">MIDI and piano roll</a></p>
+<h2 id="play-with-automatic-accompaniment">Play with automatic accompaniment</h2>
+<ol>
+<li>Select <strong>Mode → Keyboard Arranger</strong> and load a style. Check the accompaniment instruments and track levels.</li>
+<li>Set the left-hand chord range. Play a C major triad in that range and check the detected chord. The right hand plays through the performance zones.</li>
+<li>Start the accompaniment directly or arm <strong>Sync Start</strong>. With <strong>Sync Start</strong>, the accompaniment begins when you play a new valid chord.</li>
+<li>Select <strong>Main A–D</strong>, <strong>Intro</strong>, <strong>Fill</strong>, <strong>Break</strong>, or <strong>Ending</strong>. Section changes take effect at musical boundaries. Accompaniment runs in 4/4 and follows the song tempo.</li>
+</ol>
+<h2 id="commit-accompaniment-to-midi-clips">Commit accompaniment to MIDI clips</h2>
+<p>Turn off the song loop. Click <strong>Record Performance</strong>, play your take, and select <strong>Stop Recording</strong>. Click <strong>Commit to MIDI Clips</strong> to write the take onto the corresponding DAW tracks. Switch to <strong>DAW</strong> to continue editing the clips. To record again, select <strong>Discard Take</strong> before committing.</p>
+<p><a href="16-mcp-server.html">Previous</a> · <a href="README.html">Contents</a> · <a href="18-dj.html">Next</a> · <a href="../DE/17-keyboard.html">Deutsch</a></p>
+
+</main></body></html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>05 Spuren und Clips</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="05-spuren-und-clips">05 Spuren und Clips</h1>
+<p><a href="04-projekte.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="06-midi-und-pianoroll.html">Weiter</a> · <a href="../EN/05-tracks-and-clips.html">English</a></p>
+<h2 id="spurtypen">Spurtypen</h2>
+<table>
+<thead>
+<tr>
+<th>Spur</th>
+<th>Aufgabe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MIDI</td>
+<td>Enthält MIDI-Clips mit Noten und Ereignissen. Die zugewiesene interne Klangquelle, der SoundFont, Sampler oder das VST3-Instrument erzeugt Audio.</td>
+</tr>
+<tr>
+<td>Audio</td>
+<td>Enthält importierte oder aufgenommene Audio-Clips. Die Clips referenzieren einen Bereich einer Audiodatei.</td>
+</tr>
+<tr>
+<td>Submix</td>
+<td>Sammelt zugewiesene Spuren und leitet das gemeinsame Signal über den Gruppenkanal zum Master. Nutze <strong>Spuren → Submix-Gruppe erstellen</strong> und die Zuordnung im Spurkopf.</td>
+</tr>
+<tr>
+<td>Cluster</td>
+<td>Repräsentiert auf dem Master einen Worker-Rückkanal oder dient als gekoppelter Bus. Host und Kopplung werden getrennt gewählt. <a href="11-cluster.html">Cluster</a></td>
+</tr>
+</tbody>
+</table>
+<p>Der Masterausgang ist ein eigener Mixerkanal für die Summenbearbeitung.</p>
+<h2 id="clips-bearbeiten">Clips bearbeiten</h2>
+<ol>
+<li>In einer leeren MIDI-Spur erzeugt ein Doppelklick einen MIDI-Clip von einem Takt an der angeklickten Rasterposition. <strong>Clips → MIDI-Clip erstellen</strong> setzt den Clip am sichtbaren Zeitachsenanfang.</li>
+<li>Für Audio wähle eine passende Audiospur und den Importbefehl im Menü <strong>Audio</strong> oder ziehe eine unterstützte Datei in eine passende Spur. WAV, RF64, FLAC, OGG/Vorbis, MP3 und AIFF-Familie sind im Dateiimport vorgesehen. Verwende <a href="09-audioaufnahme.html">Audioaufnahme</a> für eigene Takes.</li>
+<li>Ziehe am Clipkörper, um ihn zu verschieben. Verschiebe senkrecht nur auf kompatible Zielspuren. Beim Ziehen löst <strong>Alt</strong> die Rasterbindung. Ziehe an den Rändern, um den sichtbaren Ausschnitt zu kürzen oder zu erweitern. Ein linker Trim ändert den Startoffset im Quellmaterial.</li>
+<li>Verwende <strong>Strg-Klick</strong> für Mehrfachauswahl und <strong>Umschalt-Klick</strong> für einen Bereich. <strong>Strg+C</strong> mit <strong>Strg+V</strong> fügt am Playhead ein. <strong>Strg+D</strong> dupliziert, <strong>Entf</strong> löscht die Auswahl. Das Kontextmenü hilft bei überlappenden Clips.</li>
+<li>Für gemeinsam genutzte Pattern-Instanzen nutze die Verknüpfung im Menü <strong>Clips</strong>. Mit <strong>Unabhängig machen</strong> erhältst du eine separat bearbeitbare Instanz.</li>
+</ol>
+<h2 id="transport-tempo-und-wiederholung">Transport, Tempo und Wiederholung</h2>
+<p>Setze den Playhead im Lineal. Mit <strong>IN = Position</strong> und <strong>OUT = Position</strong> definierst du die Grenzen, mit <strong>Loop</strong> schaltest du die Wiederholung ein. <strong>Auswahl = Bereich</strong> übernimmt eine geeignete Clipauswahl. Der Start liegt vor dem Ende. Takt:Beat:Tick verwendet 960 PPQ. Das Basistempo ist von 20 bis 400 BPM einstellbar. Bei einer aktiven Tempo-Map zeigt der Transport das Tempo am Playhead und sperrt die Basistempo-Eingabe.</p>
+<p><a href="04-projekte.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="06-midi-und-pianoroll.html">Weiter</a> · <a href="../EN/05-tracks-and-clips.html">English</a></p>
+
+</main></body></html>

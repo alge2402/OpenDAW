@@ -1,0 +1,2042 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mixer und Automation / Mixer and automation</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="mixer-und-automation-mixer-and-automation">Mixer und Automation / Mixer and automation</h1>
+<p><a href="README.html">Werkzeugreferenz / Tool reference</a> · <a href="tools.json">JSON-Schemas</a></p>
+<h2 id="werkzeuge-tools">Werkzeuge / Tools</h2>
+<ul>
+<li><a href="#add_automation_point"><code>add_automation_point</code></a></li>
+<li><a href="#automation_delete_range"><code>automation_delete_range</code></a></li>
+<li><a href="#automation_put_points"><code>automation_put_points</code></a></li>
+<li><a href="#automation_remove_points"><code>automation_remove_points</code></a></li>
+<li><a href="#automation_set_lane"><code>automation_set_lane</code></a></li>
+<li><a href="#automation_update_points"><code>automation_update_points</code></a></li>
+<li><a href="#effect_reorder"><code>effect_reorder</code></a></li>
+<li><a href="#get_automation_curve_types"><code>get_automation_curve_types</code></a></li>
+<li><a href="#get_automation_segment"><code>get_automation_segment</code></a></li>
+<li><a href="#host_add_automation_point"><code>host_add_automation_point</code></a></li>
+<li><a href="#host_automation_delete_range"><code>host_automation_delete_range</code></a></li>
+<li><a href="#host_automation_put_points"><code>host_automation_put_points</code></a></li>
+<li><a href="#host_automation_remove_points"><code>host_automation_remove_points</code></a></li>
+<li><a href="#host_automation_set_lane"><code>host_automation_set_lane</code></a></li>
+<li><a href="#host_automation_update_points"><code>host_automation_update_points</code></a></li>
+<li><a href="#host_effect_reorder"><code>host_effect_reorder</code></a></li>
+<li><a href="#host_list_automation_points"><code>host_list_automation_points</code></a></li>
+<li><a href="#host_list_automation_targets"><code>host_list_automation_targets</code></a></li>
+<li><a href="#host_remove_automation_point"><code>host_remove_automation_point</code></a></li>
+<li><a href="#host_set_track_mute"><code>host_set_track_mute</code></a></li>
+<li><a href="#host_set_track_pan"><code>host_set_track_pan</code></a></li>
+<li><a href="#host_set_track_solo"><code>host_set_track_solo</code></a></li>
+<li><a href="#host_set_track_volume"><code>host_set_track_volume</code></a></li>
+<li><a href="#host_update_automation_point"><code>host_update_automation_point</code></a></li>
+<li><a href="#list_automation_points"><code>list_automation_points</code></a></li>
+<li><a href="#list_automation_segments"><code>list_automation_segments</code></a></li>
+<li><a href="#list_automation_targets"><code>list_automation_targets</code></a></li>
+<li><a href="#remove_automation_point"><code>remove_automation_point</code></a></li>
+<li><a href="#set_arranger_part_volume"><code>set_arranger_part_volume</code></a></li>
+<li><a href="#set_arranger_volume"><code>set_arranger_volume</code></a></li>
+<li><a href="#set_automation_points"><code>set_automation_points</code></a></li>
+<li><a href="#set_automation_segment_curve"><code>set_automation_segment_curve</code></a></li>
+<li><a href="#set_track_mute"><code>set_track_mute</code></a></li>
+<li><a href="#set_track_pan"><code>set_track_pan</code></a></li>
+<li><a href="#set_track_solo"><code>set_track_solo</code></a></li>
+<li><a href="#set_track_volume"><code>set_track_volume</code></a></li>
+<li><a href="#update_automation_point"><code>update_automation_point</code></a></li>
+</ul>
+<h3 id="add_automation_point">add_automation_point</h3>
+<p>Insert exactly one point; duplicate ticks fail. Default outgoing shape is Linear. Enables/shows the target lane by default. One Undo step.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>curve_type</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>visible</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="automation_delete_range">automation_delete_range</h3>
+<p>Remove the explicit inclusive automation range, preserving the existing model's curve semantics.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>first_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>last_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="automation_put_points">automation_put_points</h3>
+<p>Insert up to 128 native channel/master automation points with explicit curves atomically; duplicate ticks are rejected.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>points</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="automation_remove_points">automation_remove_points</h3>
+<p>Delete only the explicit existing channel/master automation point IDs, atomically; no implicit lane or range deletion.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>point_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="automation_set_lane">automation_set_lane</h3>
+<p>Set channel/master volume/pan/mute lane switches and Read/Write/Off mode through the existing mixer. Master channel is 0; unsupported master mute is rejected.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>visible</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>mode</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="automation_update_points">automation_update_points</h3>
+<p>Move/update channel or master automation points by stable ID, including curve and shape amount. One atomic Undo step.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>points</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="effect_reorder">effect_reorder</h3>
+<p>Reorder an existing FX insert on track or master channel 0. Preserve its plugin slot and native state.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>effect_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>index</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get_automation_curve_types">get_automation_curve_types</h3>
+<p>Six fixed standard interpolation shapes; curve_amount is reserved at 1. Mute and discrete plugin parameters use steps.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<p>Ohne Eingabeparameter. / No input parameters.</p>
+<h3 id="get_automation_segment">get_automation_segment</h3>
+<p>Read one segment by its left point ID. Last points have no outgoing segment.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>slot_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>parameter</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>first_point_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_add_automation_point">host_add_automation_point</h3>
+<p>Host-aware add_automation_point through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>curve_type</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>visible</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_automation_delete_range">host_automation_delete_range</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Remove the explicit inclusive automation range, preserving the existing model's curve semantics.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>first_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>last_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_automation_put_points">host_automation_put_points</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Insert up to 128 native channel/master automation points with explicit curves atomically; duplicate ticks are rejected.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>points</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_automation_remove_points">host_automation_remove_points</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Delete only the explicit existing channel/master automation point IDs, atomically; no implicit lane or range deletion.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>point_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_automation_set_lane">host_automation_set_lane</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Set channel/master volume/pan/mute lane switches and Read/Write/Off mode through the existing mixer. Master channel is 0; unsupported master mute is rejected.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>visible</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>mode</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_automation_update_points">host_automation_update_points</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Move/update channel or master automation points by stable ID, including curve and shape amount. One atomic Undo step.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>points</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_effect_reorder">host_effect_reorder</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Reorder an existing FX insert on track or master channel 0. Preserve its plugin slot and native state.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>effect_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>index</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_list_automation_points">host_list_automation_points</h3>
+<p>Host-aware list_automation_points through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>end_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_list_automation_targets">host_list_automation_targets</h3>
+<p>Host-aware list_automation_targets through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>target_type</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_remove_automation_point">host_remove_automation_point</h3>
+<p>Host-aware remove_automation_point through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>point_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_set_track_mute">host_set_track_mute</h3>
+<p>Host-aware set_track_mute through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_set_track_pan">host_set_track_pan</h3>
+<p>Host-aware set_track_pan through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_set_track_solo">host_set_track_solo</h3>
+<p>Host-aware set_track_solo through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_set_track_volume">host_set_track_volume</h3>
+<p>Host-aware set_track_volume through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_update_automation_point">host_update_automation_point</h3>
+<p>Host-aware update_automation_point through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>point_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>number</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>curve_type</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>visible</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="list_automation_points">list_automation_points</h3>
+<p>Read stable point IDs, global song ticks, values and outgoing shapes, including empty lanes. Bounds are inclusive; revision-safe pagination.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>end_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="list_automation_segments">list_automation_segments</h3>
+<p>List adjacent stable point IDs and outgoing curve metadata. Channel 0 is master; slot_id selects a VST3 parameter instead.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>slot_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>parameter</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="list_automation_targets">list_automation_targets</h3>
+<p>Discover exact opaque target_id values for master, tracks, loaded VST3 parameters and MIDI CC/pitch bend. Values use the reported domain; never guess parameter IDs.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>target_type</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="remove_automation_point">remove_automation_point</h3>
+<p>Remove exactly the addressed point, undoably. Requires Edit and Destructive permissions; no other target changes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>point_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_arranger_part_volume">set_arranger_part_volume</h3>
+<p>Set one accompaniment part gain and enabled flag through the existing mixer.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>part</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>volume</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_arranger_volume">set_arranger_volume</h3>
+<p>Set global accompaniment gain; existing master processing retained.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>volume</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_automation_points">set_automation_points</h3>
+<p>Atomic insert/update/replace_range, max 128 points. update requires point_id on every record. replace_range requires inclusive bounds and Destructive permission; empty array explicitly clears only that range. One revision and one Undo step.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>strategy</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>end_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>visible</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>points</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_automation_segment_curve">set_automation_segment_curve</h3>
+<p>Set only an adjacent segment's shape as one undoable edit. Requires current revision, bridge epoch and request ID. Rejects mute/discrete targets.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>target</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>slot_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>parameter</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>first_point_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>last_point_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>curve_type</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_track_mute">set_track_mute</h3>
+<p>Set track mute.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_track_pan">set_track_pan</h3>
+<p>Set track pan (-1 left, +1 right).</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_track_solo">set_track_solo</h3>
+<p>Set track solo.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_track_volume">set_track_volume</h3>
+<p>Set linear track gain (1 = unity).</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="update_automation_point">update_automation_point</h3>
+<p>Patch a stable point ID without replacing other points. Omitted tick/value/shape remain unchanged; reject collisions and discrete nonlinear curves.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>target_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>point_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td><code>number</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>curve_type</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>visible</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+
+</main></body></html>

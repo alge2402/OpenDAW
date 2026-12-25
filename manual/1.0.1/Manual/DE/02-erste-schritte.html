@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>02 Erste Schritte</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="02-erste-schritte">02 Erste Schritte</h1>
+<p><a href="01-installation.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="03-benutzeroberflaeche.html">Weiter</a> · <a href="../EN/02-getting-started.html">English</a></p>
+<h2 id="eine-melodie-erstellen-und-als-wav-ausgeben">Eine Melodie erstellen und als WAV ausgeben</h2>
+<p>Das Beispiel erzeugt einen MIDI-Clip mit einer gezeichneten C-Dur-Figur. Der interne Sinus reicht für den ersten Test.</p>
+<ol>
+<li>Starte OpenDAW über den <a href="01-installation.html">Starter deines Pakets</a>. Wähle <strong>Datei → Neuer Song</strong> und im Dialog <strong>Single-Host</strong>. Entscheide bei ungespeicherten Änderungen zuerst, ob du speichern willst.</li>
+<li>Öffne <strong>Optionen → Audiogeräte</strong>. Wähle Backend, Ausgabegerät und ein Stereopaar. Verwende eine angebotene Rate und Puffergröße. Wähle <strong>Anwenden</strong>. Wenn die Anzeige eine geschlossene Engine meldet, wähle <strong>Engine starten</strong>.</li>
+<li>Wähle <strong>Spuren → MIDI-Spur erstellen</strong> und klicke auf den neuen Spurkopf.</li>
+<li>Öffne <strong>Plugins → Instrumente / SoundFonts</strong>. Wähle die neue MIDI-Spur im Zielfeld und klicke <strong>Sinus-Fallback</strong>. Alternativ lade eine eigene SF2/SF3, wähle ein Preset und klicke <strong>Instrument zuweisen</strong>. Schließe das Fenster.</li>
+<li>Doppelklicke in der leeren MIDI-Spur am Anfang von Takt 1. Das erzeugt einen Clip von einem Takt. Doppelklicke den Clip, um die <strong>Piano Roll</strong> zu öffnen.</li>
+<li>Stelle ein passendes Raster ein. Klicke im ersten Takt nacheinander bei den vier Beats auf MIDI-Noten <strong>60, 64, 67, 72</strong>. In der Standardanzeige sind das C4, E4, G4 und C5. Ziehe am rechten Notenrand für die Dauer. <strong>Velocity</strong> bestimmt die Anschlagstärke.</li>
+<li>Klicke im Taktlineal auf den Anfang von Takt 1. Drücke <strong>Play</strong> in der Transportleiste. Beobachte den Ausschlag im Mixer. Drücke <strong>Stop</strong>, sobald die Figur abgespielt ist.</li>
+<li>Wähle <strong>Datei → Speichern</strong> oder <strong>Strg+S</strong>. Lege <code>Erste-Melodie.opendaw</code> in einem beschreibbaren Arbeitsordner ab.</li>
+<li>Wähle <strong>Datei → Audio exportieren</strong>. Wähle <strong>Gesamter Song</strong>, <strong>Mastermix</strong>, <strong>WAV</strong>, <strong>48.000 Hz</strong>, <strong>Stereo</strong> und <strong>24-Bit PCM / TPDF</strong>. Stelle den Nachlauf auf 0 Sekunden.</li>
+<li>Klicke <strong>Audio exportieren...</strong>, wähle <code>Erste-Melodie.wav</code> im Arbeitsordner und warte auf den Abschluss. Öffne die WAV in einem Player und prüfe, ob die Figur hörbar ist.</li>
+</ol>
+<p>Die <code>.opendaw</code> bleibt bearbeitbar. Die WAV enthält das gerenderte Audio. Bei Stille prüfe die <a href="14-fehlerbehebung.html">Signalkette</a>.</p>
+<p><a href="01-installation.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="03-benutzeroberflaeche.html">Weiter</a> · <a href="../EN/02-getting-started.html">English</a></p>
+
+</main></body></html>

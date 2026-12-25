@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>02 Getting started</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="02-getting-started">02 Getting started</h1>
+<p><a href="01-installation.html">Previous</a> · <a href="README.html">Contents</a> · <a href="03-user-interface.html">Next</a> · <a href="../DE/02-erste-schritte.html">Deutsch</a></p>
+<h2 id="make-a-melody-and-export-a-wav">Make a melody and export a WAV</h2>
+<p>This example makes a MIDI clip containing a drawn C-major phrase. The built-in sine instrument is enough for the first check.</p>
+<ol>
+<li>Open OpenDAW using your <a href="01-installation.html">package launcher</a>. Choose <strong>File → New Song</strong>, then <strong>Single-Host</strong>. If prompted about unsaved changes, decide whether to save them first.</li>
+<li>Open <strong>Options → Audio Devices</strong>. Choose a backend, an output device, and a stereo pair. Select an available sample rate and buffer size. Choose <strong>Apply</strong>. If the engine is closed, choose <strong>Start Engine</strong>.</li>
+<li>Choose <strong>Tracks → Create MIDI Track</strong> and select the new track header.</li>
+<li>Open <strong>Plugins → Instruments / SoundFonts</strong>. Select the new MIDI track as the target and use <strong>Sinus-Fallback</strong> (sine fallback). You can also load your own SF2/SF3, select a preset, and use <strong>Instrument zuweisen</strong> (assign instrument). Close the window.</li>
+<li>Double-click in the empty MIDI lane at the start of bar 1. This creates a one-bar clip. Double-click the clip to open the <strong>Piano Roll</strong>.</li>
+<li>Choose a suitable grid. In bar 1, click at the four beats to enter MIDI notes <strong>60, 64, 67, 72</strong> in order. With the default labels these are C4, E4, G4, and C5. Drag the right edge of a note to change its duration. <strong>Velocity</strong> controls how strongly a note is played.</li>
+<li>Click the start of bar 1 in the time ruler. Click <strong>Play</strong> on the transport bar. Watch the meter in the mixer. Click <strong>Stop</strong> when the phrase has played.</li>
+<li>Choose <strong>File → Save</strong> or <strong>Ctrl+S</strong>. Save <code>First-Melody.opendaw</code> in a writable working folder.</li>
+<li>Choose <strong>File → Export Audio</strong>. Select <strong>Entire Song</strong>, <strong>Master Mix</strong>, <strong>WAV</strong>, <strong>48,000 Hz</strong>, <strong>Stereo</strong>, and <strong>24-Bit PCM / TPDF</strong>. Set the tail to 0 seconds.</li>
+<li>Click <strong>Export Audio...</strong>, choose <code>First-Melody.wav</code> in the working folder, and wait for completion. Open the WAV in a player and listen for the phrase.</li>
+</ol>
+<p>The <code>.opendaw</code> remains editable. The WAV contains the rendered audio. If you hear silence, check the <a href="14-troubleshooting.html">signal path</a>.</p>
+<p><a href="01-installation.html">Previous</a> · <a href="README.html">Contents</a> · <a href="03-user-interface.html">Next</a> · <a href="../DE/02-erste-schritte.html">Deutsch</a></p>
+
+</main></body></html>

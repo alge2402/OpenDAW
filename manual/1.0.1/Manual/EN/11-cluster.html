@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>11 Windows–Linux cluster</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="11-windowslinux-cluster">11 Windows–Linux cluster</h1>
+<p><a href="10-audio-export.html">Previous</a> · <a href="README.html">Contents</a> · <a href="12-mcp-and-opencode.html">Next</a> · <a href="../DE/11-cluster.html">Deutsch</a></p>
+<h2 id="1-prepare-both-hosts">1. Prepare both hosts</h2>
+<p>This example uses a Windows master called <strong>windows-master</strong> and a Linux worker called <strong>linux-worker</strong>. The addresses and port in the table are <strong>examples for illustration only</strong>. Enter the actual addresses of your own hosts.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>windows-master</th>
+<th>linux-worker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Role</td>
+<td>Windows x64, Master-Host</td>
+<td>Linux x64, Worker-Host</td>
+</tr>
+<tr>
+<td>Local IPv4</td>
+<td><code>192.0.2.20</code></td>
+<td><code>192.0.2.21</code></td>
+</tr>
+<tr>
+<td>Allowed peer IP (/32 example)</td>
+<td><code>192.0.2.21/32</code></td>
+<td><code>192.0.2.20/32</code></td>
+</tr>
+<tr>
+<td>TCP port</td>
+<td><code>48264</code></td>
+<td><code>48264</code></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Run the same OpenDAW build on both computers. Connect them over a private LAN with directly reachable physical IPv4 interfaces. Use one master per worker. Workers connect directly to their master.</li>
+<li>On both hosts, open <strong>Options → Cluster...</strong>. Select <strong>Master-Host</strong> or <strong>Worker-Host</strong> and confirm the role and limits. Select the local LAN interface with its current address and enter the same TCP port on both hosts. OpenDAW defaults to <code>47500</code>.</li>
+<li>Enable the cluster, confirm that you checked the LAN interface, direct route and local firewall, and enter the other host's exact IP as a <code>/32</code> where possible. Apply the settings and start the worker on the Linux host if it is stopped. Some controls retain German labels, including <strong>Rolle / Limits bestätigen</strong>, <strong>Cluster aktivieren</strong>, <strong>Einstellungen anwenden</strong>, and <strong>Worker starten</strong>.</li>
+</ol>
+<blockquote>
+<p><strong>Warning:</strong> Keep both firewalls enabled. If a rule is needed, scope it to the relevant program, selected TCP port, private network profile, and exact peer IP. OpenDAW's allowlist and the operating system firewall are separate controls.</p>
+</blockquote>
+<h2 id="2-authenticate-both-hosts-and-connect">2. Authenticate both hosts and connect</h2>
+<ol>
+<li>On both sides, open <strong>Pairing</strong>. Under <strong>This host</strong>, use <strong>Save pairing file …</strong> to export each public JSON card. Use <strong>Copy SHA-256</strong> to provide your host certificate fingerprint to the other side through an independent trusted channel. For example, read it directly from the other computer. The card contains the public certificate.</li>
+<li>On each host, use <strong>Open pairing file …</strong> to open the other computer's card. Check its actual Host LAN IP and enter the independently obtained SHA-256 value. Select <strong>Verify certificate</strong>, confirm the independent comparison, then confirm <strong>Trust host …</strong> locally. Repeat the confirmation on the other computer. Private keys stay on their respective hosts.</li>
+<li>Switch to <strong>Hosts and jobs</strong>. Select the peer. If its IP is still blocked, confirm <strong>Add selected IP to allowlist …</strong> for the right address. Enable the link with <strong>Verbinden</strong> (Connect). Wait for authenticated connection status. Each side validates the other's certificate identity using mutual TLS.</li>
+</ol>
+<h2 id="3-link-a-cluster-track-to-a-worker-master-track">3. Link a cluster track to a worker master track</h2>
+<p><img alt="Cluster host track with host assignment and Live/Render controls" src="../assets/cluster-track.png"/></p>
+<ol>
+<li>Open a project on the master and add a <strong>Cluster host track</strong> from <strong>Tracks</strong>. Assign the authenticated worker in its track header or context menu.</li>
+<li>Choose <strong>Offer host master track for linking</strong> in the context menu. On the worker, open <strong>Options → Cluster... → Hosts and jobs</strong> and confirm <strong>Link an offered host master track…</strong>. Select a suitable existing track or <strong>Create a new worker master track</strong>. Check binding and synchronization on both hosts. TLS authenticates the connection. Linking assigns the track.</li>
+<li>To edit the worker from the master, select the worker in the cluster workspace. Grant viewing, editing, project file access, and critical actions separately on the target host in the <strong>Remote-Steuerung</strong> (Remote control) tab. You can also carry out the next steps directly on the worker.</li>
+</ol>
+<h2 id="4-play-midi-assign-a-remote-instrument-and-hear-pcm">4. Play MIDI, assign a remote instrument, and hear PCM</h2>
+<ol>
+<li>Create a MIDI track with a clip under the linked master track on the worker. If using the remote view with edit permission, check the target host before each change. The worker processes the clip notes and runs its instrument locally.</li>
+<li>Scan or import the instrument on the worker. Select it in that host's instrument window and assign it to the MIDI track. When browsing from the master, select the worker in <strong>Instruments from:</strong> and refresh its catalogue. QA optionally used <strong>B102 FS Strings</strong> on Linux and <strong>A002 ConcertPiano</strong> on a local Windows MIDI track. Use them if you already have your own SoundFonts. <a href="07-instruments-and-plugins.html">Instruments and plugins</a></li>
+<li>Select <strong>Live</strong> on the cluster host track and start the master's transport. Check the worker bus meter and then the cluster track meter on the master. The master mixer offers fader, pan, mute and solo for the incoming PCM. The worker controls its internal tracks and bus. <a href="08-mixer-and-automation.html">Mixer and automation</a></li>
+</ol>
+<h3 id="approve-a-remote-plugin-window">Approve a remote plugin window</h3>
+<p>Open the VST3 editor through the remote viewer or MCP. The <strong>Remote-Pluginfenster freigeben</strong> dialog appears on the host running the plugin. It shows the hostname, verified host ID, plugin, slot, and the requested permission to view the plugin image and send pointer and keyboard input. Use <strong>Details</strong> to inspect and copy the full host ID and the TLS certificate SHA-256 fingerprint.</p>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Einmal zulassen</strong> (Allow once)</td>
+<td>This window operation. The next operation requires a new approval.</td>
+</tr>
+<tr>
+<td><strong>Für diese Sitzung zulassen</strong> (Allow for this session)</td>
+<td>This host and plugin during the current authenticated connection.</td>
+</tr>
+<tr>
+<td><strong>Host + Plugin dauerhaft zulassen</strong> (Always allow this host and plugin)</td>
+<td>The verified host ID, certificate, and plugin ID, including after reconnecting or restarting. A second confirmation is required. The button is available when the local policy permits saved approvals.</td>
+</tr>
+<tr>
+<td><strong>Ablehnen</strong> (Deny)</td>
+<td>Ends the window request without approval.</td>
+</tr>
+</tbody>
+</table>
+<p>The dialog starts with focus on <strong>Ablehnen</strong>. Use Tab or Shift+Tab to move between controls and Space to activate the focused button. Escape denies the request. Enter grants no permission.</p>
+<p>The window title on the worker and the remote viewer show the active scope. On the host running the plugin, <strong>Options → Cluster… → Remote-Plugins</strong> lists active approvals with host, plugin, and slot. The same tab lets you select and revoke saved rules. Revocation ends active grants and clears session approvals. Closing the editor ends its window operation. After a connection or plugin change, open a new operation. A changed certificate identity requires fresh approval.</p>
+<p>On a Windows worker, pointer events can reach a valid plugin window in the background. Keyboard input requires focus inside the approved editor. Handle separate blocking dialogs on the worker. <a href="16-mcp-server.html#graphical-vst3-control-and-troubleshooting">Graphical VST3 control and troubleshooting</a></p>
+<h3 id="live-audio-startup-and-the-sine-instrument">Live audio startup and the sine instrument</h3>
+<p>After TLS authentication and track linking, the master prepares its audio backend and render graph. The worker loads the assigned instrument, restores its state, and builds a private render graph for returned PCM. The master requests blocks before playback. Once the Live returns on the current connection have enough buffered PCM, the master schedules the shared transport start.</p>
+<p>The initial deadline is eight seconds. If all waiting tracks have confirmed graph preparation or a ready worker graph, the same request can wait for up to 16 seconds in total. <strong>Stop</strong>, a track binding change, or a disconnect can end the pending request. If the request expires, the PCM return can still recover in the background. Select Play again when it is ready.</p>
+<p>The master needs a running output device for audible playback and its audio callbacks. The worker renders the Live return in a separate software render graph at the sample rate requested by the master. The Live return requires no local Windows playback device. Optional local worker playback uses its own device settings.</p>
+<p>A track deliberately assigned to <strong>Sine</strong> plays a sine tone. If the sine tone is unexpected, check the worker's instrument assignment and VST3 slot. The Live graph reports a required plugin or media failure. The return stays silent while PCM is missing.</p>
+<h2 id="5-save-export-and-reconnect">5. Save, export, and reconnect</h2>
+<ol>
+<li>Save a connected project on the master using <strong>File → Save</strong>. Choose the destination in the central save dialog. Wait for the participating hosts to report completion. When reopening the project, wait for a valid synchronized worker state. Back up the media and instruments on the hosts that use them.</li>
+<li>Switch the cluster track to <strong>Render</strong>, start <strong>Render</strong>, and wait for an up-to-date worker render. Repeat it after changes on the worker. Export <strong>Master Mix</strong> in stereo or <strong>Separate Tracks (Stems)</strong> on the master. A cluster track stem contains its assigned worker bus. Export on the worker if you need separate files for individual worker tracks. <a href="10-audio-export.html">Audio export</a></li>
+<li>After an interruption, select the worker in <strong>Hosts and jobs</strong> and use <strong>Wiederverbinden</strong> (Reconnect). If needed, use <strong>Worker neu starten</strong> (Restart worker) locally on the worker. Wait for TLS, track binding, and synchronization. Check the meter before resuming work.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Message or symptom</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IP blocked or no direct route</td>
+<td>Selected physical interface, actual private peer IP, host allowlist, and TCP firewall rules at both ends.</td>
+</tr>
+<tr>
+<td>Certificate or fingerprint mismatch</td>
+<td>Stop pairing. Verify the current SHA-256 fingerprint independently. Trust a confirmed replacement identity after repeating local confirmation.</td>
+</tr>
+<tr>
+<td>Connected with no binding or synchronization</td>
+<td>Role, accepted track link, project synchronization, and status under <strong>Hosts and jobs</strong>.</td>
+</tr>
+<tr>
+<td>Live audio is starting or diagnostics show <strong>clusterAudioStartTimeout</strong></td>
+<td>Check the master output device, worker connection, and readiness of the affected Live track. The <strong>LIVE_AUDIO_START</strong> event in the <strong>cluster_transport</strong> diagnostic log includes the operation, track, target host, last phase, elapsed time, and deadline. <strong>cluster_dsp</strong> records worker graph startup and resource errors.</td>
+</tr>
+<tr>
+<td>No returned PCM</td>
+<td>Check <strong>Live</strong>, worker running state, instrument assignment, worker bus, and master mix.</td>
+</tr>
+<tr>
+<td>Stale render or failed job</td>
+<td>Restore worker and connection health, then render again. Check the export range before exporting.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hosts and jobs</strong> displays connection and job status. Use <strong>Help → System Diagnostics…</strong> to review local devices and OpenDAW status. <a href="14-troubleshooting.html">Troubleshooting</a></p>
+<p><a href="10-audio-export.html">Previous</a> · <a href="README.html">Contents</a> · <a href="12-mcp-and-opencode.html">Next</a> · <a href="../DE/11-cluster.html">Deutsch</a></p>
+<h2 id="accepted-cluster-wav-workflow">Accepted cluster WAV workflow</h2>
+<ol>
+<li>Restore the connection and the track binding. Open the saved cluster project and check instruments, buses, and clips on the participating hosts.</li>
+<li>Switch each required cluster track to <strong>Render</strong>, start the job, and wait for successful completion. Refresh the render after changing clips, routing, instruments, or automation.</li>
+<li>Export the <strong>master mix</strong> to <strong>WAV</strong> on the master and check the file. The personal acceptance run used this sequence. Live PCM serves playback and does not replace the preparation render.</li>
+</ol>
+<p>On restart, a trusted host can reconnect through its saved identity and connection. Full recovery depends on the same authorized peers and accessible project media. After opening, check the connection, tracks, instruments, clips, and MIDI notes. Use <strong>Reconnect</strong> and wait for synchronization when needed.</p>
+
+</main></body></html>

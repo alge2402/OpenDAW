@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>06 MIDI and piano roll</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="06-midi-and-piano-roll">06 MIDI and piano roll</h1>
+<p><a href="05-tracks-and-clips.html">Previous</a> · <a href="README.html">Contents</a> · <a href="07-instruments-and-plugins.html">Next</a> · <a href="../DE/06-midi-und-pianoroll.html">Deutsch</a></p>
+<h2 id="notes-and-events">Notes and events</h2>
+<p><img alt="Piano roll from OpenDAW 1.0.1 QA project" src="../assets/piano-roll.png"/></p>
+<p>Select a MIDI clip and open the piano roll. Click the empty grid to create a note of the grid length at the current velocity. Drag the body to move a note and its right edge to change the length. Shift-drag in an empty area to draw a selection box. <strong>Velocity</strong> ranges from 1 to 127 and applies to selected or newly created notes. Drag values in the lower velocity lane. Each note has a MIDI channel. Use <strong>Q</strong> to quantize the selection and listen to transitions in a loop. The controller view edits supported MIDI events.</p>
+<h2 id="midi-input-and-recording">MIDI input and recording</h2>
+<ol>
+<li>Open <strong>Options → MIDI</strong>. Choose the hardware MIDI input or the virtual keyboard as the recording source. Select a MIDI track in the target control.</li>
+<li>Load an audible instrument. If you use the MIDI monitor, make sure <strong>Nur Diagnose: kein Instrument / keine Aufnahme</strong> (diagnostics only) is off when you want to play an instrument or record.</li>
+<li>Select and arm the target track in the Arranger. Place the playhead and click <strong>Record</strong>.</li>
+<li>Play the notes and end the take with <strong>Stop</strong>. The take appears as a MIDI clip. Open it in the piano roll to check it. Changing devices can be locked during a take.</li>
+<li>If notes stick, use <strong>Panic</strong> in the MIDI window. It stops active live notes. Check the input and recording state before starting another take.</li>
+</ol>
+<p>OpenDAW routes MIDI to internal instruments, plugins, and the cluster path, and exports SMF. The MIDI dialog has no per-track external hardware MIDI output assignment.</p>
+<h2 id="octave-labels-transposition-and-keyswitches">Octave labels, transposition, and keyswitches</h2>
+<p><strong>MIDI note 60</strong> is the reliable reference. OpenDAW can display it as <strong>C4</strong> (default) or <strong>C3</strong>. The preference preserves note numbers, saved notes, MIDI files, and sounding pitch. A plugin may label the same note differently. Compare the MIDI number. Track and plugin transposition change sounding pitch, and their offsets can add together.</p>
+<p>A keyswitch is a note that a particular instrument interprets as an articulation change on its MIDI channel. Draw the number specified by the instrument shortly before the musical note and check the result in playback. OpenDAW uses its standard MIDI note path for this. Its interface has no generic articulation mapping for arbitrary plugins.</p>
+<h2 id="midi-files">MIDI files</h2>
+<p>Import with <strong>File → Import MIDI File</strong>. MIDI Song Information helps you check tracks, channels, tempo changes, and time signature changes. A MIDI file contains no recorded audio. Assign sounds after import when required. <strong>Export SMF Type 0</strong> writes one combined MIDI track. <strong>Export SMF Type 1</strong> writes multiple tracks to the file.</p>
+<p><a href="05-tracks-and-clips.html">Previous</a> · <a href="README.html">Contents</a> · <a href="07-instruments-and-plugins.html">Next</a> · <a href="../DE/06-midi-und-pianoroll.html">Deutsch</a></p>
+
+</main></body></html>

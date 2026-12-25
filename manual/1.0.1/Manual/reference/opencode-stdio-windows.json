@@ -1,0 +1,15 @@
+{
+  "mcp": {
+    "servers": {
+      "opendaw-local": {
+        "type": "local",
+        "command": [
+          "C:/OpenDAW/OpenDAW-MCP-Server.exe"
+        ],
+        "environment": {
+          "OPENDAW_MCP_READ_ONLY": "1"
+        }
+      }
+    }
+  }
+}

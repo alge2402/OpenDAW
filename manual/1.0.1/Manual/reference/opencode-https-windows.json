@@ -1,0 +1,15 @@
+{
+  "mcp": {
+    "servers": {
+      "opendaw-gateway": {
+        "type": "remote",
+        "url": "https://127.0.0.1:8443/mcp",
+        "oauth": false,
+        "protocol": "legacy",
+        "headers": {
+          "Authorization": "Bearer {env:OPENDAW_MCP_HTTP_TOKEN}"
+        }
+      }
+    }
+  }
+}

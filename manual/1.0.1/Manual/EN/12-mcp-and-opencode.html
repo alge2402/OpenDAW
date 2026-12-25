@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>12 MCP and OpenCode</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="12-mcp-and-opencode">12 MCP and OpenCode</h1>
+<p><a href="11-cluster.html">Previous</a> · <a href="README.html">Contents</a> · <a href="13-settings.html">Next</a> · <a href="../DE/12-mcp-und-opencode.html">Deutsch</a></p>
+<h2 id="1-choose-a-connection-and-prepare-opendaw">1. Choose a connection and prepare OpenDAW</h2>
+<p>MCP gives a client access to the running DAW. <strong>stdio</strong> starts the bundled MCP server locally under the same user as OpenDAW. <strong>HTTPS</strong> connects OpenCode to a separately launched TLS gateway, for example on the Windows master. The gateway uses the local DAW connection. Forwarding to the Linux worker also requires authenticated cluster connectivity and authorization on the target host.</p>
+<p>For the graphical HTTP(S) listener controls, see <a href="16-mcp-server.html">MCP Server – Setup and management</a>.</p>
+<p><img alt="MCP server settings in an isolated Windows profile" src="../assets/mcp-settings.png"/></p>
+<ol>
+<li>Start OpenDAW. Open <strong>Options → AI / MCP and Cluster Preparation…</strong> and select <strong>AI Bridge aktiv (lokales Lesen)</strong> (enable the AI bridge for local reading).</li>
+<li>Start in <strong>Read only</strong> mode. The status shows the local named pipe on Windows or the Unix socket on Linux.</li>
+<li>For OpenCode <strong>2.4.3</strong>, use one of the linked examples as <code>opencode.json</code> in the OpenCode project folder. Use one connection initially. Edit the paths if you installed or unpacked the package elsewhere. Start OpenCode from the configuration folder and open a session. Use <code>/mcps</code> to see the connection status. With the OpenCode service running, you can also run <code>opencode mcp list</code> from that folder.</li>
+</ol>
+<h2 id="2-local-stdio">2. Local stdio</h2>
+<ul>
+<li><a href="../reference/opencode-stdio-windows.json">OpenCode example for Windows</a>. Replace the example path <code>C:/OpenDAW/OpenDAW-MCP-Server.exe</code> with the server executable's absolute path. Setup defaults to <code>%LOCALAPPDATA%\Programs\OpenDAW</code>.</li>
+<li><a href="../reference/opencode-stdio-linux.json">OpenCode example for Linux</a>. The path applies to the DEB package. Run the client in the same login session as OpenDAW so it uses the correct <code>XDG_RUNTIME_DIR</code>.</li>
+</ul>
+<p>If you test OpenDAW with a custom IPC suffix, set <code>OPENDAW_AI_PIPE_SUFFIX</code> to the same value in the client. The example uses <code>OPENDAW_MCP_READ_ONLY=1</code> to start the transport in read-only mode.</p>
+<h2 id="3-authenticated-https-on-the-windows-gateway">3. Authenticated HTTPS on the Windows gateway</h2>
+<ol>
+<li>Obtain a trusted TLS certificate with a Subject Alternative Name (SAN) matching the hostname or IP you will use, plus the corresponding key. The following example binds to loopback. Both programs run on the Windows master and the certificate contains <code>127.0.0.1</code> as an IP SAN.</li>
+<li>Provide <code>OPENDAW_MCP_HTTP_TOKEN</code> to the gateway and OpenCode processes from your secret store. The gateway expects 32 random bytes encoded as <strong>64 lowercase hex characters</strong>. Keep the key and token out of configuration files, session logs, and projects.</li>
+<li>Start the gateway from the Windows installation folder. Substitute your certificate paths:</li>
+</ol>
+<pre><code class="language-powershell">.\OpenDAW-MCP-Server.exe --https --bind 127.0.0.1 --port 8443 --path /mcp --cert 'C:\certs\gateway.pem' --key 'C:\certs\gateway-key.pem'
+</code></pre>
+<ol start="4">
+<li>Use the <a href="../reference/opencode-https-windows.json">OpenCode HTTPS configuration</a>. It sends the bearer header over TLS and uses <code>protocol: "legacy"</code> for the HTTP transport. Make the trusted issuing CA available to the OpenCode process, for example through <code>SSL_CERT_FILE</code> and <code>NODE_EXTRA_CA_CERTS</code> if required by the client. Keep certificate verification enabled.</li>
+<li>For a client on another LAN computer, bind the gateway to its actual private interface address instead of <code>127.0.0.1</code>. Update the URL, certificate SAN, and gateway <code>--host</code> option if using DNS. Scope incoming TCP traffic to the intended client and port. OpenCode sends its token to the Windows gateway. Configure TLS authentication between OpenDAW hosts separately. <a href="11-cluster.html">Cluster pairing</a></li>
+</ol>
+<h2 id="4-target-hosts-and-permissions">4. Target hosts and permissions</h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Procedure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read versions and project state</td>
+<td>Begin at the gateway with <code>get_application_info</code> and <code>get_project_info</code>. Check the session name and status in the dialog.</td>
+</tr>
+<tr>
+<td>Select a worker as the target</td>
+<td>Read <code>cluster_list_hosts</code>. For remote calls, pass the exact <code>host_id</code> and use the appropriate wrapper, such as <code>host_gateway_read</code> or <code>host_gateway_call</code>. Obtain revision, epoch, and project values required by the schema from the correct host. Check the target's remote authorization.</td>
+</tr>
+<tr>
+<td>Approve a write</td>
+<td>For stdio, remove the read-only transport variable from the example. For HTTPS, explicitly start the gateway with <code>--allow-writes</code>. Then grant DAW permission. <strong>Confirm each write</strong> queues a specific action. Review it, click <strong>Allow selected action once (60 seconds)</strong>, and retry the same request with the same <code>request_id</code>.</td>
+</tr>
+<tr>
+<td>Grant session groups</td>
+<td>Select <strong>Authorize action groups per client session</strong>, the correct client, and only the groups it needs. Available groups are <strong>Tracks / transport</strong>, <strong>MIDI / clips</strong>, <strong>Mixer / automation</strong>, <strong>Instruments / plugins</strong>, <strong>Cluster</strong>, <strong>Projects / files</strong>, and <strong>Edit instruments and SoundFonts</strong>. Selecting a group still leaves any additional approvals in place.</td>
+</tr>
+<tr>
+<td>Approve project file and folder access</td>
+<td>Add the intended folder in the DAW, enable file access in approved folders if required, and approve the individual file action. Deleting, discarding, and overwriting also require <strong>Allow deletion / discarding / overwriting</strong>. The settings apply on the host that owns the file system being accessed.</td>
+</tr>
+<tr>
+<td>Revoke permissions</td>
+<td>Revoke the relevant client or peer and remove approved directories if needed. <strong>Revoke saved and current permissions</strong> clears saved and current grants. If a gateway token is disclosed, stop the listener and rotate it.</td>
+</tr>
+</tbody>
+</table>
+<p>For <strong>401</strong>, check the process variable and the Bearer header. For <strong>403</strong>, check the gateway's Host and Origin requirements. For a TLS failure, check the hostname, SAN, and CA. For <code>approval_required</code> or a denied write, check the transport mode, target, revision, and local DAW authorization. If MCP replies with the DAW unavailable, first check the named pipe suffix or Unix socket.</p>
+<p>The <a href="../reference/README.html">tool reference</a> links all 461 definitions including schemas and the status of the four unsupported commands retained for compatibility. <a href="https://opencode.ai/docs/mcp-servers/">OpenCode documentation</a> · <a href="https://modelcontextprotocol.io/specification/2025-11-25/basic/transports">MCP transport specification</a></p>
+<h2 id="5-prepare-and-load-kontakt-8-through-mcp">5. Prepare and load Kontakt 8 through MCP</h2>
+<p>On Windows x64, this workflow uses the local Kontakt 8 VST3 editor. The AI selects the track and files and prepares a specific load. You run the OpenDAW-generated request in Kontakt. OpenDAW checks the reply from Kontakt and captures the resulting state in the project.</p>
+<p>To request access, ask the AI to call <code>mcp_access_ping</code>. OpenDAW opens the permissions dialog. <a href="16-mcp-server.html#temporary-sessions-and-access-ping">Access ping and session timeout</a></p>
+<p>In ChatGPT Desktop, use the local STDIO server <code>opendaw</code> with the worker beside the running OpenDAW application. After changing the path, open a new local session and verify registration by calling <code>kontakt8_search_instruments</code>. OpenDAW serves all 461 tools over multiple pages. <a href="16-mcp-server.html#persistent-grants-over-stdio">ChatGPT Desktop and tool discovery</a></p>
+<ol>
+<li>List existing tracks with <code>list_tracks</code> and use the unique ID of a MIDI track. Confirm the ID if tracks share the same name. <code>kontakt8_find_plugin</code> looks for the Kontakt 8 class validated by the VST3 scanner. <code>kontakt8_attach</code> attaches it to an empty MIDI instrument slot or reuses the track's existing Kontakt 8 instance. Check actual instantiation with <code>kontakt8_get_status</code>. Any other instrument already assigned to the track is preserved.</li>
+<li>Under <strong>Options → AI / MCP and Cluster Preparation</strong>, approve the library folder for file access. <code>kontakt8_search_instruments</code> scans it for existing <code>.nki</code> files. Call the tool again after <code>scanning</code>. Filter by name, library or category. Categories are derived from library and path names. Use a narrower folder if the catalogue is truncated. <code>kontakt8_list_snapshots</code> lists <code>.nksn</code> files in matching snapshot subfolders.</li>
+<li>Stop playback. <code>kontakt8_prepare_load</code> takes the track ID, instrument ID and optionally an associated snapshot ID. In Kontakt, enable developer features under <strong>Options → Developer</strong> if needed. In the opened editor for that track, use <strong>Run Lua script…</strong> (<code>F11</code>) to run the file provided by OpenDAW within five minutes. The script loads a new instrument into an empty rack. To change the snapshot of the same confirmed instrument later, use <code>snapshot_only: true</code>.</li>
+<li>Call <code>kontakt8_finish_load</code> with the track and operation IDs. It reports <code>instrument_confirmed</code> after Kontakt returns an instrument name, the selected instance changes state and OpenDAW captures it into the project. <code>kontakt8_get_status</code> shows the most recent confirmation in the current project session. Save the project as usual, then check the sound by playing MIDI notes.</li>
+</ol>
+<p>Attaching Kontakt requires <strong>Instruments / Plugins</strong>. Preparing a load and capturing it also require <strong>Instrument and SoundFont editing</strong>. A client with a persistent key grant needs an approved folder scope that includes the content. Use the existing OpenDAW dialog for temporary and persistent MCP grants.</p>
+<p>Example prompt: “Use my existing Piano MIDI track and show its ID. Search the approved library folder for The Grandeur. Prepare it with Concert Hall and wait for me to run the generated file in Kontakt.”</p>
+<table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>kontakt_not_in_catalog</code></td>
+<td>Check installation, x64 architecture and the VST3 scan.</td>
+</tr>
+<tr>
+<td><code>kontakt8_search_instruments is not a function</code> or <code>Unknown tool</code></td>
+<td>Check the client's STDIO worker path. An older worker can connect to the current DAW while advertising only 401 tools. Use the bundled worker and open a new session.</td>
+</tr>
+<tr>
+<td><code>permission_denied</code> or <code>stdio_client_credential_invalid</code></td>
+<td>Check both instrument groups and the current session's STDIO credential. To use a temporary grant, open a new session without the expired key.</td>
+</tr>
+<tr>
+<td><code>path_denied</code> or <code>instrument_unavailable</code></td>
+<td>Check the approved folders and search again if a file moved.</td>
+</tr>
+<tr>
+<td><code>kontakt_not_ready</code></td>
+<td>Wait for instantiation and check the host message from <code>kontakt8_get_status</code>.</td>
+</tr>
+<tr>
+<td><code>kontakt_waiting_for_user</code> or <code>kontakt_receipt_incomplete</code></td>
+<td>Check developer options, the intended editor, and any Kontakt dialog about missing samples or licensing.</td>
+</tr>
+<tr>
+<td><code>kontakt_target_unconfirmed</code></td>
+<td>Check the track and the editor in which you ran the script.</td>
+</tr>
+</tbody>
+</table>
+<p>The catalogue describes accessible files. A <code>.nicnt</code> file registers a library. Use Kontakt's own browser for browser content without an accessible <code>.nki</code> file. A snapshot holds one instrument's settings. The VST3 state stored by OpenDAW can contain the entire rack. The Lua API reports completion of the snapshot call, and you can also check the snapshot name in the rack. Linux supports the file-based catalogue. The native Kontakt 8 load workflow requires Windows x64. <a href="https://support.native-instruments.com/support/solutions/articles/69000879713-kontakt-how-to-load-kontakt-libraries">Kontakt Library Browser</a> · Kontakt Lua API · <a href="https://www.native-instruments.com/products/kontakt">Kontakt system requirements</a></p>
+<h2 id="6-vst3-instruments-and-presets-through-mcp">6. VST3 instruments and presets through MCP</h2>
+<ol>
+<li>Use <code>list_tracks</code> and select the unique ID of an existing MIDI track. <code>list_vst3_instruments</code> filters the scanner catalogue by name, vendor, class, category, kind, and availability. <code>attach_vst3_instrument</code> takes the selected entry's <code>plugin_key</code>, <code>class_id</code>, and <code>version</code>. It reuses the matching slot or fills an empty instrument slot on the track.</li>
+<li>Call <code>get_vst3_capabilities</code> with <code>track_id</code> and <code>slot_id</code>. If it returns <code>vst3_not_ready</code>, wait for the native host. Writes also need the current <code>instance_id</code>. <code>list_vst3_programs</code> returns the names and zero-based indices of the host's available programs.</li>
+<li>For a file, call <code>search_vst3_presets</code> with an approved <code>root</code> and the <code>class_id</code>. Repeat the query without <code>refresh</code> until it returns <code>ready</code>. <code>query</code> searches names, available descriptions, and declared sound character. <code>category</code> filters on the instrument category in the file metadata. If metadata is absent, search by name and compare the sounds by ear. <code>get_vst3_preset_info</code> checks the chosen <code>preset_id</code> in the background. Once ready, it returns a short-lived <code>preset_token</code> for the validated file snapshot.</li>
+<li>Stop playback. Use <code>load_vst3_program</code> with <code>program_index</code> or <code>load_vst3_preset</code> with <code>preset_token</code>. Both require write permission, the current project revision, the bridge epoch, and a unique request ID. The project change can be undone.</li>
+<li>Check the program name reported by the plugin and <code>state_matches_project</code> with <code>get_vst3_current_preset</code>. For file presets, the load report distinguishes changed and identical native state. The active preset filename is unavailable through this interface. Save the project and check the sound if needed.</li>
+</ol>
+<p>For The Grandeur and other Kontakt libraries, follow the Kontakt workflow in section 5. <code>instrument_browser</code> identifies the available adapter or reports missing integration for known internal browsers. For general VST3 programs, OpenDAW exposes the JUCE program selector. A plugin can manage additional lists for other internal units.</p>
+<table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>track_instrument_occupied</code></td>
+<td>Check the current assignment. Use the plugin browser for an intentional instrument replacement.</td>
+</tr>
+<tr>
+<td><code>preset_token_unavailable</code> or <code>plugin_identity_mismatch</code></td>
+<td>Refresh the active instance and validated file. Check the component ID.</td>
+</tr>
+<tr>
+<td><code>program_unavailable</code> or <code>preset_unconfirmed</code></td>
+<td>Check the available programs. You can check the sound in the editor if verification is unavailable.</td>
+</tr>
+<tr>
+<td><code>path_denied</code> or <code>permission_denied</code></td>
+<td>Check the approved folder and action groups.</td>
+</tr>
+<tr>
+<td><code>outcome_unknown</code></td>
+<td>Keep the request ID and check the current state before starting another change.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="16-mcp-server.html#vst3-preset-grants-and-session-changes">Grants and session changes</a></p>
+<h2 id="7-control-vst3-plugin-windows-through-mcp">7. Control VST3 plugin windows through MCP</h2>
+<ol>
+<li>Find the exact host ID with <code>plugin_list_hosts</code>. Use <code>local_node</code> for a local editor. For a cluster editor, choose the paired worker. If a different worker is selected, switch to the intended host first. Get the host revision, project generation, and song ID with <code>cluster_list_tracks</code>. On a worker, start a catalogue refresh with <code>refresh: true</code>, then poll without requesting another refresh.</li>
+<li>Find the loaded slot through <code>plugin_get_state</code>. The row's <code>id</code> is the slot ID and <code>channel</code> is its track ID. Call <code>plugin_request_remote_window</code> with the host, slot, track, and current project and write guards. Poll <code>plugin_get_remote_window_status</code>. When it reports <code>approval_required</code>, the person at the target host approves that window.</li>
+<li>Call <code>plugin_remote_window_get_frame</code> with the <code>operation_id</code>. Verify that the client can actually display or interpret the JPEG image block. Send one input event at a time with a current <code>frame_id</code> and logical editor coordinates. Use <code>plugin_remote_window_frame_info</code> to confirm delivery of that event. Retrieve a new frame and check the plugin's response.</li>
+<li>Use <code>plugin_capture_state</code> to capture the confirmed change, and poll <code>cluster_get_operation</code> for completion. To reuse the state, name it with <code>plugin_save_preset</code>. Get the <code>preset_id</code> from <code>plugin_list_presets</code> and restore it with <code>plugin_set_preset</code>. Check the completed operation and then inspect the editor or plugin state. Use current revisions for every write.</li>
+<li>End the editor grant with <code>plugin_close_remote_window</code>. The plugin instance stays loaded on its track.</li>
+</ol>
+<h3 id="fm8-and-fm-rhodes-example">FM8 and FM Rhodes example</h3>
+<p>Open FM8 on a test track. Find <strong>FM Rhodes</strong> in the built-in browser. The <strong>FM7 Legacy</strong>, <strong>Piano/Keys</strong>, and <strong>Electric Piano</strong> filters can narrow the list. Start with a click on a visible control and check its delivery sequence. Load the entry with the mouse gesture FM8 expects. If the editor expects a double-click, send two complete clicks at the same position within the Windows double-click interval. In a fresh frame, check the active sound name at the top of the plugin. Capture the state after confirming <strong>FM Rhodes</strong>. You can optionally save the state as <strong>FM8 - FM Rhodes</strong> in the OpenDAW preset catalogue. A highlighted result or a changed CRC cannot identify the loaded sound.</p>
+<h3 id="kontakt-8-and-the-grandeur-example">Kontakt 8 and The Grandeur example</h3>
+<p>Open the Kontakt 8 instance on a test track. Find and load <strong>The Grandeur</strong>. Select <strong>Concert Hall</strong> if the installed library and Kontakt version supply that snapshot. Confirm the loaded instrument and snapshot in the editor, then capture state. The <a href="#5-prepare-and-load-kontakt-8-through-mcp">Kontakt Lua workflow</a> remains available. Use separate file dialogs at the target host.</p>
+<p><a href="16-mcp-server.html#graphical-vst3-control-and-troubleshooting">Permissions, image format and troubleshooting</a></p>
+<p><a href="11-cluster.html">Previous</a> · <a href="README.html">Contents</a> · <a href="13-settings.html">Next</a> · <a href="../DE/12-mcp-und-opencode.html">Deutsch</a></p>
+<h2 id="opencode-cli-and-desktop">OpenCode CLI and Desktop</h2>
+<p>CLI connectivity to the local worker was checked on Windows and Ubuntu in a separate workspace. Copy the configuration snippet for your client version from <strong>Options → MCP Server</strong>. OpenCode 1.x and 2.x use different JSON structures. In the CLI, check the server with <strong>/mcps</strong> or <code>opencode mcp list</code>. <code>OPENDAW_MCP_READ_ONLY=1</code> makes the transport read-only. With <code>0</code>, local OpenDAW group grants and individual approvals determine write access.</p>
+<p>In OpenCode Desktop, open the same workspace, use the appropriate server configuration and check the connection from that client. If launched through the desktop, check that any required environment variables are available to that process. The separate OpenCode Desktop end-to-end check remains open. The CLI results and personal cluster acceptance are recorded in the release report.</p>
+<p><img alt="MCP server settings on the Ubuntu QA VM" src="../assets/ubuntu-mcp.png"/></p>
+
+</main></body></html>

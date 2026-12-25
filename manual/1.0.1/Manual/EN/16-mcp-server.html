@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>16 MCP Server – Setup and management</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="16-mcp-server-setup-and-management">16 MCP Server – Setup and management</h1>
+<p><a href="15-reference.html">Previous</a> · <a href="README.html">Contents</a> · <a href="17-keyboard.html">Next</a> · <a href="../DE/16-mcp-server.html">Deutsch</a></p>
+<h2 id="start-and-stop-the-server">Start and stop the server</h2>
+<p>The MCP server connects OpenCode and other clients to the running OpenDAW application. <strong>Options → MCP Server</strong> manages the bundled worker for <strong>Streamable HTTP</strong>. The client still starts its own local worker for <strong>stdio</strong>. Both transports use the local AI/MCP bridge to reach the DAW. Existing DAW and cluster permissions continue to apply. <a href="12-mcp-and-opencode.html">MCP and OpenCode</a></p>
+<p><img alt="Active loopback listener with write requests enabled in the QA profile" src="../assets/managed-mcp-settings.png"/></p>
+<ol>
+<li>Open <strong>Options → MCP Server</strong> and select a mode, protocol, and port. The initial setting is <strong>Local</strong>. The server stays disabled until you start it.</li>
+<li>Generate a token if you use token authentication. For HTTPS, choose a certificate and key. <strong>Check certificate</strong> tests those files while the server is stopped and displays the expiry date.</li>
+<li>Click <strong>Start MCP Server</strong>. <strong>Active</strong> appears after the listener and local bridge pass their checks. Then copy the connection details.</li>
+<li><strong>Apply</strong> saves the settings. When the server is active, it restarts the managed worker with the new settings. Update affected clients after changing the port, protocol, or token.</li>
+<li><strong>Stop MCP Server</strong> closes the managed listener and its sessions. Independently launched workers and the local bridge remain available. <strong>Start with OpenDAW</strong> takes effect when the option is enabled and you close OpenDAW with the server running. A manually stopped listener stays off the next time OpenDAW opens.</li>
+</ol>
+<h2 id="modes-and-settings">Modes and settings</h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Local</strong></td>
+<td>Binds to <code>127.0.0.1</code>. <strong>Automatic</strong> selects HTTP. Any local process that reaches the token-free endpoint can read. Each write requires approval.</td>
+</tr>
+<tr>
+<td><strong>LAN</strong></td>
+<td>Binds to an explicitly entered private IPv4 address. <strong>Automatic</strong> selects HTTPS. You can explicitly select HTTP, which requires a token. HTTP sends the token and data unencrypted.</td>
+</tr>
+<tr>
+<td><strong>Remote</strong></td>
+<td>Binds to an explicitly entered private IPv4 address, such as a VPN address. Requires HTTPS and a token. OpenDAW leaves public addresses, router forwarding, and firewall rules to the administrator.</td>
+</tr>
+<tr>
+<td><strong>TCP port</strong></td>
+<td>Defaults to <code>48160</code>. Values from 1 to 65535 are accepted. The endpoint is always <code>/qa/streamable-mcp</code>.</td>
+</tr>
+<tr>
+<td><strong>Client hostname</strong></td>
+<td>Optional DNS name used by the client. If empty, the bind address is used. The Host header and certificate name must match the endpoint used by the client.</td>
+</tr>
+<tr>
+<td><strong>PEM certificate / private PEM key</strong></td>
+<td>Supply your certificate with any required intermediates and the matching key file. You can reuse existing gateway files when they match the client endpoint. OpenDAW checks the format, key pair, name, and dates. Trust the issuing CA in the client and protect the private key file from other users. Cluster pairing and gateway TLS are separate configurations.</td>
+</tr>
+<tr>
+<td><strong>Allow write requests</strong></td>
+<td>Available for local HTTP and for HTTPS with a token. The default is read-only. Authorize writes under <strong>Options → AI / MCP and Cluster Preparation</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>For a local test without a certificate, use <code>http://127.0.0.1:48160/qa/streamable-mcp</code>. Turn off the token only when intended. For LAN HTTP choose <strong>LAN</strong>, <strong>HTTP</strong>, your private address, and a token. Replace the address in <code>http://192.168.10.20:48160/qa/streamable-mcp</code> with the address of your OpenDAW computer. For LAN HTTPS or Remote, use <strong>Automatic</strong> or <strong>HTTPS + certificate</strong>. The certificate must cover the IP address or DNS name used by the client.</p>
+<h2 id="tokens-and-opencode">Tokens and OpenCode</h2>
+<p><strong>Generate token</strong> uses 32 random bytes encoded as 64 lowercase hex characters. The field is masked. <strong>Show</strong>, <strong>Hide</strong>, and <strong>Copy token</strong> act on explicit clicks. <strong>Apply</strong> or <strong>Start</strong> replaces a previous token with the new one. Existing clients must update their token. Windows uses DPAPI to protect the saved value. Linux uses a user-owned profile directory with mode 0700 and a token file with mode 0600. Settings store a reference. Protect profile backups and clipboard contents as well.</p>
+<p><strong>Copy connection details</strong> generates the configuration for the active HTTP(S) listener. Select <strong>OpenCode 2.x</strong> or <strong>OpenCode 1.x</strong> to match your client and save the output as <code>opencode.json</code> in your workspace. For authenticated endpoints, provide <code>OPENDAW_MCP_HTTP_TOKEN</code> to the OpenCode process on the client. The copied connection details include only the environment variable reference. In token-free local mode, the <code>headers</code> block is absent. Check the connection with <strong>/mcps</strong> in OpenCode 2.x or <code>opencode mcp list</code> in 1.x.</p>
+<p>This example uses the 2.x format for token-free loopback HTTP. In 1.x, the server goes directly under <code>mcp</code>, and the <code>codemode</code> field is omitted. <a href="https://opencode.ai/docs/migrate-v1/">OpenCode 1.x to 2.x migration</a></p>
+<pre><code class="language-json">{
+  "mcp": {
+    "servers": {
+      "opendaw-local": {
+        "type": "remote",
+        "url": "http://127.0.0.1:48160/qa/streamable-mcp",
+        "oauth": false,
+        "codemode": false
+      }
+    }
+  }
+}
+</code></pre>
+<p>For HTTP or HTTPS with a token, add <code>"headers": {"Authorization": "Bearer {env:OPENDAW_MCP_HTTP_TOKEN}"}</code>. For HTTPS, set <code>url</code> to the HTTPS endpoint, such as <code>https://daw.example.test:48160/qa/streamable-mcp</code>. The client must be able to resolve the name, and the certificate must cover it.</p>
+<p><strong>Copy OpenCode stdio</strong> uses the actual path of the bundled worker and the IPC suffix. The command ends in <code>.exe</code> on Windows. The Linux package can also supply its library search path. On both platforms, use the same login session as OpenDAW and enable the local AI/MCP bridge if needed. <a href="../reference/opencode-stdio-windows.json">Windows stdio example</a> · <a href="../reference/opencode-stdio-linux.json">Linux stdio example</a> · <a href="../reference/opencode-https-windows.json">HTTPS example</a></p>
+<h2 id="write-over-local-http">Write over local HTTP</h2>
+<ol>
+<li>Choose <strong>Options → MCP Server → Local</strong> and <strong>HTTP</strong> or <strong>Automatic</strong>. The default endpoint is <code>http://127.0.0.1:48160/qa/streamable-mcp</code>. Enable <strong>Allow write requests</strong> and start the server or select <strong>Apply</strong>. Local HTTP needs no certificate.</li>
+<li>Open <strong>Options → AI / MCP and Cluster Preparation</strong> and select <strong>Confirm each write</strong>. Without a token, each write still requires separate approval in group mode. With a token, choose <strong>Authorize action groups per client session</strong>, select the session, check <strong>Tracks / Transport</strong> and <strong>MIDI / Clips</strong>, for example, and select <strong>Grant for session</strong>.</li>
+<li>Connect OpenCode and call <code>get_application_info</code>. The dialog shows the reported client name, the session identifier for selection in the DAW, transport, authentication status, active groups, and the time until expiry if idle. A display name does not verify the application.</li>
+<li>Ask OpenCode to create a MIDI track named <strong>MCP-Test</strong>. If it receives <code>approval_required</code>, select the <code>create_midi_track</code> entry and check the client, session identifier and arguments in the details. Select <strong>Allow selected action once (60 seconds)</strong> or <strong>Reject selected action</strong>. Retry an approved request before expiry in the same session with identical arguments, <code>request_id</code>, revision and bridge epoch. The track appears in the Arranger. Approve a MIDI clip and its notes individually, or use the appropriate group grant.</li>
+<li>Use <strong>Revoke this session only</strong> to remove its groups and pending approvals. A new request may need approval again. Temporary HTTP grants end on disconnect, inactivity, or restart. Under the conditions below, OpenDAW can restore groups for the verified client identity in a new session.</li>
+</ol>
+<p>Token-free HTTP is limited to loopback. Keep the random HTTP session identifier private. The DAW shows a separate identifier for selection. When a token is configured, the listener checks the bearer header on every request. File and destructive operations continue to use folder, additional permission, and approval checks. LAN HTTP with a token remains read-only.</p>
+<h2 id="persistent-write-grants-for-local-http">Persistent write grants for local HTTP</h2>
+<h3 id="prepare-opendaw">Prepare OpenDAW</h3>
+<p>Under <strong>Options → MCP Server</strong>, select <strong>Local</strong> mode, <strong>HTTP</strong> and port <code>48160</code>. The address is <code>127.0.0.1</code>. Enable <strong>Token authentication</strong> and <strong>Allow write requests</strong>. If a token hasn't been set up yet, click <strong>Generate token</strong>. Click <strong>Start MCP Server</strong>, or select <strong>Apply</strong> if the server is already running. Wait for <strong>Active</strong>. Enable <strong>Start with OpenDAW</strong> if the listener should come back when OpenDAW starts.</p>
+<p>Under <strong>Options → AI / MCP and Cluster Preparation</strong>, enable the local bridge and <strong>Allow grants by action group</strong>. Use a separate key for each client and complete the initial grant within 15 minutes of issuing the key.</p>
+<p><strong>Capture the client key first, then the bearer token.</strong> The OpenDAW buttons replace the clipboard contents. <strong>Create HTTP client key</strong> copies the secret key once. Save it in your password manager as soon as you load it into the shell, before copying the token. <strong>Copy OpenCode config with client key</strong> copies a JSON configuration template with environment-variable references. If you want to use the template, copy it after you've captured both credentials.</p>
+<h3 id="windows-load-the-key-and-token-in-powershell">Windows – Load the key and token in PowerShell</h3>
+<ol>
+<li>
+<p>Type the following line <strong>without pressing Enter</strong>.</p>
+<pre><code class="language-powershell">$env:OPENDAW_MCP_CLIENT_KEY = (Get-Clipboard).Trim()
+</code></pre>
+<p>In OpenDAW, open <strong>Options → AI / MCP and Cluster Preparation</strong> and click <strong>Create HTTP client key</strong>. Return to PowerShell, press Enter, and check the format.</p>
+<pre><code class="language-powershell">$env:OPENDAW_MCP_CLIENT_KEY -cmatch '^[0-9a-f]{64}$'
+</code></pre>
+</li>
+<li>
+<p>In the same PowerShell session, type this line <strong>without pressing Enter</strong>.</p>
+<pre><code class="language-powershell">$env:OPENDAW_MCP_HTTP_TOKEN = (Get-Clipboard).Trim()
+</code></pre>
+<p>In OpenDAW, open <strong>Options → MCP Server</strong> and click <strong>Copy token</strong>. Press Enter in PowerShell and check the format.</p>
+<pre><code class="language-powershell">$env:OPENDAW_MCP_HTTP_TOKEN -cmatch '^[0-9a-f]{64}$'
+</code></pre>
+</li>
+</ol>
+<p>Both checks should return <code>True</code>. This confirms each value's format. Verify authentication in OpenCode in the next step.</p>
+<h3 id="linux-load-the-key-and-token-in-bash">Linux – Load the key and token in Bash</h3>
+<p>Run Bash in the same graphical session as OpenDAW. The examples use <code>wl-paste</code> on Wayland. On X11, use <code>xclip -selection clipboard -o</code> in place of <code>wl-paste --no-newline</code> in both lines. If neither clipboard tool is available, use the hidden prompts under <strong>Load credentials after a restart</strong>.</p>
+<ol>
+<li>
+<p>Type the first line <strong>without pressing Enter</strong>. Under <strong>Options → AI / MCP and Cluster Preparation</strong>, click <strong>Create HTTP client key</strong>. Press Enter in Bash and check the format with the second line.</p>
+<pre><code class="language-bash">export OPENDAW_MCP_CLIENT_KEY="$(wl-paste --no-newline)"
+[[ $OPENDAW_MCP_CLIENT_KEY =~ ^[0-9a-f]{64}$ ]] &amp;&amp; printf 'OK\n' || printf 'Invalid\n'
+</code></pre>
+</li>
+<li>
+<p>Type the next assignment <strong>without pressing Enter</strong>. Under <strong>Options → MCP Server</strong>, click <strong>Copy token</strong>. Press Enter in Bash and check the format.</p>
+<pre><code class="language-bash">export OPENDAW_MCP_HTTP_TOKEN="$(wl-paste --no-newline)"
+[[ $OPENDAW_MCP_HTTP_TOKEN =~ ^[0-9a-f]{64}$ ]] &amp;&amp; printf 'OK\n' || printf 'Invalid\n'
+</code></pre>
+</li>
+</ol>
+<p><code>OK</code> confirms each value's format. Verify authentication in OpenCode in the next step.</p>
+<h3 id="configure-and-connect-opencode-243">Configure and connect OpenCode 2.4.3</h3>
+<p>In <code>opencode.json</code> or <code>opencode.jsonc</code> in the OpenCode workspace, add <code>opendaw-local</code> under <code>mcp.servers</code>. If <code>mcp</code> or <code>servers</code> already exists, merge into that section and keep the other OpenCode entries. The entry needs both headers with the environment-variable references shown here.</p>
+<pre><code class="language-json">{
+  "mcp": {
+    "servers": {
+      "opendaw-local": {
+        "type": "remote",
+        "url": "http://127.0.0.1:48160/qa/streamable-mcp",
+        "oauth": false,
+        "headers": {
+          "Authorization": "Bearer {env:OPENDAW_MCP_HTTP_TOKEN}",
+          "X-OpenDAW-Client-Key": "{env:OPENDAW_MCP_CLIENT_KEY}"
+        }
+      }
+    }
+  }
+}
+</code></pre>
+<p>The bearer token authenticates access to the listener. The client key identifies the client to OpenDAW for the persistent grant. <a href="https://opencode.ai/docs/mcp-servers/">OpenCode MCP server documentation</a></p>
+<p>Run these commands from the OpenCode workspace in the same PowerShell or Bash session where you set both variables. The new OpenCode background service can then inherit the variables from that shell.</p>
+<pre><code>opencode service stop
+opencode
+</code></pre>
+<p>In OpenCode, open <code>/mcps</code>. The expected status is <strong><code>opendaw-local Connected</code></strong>. This confirms the MCP connection. To enable persistent write access, grant and test it next.</p>
+<h3 id="grant-the-client-persistent-write-access">Grant the client persistent write access</h3>
+<ol>
+<li>Run <code>get_application_info</code> in OpenCode.</li>
+<li>In OpenDAW, open <strong>Options → AI / MCP and Cluster Preparation</strong> and use <strong>Select a current MCP client session</strong> to choose the connected <strong>HTTP Loopback</strong> session. Check the transport, authentication and public client ID.</li>
+<li>Select the action groups you want, such as <strong>Tracks / Transport</strong> and <strong>MIDI / Clips</strong> for a MIDI test. Select any further groups and features individually.</li>
+<li>Click <strong>Authorize this client permanently</strong>. Review the client ID, groups, features and folders in the dialog and confirm the grant.</li>
+<li>Run <code>get_application_info</code> again. Then ask OpenCode to create a MIDI track called <strong>MCP-Test</strong> in a test project. Check that the track appears in the Arranger.</li>
+</ol>
+<p>Use <strong>Select a stored STDIO or HTTP client</strong> to manage an existing grant even if the client is offline. Choose <strong>Edit persistent grant</strong> or <strong>Revoke persistent HTTP grant</strong>. Changes apply to existing and new sessions. After revocation, the client needs a newly issued key and a new grant.</p>
+<h3 id="load-credentials-after-a-restart">Load credentials after a restart</h3>
+<p>Save the two values in separate entries in a password manager. Keep both values out of the manual, test logs, JSON configuration, shell profiles and command history. Clear the clipboard after loading the values and remove the entries from clipboard history if it is enabled.</p>
+<p>With the same client key and unchanged server token, OpenDAW can reapply the saved groups to a new session. Use the same OpenDAW user profile. After token rotation, use the new token, create a new key for each client and confirm its grant again.</p>
+<p><strong>Windows.</strong> When opening a new PowerShell session, paste each saved value at its hidden prompt. The commands set the variables for that PowerShell session and its child processes.</p>
+<pre><code class="language-powershell">$env:OPENDAW_MCP_CLIENT_KEY = ([System.Net.NetworkCredential]::new('', (Read-Host 'OpenDAW client key' -AsSecureString))).Password.Trim()
+$env:OPENDAW_MCP_HTTP_TOKEN = ([System.Net.NetworkCredential]::new('', (Read-Host 'OpenDAW bearer token' -AsSecureString))).Password.Trim()
+</code></pre>
+<p><strong>Linux.</strong> When opening a new Bash session, paste each saved value at its hidden prompt. <code>export</code> passes the variables to child processes of that Bash session. You can also use these commands during initial setup by pasting the client key before copying the token.</p>
+<pre><code class="language-bash">IFS= read -rs -p 'OpenDAW client key: ' OPENDAW_MCP_CLIENT_KEY
+printf '\n'
+IFS= read -rs -p 'OpenDAW bearer token: ' OPENDAW_MCP_HTTP_TOKEN
+printf '\n'
+export OPENDAW_MCP_CLIENT_KEY OPENDAW_MCP_HTTP_TOKEN
+</code></pre>
+<p>Check the formats as above. To restart, run <code>opencode service stop</code> followed by <code>opencode</code> from the same shell. Check the connection under <code>/mcps</code>.</p>
+<p>Persistent grants contain the selected action groups and features. External file access and destructive operations have separate switches. File actions stay within allowed directories and require the appropriate save, export, create, or overwrite permissions. Overwriting an existing project file requires both the overwrite feature and the destructive permission. Critical actions still require approval of the exact request. Token-free HTTP supports individual confirmations. The new persistent grant applies exclusively to writable local HTTP with token authentication. HTTPS, LAN, and stdio use their respective transport permissions.</p>
+<h2 id="save-and-check-aimcp-permissions">Save and check AI/MCP permissions</h2>
+<p>Open <strong>Options → AI / MCP and Cluster Preparation</strong>. Under <strong>General settings</strong>, choose whether the local bridge runs, the write mode, and which folders and file operations are available to the bridge. <strong>Allow grants by action group</strong> selects group mode. The switch itself leaves each session and host awaiting authorization. <strong>Save settings and grant</strong> saves the general settings in the local OpenDAW profile. They apply when you reopen the window and restart the application.</p>
+<p><strong>Reconnect paired cluster at startup</strong> starts the already enabled cluster configuration the next time OpenDAW opens. The cluster uses its existing pairing and TLS authentication. <strong>Recover cluster project at startup</strong> controls recovery of the last saved cluster state on the master. Configure HTTP(S) listener startup separately under <strong>Options → MCP Server</strong>. For stdio, the client starts the worker.</p>
+<ol>
+<li>Connect the client and call a tool such as <code>get_application_info</code> so the session appears in OpenDAW. Select the current client session or a paired host. Selection loads the target's permissions. The status line shows the effective write grant. The selection starts empty when you reopen the dialog.</li>
+<li>For a client session, choose <strong>Read only</strong>, <strong>Music editing</strong>, <strong>Production</strong>, <strong>Custom</strong>, or <strong>Action groups with per-operation approvals</strong>. Groups cover tracks and transport, MIDI and clips, mixer and automation, instruments and plugins, cluster, projects and files, and instrument and SoundFont editing. The Custom profile also has separate options for effects, audio export, saving projects, creating files, and overwriting approved project files. Production includes effects, export, and saving, and has two separate options for file access. Folder scope and the checks for critical operations continue to apply.</li>
+<li>Use <strong>Grant for session</strong> for a temporary grant. It applies to the selected session. For a persistent client grant, select a verified local program identity and use <strong>Save settings and grant</strong>. A matching session receives the grant on its next access. An updated client or worker program may require a new grant. Host grants save the action groups for the TLS identity authenticated at save time. A host whose fingerprint has changed needs a newly verified grant.</li>
+<li>Check the message under <strong>Persistent permissions</strong>. With the selection empty, OpenDAW confirms which general settings were saved and explains which identity a persistent grant requires. Local HTTP with token authentication has dedicated controls for stored HTTP clients.</li>
+<li>Use <strong>Revoke this session only</strong> to remove its current grant. A persistent grant can still apply to a new session. <strong>Revoke selected client</strong> also removes the persistent grant for the identified application. <strong>Revoke host grant</strong> removes the selected stored MCP host grant. <strong>Revoke saved and current permissions</strong> removes all MCP grants, disconnects cluster control, and resets the write mode, file options, and cluster startup options.</li>
+</ol>
+<h3 id="temporary-sessions-and-access-ping">Temporary sessions and access ping</h3>
+<p>Under <strong>Options → AI / MCP and Cluster Preparation</strong>, set <strong>MCP session idle timeout (min)</strong> to <strong>1–60 minutes</strong>. New and existing settings default to <strong>5 minutes</strong>. Changes apply immediately. <strong>Save settings and permissions</strong> keeps the setting for the next launch.</p>
+<p>The timeout applies to HTTP(S) and local clients without a verified permission profile. An MCP tool call from the session resets its countdown. When the session expires, its temporary grants and related single-action decisions expire. A single-action approval remains valid for 60 seconds. An active local client with a verified identity and an assigned permission profile is exempt from the idle timeout.</p>
+<p>Explicitly ask the AI to send an access ping. The MCP tool <code>mcp_access_ping</code> takes empty arguments <code>{}</code> and opens <strong>AI / MCP and Cluster Preparation</strong>. With the AI Bridge enabled, the requesting session is selected. You grant permissions in the dialog. With OpenDAW running and the AI Bridge disabled, the local STDIO worker running as the same operating system user can still open the dialog. Enable the bridge and repeat the call to register the session. HTTP(S) needs the bridge enabled and follows the regular access rules. JSON-RPC ping remains a connection check. Use the access ping when you need to request permission.</p>
+<h3 id="persistent-grants-over-stdio">Persistent grants over STDIO</h3>
+<p>A STDIO session belongs to its running worker. Restarting the worker changes its PID and session ID. OpenDAW recognizes the authorized client by a separately issued STDIO key. The displayed MCP client name helps you find the session. A key proves possession. Any process with the key and access to the local bridge can use the grant. Use a separate key per client.</p>
+<ol>
+<li>Under <strong>Options → AI / MCP and Cluster Preparation</strong>, enable the local bridge and <strong>Allow grants by action group</strong>.</li>
+<li>Click <strong>Create STDIO client key</strong>. Save the key that OpenDAW copies once in a password manager and pass it as <code>OPENDAW_MCP_STDIO_CLIENT_KEY</code> in the worker's environment before launching. OpenDAW issues HTTP and STDIO keys separately.</li>
+<li>Start the bundled worker through your client. Use <code>OpenDAW-MCP-Server.exe</code> on Windows and <code>OpenDAW-MCP-Server</code> on Linux. Keep any existing IPC suffix settings. Call <code>get_application_info</code>.</li>
+<li>Select the connected <strong>STDIO</strong> session. The dialog shows the client name, transport, PID, session, verification status, public client ID, current and saved groups, and the last successful key authentication.</li>
+<li>Select the groups you want. Click <strong>Authorize this client permanently</strong> and confirm the scope. Complete the initial grant within 15 minutes of issuing the key. In a test project, try a read and an authorized edit, such as <code>create_midi_track</code> with <strong>Tracks / Transport</strong>.</li>
+<li>Restart the worker with the same key. <code>get_application_info</code> should show the same <code>stdio_client_id</code> with a new <code>session_id</code>. Repeat the authorized write.</li>
+</ol>
+<p><strong>Windows.</strong> Use a hidden prompt when the trusted launcher inherits its environment from this PowerShell session.</p>
+<pre><code class="language-powershell">$env:OPENDAW_MCP_STDIO_CLIENT_KEY = ([System.Net.NetworkCredential]::new('', (Read-Host 'OpenDAW STDIO client key' -AsSecureString))).Password.Trim()
+</code></pre>
+<p><strong>Linux.</strong> Pass the key from Bash under the same user account to the trusted launcher.</p>
+<pre><code class="language-bash">IFS= read -rs -p 'OpenDAW STDIO client key: ' OPENDAW_MCP_STDIO_CLIENT_KEY
+printf '\n'
+export OPENDAW_MCP_STDIO_CLIENT_KEY
+</code></pre>
+<p>Keep the value out of configuration files, scripts, command arguments, chat history and logs. Clear the clipboard and any clipboard history afterwards. OpenDAW stores a verifier and action groups in the local profile. Windows protects the store with DPAPI. On Linux the profile folder uses mode <code>0700</code> and the store uses <code>0600</code>.</p>
+<p><strong>ChatGPT Desktop.</strong> In the local desktop environment, open <strong>Settings → MCP servers</strong>. Edit the existing <code>opendaw</code> entry or add a STDIO server with that name. Use the worker from the same package as the running OpenDAW application. When switching installations, update the command and any configured working directory together. The shared local <code>config.toml</code> entry can forward an environment variable for an existing persistent grant.</p>
+<pre><code class="language-toml">[mcp_servers.opendaw]
+command = 'C:\OpenDAW\OpenDAW-MCP-Server.exe'
+env_vars = ["OPENDAW_MCP_STDIO_CLIENT_KEY"]
+</code></pre>
+<p>Adjust the path and start the local Codex host with the key in its environment. Existing STDIO configuration still works without a key. If the launcher cannot securely pass the key, use a temporary grant or the HTTP procedure above with OpenCode. <a href="https://learn.chatgpt.com/docs/extend/mcp?surface=cli">Official local MCP server documentation</a></p>
+<p>After changing the configuration, start a new local chat session so the client launches the worker and loads its tools. The full OpenDAW catalogue contains 461 tools. Direct MCP clients follow every <code>nextCursor</code> in <code>tools/list</code>. The <a href="../reference/mcp-dsp.html">multicore DSP tools</a> follow the Kontakt and VST3 entries. <code>get_application_info</code> reports the running DAW's tool count. Verify the function registered in the chat by calling <code>kontakt8_search_instruments</code>. If you configured an explicit tool selection in your client, check that it includes the call. A Kontakt load request needs both instrument action groups and an approved library folder. An expired STDIO key blocks writes. Remove it to use a temporary session grant or renew the persistent grant with a newly issued key. <a href="12-mcp-and-opencode.html#5-prepare-and-load-kontakt-8-through-mcp">Kontakt 8 workflow and Lua step</a> · <a href="https://learn.chatgpt.com/docs/extend/mcp">OpenAI documentation on tool selection</a></p>
+<p><strong>Dot through Desktop Commander.</strong> The tested terminal route can start the local worker and make MCP calls. The terminal interface supplies no verifiable Dot or conversation identity. For the shared service, use <strong>Grant for session</strong> or confirm the exact operation. Persistent authorization tied to Dot through this access path remains unverified. It requires a trusted launcher that forwards a separate credential exclusively to the authorized caller's worker. <a href="https://desktopcommander.app/help/getting-started/what-is-desktop-commander#what-it-can-do">Desktop Commander terminal features</a></p>
+<p><strong>Edit or revoke.</strong> Use <strong>Select a stored STDIO or HTTP client</strong> and choose the public ID. To change the action groups and features, choose <strong>Edit persistent grant</strong> and explicitly confirm. <strong>Revoke persistent grant</strong> applies to running and new sessions. After revocation, issue a new client key. If <code>stdio_credential_state</code> shows <code>unknown</code>, <code>revoked</code> or <code>expired</code>, check how the launcher passes the key and issue a new key as needed. <code>transport_read_only: true</code> indicates a read-only worker, for example when it runs with <code>OPENDAW_MCP_READ_ONLY=1</code>.</p>
+<p>External files must be within both an approved folder for the bridge and the scope confirmed for the client. Creating files, saving, exporting and overwriting require the corresponding features. Critical file and destructive operations also require approval of the exact request.</p>
+<h2 id="status-icon-and-diagnostics">Status icon and diagnostics</h2>
+<p><img alt="Green MCP status icon with a ready listener" src="../assets/managed-mcp-indicator.png"/></p>
+<p>The lower-right icon is grey when the server is off, yellow/orange while starting or stopping, green when ready, and red on error. Click it for the current status, start/stop, settings, copied connection details, connection information, and diagnostics.</p>
+<table>
+<thead>
+<tr>
+<th>Message or symptom</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Failed to get tools</strong></td>
+<td>Check the endpoint, the <strong>Active</strong> state, the connection in your client, and <code>protocol: "legacy"</code> for OpenCode 2.x over HTTP(S).</td>
+</tr>
+<tr>
+<td><strong>401 Unauthorized</strong></td>
+<td>Check the bearer token and client key in the OpenCode process and their mapping to <code>Authorization</code> and <code>X-OpenDAW-Client-Key</code>. After token rotation, update the credentials and restart OpenCode. An invalid client key may also surface when granting or testing write access.</td>
+</tr>
+<tr>
+<td><strong>HTTP 400 from a plain GET request</strong></td>
+<td>The server can reject a plain GET as an incomplete MCP request. Check the initialized connection under <code>/mcps</code>.</td>
+</tr>
+<tr>
+<td><strong><code>No MCP servers configured</code></strong></td>
+<td>Check the workspace, configuration file and <code>mcp.servers.opendaw-local</code>. Set both variables, then run <code>opencode service stop</code> and <code>opencode</code> from the same shell.</td>
+</tr>
+<tr>
+<td><strong>Client-key check returns <code>False</code> or <code>Invalid</code></strong></td>
+<td>The clipboard may contain the JSON template or bearer token. Load the saved key or, if it was lost, issue a new one with <strong>Create HTTP client key</strong>.</td>
+</tr>
+<tr>
+<td><strong><code>ECONNREFUSED</code></strong></td>
+<td>Check that the listener shows <strong>Active</strong> under <strong>Options → MCP Server</strong> and that its address and port match the OpenCode URL.</td>
+</tr>
+<tr>
+<td><strong>Persistent grant unavailable</strong></td>
+<td>Run <code>get_application_info</code> and check that the current connected HTTP session is selected. Also check group mode, token authentication, the write setting and the session's association with the issued client key.</td>
+</tr>
+<tr>
+<td><strong>TLS certificate error</strong></td>
+<td>Check expiry, the hostname/IP, the PEM chain, and client CA trust.</td>
+</tr>
+<tr>
+<td><strong>Port in use</strong></td>
+<td>Choose a free port and copy a fresh configuration. Any other listener continues independently.</td>
+</tr>
+<tr>
+<td><strong>Worker fails to start</strong></td>
+<td>Check <strong>Show diagnostics</strong>, the bundled worker beside the executable, and the local IPC error.</td>
+</tr>
+<tr>
+<td><strong>MCP connection drops</strong></td>
+<td>Check status, network, and whether the worker restarted. Establish fresh sessions after a restart.</td>
+</tr>
+<tr>
+<td><strong>Invalid token</strong></td>
+<td>Enter or generate 64 lowercase hex characters without whitespace.</td>
+</tr>
+<tr>
+<td><strong>Server is reachable but <code>tools/list</code> fails</strong></td>
+<td>Check <code>initialize</code>, <code>notifications/initialized</code>, the current session ID, and client protocol mode. For tool calls, also check the local AI/MCP bridge and DAW permissions.</td>
+</tr>
+<tr>
+<td><strong>A new tool is not callable in desktop chat</strong></td>
+<td>Check the client's worker path, the complete paginated list, and any configured tool selection. Start a new local chat session after updating the path.</td>
+</tr>
+<tr>
+<td><strong>Grant missing after reopening or restarting</strong></td>
+<td>Check the save message and select the connected client or host again. A new session receives a persistent grant only when its verified identity matches. If saving fails, check the reported cause and whether the local profile can be written.</td>
+</tr>
+<tr>
+<td><strong>HTTP client unknown, expired, or invalid after token change</strong></td>
+<td>Check <code>X-OpenDAW-Client-Key</code>, the client ID, and the active OpenCode profile. When the key expires or is revoked, or after token rotation, create a new key and confirm its groups again.</td>
+</tr>
+<tr>
+<td><strong><code>transport_read_only: true</code></strong></td>
+<td>Check <strong>Allow write requests</strong> and reconnect after changing it. LAN HTTP is read-only.</td>
+</tr>
+<tr>
+<td><strong><code>write_authorized: false</code></strong></td>
+<td>This is normal on token-free HTTP. Approve the exact operation after <code>approval_required</code>. On authenticated HTTP in group mode, check the current session and its action groups.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="vst3-preset-grants-and-session-changes">VST3 preset grants and session changes</h2>
+<p>Catalogue and state queries are read-only. For preset files, approve the folder for file access under <strong>AI / MCP</strong>. A client with a persistent key grant needs a folder scope covering the source. Search runs in the background. A file token lasts up to 90 seconds and identifies the validated bytes. Loading checks the current folder grant again.</p>
+<p>Attaching requires <strong>Instruments / Plugins</strong>. Program and file preset changes also require <strong>Instrument and SoundFont editing</strong>, with <strong>Projects and files</strong> required for a file preset. Depending on the grant mode, loading the file requires approval for that exact operation. Each write checks the current project revision, bridge epoch, and request ID. Temporary operations stay tied to their session. The same persistently verified client can resume a prepared Kontakt 8 operation within five minutes. The track, plugin instance, project revision, bridge epoch, and grants must still be valid. For <code>kontakt_operation_unavailable</code>, check these conditions and prepare the operation again if needed.</p>
+<p><a href="12-mcp-and-opencode.html#6-vst3-instruments-and-presets-through-mcp">Load programs and preset files</a></p>
+<h2 id="graphical-vst3-control-and-troubleshooting">Graphical VST3 control and troubleshooting</h2>
+<p>Opening and controlling the editor requires a writable MCP session, the <strong>Instruments / Plugins</strong> group, and <strong>Effects and plugin parameters</strong> when using permission profiles. Per-operation mode still requires local approval for each write. Approve the editor window separately at the target host. The operation belongs to the original MCP session and project session. A cluster call also depends on the worker's grants and authenticated TLS connection. After revocation, disconnect, target changes, or an editor close, obtain a new window authorization.</p>
+<p><code>plugin_remote_window_get_frame</code> returns an MCP content block of type <code>image</code> with <code>mimeType: image/jpeg</code>. Each JPEG is bounded to 64 KiB and 1200 × 900 image pixels. <code>width</code> and <code>height</code> are the editor's logical dimensions. Convert an image position using <code>x = image_x × width / image_width</code> and the corresponding formula for <code>y</code>. <code>frame_id</code> and input sequence values are decimal strings. Pass <code>after_frame_id</code> to request a newer frame. Poll again later after <code>frame_unchanged</code>.</p>
+<p><code>plugin_remote_window_input</code> supports <code>move</code>, <code>down</code>, <code>up</code>, <code>wheel</code>, <code>key_down</code>, <code>key_up</code>, and <code>release</code>. Supply <code>x</code> and <code>y</code> for pointer events, and the button for clicks (left 1, right 2, middle 3). Keyboard events take an explicit key code from 1 to 255. A <code>queued</code> reply confirms acceptance. Match the returned sequence against <code>delivered_input_sequence</code> when <code>input_status</code> is <code>delivered</code>. A frame with the matching <code>input_sequence</code> was captured after delivery. Verify the effect in the plugin. After <code>input_pending</code>, poll for the status. After <code>input_unconfirmed</code>, reopen the editor and inspect its state before attempting another input.</p>
+<p>On Windows, pointer events address the approved window or its visible, enabled child windows in the same process. The client or cluster viewer may stay in the foreground. An individual plugin may request focus itself after a click. Keyboard input requires focus inside the approved editor on the target host. Windows Graphics Capture supplies the images. Editors that use the global cursor for wheel input may reject scoped scrolling. Linux supports X11 or XWayland with XComposite. The native backend's existing focus requirements apply on Linux.</p>
+<p>For <code>window_input_rejected</code>, read <code>reason</code> for the cause. After asynchronous delivery to a worker, <code>plugin_remote_window_frame_info</code> reports a rejection as <code>input_status: rejected</code> with <code>input_reason</code>. <code>delivered_input_sequence</code> still identifies the last delivered event.</p>
+<table>
+<thead>
+<tr>
+<th>Message</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>target_window_not_focused</code></td>
+<td>Activate the approved editor on the target host for keyboard input.</td>
+</tr>
+<tr>
+<td><code>modal_dialog_blocking</code></td>
+<td>Close the blocking dialog or menu, or finish the local window operation on the target host.</td>
+</tr>
+<tr>
+<td><code>window_handle_invalid</code>, <code>window_closed</code>, <code>window_not_authorized</code></td>
+<td>Check the instance and its grant on the target host. Open a new editor operation if the window or grant changed.</td>
+</tr>
+<tr>
+<td><code>host_session_mismatch</code></td>
+<td>Check the authenticated connection and host selection. Reopen the editor operation on the correct host.</td>
+</tr>
+<tr>
+<td><code>stale_frame</code>, <code>frame_unavailable</code></td>
+<td>Retrieve a fresh image and check the coordinates again.</td>
+</tr>
+<tr>
+<td><code>input_queue_full</code>, <code>input_pending</code></td>
+<td>Check the input sequence and current frame first. Then decide whether the action is still needed.</td>
+</tr>
+<tr>
+<td><code>native_input_rejected</code></td>
+<td>Check whether the plugin supports the input type. For wheel or global shortcut issues, use available parameter controls or the local editor.</td>
+</tr>
+</tbody>
+</table>
+<p>If a client cannot interpret the MCP image block, use a client that decodes <code>ImageContent</code> or the built-in remote editor. <code>plugin_remote_window_frame_info</code> reports dimensions and sequences. This metadata alone provides no visual end-to-end verification in ChatGPT Desktop.</p>
+<p><a href="15-reference.html">Previous</a> · <a href="README.html">Contents</a> · <a href="17-keyboard.html">Next</a> · <a href="../DE/16-mcp-server.html">Deutsch</a></p>
+
+</main></body></html>

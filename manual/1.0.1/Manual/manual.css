@@ -1,0 +1,10 @@
+html{color:#172433;background:#ecf0f3;font:16px/1.65 system-ui,sans-serif}
+body{margin:0} header{background:#123433;color:#fff;padding:1rem max(5vw,1.3rem)}
+header a{color:#fff;text-decoration:none;font-weight:650} main{max-width:68rem;margin:auto;padding:2rem max(4vw,1rem) 4rem;background:#fff}
+h1,h2,h3{line-height:1.2;color:#123433;overflow-wrap:anywhere;scroll-margin-top:1rem}
+h1{font-size:clamp(1.7rem,5vw,2.4rem)} h2{margin-top:2rem;border-top:1px solid #bfd4cf;padding-top:1.25rem}
+h3{margin-top:1.65rem} a{color:#065e59} img{max-width:100%;height:auto;border-radius:.25rem;border:1px solid #c8d6d3}
+table{width:100%;border-collapse:collapse;display:block;overflow:auto} th,td{border:1px solid #c6d9d4;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#e8f4f1} code{background:#edf4f3;padding:.08em .2em;overflow-wrap:anywhere}
+pre{background:#eff5f5;padding:1rem;overflow:auto} pre code{padding:0} blockquote{margin:1rem 0;padding:.1rem 1rem;border-left:3px solid #16877e;background:#f2f7f6}
+@media print{html,main{background:white}header{background:white;color:#123433}header a{color:#123433}a{color:inherit}}

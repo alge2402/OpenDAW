@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>01 Installation</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="01-installation">01 Installation</h1>
+<p><a href="README.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="02-erste-schritte.html">Weiter</a> · <a href="../EN/01-installation.html">English</a></p>
+<h2 id="pakete-und-voraussetzungen">Pakete und Voraussetzungen</h2>
+<table>
+<thead>
+<tr>
+<th>Plattform</th>
+<th>Nachgewiesene Umgebung und Startdatei</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows x64</td>
+<td>Nativer x64-Build mit Microsoft Visual C++ und beigelegten Laufzeit-DLLs. Windows-Audio wurde mit WASAPI geprüft. <code>Start-OpenDAW.cmd</code> oder die Startmenü-Verknüpfung startet die Anwendung.</td>
+</tr>
+<tr>
+<td>Linux x64</td>
+<td>Nativer Build auf Ubuntu 24.04 mit GCC 13 und glibc 2.39. Das DEB deklariert unter anderem ALSA-, X11-, OpenGL-, FreeType- und Fontconfig-Abhängigkeiten. Starte OpenDAW mit <code>opendaw</code> oder über das Anwendungsmenü.</td>
+</tr>
+</tbody>
+</table>
+<p>Für die Bedienoberfläche brauchst du eine grafische Sitzung. Wähle ein vom Betriebssystem bereitgestelltes Audiogerät. Eigene VST3-Plugins müssen zum Betriebssystem und zur x64-Architektur passen. <strong>OFFEN:</strong> Ältere Windows-Versionen und Linux-Distributionen außerhalb der bestätigten Umgebung wurden für diese Pakete nicht systematisch abgenommen.</p>
+<h2 id="windows-mit-setupexe">Windows mit Setup.exe</h2>
+<ol>
+<li>Prüfe die SHA-256-Prüfsumme gegen die zum Download gehörende Liste. Setup.exe ist unsigniert.</li>
+<li>Schließe OpenDAW und starte <code>OpenDAW-1.0.1-Windows-x64-Setup.exe</code>. Der Installer arbeitet im Benutzerkontext. Standardziel ist <code>%LOCALAPPDATA%\Programs\OpenDAW</code>.</li>
+<li>Starte <strong>OpenDAW</strong> über das Startmenü. Die Handbücher liegen unter <code>docs\manual\de\README.html</code> und <code>docs\manual\en\README.html</code> im Installationsordner.</li>
+<li>Zum Aktualisieren sichere Projekte, Medien und Profil und installiere das Setup bei geschlossenem Programm in dasselbe OpenDAW-Verzeichnis. Für den Umstieg von einem älteren Kandidaten öffne zuerst eine Projektkopie.</li>
+<li>Zur Deinstallation verwende <strong>Installierte Apps</strong> oder <code>Uninstall.exe</code>. Die Deinstallation entfernt Paketdateien und ihre Verknüpfungen. Persönliche Projekte und das Benutzerprofil verwaltest du getrennt.</li>
+</ol>
+<pre><code class="language-powershell">Get-FileHash -Algorithm SHA256 .\OpenDAW-1.0.1-Windows-x64-Setup.exe
+</code></pre>
+<h2 id="linux-als-deb">Linux als DEB</h2>
+<p>Öffne ein Terminal im Download-Verzeichnis. APT installiert die deklarierten Abhängigkeiten und fordert bei Bedarf Administratorrechte an.</p>
+<pre><code class="language-sh">sha256sum OpenDAW-1.0.1-Linux-x86_64.deb
+sudo apt install ./OpenDAW-1.0.1-Linux-x86_64.deb
+opendaw
+</code></pre>
+<p>Anwendung und Handbücher liegen unter <code>/opt/opendaw</code> beziehungsweise <code>/opt/opendaw/docs/manual</code>. Der Starter ist auch über das Anwendungsmenü verfügbar. Verwende bei gleicher Paketversion <code>sudo apt install --reinstall ./OpenDAW-1.0.1-Linux-x86_64.deb</code>, um die neue Ausgabe zu installieren. Das Release-DEB hat die Paketversion 1.0.1-1. Installations- und Update-Datei sind bytegleich.</p>
+<pre><code class="language-sh">sudo apt remove opendaw
+</code></pre>
+<h2 id="profil-und-versionsprüfung">Profil und Versionsprüfung</h2>
+<p>Die Starter speichern das Profil unter Windows standardmäßig in <code>%APPDATA%\OpenDAW</code> und unter Ubuntu in <code>$XDG_CONFIG_HOME/OpenDAW</code> beziehungsweise <code>~/.config/OpenDAW</code>. Prüfe in <strong>Hilfe → Über OpenDAW</strong> die Produktversion.</p>
+<p><a href="README.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="02-erste-schritte.html">Weiter</a> · <a href="../EN/01-installation.html">English</a></p>
+
+<p><a href="../../../../guides/de-update.html">Windows-Update und Rollback</a></p></main></body></html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>04 Projects</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="04-projects">04 Projects</h1>
+<p><a href="03-user-interface.html">Previous</a> · <a href="README.html">Contents</a> · <a href="05-tracks-and-clips.html">Next</a> · <a href="../DE/04-projekte.html">Deutsch</a></p>
+<h2 id="new-open-and-save">New, open, and save</h2>
+<ul>
+<li><strong>File → New Song</strong> asks for <strong>Single-Host</strong> or <strong>Cluster</strong>. Single-Host works on the current computer. In Cluster mode the master coordinates the change with the participating workers.</li>
+<li><strong>File → Open</strong> reads an <code>.opendaw</code> file. Open a cluster project from the master. Follow the central Open dialog and check the status of the participating hosts.</li>
+<li><strong>Save</strong> updates the current destination or asks for a path on the first save. <strong>Save As</strong> creates a separate project file. Wait for file operations to finish before changing computers or host context.</li>
+<li><strong>File → Song Information</strong> edits the title, other song metadata, and cover artwork for supported exports.</li>
+</ul>
+<h2 id="media-and-project-copies">Media and project copies</h2>
+<p>A project file stores tracks, clips, tempo, mixer settings, instrument assignments, and automation, among other data. Audio sources, samples, and SoundFonts can be external references. Restoring VST3 state requires the matching installed plugin. When moving a project, take the media it uses and open a copy on the destination computer first. Load or relink missing SoundFonts in the instrument browser. In a cluster, some resources stay on their owning worker. Check them there.</p>
+<blockquote>
+<p><strong>Important:</strong> OpenDAW 1.0.1 writes up to format 35 depending on project content. It reads formats 1 through 35. Work on a copy of an earlier project if you still need it in an older build.</p>
+</blockquote>
+<h2 id="switching-projects-safely">Switching projects safely</h2>
+<p>Respond to prompts about unsaved changes before changing projects. In a cluster, watch states such as pending, conflict, and synchronized. The <a href="11-cluster.html">cluster chapter</a> describes coordinated Save, Open, and Close. An audio export is a separate file containing the audible mix or an audible individual track.</p>
+<p><a href="03-user-interface.html">Previous</a> · <a href="README.html">Contents</a> · <a href="05-tracks-and-clips.html">Next</a> · <a href="../DE/04-projekte.html">Deutsch</a></p>
+
+</main></body></html>

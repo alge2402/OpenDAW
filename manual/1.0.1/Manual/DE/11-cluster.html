@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>11 Windows-Linux-Cluster</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="11-windows-linux-cluster">11 Windows-Linux-Cluster</h1>
+<p><a href="10-audioexport.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="12-mcp-und-opencode.html">Weiter</a> · <a href="../EN/11-cluster.html">English</a></p>
+<h2 id="1-zwei-hosts-vorbereiten">1. Zwei Hosts vorbereiten</h2>
+<p>Dieses Beispiel verwendet einen Windows-Master namens <strong>windows-master</strong> und einen Linux-Worker namens <strong>linux-worker</strong>. Die Adressen und der Port in der Tabelle sind <strong>ausschließlich Beispiele</strong>. Trage die tatsächlichen Adressen deiner beiden Rechner ein.</p>
+<table>
+<thead>
+<tr>
+<th>Einstellung</th>
+<th>windows-master</th>
+<th>linux-worker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rolle</td>
+<td>Windows x64, Master-Host</td>
+<td>Linux x64, Worker-Host</td>
+</tr>
+<tr>
+<td>Lokale IPv4</td>
+<td><code>192.0.2.20</code></td>
+<td><code>192.0.2.21</code></td>
+</tr>
+<tr>
+<td>Erlaubte Peer-IP (Beispiel mit /32)</td>
+<td><code>192.0.2.21/32</code></td>
+<td><code>192.0.2.20/32</code></td>
+</tr>
+<tr>
+<td>TCP-Port</td>
+<td><code>48264</code></td>
+<td><code>48264</code></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Starte dieselbe OpenDAW-Version auf beiden Rechnern. Verbinde die Rechner über ein privates LAN mit direkt erreichbaren physischen IPv4-Schnittstellen. Verwende pro Worker einen Master. Worker verbinden sich direkt mit ihrem Master.</li>
+<li>Öffne auf beiden Rechnern <strong>Optionen → Cluster...</strong>. Wähle <strong>Master-Host</strong> beziehungsweise <strong>Worker-Host</strong> und betätige <strong>Rolle / Limits bestätigen</strong>. Wähle die jeweilige LAN-Schnittstelle mit ihrer aktuellen Adresse sowie denselben TCP-Port auf beiden Rechnern. Der Standardport ist <code>47500</code>.</li>
+<li>Aktiviere <strong>Cluster aktivieren</strong>, prüfe die Schnittstelle, direkte Route und lokale Firewall und bestätige das entsprechende Kontrollkästchen. Trage möglichst nur die tatsächliche IP des Gegenübers als <code>/32</code> ein. Klicke <strong>Einstellungen anwenden</strong>. Starte auf dem Worker <strong>Worker starten</strong>, wenn der Dienst noch nicht läuft.</li>
+</ol>
+<blockquote>
+<p><strong>Warnung:</strong> Lass die Firewalls eingeschaltet. Wenn eine Regel erforderlich ist, beschränke sie auf das zuständige Programm, den gewählten TCP-Port, das private Netzprofil und die genaue Partner-IP. Eine Freigabe in der OpenDAW-Allowlist ändert die Betriebssystem-Firewall nicht.</p>
+</blockquote>
+<h2 id="2-gegenseitig-authentifizieren-und-verbinden">2. Gegenseitig authentifizieren und verbinden</h2>
+<ol>
+<li>Öffne auf beiden Seiten <strong>Pairing</strong>. Speichere unter <strong>Eigener Host</strong> mit <strong>Pairing-Datei speichern …</strong> jeweils die öffentliche JSON-Karte. Verwende <strong>SHA-256 kopieren</strong>, um den Fingerabdruck des eigenen Zertifikats über einen unabhängigen vertrauenswürdigen Weg an die Gegenseite zu geben. Lies ihn zum Beispiel direkt am anderen Rechner ab. Die Karte enthält das öffentliche Zertifikat.</li>
+<li>Öffne auf jedem Host mit <strong>Pairing-Datei öffnen …</strong> die Karte des jeweils anderen Rechners. Prüfe seine tatsächliche Host-LAN-IP und trage den unabhängig erhaltenen SHA-256-Wert ein. Klicke <strong>Zertifikat prüfen</strong>, bestätige den unabhängigen Vergleich und dann <strong>Host vertrauen …</strong> im lokalen Dialog. Wiederhole die Bestätigung auf dem anderen Rechner. Private Schlüssel bleiben auf dem jeweiligen Host.</li>
+<li>Wechsle zu <strong>Hosts und Jobs</strong>. Wähle den Partner. Wenn seine IP noch blockiert ist, bestätige <strong>Ausgewählte IP zur Allowlist hinzufügen …</strong> bei der richtigen IP. Aktiviere die Verbindung mit <strong>Verbinden</strong>. Warte auf den authentifizierten Verbindungsstatus. Beide Seiten prüfen die Zertifikatsidentität des Gegenübers per gegenseitigem TLS.</li>
+</ol>
+<h2 id="3-cluster-spur-und-worker-masterspur-koppeln">3. Cluster-Spur und Worker-Masterspur koppeln</h2>
+<p><img alt="Cluster-Hostspur mit Host-Zuordnung und Live-/Render-Bedienung" src="../assets/cluster-track.png"/></p>
+<ol>
+<li>Öffne auf dem Master ein Projekt und lege über <strong>Spuren</strong> eine <strong>Cluster-Hostspur</strong> an. Weise im Spurkopf oder Kontextmenü den authentifizierten Worker zu.</li>
+<li>Wähle im Kontextmenü <strong>Host-Masterspur zur Kopplung anbieten</strong>. Öffne auf dem Worker <strong>Optionen → Cluster... → Hosts und Jobs</strong> und bestätige <strong>Angebotene Host-Masterspur koppeln…</strong>. Wähle die passende vorhandene Spur oder <strong>Neue Worker-Masterspur erstellen</strong>. Kontrolliere auf beiden Seiten, ob die Bindung und Synchronisierung gemeldet werden. Eine TLS-Verbindung allein erstellt diese Zuordnung nicht.</li>
+<li>Wenn du vom Master aus im Worker arbeiten willst, wähle den Worker im Cluster-Arbeitsbereich. Die Freigabe für Ansicht, Bearbeitung, Projektdateien und kritische Aktionen erfolgt getrennt auf dem Zielhost unter <strong>Remote-Steuerung</strong>. Du kannst die folgenden Arbeitsschritte alternativ direkt am Worker ausführen.</li>
+</ol>
+<h2 id="4-midi-abspielen-remote-instrument-zuweisen-und-pcm-hören">4. MIDI abspielen, Remote-Instrument zuweisen und PCM hören</h2>
+<ol>
+<li>Lege unter der gekoppelten Masterspur auf dem Worker eine MIDI-Spur mit einem Clip an. Wenn du die Remote-Ansicht mit Bearbeitungsfreigabe nutzt, überprüfe vor jedem Eingriff den Zielhost. Die Clip-Noten werden auf dem Worker verarbeitet und sein Instrument dort ausgeführt.</li>
+<li>Scanne oder importiere das Instrument auf dem Worker. Wähle es in dessen Instrumentenfenster und weise es der MIDI-Spur zu. Beim Browsen vom Master aus wähle den Worker in <strong>Instrumente von:</strong> und aktualisiere seinen Katalog. In der QA lagen optional <strong>B102 FS Strings</strong> auf dem Linux-Worker und <strong>A002 ConcertPiano</strong> auf einer lokalen MIDI-Spur auf Windows. Verwende sie nur bei vorhandenen eigenen SoundFonts. <a href="07-instrumente-und-plugins.html">Instrumente und Plugins</a></li>
+<li>Wähle auf der Cluster-Hostspur <strong>Live</strong> und starte den Transport auf dem Master. Prüfe zuerst den Pegel am Worker-Bus, dann den Pegel der Cluster-Spur im Master-Mixer. Dort regelst du den empfangenen PCM-Rückkanal mit Fader, Panorama, Mute und Solo. Der Worker regelt seine internen Spuren und seinen Bus. <a href="08-mixer-und-automation.html">Mixer und Automation</a></li>
+</ol>
+<h3 id="remote-pluginfenster-freigeben">Remote-Pluginfenster freigeben</h3>
+<p>Öffne den VST3-Editor im Remote-Viewer oder über MCP. Der Dialog <strong>Remote-Pluginfenster freigeben</strong> erscheint auf dem Host, auf dem das Plugin läuft. Er zeigt Hostname, verifizierte Host-ID, Plugin, Slot und die angeforderten Rechte zum Ansehen des Pluginbilds und zum Senden von Maus- und Tastatureingaben. Unter <strong>Details</strong> kannst du die vollständige Host-ID und den SHA-256-Fingerabdruck des TLS-Zertifikats prüfen und kopieren.</p>
+<table>
+<thead>
+<tr>
+<th>Auswahl</th>
+<th>Gültigkeit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Einmal zulassen</strong></td>
+<td>Für die aktuelle Fensteroperation. Beim nächsten Öffnen ist eine neue Freigabe erforderlich.</td>
+</tr>
+<tr>
+<td><strong>Für diese Sitzung zulassen</strong></td>
+<td>Für diese Host-/Plugin-Kombination in der aktuellen authentifizierten Verbindung.</td>
+</tr>
+<tr>
+<td><strong>Host + Plugin dauerhaft zulassen</strong></td>
+<td>Für die verifizierte Kombination aus Host-ID, Zertifikat und Plugin-ID, auch nach erneutem Verbindungsaufbau oder Neustart. Bestätige die Auswahl in einem zweiten Schritt. Die Schaltfläche ist verfügbar, wenn die lokale Richtlinie gespeicherte Freigaben erlaubt.</td>
+</tr>
+<tr>
+<td><strong>Ablehnen</strong></td>
+<td>Die Fensteroperation endet ohne Freigabe.</td>
+</tr>
+</tbody>
+</table>
+<p>Der Dialog startet mit Fokus auf <strong>Ablehnen</strong>. Wechsle mit Tab oder Umschalt+Tab zwischen den Elementen und betätige die gewählte Schaltfläche mit der Leertaste. Escape lehnt ab. Enter erteilt keine Freigabe.</p>
+<p>Der Fenstertitel am Worker und der Remote-Viewer zeigen den aktiven Freigabeumfang. Unter <strong>Optionen → Cluster… → Remote-Plugins</strong> siehst du am ausführenden Host aktive Fensterfreigaben mit Host, Plugin und Slot. Dort kannst du gespeicherte Regeln auswählen und widerrufen. Der Widerruf beendet aktive Freigaben und löscht die Sitzungsfreigaben. Das Schließen des Editors beendet die laufende Fensteroperation. Nach einem Verbindungs- oder Pluginwechsel öffnest du eine neue Operation. Eine neue Zertifikatsidentität benötigt eine neue Freigabe.</p>
+<p>Bei einem Windows-Worker können Mausereignisse ein gültiges Pluginfenster im Hintergrund erreichen. Für Tastatureingaben muss der Fokus im freigegebenen Editor liegen. Separate blockierende Dialoge bedienst du am Worker. <a href="16-mcp-server.html#grafische-vst3-steuerung-und-fehlerbehebung">Grafische VST3-Steuerung und Fehlerbehebung</a></p>
+<h3 id="live-audiostart-und-sinus-instrument">Live-Audiostart und Sinus-Instrument</h3>
+<p>Nach TLS-Authentifizierung und Spurkopplung bereitet der Master sein Audio-Backend und seinen Rendergraphen vor. Der Worker lädt das zugewiesene Instrument, stellt seinen Zustand wieder her und baut einen privaten Rendergraphen für den PCM-Rückkanal. Der Master fordert PCM-Blöcke bereits vor der Wiedergabe an. Sobald die Live-Rückkanäle der aktuellen Verbindung vorgepuffert sind, plant der Master den gemeinsamen Transportstart.</p>
+<p>Die erste Frist beträgt acht Sekunden. Wenn für alle noch wartenden Spuren ein aktueller Graphaufbau oder ein bereits bereiter Worker-Graph bestätigt ist, kann dieselbe Anforderung bis zu insgesamt 16 Sekunden ausstehend bleiben. <strong>Stopp</strong>, ein Wechsel der Spurbindung oder ein Verbindungsabbruch kann die wartende Anforderung beenden. Ist sie abgelaufen, kann der PCM-Kanal im Hintergrund wieder bereit werden. Starte die Wiedergabe dann erneut selbst.</p>
+<p>Der Master benötigt ein laufendes Ausgabegerät für die hörbare Wiedergabe und seine Audio-Callbacks. Der Worker rendert den Live-Rückkanal mit der vom Master angeforderten Abtastrate in einem separaten Software-Rendergraphen. Für diesen Rückkanal ist kein lokales Windows-Wiedergabegerät erforderlich. Die optionale lokale Worker-Ausgabe hat ihre eigenen Geräteeinstellungen.</p>
+<p>Eine Spur mit absichtlich gewähltem <strong>Sinus</strong> spielt einen Sinuston. Prüfe bei einem unerwarteten Sinus die Instrumentenzuweisung und den VST3-Slot auf dem Worker. Kann der Worker einen benötigten Plugin- oder Medienzustand nicht laden, meldet der Live-Pfad den Graphfehler. Während PCM fehlt, bleibt der Rückkanal stumm.</p>
+<h2 id="5-speichern-exportieren-und-wiederverbinden">5. Speichern, Exportieren und Wiederverbinden</h2>
+<ol>
+<li>Speichere ein verbundenes Projekt auf dem Master mit <strong>Datei → Speichern</strong>. Wähle im zentralen Speicherdialog das Ziel. Warte, bis die beteiligten Hosts den Abschluss melden. Beim erneuten Öffnen warte auf einen gültigen, synchronisierten Worker-Zustand. Sichere die Medien und Instrumente auf den Hosts, auf denen sie verwendet werden.</li>
+<li>Schalte die Cluster-Spur auf <strong>Rendern</strong>, starte <strong>Rendern</strong> und warte auf den aktuellen Worker-Render. Wiederhole ihn nach Änderungen an den Worker-Daten. Exportiere auf dem Master <strong>Mastermix</strong> in Stereo oder <strong>Einzelspuren (Stems)</strong>. Ein Stem der Cluster-Spur enthält den zugeordneten Worker-Bus, für separat benötigte Worker-Spuren exportiere diese am Worker. <a href="10-audioexport.html">Audioexport</a></li>
+<li>Bei einer Unterbrechung wähle in <strong>Hosts und Jobs</strong> den Worker und <strong>Wiederverbinden</strong>. Falls nötig starte den Worker dort lokal mit <strong>Worker neu starten</strong> neu. Warte auf TLS-Verbindung, Bindung und Synchronisierung. Prüfe den Pegel und setze die Arbeit anschließend fort.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Meldung oder Beobachtung</th>
+<th>Prüfen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IP blockiert oder keine direkte Route</td>
+<td>Ausgewählte physische Schnittstelle, tatsächliche private Peer-IP, Host-Allowlist und TCP-Regeln auf beiden Seiten.</td>
+</tr>
+<tr>
+<td>Zertifikat oder Fingerabdruck stimmt nicht</td>
+<td>Unterbrich das Pairing. Vergleiche den aktuellen SHA-256-Wert unabhängig. Vertraue einer nachweislich erneuerten Identität erst nach erneuter lokaler Bestätigung.</td>
+</tr>
+<tr>
+<td>Verbunden, aber nicht gekoppelt oder synchronisiert</td>
+<td>Rolle, angenommene Spurkopplung, Projektsynchronisierung und Status unter <strong>Hosts und Jobs</strong>.</td>
+</tr>
+<tr>
+<td>Live-Audiostart läuft oder die Diagnose meldet <strong>clusterAudioStartTimeout</strong></td>
+<td>Prüfe Master-Ausgabegerät, Worker-Verbindung und Bereitschaft der zugehörigen Live-Spur. Im Diagnoseprotokoll der Kategorie <strong>cluster_transport</strong> zeigt <strong>LIVE_AUDIO_START</strong> die Operation, Spur, den Zielhost, die letzte Phase, Startdauer und Frist. Die Kategorie <strong>cluster_dsp</strong> protokolliert den Worker-Graphaufbau und Ressourcenfehler.</td>
+</tr>
+<tr>
+<td>Keine PCM-Rückgabe</td>
+<td><strong>Live</strong>, laufender Worker, korrekte Instrumentenzuweisung, Worker-Bus und Master-Mix prüfen.</td>
+</tr>
+<tr>
+<td>Render veraltet oder Job fehlgeschlagen</td>
+<td>Worker- und Verbindungsstatus reparieren und neu rendern. Prüfe danach erneut den Exportbereich.</td>
+</tr>
+</tbody>
+</table>
+<p>Der Dialog <strong>Hosts und Jobs</strong> zeigt Verbindungs- und Jobstatus. Unter <strong>Hilfe → Systemdiagnose...</strong> kannst du lokale Gerätedaten und den OpenDAW-Status nachsehen. <a href="14-fehlerbehebung.html">Fehlerbehebung</a></p>
+<p><a href="10-audioexport.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="12-mcp-und-opencode.html">Weiter</a> · <a href="../EN/11-cluster.html">English</a></p>
+<h2 id="abgenommener-wav-arbeitsablauf">Abgenommener WAV-Arbeitsablauf</h2>
+<ol>
+<li>Stelle die Verbindung und die Spurkopplung wieder her. Öffne den gespeicherten Verbund und prüfe Instrumente, Busse und Clips auf den beteiligten Hosts.</li>
+<li>Schalte jede benötigte Cluster-Spur auf <strong>Rendern</strong>, starte den Auftrag und warte auf einen erfolgreichen Abschluss. Prüfe den Render nach Änderungen an Clips, Routing, Instrumenten oder Automation auf Aktualität.</li>
+<li>Exportiere am Master den <strong>Mastermix</strong> als <strong>WAV</strong> und prüfe die Datei. Der persönliche Abnahmelauf verwendete genau diese Reihenfolge. Live-PCM dient der Wiedergabe und ersetzt diesen Vorbereitungsschritt nicht.</li>
+</ol>
+<p>Beim Neustart darf ein bereits zugelassener Host über die gespeicherte Identität und Verbindung wieder erreichbar werden. Die vollständige Wiederherstellung setzt dieselben freigegebenen Partner und zugängliche Projektmedien voraus. Prüfe nach dem Öffnen den Status der Verbindung sowie Spuren, Instrumente, Clips und MIDI-Noten. Wenn nötig, verwende <strong>Wiederverbinden</strong> und warte auf die Synchronisierung.</p>
+
+</main></body></html>

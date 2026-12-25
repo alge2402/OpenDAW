@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>04 Projekte</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="04-projekte">04 Projekte</h1>
+<p><a href="03-benutzeroberflaeche.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="05-spuren-und-clips.html">Weiter</a> · <a href="../EN/04-projects.html">English</a></p>
+<h2 id="neu-öffnen-speichern">Neu, öffnen, speichern</h2>
+<ul>
+<li><strong>Datei → Neuer Song</strong> fragt nach <strong>Single-Host</strong> oder <strong>Cluster</strong>. Single-Host arbeitet auf dem aktuellen Rechner. Mit Cluster koordiniert der Master den Projektwechsel mit den beteiligten Workern.</li>
+<li><strong>Datei → Öffnen</strong> liest eine <code>.opendaw</code>-Datei. Ein Cluster-Projekt öffnest du vom Master aus. Folge dem zentralen Öffnen-Dialog und prüfe den Status der beteiligten Hosts.</li>
+<li><strong>Speichern</strong> aktualisiert das aktuelle Ziel oder fragt beim ersten Speichern nach einem Pfad. <strong>Speichern unter</strong> legt eine getrennte Projektdatei an. Warte bei Dateioperationen auf den Abschluss, bevor du den Rechner oder Host wechselst.</li>
+<li><strong>Datei → Song-Informationen</strong> dient der Bearbeitung von Titel, weiteren Song-Metadaten und Cover für unterstützte Exporte.</li>
+</ul>
+<h2 id="medien-und-projektkopien">Medien und Projektkopien</h2>
+<p>Eine Projektdatei speichert unter anderem Spuren, Clips, Tempo, Mischpult, Instrumentenzuweisungen und Automation. Audioquellen, Samples und SoundFonts können als externe Dateien referenziert sein. VST3-Status setzt das passende installierte Plugin voraus. Sammle beim Umzug die benutzten Medien mit der Projektdatei und öffne am Ziel zuerst eine Kopie. Lade oder verknüpfe fehlende SoundFonts über den Instrumentenbrowser. Beim Cluster bleiben manche Ressourcen auf dem zuständigen Worker. Prüfe sie dort.</p>
+<blockquote>
+<p><strong>Wichtig:</strong> OpenDAW 1.0.1 schreibt abhängig vom Projektinhalt bis zu Format 35 und liest Formate 1 bis 35. Bearbeite ältere Projekte auf einer Kopie, wenn sie noch mit älteren Builds genutzt werden sollen.</p>
+</blockquote>
+<h2 id="projekte-sicher-wechseln">Projekte sicher wechseln</h2>
+<p>Speichere bewusst, wenn OpenDAW vor einem Projektwechsel auf ungespeicherte Änderungen hinweist. Beim Cluster beachte Zustände wie ausstehend, Konflikt und synchronisiert. Die <a href="11-cluster.html">Cluster-Anleitung</a> erklärt das gemeinsame Speichern, Öffnen und Schließen. Ein Audioexport ist eine eigene Datei. Er enthält den hörbaren Mix oder die hörbare Einzelspur.</p>
+<p><a href="03-benutzeroberflaeche.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="05-spuren-und-clips.html">Weiter</a> · <a href="../EN/04-projects.html">English</a></p>
+
+</main></body></html>

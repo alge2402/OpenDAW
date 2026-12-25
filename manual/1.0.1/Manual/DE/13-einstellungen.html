@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>13 Einstellungen</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="13-einstellungen">13 Einstellungen</h1>
+<p><a href="12-mcp-und-opencode.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="14-fehlerbehebung.html">Weiter</a> · <a href="../EN/13-settings.html">English</a></p>
+<h2 id="einstellungen-im-programm">Einstellungen im Programm</h2>
+<table>
+<thead>
+<tr>
+<th>Ort</th>
+<th>Einstellung und Auswirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Optionen → Audiogeräte...</strong></td>
+<td>Wähle Backend, Ein- und Ausgabe, Kanäle, Abtastrate und Puffer. <strong>Automatisch</strong> überlässt die Auswahl für Rate oder Puffer dem Gerät. Bestätige mit <strong>Anwenden</strong>. Wenn Audio stockt, erhöhe den Puffer schrittweise. Ein größerer Puffer erhöht die Latenz.</td>
+</tr>
+<tr>
+<td><strong>Optionen → MIDI...</strong></td>
+<td>Wähle Eingabegeräte, Quelle, Zielspur und Transposition. Die Anzeigeoption <strong>MIDI 60 = C4</strong> oder <strong>MIDI 60 = C3</strong> betrifft nur die Beschriftung. Die Transposition verschiebt die klingende Tonhöhe. <strong>Panic</strong> beendet aktive Live-Noten.</td>
+</tr>
+<tr>
+<td><strong>Optionen → Sprache</strong></td>
+<td>Wähle den Katalog oder öffne <strong>Alle Sprachen durchsuchen…</strong>. OpenDAW bringt 40 Sprachkataloge mit. Wähle die Sprache des Handbuchs im <a href="../README.html">Handbuchindex</a>.</td>
+</tr>
+<tr>
+<td><strong>Optionen → Cluster...</strong></td>
+<td>Wähle Rolle, LAN-Schnittstelle, Port und Peer-Allowlist. Prüfe Pairing, Worker-Zustand und Jobmeldungen. <a href="11-cluster.html">Cluster</a></td>
+</tr>
+<tr>
+<td><strong>Optionen → KI / MCP und Cluster-Vorbereitung...</strong></td>
+<td>Aktiviere die lokale Bridge, sieh Sitzungen ein und gewähre oder widerrufe Rechte. <a href="12-mcp-und-opencode.html">MCP und OpenCode</a></td>
+</tr>
+<tr>
+<td><strong>Hilfe → Systemdiagnose...</strong></td>
+<td>Prüfe Geräte, Status der Engine, Signalzustand und lokale Diagnosedaten. Für ein Supportprotokoll zunächst persönliche Daten prüfen.</td>
+</tr>
+</tbody>
+</table>
+<p>Für Audioaufnahmen wähle genau die Eingänge, die verwendet werden sollen. Das Ausgabeformat eines Exports stellst du unabhängig vom aktuellen Audiogerät im Exportdialog ein. <a href="09-audioaufnahme.html">Audioaufnahme</a> · <a href="10-audioexport.html">Audioexport</a></p>
+<h2 id="profile-und-wiederherstellung">Profile und Wiederherstellung</h2>
+<table>
+<thead>
+<tr>
+<th>Plattform</th>
+<th>Standardpfad für das OpenDAW-Profil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>%APPDATA%\OpenDAW</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>$XDG_CONFIG_HOME/OpenDAW</code>, standardmäßig <code>~/.config/OpenDAW</code></td>
+</tr>
+</tbody>
+</table>
+<p>Das Profil kann Geräteeinstellungen, lokale Instrumentendaten, Berechtigungen und private Cluster-Identitäten enthalten. Schließe OpenDAW vor einer Sicherung des Profils. Bewahre Projekte und deren Medien zusätzlich am eigenen Speicherort auf. Verteile kein Profilarchiv an andere Cluster-Hosts und kopiere keinen privaten Hostschlüssel auf einen anderen Rechner.</p>
+<p>Wenn OpenDAW in einem neuen Profil startet, richte Geräte und Instrumentenquellen dort ein. Prüfe Cluster-Vertrauen und MCP-Freigaben bewusst neu. Für regelmäßige Projektarbeit verwende den Launcher aus dem OpenDAW-Paket. <a href="01-installation.html">Installation</a></p>
+<p><a href="12-mcp-und-opencode.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="14-fehlerbehebung.html">Weiter</a> · <a href="../EN/13-settings.html">English</a></p>
+
+</main></body></html>

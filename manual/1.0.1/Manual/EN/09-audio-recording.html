@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>09 Audio recording</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="09-audio-recording">09 Audio recording</h1>
+<p><a href="08-mixer-and-automation.html">Previous</a> · <a href="README.html">Contents</a> · <a href="10-audio-export.html">Next</a> · <a href="../DE/09-audioaufnahme.html">Deutsch</a></p>
+<h2 id="recording-an-audio-track">Recording an audio track</h2>
+<ol>
+<li>Open <strong>Options → Audio Devices</strong>. Choose a backend, an input and output device, and the inputs to open. Choose <strong>Apply</strong>. Start the engine if it is closed. Some backends require input and output on the same interface.</li>
+<li>Create an <strong>Audio Track</strong> under <strong>Tracks</strong> and select its header. In the input field above the tracks, choose an active mono channel or stereo pair.</li>
+<li>Arm the selected track using its arm control. Wait for <strong>Aufnahme bereit</strong> (ready to record). <strong>Monitoring</strong> sends the input to your output for listening.</li>
+<li>Place the playhead, click <strong>Record</strong>, and watch the meter. End the take with <strong>Stop</strong>. Wait until the audio file has finished writing and the clip appears on the track.</li>
+<li>Listen to the take and save the project. Keep the referenced audio file when moving or backing up the project.</li>
+</ol>
+<blockquote>
+<p><strong>Warning:</strong> Software monitoring starts off. Use headphones when enabling monitoring for a microphone. Metering and recording work with monitoring off.</p>
+</blockquote>
+<h2 id="storage-and-common-problems">Storage and common problems</h2>
+<p>For a saved project, OpenDAW writes new recordings to <code>&lt;project name&gt; Media/Recordings</code> beside the project file. With no project path, it uses <code>out/recordings</code> in the active profile. It writes WAV audio. Arranger loop playback is suspended during capture. The interface supports one active recording track, in mono or stereo. The <strong>Record Audio (planned)</strong> menu item is disabled. Use the arm control and the shared transport.</p>
+<p>If the track does not become ready, check active inputs, the chosen channel, the target track, and the running engine. If a device disconnects or a write fails, check the status and whether the take was saved completely before continuing. See <a href="13-settings.html">Settings</a> and <a href="14-troubleshooting.html">Troubleshooting</a> for storage paths and diagnostics.</p>
+<p><a href="08-mixer-and-automation.html">Previous</a> · <a href="README.html">Contents</a> · <a href="10-audio-export.html">Next</a> · <a href="../DE/09-audioaufnahme.html">Deutsch</a></p>
+
+</main></body></html>

@@ -1,0 +1,3380 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MIDI und Clips / MIDI and clips</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="midi-und-clips-midi-and-clips">MIDI und Clips / MIDI and clips</h1>
+<p><a href="README.html">Werkzeugreferenz / Tool reference</a> · <a href="tools.json">JSON-Schemas</a></p>
+<h2 id="werkzeuge-tools">Werkzeuge / Tools</h2>
+<ul>
+<li><a href="#add_midi_note"><code>add_midi_note</code></a></li>
+<li><a href="#audio_set_clip"><code>audio_set_clip</code></a></li>
+<li><a href="#clip_duplicate"><code>clip_duplicate</code></a></li>
+<li><a href="#clip_resize"><code>clip_resize</code></a></li>
+<li><a href="#commit_arranger_to_midi"><code>commit_arranger_to_midi</code></a></li>
+<li><a href="#copy_clips"><code>copy_clips</code></a></li>
+<li><a href="#create_midi_clip"><code>create_midi_clip</code></a></li>
+<li><a href="#cut_clips"><code>cut_clips</code></a></li>
+<li><a href="#delete_audio_clip"><code>delete_audio_clip</code></a></li>
+<li><a href="#delete_midi_clip"><code>delete_midi_clip</code></a></li>
+<li><a href="#duplicate_clips"><code>duplicate_clips</code></a></li>
+<li><a href="#edit_clips"><code>edit_clips</code></a></li>
+<li><a href="#get_clip_editing_info"><code>get_clip_editing_info</code></a></li>
+<li><a href="#get_midi_audio_diagnosis"><code>get_midi_audio_diagnosis</code></a></li>
+<li><a href="#get_midi_clip_notes"><code>get_midi_clip_notes</code></a></li>
+<li><a href="#host_add_midi_note"><code>host_add_midi_note</code></a></li>
+<li><a href="#host_audio_set_clip"><code>host_audio_set_clip</code></a></li>
+<li><a href="#host_clip_duplicate"><code>host_clip_duplicate</code></a></li>
+<li><a href="#host_clip_resize"><code>host_clip_resize</code></a></li>
+<li><a href="#host_create_midi_clip"><code>host_create_midi_clip</code></a></li>
+<li><a href="#host_delete_audio_clip"><code>host_delete_audio_clip</code></a></li>
+<li><a href="#host_delete_midi_clip"><code>host_delete_midi_clip</code></a></li>
+<li><a href="#host_edit_clips"><code>host_edit_clips</code></a></li>
+<li><a href="#host_get_clip_editing_info"><code>host_get_clip_editing_info</code></a></li>
+<li><a href="#host_get_midi_clip_notes"><code>host_get_midi_clip_notes</code></a></li>
+<li><a href="#host_list_audio_clips"><code>host_list_audio_clips</code></a></li>
+<li><a href="#host_list_midi_clips"><code>host_list_midi_clips</code></a></li>
+<li><a href="#host_midi_create_events"><code>host_midi_create_events</code></a></li>
+<li><a href="#host_midi_create_notes"><code>host_midi_create_notes</code></a></li>
+<li><a href="#host_midi_delete_events"><code>host_midi_delete_events</code></a></li>
+<li><a href="#host_midi_delete_notes"><code>host_midi_delete_notes</code></a></li>
+<li><a href="#host_midi_list_events"><code>host_midi_list_events</code></a></li>
+<li><a href="#host_midi_quantize_notes"><code>host_midi_quantize_notes</code></a></li>
+<li><a href="#host_midi_scale_clip"><code>host_midi_scale_clip</code></a></li>
+<li><a href="#host_midi_transform_notes"><code>host_midi_transform_notes</code></a></li>
+<li><a href="#host_midi_update_events"><code>host_midi_update_events</code></a></li>
+<li><a href="#host_midi_update_notes"><code>host_midi_update_notes</code></a></li>
+<li><a href="#host_move_audio_clip"><code>host_move_audio_clip</code></a></li>
+<li><a href="#host_move_midi_clip"><code>host_move_midi_clip</code></a></li>
+<li><a href="#host_remove_midi_note"><code>host_remove_midi_note</code></a></li>
+<li><a href="#host_resize_audio_clip"><code>host_resize_audio_clip</code></a></li>
+<li><a href="#host_resize_midi_clip"><code>host_resize_midi_clip</code></a></li>
+<li><a href="#host_set_midi_note_velocity"><code>host_set_midi_note_velocity</code></a></li>
+<li><a href="#list_audio_clips"><code>list_audio_clips</code></a></li>
+<li><a href="#list_midi_clips"><code>list_midi_clips</code></a></li>
+<li><a href="#list_selected_clips"><code>list_selected_clips</code></a></li>
+<li><a href="#midi_create_events"><code>midi_create_events</code></a></li>
+<li><a href="#midi_create_notes"><code>midi_create_notes</code></a></li>
+<li><a href="#midi_delete_events"><code>midi_delete_events</code></a></li>
+<li><a href="#midi_delete_notes"><code>midi_delete_notes</code></a></li>
+<li><a href="#midi_list_events"><code>midi_list_events</code></a></li>
+<li><a href="#midi_quantize_notes"><code>midi_quantize_notes</code></a></li>
+<li><a href="#midi_scale_clip"><code>midi_scale_clip</code></a></li>
+<li><a href="#midi_transform_notes"><code>midi_transform_notes</code></a></li>
+<li><a href="#midi_update_events"><code>midi_update_events</code></a></li>
+<li><a href="#midi_update_notes"><code>midi_update_notes</code></a></li>
+<li><a href="#move_audio_clip"><code>move_audio_clip</code></a></li>
+<li><a href="#move_midi_clip"><code>move_midi_clip</code></a></li>
+<li><a href="#paste_clips"><code>paste_clips</code></a></li>
+<li><a href="#remove_midi_note"><code>remove_midi_note</code></a></li>
+<li><a href="#resize_audio_clip"><code>resize_audio_clip</code></a></li>
+<li><a href="#resize_midi_clip"><code>resize_midi_clip</code></a></li>
+<li><a href="#set_midi_note_velocity"><code>set_midi_note_velocity</code></a></li>
+<li><a href="#start_midi_analysis"><code>start_midi_analysis</code></a></li>
+<li><a href="#start_midi_audio_diagnosis"><code>start_midi_audio_diagnosis</code></a></li>
+</ul>
+<h3 id="add_midi_note">add_midi_note</h3>
+<p>Create a note, preserving independent MIDI channel.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>pitch</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>velocity</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="audio_set_clip">audio_set_clip</h3>
+<p>Set existing audio-clip gain and enabled state atomically without changing its file.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>gain</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="clip_duplicate">clip_duplicate</h3>
+<p>Duplicate a regular MIDI/audio clip at an explicit owner-local track/time, with fresh content IDs. Audio media remains shared; no file or format change.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="clip_resize">clip_resize</h3>
+<p>Resize/trim a regular clip using the existing GUI transaction. Optional source offsets are type-specific. Audio is not stretched.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>source_offset_ticks</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>source_offset_frames</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="commit_arranger_to_midi">commit_arranger_to_midi</h3>
+<p>Atomically convert a complete stopped take into input/control and generated drum/bass/chord clips. Reject incomplete/overflowed takes; disable live generation to prevent doubling.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="copy_clips">copy_clips</h3>
+<p>Copy 1..64 regular MIDI/audio clips into the shared in-process clipboard. Does not change project revision/history.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="create_midi_clip">create_midi_clip</h3>
+<p>Create a MIDI clip at a musical position.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bar</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>beat</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cut_clips">cut_clips</h3>
+<p>Copy and remove 1..64 clips as one atomic Undo step.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="delete_audio_clip">delete_audio_clip</h3>
+<p>Delete an audio clip instance; retain the external source file.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="delete_midi_clip">delete_midi_clip</h3>
+<p>Delete a MIDI clip instance, undoably.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="duplicate_clips">duplicate_clips</h3>
+<p>Duplicate a group after its common end, preserving relative timing and tracks, as one Undo step.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="edit_clips">edit_clips</h3>
+<p>Atomic 1..64 move/resize/delete records. Delete additionally requires Destructive. Same commands as Arranger gestures; reject incompatible tracks/ranges without partial writes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>edits</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get_clip_editing_info">get_clip_editing_info</h3>
+<p>Read clip owner, visible/source time, content extent and audio frame metadata without exposing paths.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get_midi_audio_diagnosis">get_midi_audio_diagnosis</h3>
+<p>Read a bounded page of this client's signal diagnosis and current physical audio-device status separately. Offline audio does not prove hardware audibility.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analysis_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="get_midi_clip_notes">get_midi_clip_notes</h3>
+<p>Read a revision-checked page of notes.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_add_midi_note">host_add_midi_note</h3>
+<p>Host-aware add_midi_note through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>pitch</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>velocity</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>channel</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_audio_set_clip">host_audio_set_clip</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Set existing audio-clip gain and enabled state atomically without changing its file.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>gain</code></td>
+<td><code>number</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>enabled</code></td>
+<td><code>boolean</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_clip_duplicate">host_clip_duplicate</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Duplicate a regular MIDI/audio clip at an explicit owner-local track/time, with fresh content IDs. Audio media remains shared; no file or format change.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_clip_resize">host_clip_resize</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Resize/trim a regular clip using the existing GUI transaction. Optional source offsets are type-specific. Audio is not stretched.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>source_offset_ticks</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>source_offset_frames</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_create_midi_clip">host_create_midi_clip</h3>
+<p>Host-aware create_midi_clip through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bar</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>beat</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_delete_audio_clip">host_delete_audio_clip</h3>
+<p>Host-aware delete_audio_clip through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_delete_midi_clip">host_delete_midi_clip</h3>
+<p>Host-aware delete_midi_clip through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_edit_clips">host_edit_clips</h3>
+<p>Host-aware edit_clips through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>edits</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_get_clip_editing_info">host_get_clip_editing_info</h3>
+<p>Host-aware get_clip_editing_info through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_get_midi_clip_notes">host_get_midi_clip_notes</h3>
+<p>Host-aware get_midi_clip_notes through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_list_audio_clips">host_list_audio_clips</h3>
+<p>Host-aware list_audio_clips through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_list_midi_clips">host_list_midi_clips</h3>
+<p>Host-aware list_midi_clips through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_create_events">host_midi_create_events</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Create up to 256 MIDI events atomically. CC/pitch bend/aftertouch/program use actual model validation; binary payload is optional hex, never interpreted as code.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_create_notes">host_midi_create_notes</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Create up to 512 notes/chords in one atomic Undo step. MIDI pitch is the exact 0..127 wire value, start_tick is clip-local at 960 PPQ; no octave conversion.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_delete_events">host_midi_delete_events</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Remove exactly the selected event IDs in one Undo step.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>event_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_delete_notes">host_midi_delete_notes</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Edit an explicit bounded note-ID set atomically using the existing Piano Roll command. No implicit all-notes selection.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_list_events">host_midi_list_events</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Read exact CC, bend, program, channel/poly aftertouch, SysEx/meta/raw events. Kinds 0..7 match the existing data model; payload_hex is bounded and never a filesystem path.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_quantize_notes">host_midi_quantize_notes</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Edit an explicit bounded note-ID set atomically using the existing Piano Roll command. No implicit all-notes selection.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>grid_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_scale_clip">host_midi_scale_clip</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Scale MIDI source time by an explicit rational factor. Retain IDs, pitch, velocity, channels and global clip start; scale note/event times, lengths and source offsets together. Reject collapsed notes or out-of-range results atomically.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>numerator</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>denominator</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_transform_notes">host_midi_transform_notes</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Edit an explicit bounded note-ID set atomically using the existing Piano Roll command. No implicit all-notes selection.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>tick_delta</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>pitch_delta</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_update_events">host_midi_update_events</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Atomically update complete existing MIDI-event records by stable ID.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_midi_update_notes">host_midi_update_notes</h3>
+<p>C3.10 exact-owner command; host_get_context supplies guards. Remote mutation is pending until owner ACK; Undo stays at owner. Atomically replace full fields of up to 512 existing notes by stable ID; no partial success on an invalid note.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_move_audio_clip">host_move_audio_clip</h3>
+<p>Host-aware move_audio_clip through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_move_midi_clip">host_move_midi_clip</h3>
+<p>Host-aware move_midi_clip through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_remove_midi_note">host_remove_midi_note</h3>
+<p>Host-aware remove_midi_note through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_resize_audio_clip">host_resize_audio_clip</h3>
+<p>Host-aware resize_audio_clip through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>source_offset_frames</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>length_frames</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_resize_midi_clip">host_resize_midi_clip</h3>
+<p>Host-aware resize_midi_clip through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>source_offset_ticks</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="host_set_midi_note_velocity">host_set_midi_note_velocity</h3>
+<p>Host-aware set_midi_note_velocity through the GUI replica and owner transaction. Select host, wait ready, read guards. Mutations return pending until the owner acknowledges.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>velocity</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>host_generation</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>song_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="list_audio_clips">list_audio_clips</h3>
+<p>Read audio clip summaries without source paths.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="list_midi_clips">list_midi_clips</h3>
+<p>Read MIDI clip summaries.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="list_selected_clips">list_selected_clips</h3>
+<p>Read the shared Arranger clip selection; revision-safe paging.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_create_events">midi_create_events</h3>
+<p>Create up to 256 MIDI events atomically. CC/pitch bend/aftertouch/program use actual model validation; binary payload is optional hex, never interpreted as code.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_create_notes">midi_create_notes</h3>
+<p>Create up to 512 notes/chords in one atomic Undo step. MIDI pitch is the exact 0..127 wire value, start_tick is clip-local at 960 PPQ; no octave conversion.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_delete_events">midi_delete_events</h3>
+<p>Remove exactly the selected event IDs in one Undo step.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>event_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_delete_notes">midi_delete_notes</h3>
+<p>Edit an explicit bounded note-ID set atomically using the existing Piano Roll command. No implicit all-notes selection.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_list_events">midi_list_events</h3>
+<p>Read exact CC, bend, program, channel/poly aftertouch, SysEx/meta/raw events. Kinds 0..7 match the existing data model; payload_hex is bounded and never a filesystem path.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=true</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>limit</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_quantize_notes">midi_quantize_notes</h3>
+<p>Edit an explicit bounded note-ID set atomically using the existing Piano Roll command. No implicit all-notes selection.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>grid_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_scale_clip">midi_scale_clip</h3>
+<p>Scale MIDI source time by an explicit rational factor. Retain IDs, pitch, velocity, channels and global clip start; scale note/event times, lengths and source offsets together. Reject collapsed notes or out-of-range results atomically.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>numerator</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>denominator</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_transform_notes">midi_transform_notes</h3>
+<p>Edit an explicit bounded note-ID set atomically using the existing Piano Roll command. No implicit all-notes selection.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_ids</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>tick_delta</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>pitch_delta</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_update_events">midi_update_events</h3>
+<p>Atomically update complete existing MIDI-event records by stable ID.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midi_update_notes">midi_update_notes</h3>
+<p>Atomically replace full fields of up to 512 existing notes by stable ID; no partial success on an invalid note.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td><code>array</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="move_audio_clip">move_audio_clip</h3>
+<p>Move one audio clip; preserve physical source frames and gain.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="move_midi_clip">move_midi_clip</h3>
+<p>Move one regular MIDI clip; preserve source-local notes and controllers.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="paste_clips">paste_clips</h3>
+<p>Paste snapshots with fresh clip/note/event IDs and relative timing. Optional track anchors original row offsets; otherwise preserve source tracks. All-or-nothing.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>track_id</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="remove_midi_note">remove_midi_note</h3>
+<p>Delete exactly one existing note; undoable.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=true</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="resize_audio_clip">resize_audio_clip</h3>
+<p>Non-destructive audio trim, exact source frames or tempo-aware tick length; reject source overruns. No file writes or implicit looping.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>source_offset_frames</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>length_frames</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="resize_midi_clip">resize_midi_clip</h3>
+<p>Non-destructive visible MIDI window; preserve hidden notes/events. No implicit looping.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>length_ticks</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>source_offset_ticks</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="set_midi_note_velocity">set_midi_note_velocity</h3>
+<p>Edit velocity without changing other note fields.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=false</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>request_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>expected_revision</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>bridge_epoch</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>clip_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>note_id</code></td>
+<td><code>string</code></td>
+<td>ja / yes</td>
+</tr>
+<tr>
+<td><code>velocity</code></td>
+<td><code>integer</code></td>
+<td>ja / yes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="start_midi_analysis">start_midi_analysis</h3>
+<p>Start one asynchronous read-only snapshot analysis. Returns analysis_id; poll status. Never edits project/Undo/revision. External path (audio only) needs External permission and the approved directory. See capabilities for scope and limits.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>revision</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>track_ids</code></td>
+<td><code>array</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>master</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>include_tracks</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>region</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>include_master_effects</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>respect_mute_solo</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>pitch</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td><code>string</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>key_root</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>minor</code></td>
+<td><code>boolean</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>timing_mode</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>grid_ticks</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>tolerance_ticks</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>range_low</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>range_high</code></td>
+<td><code>integer</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<h3 id="start_midi_audio_diagnosis">start_midi_audio_diagnosis</h3>
+<p>Start one bounded read-only detached MIDI/audio signal diagnosis. No project/assignment changes, user files or live playback. Reports actual instrument/pre-insert/post-insert/mixer/master measurements and bank/program conflicts. Default 5 seconds. Poll get_analysis_status, then get_midi_audio_diagnosis; cancel_analysis cancels the private job.</p>
+<p>Schema annotations / Schema-Annotationen</p>
+<p><code>readOnlyHint=true</code>, <code>destructiveHint=false</code>, <code>openWorldHint=false</code>, <code>idempotentHint=false</code></p>
+<table>
+<thead>
+<tr>
+<th>Feld / Field</th>
+<th>JSON-Typ / type</th>
+<th>Pflicht / Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>start_tick</code></td>
+<td><code>number</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td><code>seconds</code></td>
+<td><code>number</code></td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+
+</main></body></html>

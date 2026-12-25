@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>07 Instruments and plugins</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="07-instruments-and-plugins">07 Instruments and plugins</h1>
+<p><a href="06-midi-and-piano-roll.html">Previous</a> · <a href="README.html">Contents</a> · <a href="08-mixer-and-automation.html">Next</a> · <a href="../DE/07-instrumente-und-plugins.html">Deutsch</a></p>
+<h2 id="soundfonts-built-in-sounds-and-presets">SoundFonts, built-in sounds, and presets</h2>
+<p><img alt="SoundFont editor preset view" src="../assets/soundfont.png"/></p>
+<ol>
+<li>Open <strong>Plugins → Instruments / SoundFonts</strong>. Select the destination under <strong>MIDI-Spur / Group-Sound</strong> (MIDI track or group sound).</li>
+<li>Choose <strong>SF2/SF3 laden...</strong> (load SF2/SF3) and open your file. Select the library and preset. <strong>Instrument zuweisen</strong> (assign instrument) applies the bank and program to the track. <strong>Sinus-Fallback</strong> selects the built-in sine.</li>
+<li>Use <strong>Datei austauschen...</strong> (replace file) to relink a missing or moved bank. Check the bank, program, and sound afterwards. The default SoundFont option can supply MIDI tracks automatically. Large banks need sufficient file, sample, and RAM budgets. Unload unused banks before reducing a budget.</li>
+<li>Use <strong>OpenDAW Sampler...</strong> to edit your own sample zones. In the <a href="#soundfont-editor">SoundFont editor</a>, edit your own SoundFont project separately from its original bank. Presets describe reusable instrument settings. Keep the referenced media available when restoring a preset.</li>
+</ol>
+<p><strong>Optional examples:</strong> A002 ConcertPiano for the local piano track and B102 FS Strings for a string track on the Linux worker. These are separately obtained Roland Fantom X SoundFonts. The package does not include them. Select the library and the preset shown by your file. QA used bank 0, program 0 in both tested individual files. For other files, follow the preset list they contain.</p>
+<h2 id="soundfont-editor">SoundFont editor</h2>
+<ol>
+<li>Open <strong>Tools → SoundFont Editor</strong>. <strong>Inspect SF2…</strong> opens an SF2 or SF3 bank for inspection. Use <strong>Als Bearbeitungskopie übernehmen</strong> (make an editable copy) to work on a copy when the bank allows conversion.</li>
+<li>In <strong>Instruments and zones</strong>, import your own samples and set the note range, velocity range, root note and loop as needed. In <strong>Presets</strong>, assign instruments to a bank and program.</li>
+<li>Choose <strong>Prepare preview</strong> and audition the preset on the preview keys. Save the editable project as <code>.odsfproj</code>. Use <strong>Export SF2…</strong> to make a bank for the instrument browser.</li>
+</ol>
+<h2 id="scanning-and-using-vst3-plugins">Scanning and using VST3 plugins</h2>
+<p><img alt="VST3 browser from OpenDAW 1.0.1 QA" src="../assets/vst3-browser.png"/></p>
+<ol>
+<li>Install the native x64 plugin on the target host. Open <strong>Plugins → VST3 Browser / Scan / Instruments</strong> and start a scan or add a search path. Wait for the plugin status. Use the search, vendor, type, and category filters.</li>
+<li>For a sound generator, choose a plugin marked as an instrument with status <strong>OK</strong>, select a MIDI target and the instrument option, then load it. Play a short MIDI clip.</li>
+<li>For an insert, open the channel's effects area or <strong>Plugins → Edit Master Insert Effects</strong>. Add an effect or replace a particular slot. Slot order affects the signal. Bypass and removal have different effects on the chain.</li>
+<li>Select the loaded slot and open its editor. If no editor is available, use the parameters exposed in the browser. Parameter automation is available where the plugin reports a suitable parameter.</li>
+</ol>
+<p><img alt="VST3 integration test on Windows" src="../assets/vst3-instrument.png"/></p>
+<p>If a scan times out, fails, or crashes, check the scanner and slot status. Rescan the plugin and check <strong>Help → System Diagnostics</strong>. For a project from another operating system, make sure the same plugin class is available natively. Check a worker's library and scan status on its target host or in that host's catalogue.</p>
+<h2 id="vst3-programs-and-presets-through-mcp">VST3 programs and presets through MCP</h2>
+<p>Choose an existing MIDI track with <code>list_tracks</code> and an instrument from the scanner catalogue. OpenDAW can select named programs that the VST3 host exposes for the active instance. You can search an approved folder for compatible <code>.vstpreset</code> files. For file presets, OpenDAW checks the full VST3 component ID and captures the native state after loading.</p>
+<p>Program selection can vary by plugin and version. Kontakt 8 uses its own adapter for libraries. Internal browsers such as those in FM8 and Battery 4 remain accessible in the plugin window. Save your project as usual so OpenDAW can restore the captured state when it reopens. <a href="12-mcp-and-opencode.html#6-vst3-instruments-and-presets-through-mcp">Workflow and load verification</a></p>
+<h2 id="control-a-plugin-editor-through-mcp">Control a plugin editor through MCP</h2>
+<p>Choose the existing track and loaded VST3 slot on the correct host. Local graphical control works without a cluster. A cluster worker must be paired and reachable. Approve the specific plugin window on the target host. The client can retrieve an image of that editor and click, scroll, or type within its logical dimensions. On Windows, scoped pointer events can reach the editor while the MCP client or remote viewer has the foreground. Keyboard input requires focus inside the approved editor. Handle blocking dialogs on the target host. Input support depends on the native plugin editor.</p>
+<p>After the editor confirms the selection, use <code>plugin_capture_state</code> to store the sound in the project. To reuse it later, save a named OpenDAW state preset. The catalogue belongs to the target host. OpenDAW checks the plugin key, VST3 class ID, and checksum during restore. <a href="12-mcp-and-opencode.html#7-control-vst3-plugin-windows-through-mcp">Control FM8 and Kontakt 8</a></p>
+<p><a href="06-midi-and-piano-roll.html">Previous</a> · <a href="README.html">Contents</a> · <a href="08-mixer-and-automation.html">Next</a> · <a href="../DE/07-instrumente-und-plugins.html">Deutsch</a></p>
+<h2 id="sampler-and-sample-libraries">Sampler and sample libraries</h2>
+<p>Open <strong>Tools → Sample Browser</strong>, add an existing sample library, and wait for the scan. Filter the list and preview a file if needed. Assign a suitable file to the sampler on a MIDI track. In the sampler, set zones, root key, key and velocity ranges, start, loop, and playback mode. Sampler presets reference their source files. Keep those files accessible and relink missing files to the replacement path. The RAM budget and streaming settings affect memory usage and preload.</p>
+<h2 id="native-and-isolated-vst3-processing">Native and isolated VST3 processing</h2>
+<p>Native plugins process in the OpenDAW process. Isolated plugins process in the bundled scanner's worker mode. To try isolation in a separate profile, add the module file to <code>out/user-settings/plugin-timeouts.xml</code>. Use the XML root <code>OPENDAW_PLUGIN_TIMEOUTS</code> and an entry such as <code>&lt;ISOLATED module="Name.vst3"/&gt;</code>. Use the exact module filename and restart OpenDAW. Back up any existing settings file before editing it.</p>
+<p>Test scanning, playback, automation, and state restoration with the actual plugin. Isolation can add block latency. Some remote editor controls are unavailable for local isolated instances. In transferred projects, compatible Class ID, version, native module, and state must be available on the target. Missing classes remain identifiable placeholders.</p>
+
+</main></body></html>

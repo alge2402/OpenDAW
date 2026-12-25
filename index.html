@@ -3,96 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b121a">
-  <meta name="description" content="Download OpenDAW, an open-source digital audio workstation for Windows and Ubuntu with audio and MIDI editing, VST3 hosting, and MCP support.">
-  <meta property="og:title" content="OpenDAW 1.0.0">
-  <meta property="og:description" content="A digital audio workstation for Windows and Ubuntu.">
-  <meta property="og:image" content="https://alge2402.github.io/OpenDAW/assets/arranger.png">
-  <title>OpenDAW 1.0.0 for Windows and Ubuntu</title>
+  <meta name="color-scheme" content="dark">
+  <title>OpenDAW 1.0.1 Final</title>
+  <meta name="description" content="Arrange audio and MIDI, mix with VST3 plugins, work with samples and SoundFonts, and use multicore DSP, distributed processing and MCP.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OpenDAW 1.0.1 Final">
+  <meta property="og:description" content="Arrange audio and MIDI, mix with VST3 plugins, work with samples and SoundFonts, and use multicore DSP, distributed processing and MCP.">
+  <meta property="og:url" content="https://alge2402.github.io/OpenDAW/">
+  <meta property="og:image" content="https://alge2402.github.io/OpenDAW/assets/arranger.webp">
+  <meta property="og:image:alt" content="OpenDAW arranger">
+  <meta property="og:locale" content="en_US">
+  <link rel="canonical" href="https://alge2402.github.io/OpenDAW/">
+  <link rel="alternate" hreflang="de" href="https://alge2402.github.io/OpenDAW/de/">
   <link rel="icon" href="assets/opendaw.ico">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#english">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#english">
-        <img src="assets/opendaw.ico" width="36" height="36" alt="">
-        <span>OpenDAW</span>
-      </a>
-      <nav class="site-nav" aria-label="Site navigation">
-        <a href="#english">English</a>
-        <a href="#deutsch" lang="de">Deutsch</a>
-        <a class="github-link" href="https://github.com/alge2402/OpenDAW">GitHub</a>
-      </nav>
-    </div>
+    <div class="wrap header-inner"><a class="brand" href="index.html"><img src="assets/opendaw.ico" width="36" height="36" alt="">OpenDAW</a><a class="language" href="de/index.html" lang="de" hreflang="de">Deutsch</a></div>
+    <nav class="wrap site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="features.html">Features</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="whats-new.html">What’s new</a>
+      <a href="manual.html">Manual</a>
+      <a href="documentation.html">Documentation</a>
+      <a href="mcp.html">MCP and OpenCode</a>
+      <a href="cluster.html">Cluster</a>
+      <a href="system-requirements.html">System requirements</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="https://github.com/alge2402/OpenDAW">GitHub</a>
+    </nav>
   </header>
-
-  <main>
-    <div class="hero-surface">
-      <section class="wrap hero" id="english" aria-labelledby="product-name">
-        <div class="hero-copy">
-          <h1 id="product-name">OpenDAW<span class="version">1.0.0</span></h1>
-          <p class="lead">A digital audio workstation for Windows and Ubuntu.</p>
-          <p class="summary">Arrange audio and MIDI, mix with VST3 plugins, and export your tracks. Use MCP to connect local or remote clients to your session.</p>
-          <div class="downloads" aria-label="Installers">
-            <a class="download primary" href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.0/OpenDAW-1.0.0-Windows-x64-Setup.exe">
-              <span>Download for Windows</span>
-              <small>x64 · Setup.exe · 28.7 MB</small>
-            </a>
-            <a class="download secondary" href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.0/OpenDAW-1.0.0-Linux-x64.deb">
-              <span>Download for Ubuntu</span>
-              <small>x64 · .deb · 36.2 MB</small>
-            </a>
-          </div>
-        </div>
-
-        <figure class="product-view">
-          <a class="screenshot" href="assets/arranger.png" aria-label="View the arranger and mixer screenshot at full size">
-            <img src="assets/arranger.png" width="1280" height="1050" alt="MIDI clips and audio tracks in OpenDAW’s arranger, with mixer channels and faders below.">
-          </a>
-          <figcaption>Arranger and mixer · Documentation screenshot</figcaption>
-        </figure>
-
-        <nav class="resources hero-resources" aria-label="English resources">
-          <a href="https://github.com/alge2402/OpenDAW/tree/main/docs/manual/en">English manual</a>
-          <a href="https://github.com/alge2402/OpenDAW/releases/tag/v1.0.0#english">Release notes</a>
-          <a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256 checksums</a>
-        </nav>
-      </section>
-    </div>
-
-    <section class="wrap german" id="deutsch" lang="de" aria-labelledby="german-heading">
-      <div>
-        <h2 id="german-heading">OpenDAW auf Deutsch</h2>
-        <p class="lead">Eine digitale Audio-Workstation für Windows und Ubuntu.</p>
-        <p class="summary">Bearbeite Audio- und MIDI-Spuren, mische mit VST3-Plugins und exportiere deine Musik. Über MCP kannst du lokale oder entfernte Clients mit deiner Sitzung verbinden.</p>
-      </div>
-      <div>
-        <div class="downloads" aria-label="Installationsdateien">
-          <a class="download primary" href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.0/OpenDAW-1.0.0-Windows-x64-Setup.exe">
-            <span>Download für Windows</span>
-            <small>x64 · Setup.exe · 28,7 MB</small>
-          </a>
-          <a class="download secondary" href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.0/OpenDAW-1.0.0-Linux-x64.deb">
-            <span>Download für Ubuntu</span>
-            <small>x64 · .deb · 36,2 MB</small>
-          </a>
-        </div>
-        <nav class="resources" aria-label="Deutsche Ressourcen">
-          <a href="https://github.com/alge2402/OpenDAW/tree/main/docs/manual/de">Deutsches Handbuch</a>
-          <a href="https://github.com/alge2402/OpenDAW/releases/tag/v1.0.0#deutsch">Versionshinweise</a>
-          <a href="https://github.com/alge2402/OpenDAW/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256-Prüfsummen</a>
-        </nav>
-      </div>
-    </section>
-  </main>
-
-  <footer class="wrap site-footer">
-    <span>OpenDAW</span>
-    <a href="https://github.com/alge2402/OpenDAW/blob/main/LICENSE">GNU AGPLv3</a>
-    <a href="https://github.com/alge2402/OpenDAW/issues">Issues</a>
-  </footer>
+  <main id="main" tabindex="-1"><div class="hero-surface"><section class="wrap hero">
+ <div class="hero-copy"><h1>OpenDAW <span class="version">1.0.1 Final</span></h1><p class="lead">A digital audio workstation for Windows and Ubuntu.</p><p class="summary">Arrange audio and MIDI, mix with VST3 plugins, work with samples and SoundFonts, and use multicore DSP, distributed processing and MCP.</p>
+ <div class="downloads"><a href="downloads.html#windows" class="download primary">Windows downloads</a><a href="downloads.html#ubuntu" class="download secondary">Ubuntu downloads</a></div></div>
+ <figure class="product-view"><a class="screenshot" href="manual/1.0.1/Manual/assets/arranger.png"><img src="assets/arranger.webp" alt="OpenDAW arranger with MIDI clips and tracks" fetchpriority="high"></a><figcaption>Arranger with MIDI clips</figcaption></figure>
+ <nav class="hero-resources resources" aria-label="1.0.1 resources"><a href="whats-new.html">See what’s new</a><a href="manual.html">Manual</a><a href="documentation.html#validation">Validation and known limits</a></nav></section></div>
+ <div class="wrap page"><div class="tile-grid"><section class="panel"><h2>Arranger and piano roll</h2><p>Arrange audio and MIDI clips, edit notes and combine automation with mixer controls.</p></section><section class="panel"><h2>Sampler, SoundFonts and VST3</h2><p>Load your own samples, edit SoundFonts, and host compatible instruments and effects.</p></section><section class="panel"><h2>Performance and DJ</h2><p>Keyboard Performance, Keyboard Arranger, DJ mode and Automix are available in their respective views or tools.</p></section><section class="panel"><h2>Export and distributed processing</h2><p>Offline audio export, cluster rendering and independent DSP settings for playback and export.</p></section></div></div></main>
+  <footer class="wrap site-footer"><strong>OpenDAW</strong> <a href="https://github.com/alge2402/OpenDAW/blob/main/LICENSE">GNU AGPLv3</a> <a href="https://github.com/alge2402/OpenDAW/issues">Issues</a> <a href="changelog.html">Changelog</a></footer>
 </body>
 </html>

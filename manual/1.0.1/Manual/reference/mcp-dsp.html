@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Multicore-DSP über MCP</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="multicore-dsp-über-mcp">Multicore-DSP über MCP</h1>
+<p>Die acht lesenden Werkzeuge melden Host- und DSP-Messwerte. Die fünf schreibenden Werkzeuge verwenden die OpenDAW-Berechtigungsverwaltung. Eine Schreibanfrage enthält <code>request_id</code>, <code>bridge_epoch</code> und <code>expected_revision</code>. Für Änderungen der DSP-Einstellungen wird zusätzlich <code>expected_dsp_revision</code> aus <code>get_dsp_settings</code> übergeben.</p>
+<table>
+<thead>
+<tr>
+<th>Zugriff</th>
+<th>Werkzeuge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lesen</td>
+<td><code>get_cpu_topology</code>, <code>get_dsp_engine_status</code>, <code>get_dsp_settings</code>, <code>get_dsp_worker_status</code>, <code>get_dsp_performance</code>, <code>get_dsp_graph_info</code>, <code>get_dsp_diagnostics</code>, <code>get_dsp_mode_transition_status</code></td>
+</tr>
+<tr>
+<td>Schreiben</td>
+<td><code>set_dsp_processing_mode</code>, <code>set_dsp_worker_count</code>, <code>set_dsp_category_enabled</code>, <code>set_dsp_settings</code>, <code>reset_dsp_performance_counters</code></td>
+</tr>
+</tbody>
+</table>
+<p>Verwende <code>tools/list</code> mit <code>nextCursor</code> oder öffne den <a href="tools.json">vollständigen Katalog mit Eingabe- und Ausgabeschemas</a>. Die Statusfelder unterscheiden Werte großer Zähler als Dezimalstrings und Zeitwerte in Mikrosekunden. Prüfe bei einem Moduswechsel den tatsächlichen Aktivierungsstatus mit <code>get_dsp_mode_transition_status</code>.</p>
+<h2 id="multicore-dsp-over-mcp">Multicore DSP over MCP</h2>
+<p>The eight read tools report host and DSP measurements. The five write tools require OpenDAW authorization. Write requests carry <code>request_id</code>, <code>bridge_epoch</code>, and <code>expected_revision</code>. DSP settings changes also use <code>expected_dsp_revision</code> from <code>get_dsp_settings</code>.</p>
+<p>Use <code>tools/list</code> with <code>nextCursor</code> or consult the <a href="tools.json">full catalog, including input and output schemas</a>. Large counters appear as decimal strings and timings use microseconds. Check the activation status after a change with <code>get_dsp_mode_transition_status</code>.</p>
+
+</main></body></html>

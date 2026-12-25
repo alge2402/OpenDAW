@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>03 User interface</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="03-user-interface">03 User interface</h1>
+<p><a href="02-getting-started.html">Previous</a> · <a href="README.html">Contents</a> · <a href="04-projects.html">Next</a> · <a href="../DE/03-benutzeroberflaeche.html">Deutsch</a></p>
+<h2 id="finding-your-way-around-the-main-window">Finding your way around the main window</h2>
+<p><img alt="Arranger with track headers and clips" src="../assets/arranger.png"/></p>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Purpose and controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arranger</td>
+<td>Track headers on the left, the time ruler and markers at the top, and clips on the time grid. The playhead shows the playback position. Edit song clips directly in the classic workspace.</td>
+</tr>
+<tr>
+<td>Navigation</td>
+<td><strong>Cluster</strong> opens host selection, and <strong>Home</strong> returns to the local context. <strong>Instruments / SoundFonts</strong> and <strong>VST3</strong> open their browsers. The context display identifies the host you are working on.</td>
+</tr>
+<tr>
+<td>Transport</td>
+<td><strong>Play</strong>, <strong>Stop</strong>, and <strong>Record</strong>. Tempo and meter sit beside loop, IN/OUT, and the time display. <strong>Follow on</strong>, <strong>Follow off</strong>, and <strong>Resume follow</strong> control how the view moves during playback.</td>
+</tr>
+<tr>
+<td>Mixer</td>
+<td>Choose <strong>View → Mixer</strong> or <strong>View → Arranger + Mixer</strong>. Channels have faders, pan, mute/solo, and meters. Compact and expanded layouts are available.</td>
+</tr>
+<tr>
+<td>Piano Roll</td>
+<td>Double-click a MIDI clip or choose <strong>MIDI → Open Piano Roll</strong>. Grid, channel, and velocity controls sit beside the note grid.</td>
+</tr>
+<tr>
+<td>Automation</td>
+<td>Select a channel and choose <strong>View → Edit Track Automation</strong>. Master automation has its own View menu entry.</td>
+</tr>
+<tr>
+<td>Options</td>
+<td><strong>Audio Devices</strong>, <strong>MIDI</strong>, <strong>Language</strong>, <strong>AI / MCP and Cluster Preparation</strong>, and <strong>Cluster</strong>.</td>
+</tr>
+<tr>
+<td>Tools and Help</td>
+<td>Tools include signal diagnostics, audio/MIDI analysis, and the SoundFont editor. <strong>Help</strong> includes system diagnostics and build information.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>View → Workspace</strong> offers Classic, Pattern, Groups, and Session. Pattern instances can share their source. Session clips can launch independently of the Arranger. Choose <strong>Activate Arranger Playback</strong> to return. <strong>Mode</strong> offers DAW, <a href="17-keyboard.html">Keyboard Performance and Keyboard Arranger</a>, and <a href="18-dj.html">DJ</a>. The editing workflows below use DAW mode.</p>
+<h2 id="keyboard-shortcuts">Keyboard shortcuts</h2>
+<table>
+<thead>
+<tr>
+<th>Shortcut</th>
+<th>Context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ctrl+N / O / S</td>
+<td>New Song, Open, and Save in the local DAW context</td>
+</tr>
+<tr>
+<td>Ctrl+Z / Ctrl+Y / Ctrl+Shift+Z</td>
+<td>Undo or redo</td>
+</tr>
+<tr>
+<td>Ctrl+X / C / V / D</td>
+<td>Cut, copy, paste clips at the playhead, or duplicate when the Arranger has focus</td>
+</tr>
+<tr>
+<td>Delete or Backspace</td>
+<td>Delete selected clips, notes, or automation points in the active area</td>
+</tr>
+<tr>
+<td>Ctrl+A / Q</td>
+<td>In the piano roll, select all notes or quantize the selection</td>
+</tr>
+<tr>
+<td>Arrow keys / Shift+↑ or ↓</td>
+<td>Piano roll. Left/right moves by a grid step. Up/down transposes by a semitone, or by an octave with Shift.</td>
+</tr>
+</tbody>
+</table>
+<p>Shortcuts depend on focus. Use the visible controls when working in text fields, dialogs, or the remote view.</p>
+<p><a href="02-getting-started.html">Previous</a> · <a href="README.html">Contents</a> · <a href="04-projects.html">Next</a> · <a href="../DE/03-benutzeroberflaeche.html">Deutsch</a></p>
+<h2 id="automatic-out-stop">Automatic OUT stop</h2>
+<p>Enable automatic stop at the OUT marker in <strong>Options</strong>. Place IN and OUT in the Arranger and start before OUT. Transport stops at the marker. Check Loop and the active transport range if the playhead wraps earlier. The OUT-stop preference is independent of the WAV export range.</p>
+
+</main></body></html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>10 Audio export</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="10-audio-export">10 Audio export</h1>
+<p><a href="09-audio-recording.html">Previous</a> · <a href="README.html">Contents</a> · <a href="11-cluster.html">Next</a> · <a href="../DE/10-audioexport.html">Deutsch</a></p>
+<h2 id="exporting-a-master-mix-or-stems">Exporting a master mix or stems</h2>
+<p><img alt="OpenDAW 1.0.1 audio export dialog" src="../assets/audio-export-en.png"/></p>
+<ol>
+<li>End active takes and open <strong>File → Export Audio</strong>.</li>
+<li>Choose <strong>Entire Song</strong> or <strong>Between IN and OUT</strong>. Check the transport boundaries before exporting a range. The <strong>Loop</strong> control governs playback. The range in the export dialog governs the file.</li>
+<li>Choose <strong>Master Mix</strong> for one summed file or <strong>Separate Tracks (Stems)</strong>. For stems, select the tracks and the processing option. Check mute, solo, and grouped tracks before starting.</li>
+<li>Choose the format, rate, channel count, and PCM bit depth or MP3 quality. Set the <strong>Additional Effect Tail</strong> from 0 to 60 seconds. It adds time after the selected range for effects such as reverb to decay.</li>
+<li>For VST3 plugins that need more processing time, enable <strong>Render Near Real Time (Plugin Compatibility)</strong>. It slows down the offline processing. Click <strong>Export Audio...</strong>. Select a filename for the master mix or a new destination folder for stems. Wait for completion and open the resulting file or stems.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Rate</th>
+<th>Encoding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WAV</td>
+<td>44.1 / 48 / 96 kHz</td>
+<td>16- or 24-bit PCM with TPDF dither, or 32-bit float</td>
+</tr>
+<tr>
+<td>FLAC</td>
+<td>44.1 / 48 / 96 kHz</td>
+<td>16- or 24-bit PCM with TPDF dither. Compression is adjustable in the dialog.</td>
+</tr>
+<tr>
+<td>MP3, when the LAME encoder is available</td>
+<td>44.1 / 48 kHz</td>
+<td>CBR 128/192/256/320 kbit/s or VBR Q0–Q9. Stereo only.</td>
+</tr>
+</tbody>
+</table>
+<p>WAV and FLAC can be exported in mono or stereo. Stem processing can use dry tracks, track processing, or track and master processing per stem. Master processing per stem can produce different results when you sum the stems later if effects are nonlinear. WAV supports song information in the RIFF INFO block. FLAC and MP3 support song information and cover art. Choose an unused destination filename or folder to start the export.</p>
+<h2 id="cluster-and-offline-export">Cluster and offline export</h2>
+<p><strong>Live</strong> returns PCM from the worker for playback. For cluster export, set the relevant cluster track to <strong>Render</strong>, click <strong>Render</strong> there, and wait for an up-to-date render. Later edits can invalidate it. Render again if needed. Then select master mix or stem export on the master. The rendered worker bus is an input to the final audio export. See the <a href="11-cluster.html">cluster workflow</a>.</p>
+<p><a href="09-audio-recording.html">Previous</a> · <a href="README.html">Contents</a> · <a href="11-cluster.html">Next</a> · <a href="../DE/10-audioexport.html">Deutsch</a></p>
+
+</main></body></html>

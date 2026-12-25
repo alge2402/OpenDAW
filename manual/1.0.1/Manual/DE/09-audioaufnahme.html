@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>09 Audioaufnahme</title><link rel="stylesheet" href="../manual.css"></head>
+<body><header><a href="../README.html">OpenDAW 1.0.1</a></header><main>
+<h1 id="09-audioaufnahme">09 Audioaufnahme</h1>
+<p><a href="08-mixer-und-automation.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="10-audioexport.html">Weiter</a> · <a href="../EN/09-audio-recording.html">English</a></p>
+<h2 id="eine-audiospur-aufnehmen">Eine Audiospur aufnehmen</h2>
+<ol>
+<li>Öffne <strong>Optionen → Audiogeräte</strong>. Wähle das gewünschte Backend, Ein- und Ausgabegerät und die zu öffnenden Eingänge. Wähle <strong>Anwenden</strong>. Starte die Engine, falls sie geschlossen ist. Manche Backends verlangen Ein- und Ausgang am selben Interface.</li>
+<li>Erzeuge unter <strong>Spuren</strong> eine <strong>Audio-Spur</strong> und markiere ihren Spurkopf. Wähle im Eingabefeld oberhalb der Spuren einen aktiven Mono-Kanal oder ein Stereopaar.</li>
+<li>Schalte die ausgewählte Spur mit der Arm-Schaltfläche aufnahmebereit. Warte auf <strong>Aufnahme bereit</strong>. Das Feld <strong>Monitoring</strong> schaltet das Eingangssignal zur Kontrolle auf die Ausgabe.</li>
+<li>Setze den Playhead, klicke <strong>Record</strong>, und beobachte den Pegel. Beende den Take mit <strong>Stop</strong>. Warte, bis die Audiodatei fertig geschrieben ist und der Clip auf der Spur erscheint.</li>
+<li>Höre den Take ab und speichere das Projekt. Bewahre die referenzierte Audiodatei beim Verschieben oder Sichern des Projekts auf.</li>
+</ol>
+<blockquote>
+<p><strong>Warnung:</strong> Software-Monitoring ist anfangs ausgeschaltet. Verwende bei einem Mikrofon Kopfhörer, wenn du Monitoring einschaltest. Pegelmessung und Aufnahme funktionieren auch ohne Monitoring.</p>
+</blockquote>
+<h2 id="speicherort-und-probleme">Speicherort und Probleme</h2>
+<p>Bei einem gespeicherten Projekt schreibt OpenDAW neue Aufnahmen nach <code>&lt;Projektname&gt; Media/Recordings</code> neben der Projektdatei. Ohne Projektpfad verwendet es <code>out/recordings</code> im aktiven Profil. Die Audiodatei ist eine WAV. Die Arranger-Loop-Wiedergabe wird während der Aufnahme ausgesetzt. Die Oberfläche unterstützt eine aktive Aufnahmespur, Mono oder Stereo. Der Menüeintrag <strong>Audio aufnehmen (geplant)</strong> ist deaktiviert. Verwende die Arm-Schaltfläche und den gemeinsamen Transport.</p>
+<p>Fehlt <strong>Aufnahme bereit</strong>, prüfe aktive Eingänge, ausgewählten Kanal, Zielspur und laufende Engine. Bei Geräteverlust oder einem Schreibfehler prüfe den Status und ob der Take vollständig abgelegt wurde, bevor du weiterarbeitest. Speicherort und Diagnose findest du unter <a href="13-einstellungen.html">Einstellungen</a> und <a href="14-fehlerbehebung.html">Fehlerbehebung</a>.</p>
+<p><a href="08-mixer-und-automation.html">Zurück</a> · <a href="README.html">Inhaltsverzeichnis</a> · <a href="10-audioexport.html">Weiter</a> · <a href="../EN/09-audio-recording.html">English</a></p>
+
+</main></body></html>
