@@ -55,6 +55,8 @@ GraphResult buildRenderGraph(const model::ProjectState& original,std::uint64_t r
         }
         const auto& project=clusterProjection?*clusterProjection:source;
         auto graph=std::make_unique<RenderGraph>();graph->revision=revision;graph->tempo=project.tempoBpm;graph->songRegion=model::effectiveSongRegion(project);graph->keyboard=project.keyboard;graph->arranger=project.arranger;
+        // The transport displays the content end as OUT when no region was saved.
+        graph->hasOutMarker=graph->songRegion.out>graph->songRegion.in;
         std::uint64_t arrangerHash=1469598103934665603ull;auto mixArranger=[&](std::uint64_t n){arrangerHash^=n;arrangerHash*=1099511628211ull;};
         for(auto c:project.arranger.style.id)mixArranger(static_cast<unsigned char>(c));
         for(const auto& part:project.arranger.style.parts){mixArranger(unsigned(part.role));mixArranger(part.channel);mixArranger(part.registerRoot);mixArranger(part.low);mixArranger(part.high);}
@@ -66,7 +68,10 @@ GraphResult buildRenderGraph(const model::ProjectState& original,std::uint64_t r
         for(std::size_t n=0;n<project.arranger.style.parts.size();++n){mixArranger(project.arranger.parts[n].trackId);mixArranger(unsigned(project.arranger.style.parts[n].role));}
         graph->arrangerRoutingFingerprint=arrangerHash;
         graph->masterMode=project.master.automationMode;graph->masterVolume=project.master.volume;graph->masterPan=project.master.pan;graph->automation=project.master.automation;
-        const auto solo=std::any_of(project.tracks.begin(),project.tracks.end(),[](const auto& track){return track.mixer.solo;});
+        // Only this mixer selects its local strips and whole returned buses.
+        // Old projects can contain Solo on a shadow of a worker-owned strip.
+        const auto selected=[](const auto& track){return !track.clusterHostId && track.mixer.solo;};
+        const auto solo=std::any_of(project.tracks.begin(),project.tracks.end(),selected);
         // Explicit reloads invalidate the shared WAV entry before any clip or
         // sampler acquires it, so all users still share one prepared resource.
         for(const auto& t:project.tracks)if(t.instrument.kind==model::InstrumentKind::sampler)
@@ -81,9 +86,9 @@ GraphResult buildRenderGraph(const model::ProjectState& original,std::uint64_t r
         for(std::size_t t=0;t<project.tracks.size();++t)
         {
             if(stop.stop_requested())return {nullptr,"Audio-Graph-Aufbau abgebrochen"};
-            const auto& track=project.tracks[t];bool audible=track.mixer.solo;
+            const auto& track=project.tracks[t];bool audible=selected(track);
             std::vector<std::size_t> soloPeers;
-            for(std::size_t n=0;n<project.tracks.size();++n)if(model::trackDescendsFrom(project,track.id,project.tracks[n].id) || model::trackDescendsFrom(project,project.tracks[n].id,track.id)){soloPeers.push_back(n);audible|=project.tracks[n].mixer.solo;}
+            for(std::size_t n=0;n<project.tracks.size();++n)if(model::trackDescendsFrom(project,track.id,project.tracks[n].id) || model::trackDescendsFrom(project,project.tracks[n].id,track.id)){soloPeers.push_back(n);audible|=selected(project.tracks[n]);}
             const bool soloMuted=solo && !audible;const auto gains=panGains(track.mixer.mute || soloMuted?0:track.mixer.volume,track.mixer.pan);
             graph->tracks.push_back({gains[0],gains[1],track.id,{},track.instrument});
             graph->tracks.back().midiTranspose=model::effectiveMidiTranspose(project,track);
@@ -97,7 +102,7 @@ GraphResult buildRenderGraph(const model::ProjectState& original,std::uint64_t r
             if(track.submixId)graph->tracks.back().output=static_cast<std::size_t>(std::find_if(project.tracks.begin(),project.tracks.end(),[&](const auto& g){return g.id==track.submixId;})-project.tracks.begin());
             graph->tracks.back().midiInput=track.kind==model::TrackKind::midi;
             for(const auto& root:source.tracks)if(root.clusterPlayback.mode==model::ClusterPlaybackMode::live && (track.clusterHostId==root.id || root.clusterMaster.worker && !root.clusterMaster.id.empty() && model::trackDescendsFrom(source,track.id,root.id)))graph->tracks.back().clusterOwner=root.id;
-            graph->tracks.back().base=track.mixer;graph->tracks.back().automation=track.automation;graph->tracks.back().mode=track.automationMode;graph->tracks.back().soloMuted=soloMuted;
+            graph->tracks.back().base=track.mixer;graph->tracks.back().base.solo=selected(track);graph->tracks.back().automation=track.automation;graph->tracks.back().mode=track.automationMode;graph->tracks.back().soloMuted=soloMuted;
             for(const auto& stored:track.clips)
             {
                 const auto window=(stored.sourceOffsetTicks || stored.contentLengthTicks)?std::optional<model::MidiClip>(model::visibleMidiClip(stored)):std::nullopt;const auto& clip=window?*window:stored;

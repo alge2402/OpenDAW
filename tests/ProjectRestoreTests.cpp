@@ -41,7 +41,7 @@ struct Fixture
     void ready(std::optional<std::uint64_t> afterSerial={})
     {
         const auto revision=api.snapshot().revision;
-        until([&]{const auto s=audio->buildStatus();return s->revision==revision && !s->building && (!afterSerial || s->serial>*afterSerial);},"Restore graph deadline");
+        until([&]{const auto s=audio->buildStatus();return s->revision==revision && !s->building && !s->pluginsPending && (!afterSerial || s->serial>*afterSerial);},"Restore graph deadline");
         check(audio->buildStatus()->error.empty(),"Restore graph error");std::array<float,128> l{},r{};until([&]{audio->render(l.data(),r.data(),128);return audio->telemetry().activeRevision==revision;},"Restore graph adoption");
     }
     void scan(const std::filesystem::path& plugin,bool wait=true)

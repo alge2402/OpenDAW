@@ -5,6 +5,30 @@
 
 namespace opendaw::devices
 {
+namespace
+{
+bool unreliableDirectSoundBuffer(const juce::String& backend, double rate, int frames)
+{
+    // On the QA Realtek device, very small DirectSound blocks delivered
+    // samples faster than wall time, even when the API reported zero XRuns.
+    return backend == "DirectSound" && frames > 0 &&
+        (frames <= 64 || (frames <= 128 && (rate == 0 || rate >= 48000)));
+}
+
+juce::String directSoundBufferError()
+{
+    return juce::String::fromUTF8("DirectSound: Für diese Samplerate ist der kleine Audiopuffer unzuverlässig. 256 Samples oder mehr bzw. WASAPI wählen.");
+}
+
+std::filesystem::file_time_type preferenceWriteTime(const juce::File& file)
+{
+    const auto name=file.getFullPathName();
+    std::error_code error;
+    const auto utf8=reinterpret_cast<const char8_t*>(name.toRawUTF8());
+    return std::filesystem::last_write_time(std::filesystem::path(utf8),error);
+}
+}
+
 JuceAudioService::JuceAudioService(engine::AudioEngine& engine):JuceAudioService(engine,{}) {}
 JuceAudioService::JuceAudioService(engine::AudioEngine& engine,std::unique_ptr<juce::AudioDeviceManager> manager):engine_(engine)
 {
@@ -51,11 +75,14 @@ void JuceAudioService::close()
     // removeAudioCallback synchronises with any in-flight render. Only then may
     // suspend touch the engine's render-consumer state or the engine be destroyed.
     manager_->removeAudioCallback(this);manager_->closeAudioDevice();engine_.suspend();
-    deviceError_.store(false);
+    deviceError_.store(false);dspPrepareDeferred_.store(false);
+    deviceDropouts_=-1;nextDropoutCheck_={};
 }
 juce::String JuceAudioService::open(const engine::DeviceConfig& config)
 {
     JUCE_ASSERT_MESSAGE_THREAD;
+    if(unreliableDirectSoundBuffer(juce::String::fromUTF8(config.backend.c_str()),config.sampleRate,config.bufferSize))
+        return directSoundBufferError();
     close();deviceError_.store(false);
     if(config.backend.empty() && config.outputDevice.empty())
     {
@@ -88,6 +115,8 @@ juce::String JuceAudioService::open(const engine::DeviceConfig& config)
     if(config.bufferSize>0)setup.bufferSize=config.bufferSize;
     if(auto error=manager_->setAudioDeviceSetup(setup,true);error.isNotEmpty())return juce::String::fromUTF8("Ein-/Ausgang konnte nicht geöffnet werden: ")+error+juce::String::fromUTF8(". Backend, gemeinsame Samplerate und Bluetooth-Freisprechprofil prüfen.");
     auto* device=manager_->getCurrentAudioDevice();
+    if(device && unreliableDirectSoundBuffer(manager_->getCurrentAudioDeviceType(),device->getCurrentSampleRate(),device->getCurrentBufferSizeSamples()))
+        return directSoundBufferError();
     if(!device || device->getActiveOutputChannels().countNumberOfSetBits()!=config.outputChannels
         || device->getOutputChannelNames().size()<config.outputStart+config.outputChannels)return juce::String::fromUTF8("Gewählte Ausgangskanäle nicht verfügbar (ggf. Mono wählen)");
     if(device->getActiveInputChannels().countNumberOfSetBits()!=config.inputChannels)return juce::String::fromUTF8("Gewählte Eingangskanäle nicht verfügbar");
@@ -173,6 +202,133 @@ void JuceAudioService::process(const Request& job)
     }
     state_.store(std::move(next));
 }
+void JuceAudioService::setDspPreferenceFile(juce::File file)
+{
+    JUCE_ASSERT_MESSAGE_THREAD;
+    dspPreferenceFile_=std::move(file);
+    dspPreferenceModified_={};
+    nextDspPreferenceCheck_={};
+    dspPreferencePresent_=dspPreferenceValid_=false;
+    refreshDspPreferences();
+}
+
+engine::DspPreferenceState JuceAudioService::dspPreferenceState() const noexcept
+{
+    using enum engine::DspPreferenceState;
+    if (dspPreferenceFile_==juce::File{}) return unavailable;
+    return dspPreferencePresent_?(dspPreferenceValid_?saved:invalid):defaults;
+}
+
+bool JuceAudioService::saveDspConfiguration(engine::DspConfiguration config,bool allowLiveChange)
+{
+    JUCE_ASSERT_MESSAGE_THREAD;
+    if (dspPreferenceFile_ == juce::File{} || dspPreferenceFile_.getParentDirectory().createDirectory().failed())
+        return false;
+    config=engine_.validateDspConfiguration(config);
+    const auto mode=[](engine::DspMode value)
+    {
+        switch(value)
+        {
+            case engine::DspMode::automatic: return "AUTO";
+            case engine::DspMode::manual: return "MANUAL";
+            case engine::DspMode::serial: return "SERIAL";
+        }
+        return "SERIAL";
+    };
+    auto json=juce::var(new juce::DynamicObject);
+    auto& object=*json.getDynamicObject();
+    object.setProperty("version",1);
+    object.setProperty("realtime_mode",mode(config.realtime.mode));
+    object.setProperty("offline_mode",mode(config.offline.mode));
+    object.setProperty("realtime_workers",static_cast<int>(std::max(1u,config.realtime.manualWorkers)));
+    object.setProperty("offline_workers",static_cast<int>(std::max(1u,config.offline.manualWorkers)));
+    object.setProperty("audio_tracks",config.categories.audioTracks);
+    object.setProperty("sampler",config.categories.sampler);
+    object.setProperty("soundfont",config.categories.soundFont);
+    object.setProperty("vsti",config.categories.vst3Instruments);
+    object.setProperty("vst_fx",config.categories.vst3Effects);
+    object.setProperty("allow_live_change",allowLiveChange);
+    juce::TemporaryFile staging(dspPreferenceFile_);
+    if (!staging.getFile().replaceWithText(juce::JSON::toString(json)) || !staging.overwriteTargetFileWithTemporary())
+        return false;
+    dspPreferencePresent_=dspPreferenceValid_=true;
+    dspPreferenceModified_=preferenceWriteTime(dspPreferenceFile_);
+    engine_.configureDsp(config,allowLiveChange);
+    return true;
+}
+
+void JuceAudioService::refreshDspPreferences()
+{
+    const auto now=juce::Time::getCurrentTime();
+    if (dspPreferenceFile_ == juce::File{} || now < nextDspPreferenceCheck_)
+        return;
+    nextDspPreferenceCheck_=now+juce::RelativeTime::seconds(1);
+    const auto exists=dspPreferenceFile_.existsAsFile();
+    const auto modified=preferenceWriteTime(dspPreferenceFile_);
+    if (exists == dspPreferencePresent_ && modified == dspPreferenceModified_)
+        return;
+    dspPreferencePresent_=exists;
+    dspPreferenceValid_=false;
+    dspPreferenceModified_=modified;
+    if (!exists)
+    {
+        engine_.configureDsp({});
+        return;
+    }
+    const auto invalid=[] { diagnostics::record("audio","DSP_PREFERENCES_INVALID"); };
+    if (dspPreferenceFile_.getSize()>4096)
+    {
+        invalid();
+        return;
+    }
+    const auto json=juce::JSON::parse(dspPreferenceFile_.loadFileAsString());
+    if (!json.isObject() || !json["version"].isInt() || int(json["version"])!=1)
+    {
+        invalid();
+        return;
+    }
+    engine::DspConfiguration config;
+    auto readMode=[&](const char* modeKey, const char* workersKey, engine::DspModeConfig& value)
+    {
+        const auto mode=json[modeKey];
+        const auto workers=json[workersKey];
+        if (!mode.isVoid())
+        {
+            if (mode=="SERIAL") value.mode=engine::DspMode::serial;
+            else if (mode=="AUTO") value.mode=engine::DspMode::automatic;
+            else if (mode=="MANUAL") value.mode=engine::DspMode::manual;
+            else return false;
+        }
+        if (!workers.isVoid())
+        {
+            if (!workers.isInt() || int(workers)<1) return false;
+            value.manualWorkers=static_cast<unsigned>(int(workers));
+        }
+        return true;
+    };
+    auto readBool=[&](const char* key, bool& value)
+    {
+        const auto entry=json[key];
+        if (entry.isVoid()) return true;
+        if (!entry.isBool()) return false;
+        value=bool(entry);
+        return true;
+    };
+    bool allowLive=false;
+    auto& categories=config.categories;
+    if (!readMode("realtime_mode","realtime_workers",config.realtime) ||
+        !readMode("offline_mode","offline_workers",config.offline) ||
+        !readBool("audio_tracks",categories.audioTracks) || !readBool("sampler",categories.sampler) ||
+        !readBool("soundfont",categories.soundFont) || !readBool("vsti",categories.vst3Instruments) ||
+        !readBool("vst_fx",categories.vst3Effects) || !readBool("allow_live_change",allowLive))
+    {
+        invalid();
+        return;
+    }
+    dspPreferenceValid_=true;
+    engine_.configureDsp(config,allowLive);
+}
+
 void JuceAudioService::timerCallback()
 {
     JUCE_ASSERT_MESSAGE_THREAD;
@@ -181,11 +337,47 @@ void JuceAudioService::timerCallback()
     const juce::ScopedValueSetter<bool> processing(processing_,true);
     try
     {
+        refreshDspPreferences();
+        engine_.serviceDspConfiguration();
+        const auto dsp=engine_.dspStatus();
+        if (dsp.change!=lastDspChange_ || dsp.appliedMode!=lastDspMode_ || dsp.effectiveWorkers!=lastDspWorkers_)
+        {
+            lastDspChange_=dsp.change;lastDspMode_=dsp.appliedMode;lastDspWorkers_=dsp.effectiveWorkers;
+            const auto code=[&] {
+                switch (dsp.change)
+                {
+                    case engine::DspChangeState::awaitingStop: return "DSP_AWAITING_STOP";
+                    case engine::DspChangeState::awaitingWorker: return "DSP_AWAITING_WORKER";
+                    case engine::DspChangeState::poolUnavailable: return "DSP_POOL_UNAVAILABLE";
+                    case engine::DspChangeState::deadlineMiss: return "DSP_DEADLINE";
+                    case engine::DspChangeState::suspended: return "DSP_POOL_SUSPENDED";
+                    case engine::DspChangeState::pending: return "DSP_PENDING";
+                    case engine::DspChangeState::applied: return "DSP_APPLIED";
+                }
+                return "DSP_UNKNOWN";
+            }();
+            const auto mode=dsp.appliedMode==engine::DspMode::manual ? "MANUAL" :
+                dsp.appliedMode==engine::DspMode::automatic ? "AUTO" : "SERIAL";
+            diagnostics::record("audio",code,std::string(mode)+" "+std::to_string(dsp.effectiveWorkers));
+        }
+        if (dspPrepareDeferred_.load() && dsp.change!=engine::DspChangeState::awaitingWorker)
+        {
+            manager_->removeAudioCallback(this);
+            manager_->addAudioCallback(this);
+        }
         const auto fault=engine_.telemetry().fault;
         if(fault!=lastFault_){lastFault_=fault;if(fault!=engine::RenderFault::none)diagnostics::record("engine","RENDER_FAULT",std::to_string(static_cast<int>(fault)));}
         // Some JUCE backends/adapters do not forward audioDeviceError. Detect a
         // silently stopped/closed device as well, without waiting for a notification.
         auto* device=manager_->getCurrentAudioDevice();
+        const auto now=juce::Time::getCurrentTime();
+        if (now>=nextDropoutCheck_)
+        {
+            nextDropoutCheck_=now+juce::RelativeTime::milliseconds(200);
+            // AudioDeviceManager mixes the driver value with a software
+            // callback overrun estimate. Use only the backend's counter here.
+            deviceDropouts_=device && state()->phase==engine::DevicePhase::running ? device->getXRunCount() : -1;
+        }
         const bool lost=state()->phase==engine::DevicePhase::running
             && (!device || !device->isOpen() || !device->isPlaying());
         if(deviceError_.exchange(false) || lost)
@@ -205,14 +397,23 @@ void JuceAudioService::timerCallback()
     catch(const std::exception&){close();state_.store(failureState_);diagnostics::record("audio","DEVICE_EXCEPTION");}
     catch(...){close();state_.store(failureState_);diagnostics::record("audio","DEVICE_UNKNOWN_EXCEPTION");}
 }
-void JuceAudioService::audioDeviceAboutToStart(juce::AudioIODevice* device){(void)engine_.prepare(device->getCurrentSampleRate());engine_.setAudioInputCount(static_cast<unsigned>(device->getActiveInputChannels().countNumberOfSetBits()));engine_.setAudioOutputCount(static_cast<unsigned>(device->getActiveOutputChannels().countNumberOfSetBits()),true);}
+void JuceAudioService::audioDeviceAboutToStart(juce::AudioIODevice* device)
+{
+    const auto frames=static_cast<unsigned>(std::max(0,device->getCurrentBufferSizeSamples()));
+    const auto prepared=engine_.prepare(device->getCurrentSampleRate(),frames);
+    dspPrepareDeferred_.store(!prepared);
+    if (!prepared)
+        return;
+    engine_.setAudioInputCount(static_cast<unsigned>(device->getActiveInputChannels().countNumberOfSetBits()));
+    engine_.setAudioOutputCount(static_cast<unsigned>(device->getActiveOutputChannels().countNumberOfSetBits()),true);
+}
 void JuceAudioService::audioDeviceStopped(){engine_.suspend();}
 void JuceAudioService::audioDeviceIOCallbackWithContext(const float* const* inputs,int inputCount,float* const* outputs,int channels,int samples,const juce::AudioIODeviceCallbackContext&)
 {
     const auto begin=engine::AudioEngine::transportMicroseconds();
     engine_.renderOutputs(outputs,channels,samples,inputs,inputCount);
     const auto elapsed=engine::AudioEngine::transportMicroseconds()-begin;
-    engine_.recordDeviceCallback(elapsed,unsigned(std::max(0,samples)));
+    engine_.recordDeviceCallback(elapsed,unsigned(std::max(0,samples)),begin);
     auto& stream=engine_.clusterStream();
     if(stream.qaTraceEnabled() && samples>0 && outputs)
     {

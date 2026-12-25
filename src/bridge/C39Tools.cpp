@@ -1,6 +1,7 @@
 #include <opendaw/bridge/Bridge.h>
 #include <opendaw/bridge/HostResources.h>
 #include "HostCatalogTarget.h"
+#include "McpPermissions.h"
 #include <algorithm>
 namespace opendaw::bridge
 {
@@ -136,17 +137,17 @@ Json Bridge::dispatchC39(const Request& r)
         const auto error=a.hasProperty("offer_id")?sync.accept(a["offer_id"].toString(),number39(a,"track_id"),a["offer_generation"].toString()):sync.offer(number39(a,"track_id"));
         return error.isEmpty()?success39(object({{"status","pending"}})):failure("binding_rejected",error);
     }
-    if(n.startsWith("song_"))
+    if(n.startsWith("song_") || n=="close_project")
     {
-        Request alias=r;const std::map<juce::String,juce::String> names{{"song_get_info","get_project_info"},{"song_list_tracks","list_tracks"},{"song_get_dirty_state","get_project_modified_state"},{"song_new","new_project"},{"song_open","open_project"},{"song_save","save_project"},{"song_save_as","save_project_as"}};
+        Request alias=r;const std::map<juce::String,juce::String> names{{"song_get_info","get_project_info"},{"song_list_tracks","list_tracks"},{"song_get_dirty_state","get_project_modified_state"},{"song_new","new_project"},{"song_open","open_project"},{"song_save","save_project"},{"song_save_as","save_project_as"},{"close_project","close_project"}};
         const auto found=names.find(n);if(found==names.end())return failure("unknown_tool","Unknown song tool");alias.name=found->second;
-        const bool coordinated=commands_.clusterProject()->identity.type==model::ProjectType::cluster || sync.status()["channels"].size()>0;
+        const bool coordinated=coordinatedProject();
         if(!coordinated || tool(n)->access==read)return dispatch(alias);
         const auto path=n=="song_save"?commands_.snapshot().filePath:std::filesystem::u8path(a["path"].toString().toStdString());
-        if(n!="song_new" && (path.empty() || !djPathAllowed(path)))return failure("path_denied","An approved coordinator-local project path is required");
+        if(n!="song_new" && n!="close_project" && (path.empty() || !djPathAllowed(path)))return failure("path_denied","An approved coordinator-local project path is required");
         if(n.contains("save") && std::filesystem::exists(path) && !policy_.allowDestructive)return failure("overwrite_denied","Existing song requires GUI destructive/overwrite permission");
         const auto previous=sync.status()["projectLifecycle"]["operation"].toString();
-        const auto error=n=="song_new"?sync.newSong():n=="song_open"?sync.openClusterProject(path):sync.saveClusterProject(path,n=="song_save_as");
+        const auto error=n=="song_new"?sync.newSong():n=="close_project"?sync.closeClusterProject():n=="song_open"?sync.openClusterProject(path):sync.saveClusterProject(path,n=="song_save_as");
         if(error.isNotEmpty())return failure("cluster_song_rejected",error);
         auto reply=rememberHost("song",juce::Uuid().toString(),nodeId_);
         if(bool(reply["ok"]))
@@ -160,11 +161,15 @@ Json Bridge::dispatchC39(const Request& r)
     if(n=="host_import_audio")
     {
         std::size_t active{};for(const auto& [key,operation]:hostOperations_)if(operation.draft)++active;if(active>=4 || hostOperations_.size()>=256)return failure("busy","Bounded audio preparation limit reached");
-        const auto path=std::filesystem::u8path(a["path"].toString().toStdString());if(!djPathAllowed(path))return failure("path_denied","Audio source must be inside a GUI-approved coordinator directory");
+        const auto path=std::filesystem::u8path(a["path"].toString().toStdString());
+        const auto sourceAccess=sampleLibraryAccess();
+        const auto clientAccess=mcpPermissions_->clientContentScope(r);
+        if(!policy_.allowExternal || !sourceAccess || !sourceAccess->allows(path) || (clientAccess && !clientAccess->allows(path)))
+            return failure("path_denied","Audio source must be inside a GUI-approved coordinator directory");
         const auto state=sync.remoteStatus();const auto project=local?commands_.clusterProject():sync.remoteProject();
         if(!project || !local && (state["peer"].toString()!=host || !bool(state["ready"]) || bool(state["busy"])))return failure("target_not_ready","Select the exact ready host before importing audio");
         auto draft=std::make_shared<HostDraft>();if(!draft->commands.installRemoteView(project).ok())return failure("replica_unavailable","Cannot prepare audio model");
-        model::DirectoryAccess::Scope access(directoryAccess_);const auto imported=draft->commands.execute(control::ImportWav{number39(a,"track_id"),path,draft->commands.musicalPosition(model::Tick(double(a["start_tick"])))});
+        model::DirectoryAccess::Scope access(sourceAccess);const auto imported=draft->commands.execute(control::ImportWav{number39(a,"track_id"),path,draft->commands.musicalPosition(model::Tick(double(a["start_tick"])))});
         if(!imported.ok())return failure("audio_import_rejected",juce::String::fromUTF8(control::errorMessage(imported.error)));draft->job=imported.id;
         auto reply=rememberHost("import",juce::Uuid().toString(),host);if(bool(reply["ok"]))
         {auto& op=hostOperations_.at(reply["data"]["operation_id"].toString());op.draft=draft;op.revision=number39(a,"host_revision");op.generation=commands_.projectGeneration();op.view=state["view"].toString();op.serial=number39(state,"ownSerial");}return reply;
@@ -231,9 +236,7 @@ Json Bridge::dispatchC39(const Request& r)
         {
             auto& op=hostOperations_.at(response["data"]["operation_id"].toString());
             op.generation=generation;
-            op.window.emplace();
-            op.window->session=session;
-            op.window->selectedView=selection["view"].toString();
+            op.window = EditorOperation{.session = session, .selectedView = selection["view"].toString()};
         }
         return response;
     };

@@ -30,6 +30,15 @@ unsigned effectiveToolAccess(const Tool&,const Json& arguments,bool instrumentEd
 bool soundFontAssignment(const juce::String& name);
 inline bool djTool(const juce::String& name){return name.startsWith("dj_") || name.startsWith("get_dj_") || name.startsWith("list_dj_") || name=="set_dj_mode" || name=="load_dj_deck";}
 // Published LED names remain as inert compatibility entries; there is no LED service.
+inline bool dspWriteTool(const juce::String& name)
+{
+    return name=="set_dsp_processing_mode" || name=="set_dsp_worker_count" ||
+        name=="set_dsp_category_enabled" || name=="set_dsp_settings" || name=="reset_dsp_performance_counters";
+}
+inline bool dspTool(const juce::String& name)
+{
+    return name=="get_cpu_topology" || name.startsWith("get_dsp_") || dspWriteTool(name);
+}
 inline bool retiredLightGuideTool(const juce::String& name)
 {
     return name=="get_light_guide_status" || name=="get_light_guide_colors" ||
@@ -37,7 +46,7 @@ inline bool retiredLightGuideTool(const juce::String& name)
 }
 juce::String validate(const Tool&,const Json&);
 Json toolList(std::size_t offset=0,std::size_t* next=nullptr);
-struct Request {juce::String clientId,requestId,name,epoch;Json arguments;std::optional<std::uint64_t> revision;Json session;std::uint64_t peerPid{};bool durableIdentity{},instrumentEditing{};};
+struct Request {juce::String clientId,requestId,name,epoch;Json arguments;std::optional<std::uint64_t> revision;Json session;std::uint64_t peerPid{};bool durableIdentity{},instrumentEditing{},cleanProjectSwitch{},projectDiscardApproved{},dspApproved{};};
 inline bool remoteMcp(const Request& request)
 {return request.session["remote"].isBool() && bool(request.session["remote"]);}
 inline constexpr auto closeLocalMcp = "internal_close_local_mcp_session";

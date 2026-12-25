@@ -7,13 +7,49 @@ namespace
 {
 template<class T> Page<T> page(const std::vector<T>& source,std::size_t offset,std::size_t limit,std::uint64_t rev,std::optional<std::uint64_t> expected,std::size_t cap=128)
 {Page<T> p;p.revision=rev;if(expected && *expected!=rev){p.result.error=Error::staleRevision;return p;}if(!limit || limit>cap || offset>source.size()){p.result.error=Error::invalidPage;return p;}const auto end=offset+std::min(limit,source.size()-offset);p.items.assign(source.begin()+offset,source.begin()+end);if(end<source.size())p.nextOffset=end;return p;}
+Page<model::PluginSlot> slotPage(const std::vector<model::PluginSlot>& source,std::size_t offset,
+                                std::size_t limit,std::uint64_t revision)
+{
+    Page<model::PluginSlot> result;
+    result.revision=revision;
+    const auto end=offset+std::min(limit,source.size()-offset);
+    result.items.reserve(end-offset);
+    for(auto i=offset;i<end;++i)
+    {
+        const auto& slot=source[i];
+        model::PluginSlot copy;
+        copy.id=slot.id;copy.channel=slot.channel;copy.instrument=slot.instrument;copy.enabled=slot.enabled;
+        copy.description=slot.description;copy.inputs=slot.inputs;copy.outputs=slot.outputs;
+        copy.stateCrc=slot.stateCrc;copy.midiTranspose=slot.midiTranspose;copy.classId=slot.classId;
+        copy.parameters.reserve(slot.parameters.size());
+        for(const auto& parameter:slot.parameters)
+        {
+            model::PluginParameter metadata;
+            metadata.id=parameter.id;metadata.name=parameter.name;metadata.value=parameter.value;
+            metadata.automation.enabled=parameter.automation.enabled;metadata.automation.visible=parameter.automation.visible;
+            copy.parameters.push_back(std::move(metadata));
+        }
+        result.items.push_back(std::move(copy));
+    }
+    if(end<source.size()) result.nextOffset=end;
+    return result;
+}
 }
 Page<PluginEntry> CommandService::pluginCatalog(std::size_t o,std::size_t n,std::optional<std::uint64_t> expected) const
 {if(!plugins_){Page<PluginEntry> p;p.result.error=Error::pluginUnavailable;return p;}const auto g=plugins_->generation();const auto view=plugins_->catalogSnapshot();auto p=view?page(*view,o,n,g,expected):page(plugins_->catalog(),o,n,g,expected);p.runtimeGeneration=g;if(g!=plugins_->generation()){p.items.clear();p.nextOffset.reset();p.result.error=Error::busy;}return p;}
-Page<model::PluginSlot> CommandService::pluginSlots(std::size_t o,std::size_t n,std::optional<std::uint64_t> expected) const
+Page<model::PluginSlot> CommandService::pluginSlots() const
 {
-    Page<model::PluginSlot> out;out.revision=revision_;if(expected && *expected!=revision_){out.result.error=Error::staleRevision;return out;}const auto& source=history_.current()->plugins;if(!n || n>maxPageSize || o>source.size()){out.result.error=Error::invalidPage;return out;}
-    const auto end=o+std::min(n,source.size()-o);for(auto i=o;i<end;++i){const auto& s=source[i];model::PluginSlot copy;copy.id=s.id;copy.channel=s.channel;copy.instrument=s.instrument;copy.enabled=s.enabled;copy.description=s.description;copy.inputs=s.inputs;copy.outputs=s.outputs;copy.stateCrc=s.stateCrc;copy.midiTranspose=s.midiTranspose;copy.classId=s.classId;for(const auto& a:s.parameters){model::PluginParameter p;p.id=a.id;p.name=a.name;p.value=a.value;p.automation.enabled=a.automation.enabled;p.automation.visible=a.automation.visible;copy.parameters.push_back(std::move(p));}out.items.push_back(std::move(copy));}if(end<source.size())out.nextOffset=end;return out;
+    const auto& slots=history_.current()->plugins;
+    return slotPage(slots,0,slots.size(),revision_);
+}
+Page<model::PluginSlot> CommandService::pluginSlots(std::size_t offset,std::size_t limit,std::optional<std::uint64_t> expected) const
+{
+    Page<model::PluginSlot> result;
+    result.revision=revision_;
+    if(expected && *expected!=revision_){result.result.error=Error::staleRevision;return result;}
+    const auto& slots=history_.current()->plugins;
+    if(!limit || limit>maxPageSize || offset>slots.size()){result.result.error=Error::invalidPage;return result;}
+    return slotPage(slots,offset,limit,revision_);
 }
 Page<PluginParameterInfo> CommandService::pluginParameters(model::ObjectId id,std::size_t o,std::size_t n,std::optional<std::uint64_t> expected) const
 {

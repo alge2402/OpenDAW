@@ -21,7 +21,6 @@ This example uses a Windows master called **windows-master** and a Linux worker 
 
 ## 2. Authenticate both hosts and connect
 
-![RC6 pairing dialog before connecting, with a temporary identity and QA LAN](../assets/cluster-pairing-en.png)
 
 1. On both sides, open **Pairing**. Under **This host**, use **Save pairing file …** to export each public JSON card. Use **Copy SHA-256** to provide your host certificate fingerprint to the other side through an independent trusted channel. For example, read it directly from the other computer. The card contains the public certificate.
 2. On each host, use **Open pairing file …** to open the other computer's card. Check its actual Host LAN IP and enter the independently obtained SHA-256 value. Select **Verify certificate**, confirm the independent comparison, then confirm **Trust host …** locally. Repeat the confirmation on the other computer. Private keys stay on their respective hosts.
@@ -86,3 +85,11 @@ A track deliberately assigned to **Sine** plays a sine tone. If the sine tone is
 **Hosts and jobs** displays connection and job status. Use **Help → System Diagnostics…** to review local devices and OpenDAW status. [Troubleshooting](14-troubleshooting.md)
 
 [Previous](10-audio-export.md) · [Contents](README.md) · [Next](12-mcp-and-opencode.md) · [Deutsch](../de/11-cluster.md)
+
+## Accepted cluster WAV workflow
+
+1. Restore the connection and the track binding. Open the saved cluster project and check instruments, buses, and clips on the participating hosts.
+2. Switch each required cluster track to **Render**, start the job, and wait for successful completion. Refresh the render after changing clips, routing, instruments, or automation.
+3. Export the **master mix** to **WAV** on the master and check the file. The personal acceptance run used this sequence. Live PCM serves playback and does not replace the preparation render.
+
+On restart, a trusted host can reconnect through its saved identity and connection. Full recovery depends on the same authorized peers and accessible project media. After opening, check the connection, tracks, instruments, clips, and MIDI notes. Use **Reconnect** and wait for synchronization when needed.

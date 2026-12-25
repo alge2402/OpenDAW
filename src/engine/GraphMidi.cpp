@@ -16,13 +16,45 @@ bool synthHandles(model::MidiEventKind kind,int n) noexcept
 }
 double graphTickSeconds(const RenderGraph& g,double tick) noexcept
 {
-    const auto found=std::upper_bound(g.tempoSegments.begin(),g.tempoSegments.end(),tick,[](double v,const auto& s){return v<s.tick;});
-    if(found==g.tempoSegments.begin())return tick*60/(g.tempo*960);const auto& s=*(found-1);return s.seconds+(tick-s.tick)/s.ticksPerSecond;
+    if(g.tempoSegments.empty() || tick<g.tempoSegments.front().tick)return tick*60/(g.tempo*960);
+    const auto* begin=g.tempoSegments.data();
+    const auto* found=std::upper_bound(begin,begin+g.tempoSegments.size(),tick,[](double v,const auto& s){return v<s.tick;});
+    const auto& s=*(found-1);return s.seconds+(tick-s.tick)/s.ticksPerSecond;
 }
 double graphSecondsTick(const RenderGraph& g,double seconds) noexcept
 {
-    const auto found=std::upper_bound(g.tempoSegments.begin(),g.tempoSegments.end(),seconds,[](double v,const auto& s){return v<s.seconds;});
-    if(found==g.tempoSegments.begin())return seconds*g.tempo*16;const auto& s=*(found-1);return s.tick+(seconds-s.seconds)*s.ticksPerSecond;
+    if(g.tempoSegments.empty() || seconds<g.tempoSegments.front().seconds)return seconds*g.tempo*16;
+    const auto* begin=g.tempoSegments.data();
+    const auto* found=std::upper_bound(begin,begin+g.tempoSegments.size(),seconds,[](double v,const auto& s){return v<s.seconds;});
+    const auto& s=*(found-1);return s.tick+(seconds-s.seconds)*s.ticksPerSecond;
+}
+void applyPluginTempoAndMeter(const RenderGraph& graph,PluginContext& context) noexcept
+{
+    context.tempo=graph.tempo;
+    context.meter=graph.baseMeter;
+    if(!graph.tempoSegments.empty())
+    {
+        const auto* begin=graph.tempoSegments.data();
+        const auto* segment=std::upper_bound(begin,begin+graph.tempoSegments.size(),context.tick,
+            [](double tick,const auto& entry){return tick<entry.tick;});
+        context.tempo=(segment==begin?segment:segment-1)->ticksPerSecond/16.0;
+    }
+    for(const auto& meter:graph.meters)
+    {
+        if(meter.tick>context.tick)break;
+        context.meter=meter.meter;
+    }
+}
+PluginContext compensatedPluginContext(const RenderGraph& graph,PluginContext context,int inputLatency) noexcept
+{
+    if(context.playing && inputLatency>0)
+    {
+        // Effects read the timeline position of the audio arriving at their input.
+        context.songSeconds=std::max(0.0,context.songSeconds-inputLatency/context.sampleRate);
+        context.tick=graphSecondsTick(graph,context.songSeconds);
+        applyPluginTempoAndMeter(graph,context);
+    }
+    return context;
 }
 void compileMidiGraph(RenderGraph& g,const model::ProjectState& p)
 {

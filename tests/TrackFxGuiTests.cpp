@@ -65,7 +65,7 @@ struct Fixture
     Json call(const char* n,Json a=object({}),bool success=true){return send(request(n,a),success);}
     Json args(ObjectId slot){return object({{"track_id",id(track)},{"slot_id",id(slot)}});}
     ObjectId add(){return number(call("add_track_fx",object({{"track_id",id(track)},{"plugin_class_id",juce::String(entry.classId)}}))["data"]["id"]);}
-    void ready(){const auto revision=api.snapshot().revision;until([&]{auto s=audio->buildStatus();return s->revision==revision && !s->building;},"Native graph deadline");check(audio->buildStatus()->error.empty(),audio->buildStatus()->error);audio->render(nullptr,nullptr,0);}
+    void ready(){const auto revision=api.snapshot().revision;until([&]{auto s=audio->buildStatus();return s->revision==revision && !s->building && !s->pluginsPending;},"Native graph deadline");check(audio->buildStatus()->error.empty(),audio->buildStatus()->error);audio->render(nullptr,nullptr,0);}
     void values(double a=.25,double b=.75){command(PluginTransaction{{SetPluginParameter{first,gain,"Gain",a},SetPluginParameter{second,gain,"Gain",b}}});ready();}
     std::vector<float> render(int count=8192){command(Stop{});command(Seek{0});audio->render(nullptr,nullptr,0);command(Play{});std::vector<float> pcm(count);std::array<float,256> right{};for(int at=0;at<count;at+=256)audio->render(pcm.data()+at,right.data(),std::min(256,count-at));command(Stop{});return pcm;}
     Json params(ObjectId slot){return call("get_track_fx_parameters",args(slot))["data"]["items"];}

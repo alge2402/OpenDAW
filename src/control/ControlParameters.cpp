@@ -35,7 +35,7 @@ ControlValue CommandService::controlValue(const ControlTarget& target) const
         return {{Error::invalidPluginParameter}};
     }
     for(const auto& track:project.tracks)if(track.id==target.object)switch(target.kind)
-    {case K::trackVolume:return {{},track.mixer.volume};case K::trackPan:return {{},track.mixer.pan};case K::trackMute:return {{},double(track.mixer.mute)};case K::trackSolo:return {{},double(track.mixer.solo)};default:break;}
+    {case K::trackVolume:return {{},track.mixer.volume};case K::trackPan:return {{},track.mixer.pan};case K::trackMute:return {{},double(track.mixer.mute)};case K::trackSolo:return track.clusterHostId?ControlValue{{Error::invalidMixerParameter}}:ControlValue{{},double(track.mixer.solo)};default:break;}
     return {{Error::trackNotFound}};
 }
 Result CommandService::controlGesture(const ControlGesture& command)

@@ -39,7 +39,7 @@ Json Bridge::dispatchGatewayOwner(const juce::String& peer,const Json& packet)
 {
     if(clusterHostSettings_.role!=cluster::HostRole::worker || gatewayPeerFingerprint(peer,true).isEmpty())return failure("worker_permission_denied","An authenticated pinned master is required");
     const auto row=packet["operations"][0];auto name=row["tool"].toString();const auto* definition=tool(name);
-    if(!definition || gatewayName(name))return failure("gateway_tool_rejected","Unknown or recursive gateway tool");
+    if(!definition || gatewayName(name) || dspWriteTool(name))return failure("gateway_tool_rejected","Unknown or recursive gateway tool");
     const auto source=row["arguments"];if(!source.isObject())return failure("invalid_arguments","Owner arguments must be an object");
     for(const auto* field:{"request_id","expected_revision","bridge_epoch","host_revision","host_generation","song_id","song_generation"})if(source.hasProperty(field))return failure("reserved_gateway_guard","Omit inner guards; only the authenticated gateway supplies owner guards");
     for(const auto* field:{"host_id","worker_id"})if(source.hasProperty(field) && source[field].toString()!=nodeId_)return failure("gateway_wrong_owner","A gateway cannot execute a third-host hop");
@@ -123,7 +123,7 @@ Json Bridge::dispatchHotfix2(const Request& r)
     }
     if(n!="host_gateway_read" && n!="host_gateway_call")return {};
     const bool read=n=="host_gateway_read";const auto name=a["tool_name"].toString();const auto* child=tool(name);
-    if(!child || gatewayName(name) || (read?child->access!=0:child->access==0))return failure("gateway_tool_rejected","Select an existing tool with matching read/write access, without recursive routing");
+    if(!child || gatewayName(name) || dspWriteTool(name) || (read?child->access!=0:child->access==0))return failure("gateway_tool_rejected","Select an existing tool with matching read/write access, without recursive routing");
     const auto host=a["host_id"].toString();const auto state=clusterMasterSync().remoteStatus();const auto project=host==nodeId_?commands_.clusterProject():clusterMasterSync().remoteProject();
     if(!project || host!=nodeId_ && (state["peer"].toString()!=host || !bool(state["ready"]) || int(state["ownerContext"]["gateway_version"])!=2))return failure("target_not_ready","Select the exact authenticated Hotfix 2 owner and wait for its context; no local fallback");
     const auto revision=host==nodeId_?commands_.snapshot().revision:numberH2(state["revision"]);const auto generation=host==nodeId_?commands_.projectGeneration():numberH2(state["ownerContext"]["project_generation"]);

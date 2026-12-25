@@ -11,19 +11,24 @@ void AudioEngine::resetSink(bool plugins) noexcept
     if(!graph_)return;
     if(plugins)for(const auto& t:graph_->tracks)if(t.pluginInstrument.processor)t.pluginInstrument.processor->stop();
     if(!sink_)return;
-    const std::array<std::uint8_t,2> silence{120,0};
-    for(auto [id,channel]:graph_->channels)sink_->processMidi({deviceFrame_,0,id,static_cast<std::uint8_t>(0xb0+channel-1),true,silence});
+    const std::array<std::uint8_t,2> sustainOff{64,0},silence{120,0};
+    for(auto [id,channel]:graph_->channels)
+    {
+        const auto cc=static_cast<std::uint8_t>(0xb0+channel-1);
+        sink_->processMidi({deviceFrame_,0,id,cc,true,sustainOff});
+        sink_->processMidi({deviceFrame_,0,id,cc,true,silence});
+    }
 }
 void AudioEngine::emitNote(const RenderNote& note,bool on,bool chased) noexcept
 {
     // A song/hardware retrigger owns a shared MIDI key. Cancel preview first so
     // its later mouse-up cannot cut that independently playing note.
     if(on && live_->auditionActive && note.id!=live_->audition.id && note.track==live_->audition.track && note.channel==live_->audition.channel && note.pitch==live_->audition.pitch)releaseAudition();
-    if(chased && (!actualPlaying_ || !playing_.load(std::memory_order_relaxed)))return;
+    if(chased && (!actualPlaying_ || !isPlaying()))return;
     if(!sink_ && !graph_->tracks[note.track].pluginInstrument.processor)return;
     const std::array<std::uint8_t,2> data{note.pitch,static_cast<std::uint8_t>(on?note.velocity:note.zeroVelocityOff?0:note.releaseVelocity)};
     const auto status=static_cast<std::uint8_t>((on || note.zeroVelocityOff?0x90:0x80)+note.channel-1);
-    if(const auto& p=graph_->tracks[note.track].pluginInstrument.processor;p && !(chased && skipPluginChase_[note.track]))p->midi(status,data);
+    if(const auto& p=graph_->tracks[note.track].pluginInstrument;p.processor && !(chased && skipPluginChase_[note.track]))p.note(note.id,status,data);
     if(sink_ && (graph_->tracks[note.track].left!=0 || graph_->tracks[note.track].right!=0))sink_->processMidi({deviceFrame_,note.id,graph_->tracks[note.track].id,static_cast<std::uint8_t>((on || note.zeroVelocityOff?0x90:0x80)+note.channel-1),chased,data});
 }
 void AudioEngine::updateVoiceMidi(Voice& voice) noexcept
@@ -44,7 +49,7 @@ void AudioEngine::applyMidi(const RenderMidiEvent& e,bool chased,const RenderGra
        && (e.kind==model::MidiEventKind::programChange || (e.kind==model::MidiEventKind::cc && (e.number==64 || e.number==120 || e.number==121 || e.number==123))))releaseAudition();
     using K=model::MidiEventKind;const auto handled=(graph_->tracks[e.track].instrument?graph_->tracks[e.track].instrument->handles(e.kind,e.number):synthHandles(e.kind,e.number)) || (graph_->tracks[e.track].pluginInstrument.processor && e.kind!=K::meta && e.kind!=K::rawChannel && !(e.kind==K::sysEx && e.number==0xf7));
     const auto id=graph_->tracks[e.track].id;
-    const auto deliver=!chased || (actualPlaying_ && playing_.load(std::memory_order_relaxed));
+    const auto deliver=!chased || (actualPlaying_ && isPlaying());
     if(deliver)
     {
         if(!eventRecords_->push({deviceFrame_,e.id,id,e.kind,e.channel,e.number,e.value,e.length,handled,chased}))droppedEventRecords_.fetch_add(1,std::memory_order_relaxed);
@@ -62,7 +67,7 @@ void AudioEngine::applyMidi(const RenderMidiEvent& e,bool chased,const RenderGra
         case K::sysEx:case K::rawChannel:status=e.kind==K::sysEx?e.number:static_cast<std::uint8_t>(e.number|ch);data=std::span<const std::uint8_t>(source?source->midiBytes:graph_->midiBytes).subspan(e.offset,e.length);break;
         case K::meta:break; // File metadata is never sent as MIDI reset/status FF.
     }
-    if(deliver && status && !(chased && skipPluginChase_[e.track]))if(const auto& p=graph_->tracks[e.track].pluginInstrument.processor)p->midi(status,data);
+    if(deliver && status && !(chased && skipPluginChase_[e.track]))if(const auto& p=graph_->tracks[e.track].pluginInstrument;p.processor)p.note(0,status,data);
     if(deliver && sink_ && status && (graph_->tracks[e.track].left!=0 || graph_->tracks[e.track].right!=0))sink_->processMidi({deviceFrame_,e.id,id,status,chased,data});
     if(!restoring_ && graph_->tracks[e.track].instrument)graph_->tracks[e.track].instrument->midi(e.kind,e.channel,e.number,e.value);
     if(!e.channel || e.kind==K::rawChannel)return;
@@ -106,7 +111,7 @@ void AudioEngine::restoreControllers(bool notifyDefaults) noexcept
     for(std::size_t t=0;t<graph_->tracks.size();++t)
     {
         channelTrackIds_[t]=graph_->tracks[t].id;
-        if(const auto& plugin=graph_->tracks[t].pluginInstrument.processor;plugin && !skipPluginChase_[t])plugin->resetMidi();
+        if(const auto& plugin=graph_->tracks[t].pluginInstrument.processor;actualPlaying_ && plugin && !skipPluginChase_[t])plugin->resetMidi();
         for(std::size_t ch=0;ch<16;++ch){if(preserveLiveControllers_&&live_->touchedChannels[t*16+ch])continue;auto& state=(*channelStates_)[t*16+ch];state=ChannelState{};const auto bank=ch==9 && graph_->tracks[t].baseInstrument.kind==model::InstrumentKind::soundFont?128:graph_->tracks[t].baseInstrument.bank;state.cc[0]=static_cast<std::uint8_t>(bank/128);state.cc[32]=static_cast<std::uint8_t>(bank%128);}
     }
     if(actualPlaying_)for(std::size_t t=0;t<graph_->tracks.size();++t)if(const auto& plugin=graph_->tracks[t].pluginInstrument.processor;plugin && !skipPluginChase_[t])for(int ch=0;ch<16;++ch)
@@ -114,7 +119,7 @@ void AudioEngine::restoreControllers(bool notifyDefaults) noexcept
         for(const auto [cc,value]:std::array<std::pair<std::uint8_t,std::uint8_t>,5>{{{121,0},{7,127},{10,64},{11,127},{64,0}}}){const std::array<std::uint8_t,2> data{cc,value};plugin->midi(static_cast<std::uint8_t>(0xb0+ch),data);}
         const std::array<std::uint8_t,2> bend{0,64};plugin->midi(static_cast<std::uint8_t>(0xe0+ch),bend);
     }
-    if(notifyDefaults && sink_ && actualPlaying_ && playing_.load(std::memory_order_relaxed))
+    if(notifyDefaults && sink_ && actualPlaying_ && isPlaying())
     {
         for(auto [id,channel]:graph_->channels)
         {

@@ -12,7 +12,7 @@ from McpHttpsTests import SecretAudit, collect, control, tool, wait_for
 
 def verify_registration(client):
     catalogue = collect(client)
-    assert len(catalogue) == len({row['name'] for row in catalogue}) == 419
+    assert len(catalogue) == len({row['name'] for row in catalogue}) >= 419
     cases = {
         'kontakt8_find_plugin': ('unexpected', {'unexpected': True}),
         'kontakt8_attach': ('track_id', {'track_id': True}),

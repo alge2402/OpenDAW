@@ -36,4 +36,169 @@ function(opendaw_patch_midi source)
         string(REPLACE "        if (controlParamID != Steinberg::Vst::kNoParamId)\n            callback (controlParamID, (float) controlEvent->paramValue, msg.getTimeStamp());" "        if (controlParamID != Steinberg::Vst::kNoParamId)\n            callback (controlParamID, (float) controlEvent->paramValue, msg.getTimeStamp());\n#if JUCE_PLUGINHOST_VST3\n        else opendawVst3HostEvent (3, 1);\n#endif" content "${content}")
         file(WRITE "${common}" "${content}")
     endif()
+    opendaw_patch_vst3_transport("${path}" "${common}")
+endfunction()
+
+function(opendaw_patch_vst3_transport implementation common)
+    get_filename_component(format_dir "${common}" DIRECTORY)
+    configure_file("${CMAKE_CURRENT_FUNCTION_LIST_DIR}/../src/plugins/include/opendaw/plugins/Vst3Block.h"
+                   "${format_dir}/opendaw_Vst3Block.h" COPYONLY)
+    file(READ "${common}" content)
+    if(NOT content MATCHES "OPENDAW transport note tracking")
+        string(REPLACE "#include <juce_audio_processors_headless/utilities/juce_FlagCache.h>"
+                       "#include <juce_audio_processors_headless/utilities/juce_FlagCache.h>
+#include \"opendaw_Vst3Block.h\"
+#include <array>" content "${content}")
+        set(tracking [==[
+// OPENDAW transport note tracking. JUCE routes host MIDI to input event bus zero.
+struct OpenDawVst3Notes
+{
+    using Event = Steinberg::Vst::Event;
+    struct Note
+    {
+        std::uint64_t key{}, order{};
+        Steinberg::int32 id{};
+        Steinberg::int16 channel{}, pitch{};
+    };
+
+    void identify (Event& event, std::uint64_t key) noexcept
+    {
+        if (event.type == Event::kNoteOnEvent)
+        {
+            for (auto& note : held)
+            {
+                if (note.id != 0)
+                    continue;
+
+                // Positive signed IDs, independent of the 64-bit render note key.
+                sequence = sequence == 0x7fffffff ? 1 : sequence + 1;
+                event.noteOn.noteId = sequence;
+                note = { key, ++order, sequence, event.noteOn.channel, event.noteOn.pitch };
+                break;
+            }
+        }
+        else if (event.type == Event::kNoteOffEvent)
+        {
+            Note* found = nullptr;
+            for (auto& note : held)
+            {
+                if (note.id != 0 && note.channel == event.noteOff.channel && note.pitch == event.noteOff.pitch
+                     && (key == 0 || note.key == key) && (found == nullptr || note.order < found->order))
+                    found = &note;
+            }
+
+            if (found != nullptr)
+            {
+                event.noteOff.noteId = found->id;
+                found->id = 0;
+            }
+        }
+    }
+
+    void release (Steinberg::Vst::IEventList& events, int channel, int sampleOffset) noexcept
+    {
+        for (auto& note : held)
+        {
+            if (note.id == 0 || (channel >= 0 && note.channel != channel))
+                continue;
+
+            Event off {};
+            off.type = Event::kNoteOffEvent;
+            off.sampleOffset = sampleOffset;
+            off.noteOff.channel = note.channel;
+            off.noteOff.pitch = note.pitch;
+            off.noteOff.noteId = note.id;
+            if (events.addEvent (off) == Steinberg::kResultTrue)
+                note.id = 0;
+        }
+    }
+
+    std::array<Note, 512> held {};
+    std::uint64_t order{};
+    Steinberg::int32 sequence{};
+};
+
+]==])
+        string(REPLACE "class MidiEventList  : public Steinberg::Vst::IEventList"
+                       "${tracking}class MidiEventList  : public Steinberg::Vst::IEventList" content "${content}")
+        string(REPLACE "                                       Callback&& callback)
+    {
+        toEventList (result, midiBuffer, &mapping, callback);"
+                       "                                       Callback&& callback, OpenDawVst3Notes& notes)
+    {
+        toEventList (result, midiBuffer, &mapping, callback, &notes);"
+                       content "${content}")
+        string(REPLACE "                                    Callback&& callback)
+    {
+        // OPENDAW: long SysEx"
+                       "                                    Callback&& callback, OpenDawVst3Notes* notes, std::uint64_t noteKey)
+    {
+        // OPENDAW: long SysEx"
+                       content "${content}")
+        string(REPLACE "        if (sendMappedParameter (msg, midiMapping, std::forward<Callback> (callback)))"
+                       "        if (notes != nullptr && msg.isController() && (msg.getControllerNumber() == 120 || msg.getControllerNumber() == 123))
+            notes->release (result, msg.getChannel() - 1, metadata.samplePosition);
+
+        if (sendMappedParameter (msg, midiMapping, std::forward<Callback> (callback)))"
+                       content "${content}")
+        string(REPLACE "        result.addEvent (*maybeEvent);"
+                       "        if (notes != nullptr && result.getEventCount() < 2048)
+            notes->identify (*maybeEvent, noteKey);
+
+        result.addEvent (*maybeEvent);"
+                       content "${content}")
+        string(REPLACE "                             Callback&& callback)
+    {
+        enum { maxNumEvents"
+                       "                             Callback&& callback, OpenDawVst3Notes* notes = nullptr)
+    {
+        enum { maxNumEvents"
+                       content "${content}")
+        string(REPLACE "            processMidiMessage (result, metadata, midiMapping, std::forward<Callback> (callback));"
+                       "            const auto* block = notes != nullptr ? opendaw::plugins::currentVst3Block : nullptr;
+            const auto index = static_cast<std::size_t> (numEvents - 1);
+            const auto key = block != nullptr && index < block->noteKeys.size() ? block->noteKeys[index] : 0;
+            processMidiMessage (result, metadata, midiMapping, std::forward<Callback> (callback), notes, key);"
+                       content "${content}")
+        string(REPLACE "        for (const auto metadata : midiBuffer)
+        {
+            if (++numEvents"
+                       "        if (notes != nullptr && opendaw::plugins::currentVst3Block != nullptr && opendaw::plugins::currentVst3Block->stop)
+        {
+            notes->release (result, -1, 0);
+            for (int channel = 1; channel <= 16; ++channel)
+                for (const auto cc : { 64, 66, 69, 123, 120 })
+                    sendMappedParameter (MidiMessage::controllerEvent (channel, cc, 0), midiMapping, callback);
+        }
+
+        for (const auto metadata : midiBuffer)
+        {
+            if (++numEvents"
+                       content "${content}")
+        if(NOT content MATCHES "callback, &notes" OR NOT content MATCHES "callback\\), notes, key" OR NOT content MATCHES "notes->release \\(result, -1")
+            message(FATAL_ERROR "Pinned JUCE MIDI conversion changed")
+        endif()
+        file(WRITE "${common}" "${content}")
+    endif()
+    file(READ "${implementation}" content)
+    if(NOT content MATCHES "OPENDAW transport DSP flush")
+        string(REPLACE "    Vst::ProcessContext timingInfo;" "    OpenDawVst3Notes transportNotes;
+    Vst::ProcessContext timingInfo;" content "${content}")
+        string(REPLACE "                                                  midiMessageCallback);" "                                                  midiMessageCallback, transportNotes);" content "${content}")
+        string(REPLACE "        processor->process (data);" [==[        processor->process (data);
+
+        if (auto* block = opendaw::plugins::currentVst3Block; block != nullptr && block->stop)
+        {
+            // OPENDAW transport DSP flush: finish the stopped-context MIDI
+            // block first, then clear the processing state without setActive
+            // or reapplying a preset/component state.
+            processor->setProcessing (false);
+            processor->setProcessing (true);
+            block->processed = true;
+        }]==] content "${content}")
+        if(NOT content MATCHES "OPENDAW transport DSP flush" OR NOT content MATCHES "midiMessageCallback, transportNotes")
+            message(FATAL_ERROR "Pinned JUCE processor call changed")
+        endif()
+        file(WRITE "${implementation}" "${content}")
+    endif()
 endfunction()

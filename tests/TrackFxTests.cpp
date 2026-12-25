@@ -71,7 +71,10 @@ void test(const std::string& name,Fixture& f)
     {
         const auto frozen=juce::JSON::parse(juce::File(OPENDAW_PRE_TRACK_FX_SCHEMAS).loadFileAsString());check(frozen.isArray()&&frozen.size()==144,"144 actual release schemas captured before changes");
         for(const auto& t:*frozen.getArray()){const auto* current=tool(t["name"].toString());check(current && encode(current->schema)==encode(t["inputSchema"]),"Every published schema preserved");}
-        check(tools().size()==419,"237 total tools with all prior FX schemas retained");int retired=0;for(const auto& t:tools())if(retiredLightGuideTool(t.name))++retired;check(retired==4,"Four disabled LED tools");return;
+        for(const auto* name:{"list_track_fx","get_track_fx","list_available_fx_plugins","add_track_fx","remove_track_fx",
+            "replace_track_fx","move_track_fx","set_track_fx_bypass","get_track_fx_parameters","get_track_fx_state"})
+            check(tool(name)!=nullptr,"Required track FX tool is available");
+        int retired=0;for(const auto& t:tools())if(retiredLightGuideTool(t.name))++retired;check(retired==4,"Four disabled LED tools");return;
     }
     if(name=="empty"){auto pcm=f.render();check(f.api.channelEffects(f.track).items.empty() && std::abs(pcm.back()-.1)<1e-6,"Empty chain unity");return;}
     const auto first=f.add();f.parameter(first,"gain",.25);

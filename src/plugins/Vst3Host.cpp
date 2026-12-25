@@ -4,6 +4,7 @@
 #include <opendaw/plugins/Vst3Host.h>
 #include <opendaw/plugins/ParameterDomain.h>
 #include <opendaw/plugins/StereoPairBuffer.h>
+#include <opendaw/plugins/Vst3Block.h>
 #include <opendaw/engine/DjEffects.h>
 #include <opendaw/engine/SpscRing.h>
 #include "PluginScanner.h"
@@ -12,9 +13,11 @@
 #include "Vst3Identity.h"
 #include "PluginPreflight.h"
 #include "ScanMetrics.h"
+#include "ModuleSignature.h"
 #include "EditorDiagnostics.h"
 #include "NativeEditorService.h"
 #include "PluginLoadProgress.h"
+#include "LocalVst3Processor.h"
 #include <opendaw/model/Diagnostics.h>
 #include <algorithm>
 #include <condition_variable>
@@ -26,6 +29,7 @@
 #include <bit>
 #include <set>
 #include <unordered_map>
+#include <unordered_set>
 
 namespace opendaw::plugins
 {
@@ -94,27 +98,65 @@ public:
         if(!activeFlags[index]){activeFlags[index]=1;activeIndices.push_back(index);}
         const auto next=static_cast<float>(value);if(desired[index]!=next){desired[index]=next;changed(index);}
     }
-    void midi(std::uint8_t status,std::span<const std::uint8_t> data) noexcept override
+    void midi(std::uint8_t status,std::span<const std::uint8_t> data) noexcept override{note(0,status,data);}
+    void note(std::uint64_t id,std::uint8_t status,std::span<const std::uint8_t> data) noexcept override
     {
-        if(((status&0xf0)==0xc0 && programCount<=1) || status==0xf7){dropped.fetch_add(1);return;}
-        if(data.size()>model::maxMidiPayload || midiBytes+data.size()+2>256*1024 || midiCount>=2048){dropped.fetch_add(1);return;}
+        if(((status&0xf0)==0xc0 && programCount<=1) || status==0xf7){dropped.fetch_add(1);midiRejected.fetch_add(1,std::memory_order_relaxed);return;}
+        if(data.size()>model::maxMidiPayload || midiBytes+data.size()+2>256*1024 || midiCount>=2048){dropped.fetch_add(1);midiQueueFull.fetch_add(1,std::memory_order_relaxed);return;}
         scratch[0]=status;std::copy(data.begin(),data.end(),scratch.begin()+1);auto length=data.size()+1;
         if(status==0xf0 && (data.empty() || data.back()!=0xf7))scratch[length++]=0xf7;
-        midiBuffer.addEvent(scratch.data(),static_cast<int>(length),pairProcessing?pairBuffer.offset():blockProcessing?blockBuffer.offset():0);midiBytes+=length;++midiCount;
+        if(midiBuffer.addEvent(scratch.data(),static_cast<int>(length),pairProcessing?pairBuffer.offset():blockProcessing?blockBuffer.offset():0))
+        {noteKeys[midiCount++]=id;midiBytes+=length;}
     }
     void stop() noexcept override
     {
         const std::array<std::uint8_t,2> sustain{64,0},notes{123,0};
         for(int ch=0;ch<16;++ch){midi(static_cast<std::uint8_t>(0xb0+ch),sustain);midi(static_cast<std::uint8_t>(0xb0+ch),notes);}
     }
+    void transportStop(const engine::PluginContext& context) noexcept override
+    {
+        midiBuffer.clear();midiBytes=midiCount=0;pairBuffer.reset();blockBuffer.reset();
+        stopContext=context;transportStopPending=true;
+        const std::unique_lock lock(stateMutex,std::try_to_lock);
+        if(lock.owns_lock())flushTransportStop();
+    }
+    void flushTransportStop() noexcept
+    {
+        if(!transportStopPending || failed.load() || stopContext.sampleRate!=sampleRate)return;
+        // A stopped process quantum is separate from fresh live MIDI or a
+        // new playback block, including Stop and Play in the same callback.
+        auto previousContext=playHead.context;
+        playHead.context=stopContext;
+        auto* const previousNode=currentNode;
+        const bool previousRendering=renderingPlugin;
+        renderingPlugin=true;currentNode=this;
+        std::array<float,32> left{},right{};
+        float* channels[]{left.data(),right.data()};
+        juce::AudioBuffer<float> audio(channels,2,pairProcessing?2:blockProcessing?32:1);
+        Vst3Block block{{},true};
+        const Vst3BlockScope scope(block);
+        try{plugin->processBlock(audio,stopMidi);}
+        catch(...){failed.store(true);}
+        stopMidi.clear();
+        transportStopPending=!block.processed;
+        playHead.context=previousContext;
+        renderingPlugin=previousRendering;currentNode=previousNode;
+    }
     void process(float& l,float& r,const engine::PluginContext& context) noexcept override
     {
-        std::unique_lock lock(stateMutex,std::try_to_lock);if(!lock.owns_lock()){skipped.fetch_add(1);if(slot.instrument)l=r=0;midiBuffer.clear();midiBytes=midiCount=0;return;}
-        if(context.sampleRate!=sampleRate){skipped.fetch_add(1);if(slot.instrument)l=r=0;midiBuffer.clear();midiBytes=midiCount=0;return;}
+        std::unique_lock lock(stateMutex,std::try_to_lock);if(!lock.owns_lock())
+        {
+            skipped.fetch_add(1);stateLock.fetch_add(1,std::memory_order_relaxed);
+            if(capturingState.load(std::memory_order_relaxed))stateCapture.fetch_add(1,std::memory_order_relaxed);
+            if(slot.instrument)l=r=0;if(!transportStopPending){midiBuffer.clear();midiBytes=midiCount=0;}return;
+        }
+        if(context.sampleRate!=sampleRate){skipped.fetch_add(1);sampleRateMismatch.fetch_add(1,std::memory_order_relaxed);if(slot.instrument)l=r=0;midiBuffer.clear();midiBytes=midiCount=0;return;}
         // Dynamic layouts/parameter lists require a new prepared graph. Never
         // index stale metadata or send more than our two prepared audio channels.
         if(plugin->getTotalNumInputChannels()!=slot.inputs || plugin->getTotalNumOutputChannels()!=slot.outputs || plugin->getParameters().size()!=static_cast<int>(hostIndices.size()))
         {failed.store(true);if(slot.instrument)l=r=0;midiBuffer.clear();midiBytes=midiCount=0;return;}
+        flushTransportStop();
+        if(transportStopPending){l=r=0;return;}
         renderingPlugin=true;currentNode=this;
         if(writeActive && (context.revision!=writeRevision || context.tick<previousTick || context.tick-previousTick>context.tempo*16/context.sampleRate*4)){record(context,4);writeActive=false;}
         previousTick=context.tick;
@@ -132,6 +174,8 @@ public:
         auto render=[&](float* left,float* right,int samples)
         {
             float* ptrs[]{left,right};juce::AudioBuffer<float> audio(ptrs,2,samples);
+            Vst3Block block{std::span(noteKeys).first(midiCount)};
+            const Vst3BlockScope scope(block);
             try{plugin->processBlock(audio,midiBuffer);}catch(...){failed.store(true);audio.clear();}
             midiBuffer.clear();midiBytes=midiCount=0;
         };
@@ -152,6 +196,7 @@ public:
     }
     bool exportHealthy() const noexcept override{return !failed.load() && !skipped.load() && !latencyChanged.load();}
     int latency() const noexcept override{return latency_;}
+    bool needsReconfiguration() const noexcept override{return reportedLatency.load()!=latency_;}
     void record(const engine::PluginContext& c,unsigned phase) noexcept
     {if(!records.push({writeIndex,c.tick,writeValue,phase,writeRevision})){overflow.store(true);writeOverflows.fetch_add(1);writeActive=false;}}
     void audioProcessorParameterChanged(juce::AudioProcessor*,int index,float value) override
@@ -195,10 +240,15 @@ public:
     const std::uint64_t instance=nextInstance.fetch_add(1,std::memory_order_relaxed);
     std::size_t count{},midiBytes{},midiCount{};int latency_{},programCount{};
     std::atomic<int> initialProgram{};
-    std::mutex stateMutex;juce::MidiBuffer midiBuffer;std::vector<std::uint8_t> scratch;
+    std::mutex stateMutex;juce::MidiBuffer midiBuffer,stopMidi;std::vector<std::uint8_t> scratch;
+    std::array<std::uint64_t,2048> noteKeys{};
+    engine::PluginContext stopContext;
+    bool transportStopPending{};
     engine::SpscRing<Gesture,128> gestures;engine::SpscRing<WriteRecord,1024> records;
     std::atomic<int> reportedLatency{};
     std::atomic<std::uint64_t> skipped{},dropped{},writeOverflows{};std::atomic<bool> failed{},overflow{},latencyChanged{};
+    std::atomic<std::uint64_t> stateLock{},stateCapture{},sampleRateMismatch{},juceLock{},
+        midiRejected{},midiQueueFull{},midiOutput{},midiEventListFull{},midiUnmapped{};
     std::atomic<bool> stateChanged{},capturingState{},changingPreset{};std::uint64_t captureDue{};
     bool writeActive{};int writeIndex{};double writeValue{},previousTick{};std::uint64_t writeRevision{},writeFrame{};
 };
@@ -207,7 +257,24 @@ extern "C" void opendawVst3ReportMetadata(const char*,const char*,const char*,co
 extern "C" void opendawVst3DiagnosticPhase(const char* phase) noexcept
 {try{diagnostics::Operation::currentPhase(phase);}catch(...){}}
 extern "C" void opendawVst3HostEvent(int kind,int count) noexcept
-{if(currentNode){if(kind==2)currentNode->skipped.fetch_add(static_cast<std::uint64_t>(count));else currentNode->dropped.fetch_add(static_cast<std::uint64_t>(count));}}
+{
+    const auto value=static_cast<std::uint64_t>(count);
+    if(auto* node=currentNode)
+    {
+        if(kind==2)
+        {
+            node->skipped.fetch_add(value);
+            node->juceLock.fetch_add(value,std::memory_order_relaxed);
+        }
+        else
+        {
+            node->dropped.fetch_add(value);
+            if(kind==0)node->midiOutput.fetch_add(value,std::memory_order_relaxed);
+            if(kind==1)node->midiEventListFull.fetch_add(value,std::memory_order_relaxed);
+            if(kind==3)node->midiUnmapped.fetch_add(value,std::memory_order_relaxed);
+        }
+    }
+}
 namespace
 {
 struct Disposal
@@ -247,16 +314,32 @@ struct Vst3Host::Impl
 {
     Impl(std::filesystem::path d,std::filesystem::path e):scanner(d,e),directory(std::move(d)),executable(std::move(e)){format.addFormat(std::make_unique<juce::VST3PluginFormat>());}
     LoadProgress progress;std::uint64_t progressModelRevision{~std::uint64_t{0}};
+    control::Page<model::PluginSlot> modelSlots;
     std::uint64_t restoreCatalogGeneration{};
     Scanner scanner;juce::AudioPluginFormatManager format;control::CommandService* commands{};
+    std::weak_ptr<Impl> catalogSource;
+    std::shared_ptr<const std::vector<control::PluginEntry>> detachedCatalog;
     std::filesystem::path directory,executable;
-    bool nonRealtime{};
+    bool offline{},nonRealtime{};
     std::atomic<int> processingFrames{32};
     std::atomic<int> preflightTimeoutMs{60000},loadTimeoutMs{60000},inactivityMs{20000};std::atomic<std::uint32_t> loadPid{};
-    std::mutex preflightMutex;std::map<std::string,std::string> blockedLoads;std::atomic<bool> retryLoads{};
+    std::mutex preflightMutex;
+    std::set<std::string> completedPreflights;
+    std::atomic<bool> retryLoads{};
+    std::map<model::ObjectId,std::weak_ptr<int>> loadingSlots;
+    std::uint64_t projectSlotsGeneration{};
     std::shared_ptr<Disposal> disposal=std::make_shared<Disposal>();
     mutable std::mutex mutex;
     std::map<model::ObjectId,std::shared_ptr<Node>> nodes;
+    localVst3::Processor::Supervisors isolatedSupervisors;
+    std::map<model::ObjectId,std::shared_ptr<localVst3::Processor>> isolatedNodes;
+    std::map<model::ObjectId,std::stop_source> isolatedStarting;
+    std::vector<std::string> isolatedModules;
+    bool useIsolation(const model::PluginSlot& slot) const
+    {
+        const auto module=juce::String::fromUTF8(slot.description.path.c_str()).replaceCharacter('\\','/').fromLastOccurrenceOf("/",false,false).toLowerCase().toStdString();
+        return std::find(isolatedModules.begin(),isolatedModules.end(),module)!=isolatedModules.end();
+    }
     std::map<model::ObjectId,control::PluginStatus> failures;
     std::map<model::ObjectId,std::unique_ptr<EditorWindow>> editors;
     std::unique_ptr<NativeEditorService> remoteEditors;
@@ -289,11 +372,21 @@ Vst3Host::Vst3Host(std::filesystem::path d,std::filesystem::path e):impl_(std::m
 }
 Vst3Host::~Vst3Host(){stopTimer();closeEditors();decltype(impl_->nodes) retired;{std::lock_guard lock(impl_->mutex);retired.swap(impl_->nodes);}retired.clear();drainDisposals();}
 void Vst3Host::connect(control::CommandService* c){impl_->commands=c;}
-void Vst3Host::closeEditors(){if(impl_->remoteEditors)impl_->remoteEditors->closeAll();++impl_->editorEpoch;impl_->editors.clear();}
+void Vst3Host::closeEditors()
+{
+    if(impl_->remoteEditors)impl_->remoteEditors->closeAll();
+    ++impl_->editorEpoch;impl_->editors.clear();
+    std::lock_guard lock(impl_->mutex);
+    for(const auto& [id,node]:impl_->isolatedNodes)node->hideEditor();
+}
 control::Result Vst3Host::requestRemoteEditor(model::ObjectId slot,const std::string& request,const std::string& peer)
-{const auto result=action({control::PluginActionKind::editor,slot},0);return result.ok()?impl_->remoteEditors->request(slot,request,peer):result;}
+{
+    {std::lock_guard lock(impl_->mutex);if(impl_->isolatedNodes.contains(slot))return {control::Error::pluginUnavailable,slot,"Remote editor is unavailable for this local process"};}
+    const auto result=action({control::PluginActionKind::editor,slot},0);return result.ok()?impl_->remoteEditors->request(slot,request,peer):result;}
 control::Result Vst3Host::requestRemoteEditorAuthorized(model::ObjectId slot,const std::string& request,const std::string& peer,const std::string& fingerprint,const std::string& session,control::EditorRequester requester)
-{const auto result=action({control::PluginActionKind::editor,slot},0);return result.ok()?impl_->remoteEditors->requestAuthorized(slot,request,peer,fingerprint,session,impl_->commands?&impl_->commands->remotePluginPreferences:nullptr,std::move(requester)):result;}
+{
+    {std::lock_guard lock(impl_->mutex);if(impl_->isolatedNodes.contains(slot))return {control::Error::pluginUnavailable,slot,"Remote editor is unavailable for this local process"};}
+    const auto result=action({control::PluginActionKind::editor,slot},0);return result.ok()?impl_->remoteEditors->requestAuthorized(slot,request,peer,fingerprint,session,impl_->commands?&impl_->commands->remotePluginPreferences:nullptr,std::move(requester)):result;}
 std::vector<control::EditorStatus> Vst3Host::activeRemoteEditors() const{return impl_->remoteEditors->activeEditors();}
 control::EditorStatus Vst3Host::remoteEditorStatus(const std::string& request) const{return impl_->remoteEditors->status(request);}
 std::shared_ptr<const control::EditorFrame> Vst3Host::remoteEditorFrame(const std::string& request) const{return impl_->remoteEditors->frame(request);}
@@ -317,10 +410,35 @@ control::PluginScanProgress Vst3Host::scanProgress() const{return impl_->scanner
 std::shared_ptr<const control::PluginLoadProgressSnapshot> Vst3Host::loadProgress() const{return impl_->progress.snapshot();}
 void Vst3Host::loadRequested(model::ObjectId slot,const std::string& name,std::uint64_t revision){impl_->progress.queued(slot,name,revision);}
 void Vst3Host::slotsChanged(const model::ProjectState& project){impl_->progress.model(project);}
+void Vst3Host::resetProjectSlots()
+{
+    {
+        std::lock_guard lock(impl_->mutex);
+        ++impl_->projectSlotsGeneration;
+        for(auto& [id,source]:impl_->isolatedStarting)source.request_stop();
+        // Match unchanged native state against the incoming model. The timer
+        // retires only nodes whose IDs have disappeared from the new session.
+        impl_->failures.clear();
+        impl_->captures.clear();
+        impl_->editorGestures.clear();
+    }
+    impl_->progress.model(model::ProjectState{});
+}
 void Vst3Host::editorQueued(model::ObjectId slot,bool cancelled){impl_->progress.editor(slot,cancelled?"EDITOR_CANCELLED":"EDITOR_REQUESTED",cancelled?control::PluginOperationState::cancelled:control::PluginOperationState::running);}
 void Vst3Host::scanTimeout(std::chrono::milliseconds t){impl_->scanner.setTimeout(t);}
 void Vst3Host::scanParallelism(int count){impl_->scanner.setParallelism(count);}
 void Vst3Host::serialScanPlugins(std::vector<std::string> names){impl_->scanner.setSerialPlugins(std::move(names));}
+void Vst3Host::isolatedModules(std::vector<std::string> modules)
+{
+#if JUCE_WINDOWS || JUCE_LINUX
+    for(auto& module:modules)module=juce::String::fromUTF8(module.c_str()).trim().toLowerCase().toStdString();
+    std::erase_if(modules,[](const auto& module){return !module.ends_with(".vst3") || module.find_first_of("/\\")!=module.npos;});
+    std::lock_guard lock(impl_->mutex);
+    impl_->isolatedModules=std::move(modules);
+#else
+    (void)modules;
+#endif
+}
 void Vst3Host::loadTimeout(std::chrono::milliseconds t){preflightTimeout(t);instanceTimeout(t);}
 void Vst3Host::preflightTimeout(std::chrono::milliseconds t){impl_->preflightTimeoutMs=static_cast<int>(std::clamp(t,std::chrono::milliseconds(250),std::chrono::milliseconds(300000)).count());}
 void Vst3Host::instanceTimeout(std::chrono::milliseconds t){impl_->loadTimeoutMs=static_cast<int>(std::clamp(t,std::chrono::milliseconds(250),std::chrono::milliseconds(300000)).count());}
@@ -337,7 +455,15 @@ std::shared_ptr<engine::PluginFactory> Vst3Host::offlineFactory(bool realtimePac
         if(juce::MessageManager::getInstance()->isThisTheMessageThread())delete value;
         else{std::lock_guard lock(disposal->mutex);disposal->hosts.emplace_back(value);}
     });
-    host->processingBlockSize(impl_->processingFrames.load());host->impl_->nonRealtime=!realtimePacing;return host;
+    host->processingBlockSize(impl_->processingFrames.load());
+    host->preflightTimeout(std::chrono::milliseconds(impl_->preflightTimeoutMs.load()));
+    host->instanceTimeout(std::chrono::milliseconds(impl_->loadTimeoutMs.load()));
+    host->inactivityTimeout(std::chrono::milliseconds(impl_->inactivityMs.load()));
+    {std::lock_guard lock(impl_->mutex);host->impl_->isolatedModules=impl_->isolatedModules;}
+    host->impl_->catalogSource=impl_;
+    host->impl_->detachedCatalog=impl_->scanner.entriesView();
+    host->impl_->offline=true;
+    host->impl_->nonRealtime=!realtimePacing;return host;
 }
 std::shared_ptr<engine::PluginProcessor> Vst3Host::create(const model::PluginSlot& slot,double rate,std::string& error,std::stop_token stop)
 {return createInternal(slot,rate,error,stop,{});}
@@ -354,80 +480,269 @@ std::shared_ptr<engine::PluginProcessor> Vst3Host::createIndependentEffect(const
     if(!known){error="DJ effect is absent from the validated local catalog";return {};}
     return createInternal(independent,rate,error,stop,independent.classId,true);
 }
+static bool compatibleNode(const Node& node,const model::PluginSlot& slot,double rate,const std::string& classId)
+{
+    return node.slot.description==slot.description && node.slot.state==slot.state
+        && node.slot.inputs==slot.inputs && node.slot.outputs==slot.outputs
+        && node.sampleRate==rate && !node.needsReconfiguration()
+        && (classId.empty() || node.identity.classId==classId);
+}
+static bool compatibleIsolated(const localVst3::Processor& node,const model::PluginSlot& slot,double rate,const std::string& classId)
+{
+    return !node.runtimeUnavailable() && node.slot.description==slot.description &&
+        node.slot.state==slot.state && node.slot.inputs==slot.inputs && node.slot.outputs==slot.outputs &&
+        node.rate==rate && (classId.empty() || node.slot.classId==classId);
+}
+std::shared_ptr<engine::PluginProcessor> Vst3Host::existingLive(const model::PluginSlot& slot,double rate)
+{
+    std::lock_guard lock(impl_->mutex);
+    if(impl_->useIsolation(slot))
+    {
+        const auto existing=impl_->isolatedNodes.find(slot.id);
+        if(existing==impl_->isolatedNodes.end() || !compatibleIsolated(*existing->second,slot,rate,slot.classId))return {};
+        impl_->failures.erase(slot.id);
+        impl_->progress.reused(slot.id);
+        return existing->second;
+    }
+    const auto existing=impl_->nodes.find(slot.id);
+    if(existing!=impl_->nodes.end() && compatibleNode(*existing->second,slot,rate,slot.classId))
+    {
+        impl_->failures.erase(slot.id);
+        impl_->progress.reused(slot.id);
+        return existing->second;
+    }
+    return {};
+}
+std::shared_ptr<engine::PluginProcessor> Vst3Host::retryLive(const model::PluginSlot& slot,double rate,std::string& error,std::stop_token stop)
+{return createInternal(slot,rate,error,stop,{},false,true);}
 std::shared_ptr<engine::PluginProcessor> Vst3Host::createVerified(const model::PluginSlot& slot,double rate,std::string& error,std::stop_token stop,const std::string& classId)
 {return createInternal(slot,rate,error,stop,classId);}
 void Vst3Host::reservePresetSlot(const model::PluginSlot& slot,std::uint64_t revision)
 {impl_->presetReservations[slot.id]=slot;impl_->progress.queued(slot.id,slot.description.name,revision);}
 void Vst3Host::releasePresetSlot(model::ObjectId id){impl_->presetReservations.erase(id);}
-std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::PluginSlot& savedSlot,double rate,std::string& error,std::stop_token stop,const std::string& requestedClassId,bool independent)
+std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::PluginSlot& savedSlot,double rate,std::string& error,std::stop_token stop,const std::string& requestedClassId,bool independent,bool retry)
 {
     auto slot=savedSlot;
-    const auto expectedClassId=requestedClassId.empty()?slot.classId:requestedClassId;
-    // Resolve the current installation by stable identity. Keep the original
-    // descriptor in the project as a diagnostic and for later recovery.
+    error.clear();
+    auto expectedClassId=requestedClassId.empty()?slot.classId:requestedClassId;
+    bool ambiguous=false;
     auto resolve=[&]
     {
-        const auto entries=impl_->scanner.entriesView();if(!entries)return false;
-        for(const auto& entry:*entries)if(entry.metadataValidated
-            && ((!slot.classId.empty() && !entry.classId.empty())?entry.classId==slot.classId:entry.description.key==slot.description.key)
-            && entry.description.instrument==slot.instrument)
-        {std::error_code ec;if(std::filesystem::exists(std::filesystem::u8path(entry.description.path),ec) && !ec){slot.description.path=entry.description.path;return true;}}
-        return false;
+        const auto owner=impl_->catalogSource.lock();
+        const auto entries=owner ? owner->scanner.entriesView() :
+            (impl_->detachedCatalog ? impl_->detachedCatalog : impl_->scanner.entriesView());
+        if(!entries)return false;
+        const control::PluginEntry* match=nullptr;
+        ambiguous=false;
+        for(const auto& entry:*entries)
+        {
+            const auto& local=entry.description;
+            if(!entry.metadataValidated || !entry.processValidated || entry.skipAutomatic ||
+                local.instrument!=slot.instrument || local.vendor!=savedSlot.description.vendor ||
+                local.name!=savedSlot.description.name ||
+                (!savedSlot.description.version.empty() && entry.version!=savedSlot.description.version) ||
+                (expectedClassId.empty() ? local.key!=savedSlot.description.key : entry.classId!=expectedClassId))
+                continue;
+            std::error_code ec;
+            const auto path=std::filesystem::u8path(local.path);
+            if(!juce::String(path.extension().string()).equalsIgnoreCase(".vst3") || !std::filesystem::exists(path,ec))
+                continue;
+            if(local.path==savedSlot.description.path){match=&entry;ambiguous=false;break;}
+            if(match && match->description.path!=local.path)ambiguous=true;
+            if(!match)match=&entry;
+        }
+        if(!match || ambiguous)return false;
+        // Use the local descriptor (including the host-specific JUCE UID) while
+        // leaving the saved project identity and state untouched.
+        slot.description=match->description;
+        // A catalog match must not turn a legacy, unpinned slot into a pinned instance.
+        slot.description.version=savedSlot.description.version;
+        if(expectedClassId.empty())expectedClassId=match->classId;
+        return true;
     };
     resolve();
     diagnostics::Operation operation("plugin_load");operation.phase("INSTANCE_REQUESTED",slot.description.key);
     if(juce::MessageManager::getInstance()->isThisTheMessageThread())
     {operation.failure("HOST_THREAD_VIOLATION","creation requested on the message thread");error="Plugin-Aufbau muss auf dem Graph-Worker gestartet werden";return {};}
-    auto compatible=[&](const auto& n){return n->slot.description==slot.description && n->slot.state==slot.state
-        && n->slot.inputs==slot.inputs && n->slot.outputs==slot.outputs && n->sampleRate==rate && n->reportedLatency.load()==n->latency_ && (expectedClassId.empty() || n->identity.classId==expectedClassId);};
-    if(!independent){
-        std::lock_guard lock(impl_->mutex);const auto existing=impl_->nodes.find(slot.id);
-        if(existing!=impl_->nodes.end() && compatible(existing->second)){impl_->failures.erase(slot.id);impl_->progress.reused(slot.id);error.clear();return existing->second;}
+    const auto hostBudget=std::chrono::milliseconds(impl_->loadTimeoutMs.load());
+    const auto preflightBudget=std::chrono::milliseconds(impl_->preflightTimeoutMs.load());
+    const auto gateDeadline=std::chrono::steady_clock::now()+hostBudget+preflightBudget;
+    std::shared_ptr<int> lease;
+    std::uint64_t slotsGeneration{};
+    if(!independent)
+    {
+        {
+            std::lock_guard lock(impl_->mutex);
+            slotsGeneration=impl_->projectSlotsGeneration;
+            std::erase_if(impl_->loadingSlots,[](const auto& entry){return entry.second.expired();});
+        }
+        while(!lease)
+        {
+            if(stop.stop_requested()){error="Plugin-Aufbau abgebrochen";return {};}
+            {
+                std::lock_guard lock(impl_->mutex);
+                if(slotsGeneration!=impl_->projectSlotsGeneration){error="Plugin-Aufbau abgebrochen";return {};}
+                const auto isolated=impl_->isolatedNodes.find(slot.id);
+                if(impl_->useIsolation(slot) && isolated!=impl_->isolatedNodes.end() && compatibleIsolated(*isolated->second,slot,rate,expectedClassId))
+                {impl_->failures.erase(slot.id);impl_->progress.reused(slot.id);error.clear();return isolated->second;}
+                const auto existing=impl_->nodes.find(slot.id);
+                if(!impl_->useIsolation(slot) && existing!=impl_->nodes.end() && compatibleNode(*existing->second,slot,rate,expectedClassId))
+                {impl_->failures.erase(slot.id);impl_->progress.reused(slot.id);error.clear();return existing->second;}
+                auto& active=impl_->loadingSlots[slot.id];
+                if(active.expired()){lease=std::make_shared<int>(0);active=lease;break;}
+            }
+            if(std::chrono::steady_clock::now()>=gateDeadline)
+            {error="Plugin-Aufbau: Instanz bereits in Vorbereitung";operation.failure("SLOT_LOAD_BUSY",error);return {};}
+            std::this_thread::sleep_for(std::chrono::milliseconds(5));
+        }
     }
     impl_->progress.begin(slot.id,slot.description.name,operation.id());
     std::string progressReport;bool terminationConfirmed=true;
+    ScanFailureReport loadFailure(std::filesystem::u8path(slot.description.path),"host_load");
+    loadFailure.report.pluginName=slot.description.name;loadFailure.report.vendor=slot.description.vendor;
+    if(!expectedClassId.empty())loadFailure.report.classId=expectedClassId;
+    loadFailure.report.executionMode="native";
     struct Outcome
     {
-        std::shared_ptr<Impl> impl;const model::PluginSlot& slot;const std::string id;std::string& error;std::string& report;bool& terminationConfirmed;std::stop_token stop;
+        std::shared_ptr<Impl> impl;const model::PluginSlot& slot;const std::string id;std::string& error;std::string& report;bool& terminationConfirmed;ScanFailureReport& loadFailure;std::stop_token stop;
         ~Outcome()
         {
             if(!error.empty() && (!stop.stop_requested() || !terminationConfirmed))
             {
-                if(report.empty()){ScanFailureReport failure(std::filesystem::u8path(slot.description.path),"host_load");failure.report.pluginName=slot.description.name;failure.report.proven=error.find("Gesamtzeitlimit")!=std::string::npos?"Configured host load deadline exceeded; synchronous native call may still be running":"Host plugin load failed";report=failure.finish(error.find("Gesamtzeitlimit")!=std::string::npos?diagnostics::FailureKind::timeout:diagnostics::FailureKind::hostError,0);}
+                if(report.empty())
+                {
+                    const auto snapshot=impl->progress.snapshot();
+                    for(const auto& item:*snapshot)
+                        if(item.slot==slot.id && item.operationId==id){loadFailure.report.phase=item.phase;break;}
+                    const bool timedOut=!loadFailure.report.timeoutKind.empty();
+                    report=loadFailure.finish(timedOut?diagnostics::FailureKind::timeout:diagnostics::FailureKind::hostError,0);
+                    if(timedOut)error+=loadFailure.phaseSummary();
+                }
                 impl->progress.fail(slot.id,id,error,report);
             }
             impl->progress.workerEnded(slot.id,id,stop.stop_requested());
         }
-    } outcome{impl_,slot,operation.id(),error,progressReport,terminationConfirmed,stop};
+    } outcome{impl_,slot,operation.id(),error,progressReport,terminationConfirmed,loadFailure,stop};
     if(stop.stop_requested()){error="Plugin-Aufbau abgebrochen";return {};}
     // A project may arrive while its registry is being populated. Waiting is
     // confined to the cancellable graph worker; the message thread keeps running.
     {std::error_code ec;if(!std::filesystem::exists(std::filesystem::u8path(slot.description.path),ec))
-    {while(impl_->scanner.running() && !stop.stop_requested())
+    {while(impl_->scanner.running() && !stop.stop_requested() && std::chrono::steady_clock::now()<gateDeadline)
         {impl_->progress.phase(slot.id,operation.id(),"WAITING_FOR_PLUGIN_SCAN");if(resolve())break;std::this_thread::sleep_for(std::chrono::milliseconds(20));}
      resolve();}}
     if(stop.stop_requested()){error="Plugin-Aufbau abgebrochen";return {};}
     std::error_code fileError;
-    if(!std::filesystem::exists(std::filesystem::u8path(slot.description.path),fileError))
-    {operation.failure("PLUGIN_ID_NOT_FOUND","stable identity unavailable in current registry");error="Plugin nicht installiert oder Plugin-ID nicht gefunden; gespeicherter Zustand bleibt erhalten";if(!independent){std::lock_guard lock(impl_->mutex);impl_->failures[slot.id]={slot.id,error,false,true};}return {};}
+    if(ambiguous || !std::filesystem::exists(std::filesystem::u8path(slot.description.path),fileError))
+    {operation.failure("PLUGIN_ID_NOT_FOUND",ambiguous?"ambiguous local VST3 identity":"stable identity unavailable in current registry");error=ambiguous?"Mehrere lokale VST3-Module passen zur Plugin-ID; bitte eindeutig zuordnen":"Plugin nicht installiert oder Plugin-ID nicht gefunden; gespeicherter Zustand bleibt erhalten";if(!independent){std::lock_guard lock(impl_->mutex);impl_->failures[slot.id]={slot.id,error,false,true};}return {};}
+    bool isolated{};
+    {std::lock_guard lock(impl_->mutex);isolated=impl_->useIsolation(slot);}
+    if(isolated)
+    {
+        loadFailure.report.executionMode="local_isolated";
+        operation.phase("ISOLATED_STARTING");
+        impl_->progress.phase(slot.id,operation.id(),"ISOLATED_STARTING");
+        std::shared_ptr<localVst3::Processor> previous;
+        if(!independent)
+        {
+            std::lock_guard lock(impl_->mutex);
+            if(const auto prior=impl_->isolatedNodes.find(slot.id);prior!=impl_->isolatedNodes.end())previous=prior->second;
+        }
+        if(previous)
+        {
+            previous->close();
+            if(!previous->awaitExit(stop))
+            {
+                error="Previous local VST3 process has not exited";
+                loadFailure.report.cleanupStatus="unconfirmed";
+                loadFailure.report.processId=previous->pid();
+                operation.failure("ISOLATED_PREVIOUS_PROCESS_ACTIVE",error);
+                return {};
+            }
+        }
+        std::stop_source launchStop;
+        std::stop_callback cancelLaunch(stop,[&]{launchStop.request_stop();});
+        if(!independent)
+        {
+            std::lock_guard lock(impl_->mutex);
+            if(slotsGeneration!=impl_->projectSlotsGeneration){error="Plugin-Aufbau abgebrochen";return {};}
+            impl_->isolatedStarting.emplace(slot.id,launchStop);
+        }
+        struct UnregisterLaunch
+        {
+            Impl& impl;model::ObjectId id;bool registered;
+            ~UnregisterLaunch(){if(registered){std::lock_guard lock(impl.mutex);impl.isolatedStarting.erase(id);}}
+        } unregister{*impl_,slot.id,!independent};
+        slot.classId=expectedClassId;
+        auto processor=localVst3::Processor::create(impl_->isolatedSupervisors,impl_->directory,impl_->executable,slot,rate,impl_->offline,impl_->nonRealtime,error,launchStop.get_token(),hostBudget,expectedClassId,progressReport,terminationConfirmed);
+        if(launchStop.stop_requested() && processor){processor->close();processor.reset();error="Local VST3 preparation cancelled";}
+        if(stop.stop_requested())return {};
+        if(!independent)
+        {
+            std::lock_guard lock(impl_->mutex);
+            impl_->isolatedStarting.erase(slot.id);
+            unregister.registered=false;
+            if(slotsGeneration!=impl_->projectSlotsGeneration){error="Plugin-Aufbau abgebrochen";return {};}
+            if(launchStop.stop_requested() && processor){processor->close();processor.reset();error="Local VST3 preparation cancelled";}
+            if(processor)
+            {
+                impl_->failures.erase(slot.id);
+                impl_->isolatedNodes[slot.id]=processor;
+            }
+            else impl_->failures[slot.id]={slot.id,error,false,false,0,0,0,"local_isolated",0,"failed"};
+        }
+        if(!processor){operation.failure("ISOLATED_START_FAILED",error);return {};}
+        operation.phase("GRAPH_HANDOFF","mode=local_isolated pid="+std::to_string(processor->pid()));
+        impl_->progress.phase(slot.id,operation.id(),"GRAPH_HANDOFF");
+        return processor;
+    }
     {
         if(!independent){std::lock_guard lock(impl_->mutex);impl_->failures[slot.id]={slot.id,"Plugin wird vorbereitet (isolierte Vorabprüfung)",false,false};}
         // Serialize only sacrificial helpers. No UI operation ever takes this gate.
         impl_->progress.phase(slot.id,operation.id(),"PREFLIGHT_GATE_WAIT");
         std::unique_lock gate(impl_->preflightMutex,std::defer_lock);
-        {ScanMetric wait("PREFLIGHT_GATE_WAIT","plugin_metrics");while(!gate.try_lock()){if(stop.stop_requested()){error="Plugin-Aufbau abgebrochen";return {};}std::this_thread::sleep_for(std::chrono::milliseconds(5));}}
-        if(impl_->retryLoads.exchange(false))impl_->blockedLoads.clear();
-        auto fingerprint=slot.description.key+":"+slot.description.path+":"+std::to_string(model::pluginStateCrc(slot.state))+":"+std::to_string(rate)
+        {
+            ScanMetric wait("PREFLIGHT_GATE_WAIT","plugin_metrics");
+            while(!gate.try_lock())
+            {
+                if(stop.stop_requested()){error="Plugin-Aufbau abgebrochen";return {};}
+                if(std::chrono::steady_clock::now()>=gateDeadline)
+                {
+                    loadFailure.timeout("preflight_queue",hostBudget+preflightBudget);
+                    error="Plugin-Vorabprüfung: Wartezeit überschritten";operation.failure("PREFLIGHT_GATE_TIMEOUT",error);return {};
+                }
+                std::this_thread::sleep_for(std::chrono::milliseconds(5));
+            }
+        }
+        if(impl_->retryLoads.exchange(false))impl_->completedPreflights.clear();
+        const auto digest=juce::SHA256(juce::MemoryBlock(slot.state.data(),slot.state.size())).toHexString().toStdString();
+        auto fingerprint=slot.description.key+":"+slot.description.path+":"+digest+":"+std::to_string(rate)
             +":"+std::to_string(slot.inputs)+":"+std::to_string(slot.outputs)+":"+expectedClassId;
+        const auto module=std::filesystem::u8path(slot.description.path);
+        auto moduleId=moduleFingerprint(module,stop);
+        if(!moduleId)moduleId=moduleSignature(module,stop);
+        if(stop.stop_requested()){error="Plugin-Aufbau abgebrochen";return {};}
+        if(moduleId)fingerprint+=":"+*moduleId;
         for(const auto& parameter:slot.parameters)fingerprint+=":"+parameter.id+"="+std::to_string(std::bit_cast<std::uint64_t>(parameter.value));
-        const auto blocked=impl_->blockedLoads.find(fingerprint);
-        if(blocked!=impl_->blockedLoads.end())error=blocked->second+"; erneuter Versuch nach explizitem Rescan";
+        if(retry)impl_->completedPreflights.erase(fingerprint);
+        if(moduleId && impl_->completedPreflights.contains(fingerprint))
+            operation.phase("PREFLIGHT_CACHE_HIT");
         else
         {
-            operation.phase("PREFLIGHT_BEGIN");impl_->progress.phase(slot.id,operation.id(),"PREFLIGHT_BEGIN");error=preflightPlugin(impl_->directory/"preflight",impl_->executable,slot,rate,
-                std::chrono::milliseconds(impl_->preflightTimeoutMs.load()),stop,impl_->loadPid,std::chrono::milliseconds(impl_->inactivityMs.load()),&progressReport,&terminationConfirmed,expectedClassId);
-            if(!error.empty() && !stop.stop_requested())
-            {if(impl_->blockedLoads.size()>=256)impl_->blockedLoads.clear();impl_->blockedLoads[fingerprint]=error;}
+            operation.phase("PREFLIGHT_BEGIN");
+            impl_->progress.phase(slot.id,operation.id(),"PREFLIGHT_BEGIN");
+            error=preflightPlugin(impl_->directory/"preflight",impl_->executable,slot,rate,
+                preflightBudget,stop,impl_->loadPid,std::chrono::milliseconds(impl_->inactivityMs.load()),&progressReport,
+                &terminationConfirmed,expectedClassId,[&](const std::string& phase)
+                {
+                    impl_->progress.phase(slot.id,operation.id(),phase);
+                });
+            // Only a completed safety check is reusable. A later request
+            // gets a fresh helper and its own time budgets after a failure.
+            if(moduleId && error.empty() && !stop.stop_requested() && terminationConfirmed)
+            {
+                if(impl_->completedPreflights.size()>=256)impl_->completedPreflights.erase(impl_->completedPreflights.begin());
+                impl_->completedPreflights.insert(fingerprint);
+            }
         }
         if(!error.empty())
         {
@@ -443,7 +758,7 @@ std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::P
     const auto queuedAt=std::make_shared<std::atomic<std::uint64_t>>(0);
     // A cancelled callback may outlive its host without being dispatched.
     // Keep ownership only while a live callback actually uses the host.
-    auto task=[owner=std::weak_ptr<Impl>(impl_),job,slot,rate,description,id=operation.id(),queuedAt,expectedClassId,independent]
+    auto task=[owner=std::weak_ptr<Impl>(impl_),job,slot,rate,description,id=operation.id(),queuedAt,expectedClassId,independent,lease,slotsGeneration,stop]
     {
         diagnostics::GuiOperation guiOperation("PLUGIN_INSTANCE_CALLBACK",queuedAt->load(std::memory_order_acquire),id,true);
         diagnostics::Operation messageOperation("plugin_load",id);messageOperation.phase("MESSAGE_THREAD_ENTERED");
@@ -452,6 +767,7 @@ std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::P
         {
             std::lock_guard jobLock(job->mutex);
             if(job->cancelled)return;
+            if(stop.stop_requested()){job->done=true;job->ready.notify_one();return;}
             impl=owner.lock();
             if(!impl)
             {
@@ -466,7 +782,7 @@ std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::P
         {
             if(!independent){std::lock_guard lock(impl->mutex);auto existing=impl->nodes.find(slot.id);
             if(existing!=impl->nodes.end())
-            {const auto& n=existing->second;if(n->slot.description==slot.description && n->slot.state==slot.state && n->slot.inputs==slot.inputs && n->slot.outputs==slot.outputs && n->sampleRate==rate && n->reportedLatency.load()==n->latency_ && (expectedClassId.empty() || n->identity.classId==expectedClassId)){created=n;}}}
+            {const auto& n=existing->second;if(compatibleNode(*n,slot,rate,expectedClassId))created=n;}}
             if(!created)
             {
             messageOperation.phase("PLUGIN_CREATE_BEGIN");impl->progress.phase(slot.id,id,"PLUGIN_CREATE_BEGIN");
@@ -476,11 +792,13 @@ std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::P
             messageOperation.phase("PLUGIN_CREATED");
             guiOperation.phase("PLUGIN_CREATE_OK");
             NativeInstrumentIdentity identity;
-            if(!expectedClassId.empty())
+            if(!expectedClassId.empty() || !slot.description.version.empty())
             {
                 impl->progress.phase(slot.id,id,"PRESET_CLASS_VALIDATION");
                 identity=nativeInstrumentIdentity(*p);
-                if(identity.classId!=expectedClassId)throw std::runtime_error("VST3-Klassen-ID stimmt nicht mit dem gespeicherten Preset überein");
+                if(!slot.description.version.empty() && identity.version!=slot.description.version)
+                    throw std::runtime_error("Die installierte VST3-Version stimmt nicht mit der Projektversion überein");
+                if(!expectedClassId.empty() && identity.classId!=expectedClassId)throw std::runtime_error("VST3-Klassen-ID stimmt nicht mit dem gespeicherten Preset überein");
             }
             const auto disposal=impl->disposal;auto node=std::shared_ptr<Node>(new Node(slot,rate,std::move(p),impl->processingFrames.load(),[&](const char* phase){impl->progress.phase(slot.id,id,phase);},impl->nonRealtime),[disposal](Node* ptr){if(juce::MessageManager::getInstance()->isThisTheMessageThread())delete ptr;else{std::lock_guard lock(disposal->mutex);disposal->nodes.push_back(ptr);}});
             node->identity=std::move(identity);created=std::move(node);messageOperation.phase("PLUGIN_PREPARED");
@@ -490,10 +808,11 @@ std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::P
         std::shared_ptr<Node> retired;std::unique_ptr<EditorWindow> editor;
         {
             std::lock_guard jobLock(job->mutex);
-            if(!job->cancelled)
+            if(!job->cancelled && !stop.stop_requested())
             {
                 std::lock_guard lock(impl->mutex);
-                if(created){if(!independent){const auto i=impl->nodes.find(slot.id);if(i!=impl->nodes.end() && i->second!=created){retired=std::move(i->second);editor=std::move(impl->editors[slot.id]);}impl->nodes[slot.id]=created;impl->failures.erase(slot.id);}job->result=created;messageOperation.phase("GRAPH_NODE_READY");}
+                if(!independent && slotsGeneration!=impl->projectSlotsGeneration)job->error="Plugin-Aufbau abgebrochen: Projekt gewechselt";
+                else if(created){if(!independent){const auto i=impl->nodes.find(slot.id);if(i!=impl->nodes.end() && i->second!=created){retired=std::move(i->second);editor=std::move(impl->editors[slot.id]);}impl->nodes[slot.id]=created;impl->failures.erase(slot.id);}job->result=created;messageOperation.phase("GRAPH_NODE_READY");}
                 else if(!independent){impl->failures[slot.id]={slot.id,job->error,false,true};}
             }
             job->done=true;job->ready.notify_one();
@@ -503,13 +822,15 @@ std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::P
     operation.phase("MAIN_THREAD_QUEUED");impl_->progress.phase(slot.id,operation.id(),"MAIN_THREAD_QUEUED");
     queuedAt->store(diagnostics::monotonicMicroseconds(),std::memory_order_release);
     if(!juce::MessageManager::callAsync(std::move(task))){operation.failure("MESSAGE_THREAD_ENQUEUE_FAILED","callback rejected");error="Plugin-Initialisierung konnte nicht eingeplant werden";return {};}
-    const auto loadDeadline=std::chrono::steady_clock::now()+std::chrono::milliseconds(impl_->loadTimeoutMs.load());
-    bool loadExpired=false;std::unique_lock lock(job->mutex);
+    const auto loadDeadline=std::chrono::steady_clock::now()+hostBudget;
+    std::unique_lock lock(job->mutex);
     while(!job->done && !stop.stop_requested())
     {
-        if(!loadExpired && std::chrono::steady_clock::now()>=loadDeadline)
+        if(std::chrono::steady_clock::now()>=loadDeadline)
         {
-            loadExpired=true;operation.failure(job->started?"HOST_LOAD_DEADLINE_ACTIVE":"HOST_LOAD_QUEUE_TIMEOUT","host instance budget exceeded; native calls are not forcibly interrupted");
+            loadFailure.timeout(job->started?"native_call":"native_queue",hostBudget);
+            loadFailure.report.cleanupStatus=job->started?"native_call_active":"callback_cancelled";
+            operation.failure(job->started?"HOST_LOAD_DEADLINE_ACTIVE":"HOST_LOAD_QUEUE_TIMEOUT","host instance budget exceeded; native calls are not forcibly interrupted");
             job->cancelled=true;error="Plugin-Laden: Gesamtzeitlimit überschritten";return {};
         }
         job->ready.wait_for(lock,std::chrono::milliseconds(5));
@@ -518,15 +839,54 @@ std::shared_ptr<engine::PluginProcessor> Vst3Host::createInternal(const model::P
 }
 std::vector<control::PluginStatus> Vst3Host::statuses() const
 {
-    std::lock_guard lock(impl_->mutex);std::vector<control::PluginStatus> out;for(const auto& [id,n]:impl_->nodes)if(!impl_->failures.contains(id))out.push_back({id,n->writeOverflows.load()?"Write verworfen: begrenzte Warteschlange voll":n->failed.load()?"Plugin meldete eine Ausnahme":n->latencyChanged.load()?"Plugin-Latenz geändert: erneutes Laden erforderlich":"Bereit",true,false,n->latency(),n->skipped.load(),n->dropped.load()});for(const auto& [id,s]:impl_->failures)out.push_back(s);return out;
+    std::lock_guard lock(impl_->mutex);std::vector<control::PluginStatus> out;for(const auto& [id,n]:impl_->nodes)if(!impl_->failures.contains(id))out.push_back({id,n->writeOverflows.load()?"Write verworfen: begrenzte Warteschlange voll":n->failed.load()?"Plugin meldete eine Ausnahme":n->latencyChanged.load()?"Plugin-Latenz geändert: erneutes Laden erforderlich":"Bereit",true,false,n->latency(),n->skipped.load(),n->dropped.load()});for(const auto& [id,s]:impl_->failures)out.push_back(s);
+    for(const auto& [id,node]:impl_->isolatedNodes)if(!impl_->failures.contains(id))
+        out.push_back({id,node->error(),!node->runtimeUnavailable(),false,node->latency(),node->lost(),0,"local_isolated",node->pid(),node->runtimeState()});
+    return out;
+}
+std::optional<std::uint64_t> Vst3Host::dspStateLockConflicts() const
+{
+    std::unique_lock lock(impl_->mutex,std::try_to_lock);
+    if(!lock.owns_lock())
+        return std::nullopt;
+    std::uint64_t total{};
+    for(const auto& [id,node]:impl_->nodes)
+        total+=node->stateLock.load(std::memory_order_relaxed);
+    return total;
+}
+std::vector<Vst3Host::DspTestCounters> Vst3Host::dspTestCounters() const
+{
+    std::lock_guard lock(impl_->mutex);
+    std::vector<DspTestCounters> out;
+    out.reserve(impl_->nodes.size());
+    for (const auto& [id, node] : impl_->nodes)
+        out.push_back({id, node->stateLock.load(), node->stateCapture.load(),
+            node->sampleRateMismatch.load(), node->juceLock.load(), node->midiRejected.load(),
+            node->midiQueueFull.load(), node->midiOutput.load(), node->midiEventListFull.load(),
+            node->midiUnmapped.load()});
+    return out;
 }
 std::size_t Vst3Host::parameterCount(model::ObjectId id) const
 {
-    std::lock_guard lock(impl_->mutex);const auto i=impl_->nodes.find(id);return i==impl_->nodes.end() || impl_->failures.contains(id)?0:i->second->count;
+    std::lock_guard lock(impl_->mutex);
+    if(const auto local=impl_->isolatedNodes.find(id);local!=impl_->isolatedNodes.end())
+        return local->second->runtimeUnavailable() || impl_->failures.contains(id)?0:local->second->info.size();
+    const auto i=impl_->nodes.find(id);return i==impl_->nodes.end() || impl_->failures.contains(id)?0:i->second->count;
 }
 std::vector<control::PluginParameterInfo> Vst3Host::parameters(model::ObjectId id,std::size_t offset,std::size_t limit) const
 {
-    std::lock_guard lock(impl_->mutex);const auto i=impl_->nodes.find(id);
+    std::lock_guard lock(impl_->mutex);
+    if(const auto local=impl_->isolatedNodes.find(id);local!=impl_->isolatedNodes.end())
+    {
+        const auto& info=local->second->info;
+        if(local->second->runtimeUnavailable() || impl_->failures.contains(id) || offset>info.size() || limit>model::maxPluginParameters)return {};
+        const auto end=offset+std::min(limit,info.size()-offset);
+        std::vector<control::PluginParameterInfo> out;
+        out.reserve(end-offset);
+        for(auto index=offset;index<end;++index)out.push_back(local->second->parameterData(index));
+        return out;
+    }
+    const auto i=impl_->nodes.find(id);
     if(i==impl_->nodes.end() || impl_->failures.contains(id) || offset>i->second->count || limit>model::maxPluginParameters)return {};
     const auto& node=*i->second;const auto end=offset+std::min(limit,node.count-offset);
     std::vector<control::PluginParameterInfo> out;out.reserve(end-offset);
@@ -534,12 +894,23 @@ std::vector<control::PluginParameterInfo> Vst3Host::parameters(model::ObjectId i
 }
 int Vst3Host::parameterIndex(model::ObjectId slot,const std::string& id) const
 {
-    std::lock_guard lock(impl_->mutex);const auto found=impl_->nodes.find(slot);
+    std::lock_guard lock(impl_->mutex);
+    if(const auto local=impl_->isolatedNodes.find(slot);local!=impl_->isolatedNodes.end())
+        return local->second->runtimeUnavailable() || impl_->failures.contains(slot)?-1:local->second->parameterIndex(id);
+    const auto found=impl_->nodes.find(slot);
     return found==impl_->nodes.end() || impl_->failures.contains(slot)?-1:found->second->parameterIndex(id);
 }
 std::optional<control::PluginParameterInfo> Vst3Host::parameterInfo(model::ObjectId id,const std::string& key) const
 {
-    std::lock_guard lock(impl_->mutex);const auto i=impl_->nodes.find(id);if(i==impl_->nodes.end() || impl_->failures.contains(id))return {};
+    std::lock_guard lock(impl_->mutex);
+    if(const auto local=impl_->isolatedNodes.find(id);local!=impl_->isolatedNodes.end())
+    {
+        if(local->second->runtimeUnavailable() || impl_->failures.contains(id))return {};
+        const auto index=local->second->parameterIndex(key);
+        if(index<0)return {};
+        return local->second->parameterData(static_cast<std::size_t>(index));
+    }
+    const auto i=impl_->nodes.find(id);if(i==impl_->nodes.end() || impl_->failures.contains(id))return {};
     const auto index=i->second->parameterIndex(key);if(index<0)return {};auto result=i->second->info[index];result.value=i->second->values[index].load();return result;
 }
 
@@ -547,9 +918,27 @@ control::Result Vst3Host::instrumentIdentity(model::ObjectId id,control::Instrum
 {
     JUCE_ASSERT_MESSAGE_THREAD;
     diagnostics::GuiOperation operation("PRESET_PLUGIN_IDENTITY",0,{},true);
+    {
+        std::lock_guard lock(impl_->mutex);
+        if(const auto local=impl_->isolatedNodes.find(id);local!=impl_->isolatedNodes.end())
+        {
+            const auto& node=*local->second;
+            if(node.runtimeUnavailable() || node.slot.classId.empty())return {control::Error::pluginUnavailable};
+            out={node.slot.classId,node.pluginVersion};
+            return {};
+        }
+    }
     std::shared_ptr<Node> node;{std::lock_guard lock(impl_->mutex);const auto i=impl_->nodes.find(id);if(i==impl_->nodes.end() || impl_->failures.contains(id))return {control::Error::pluginUnavailable};node=i->second;}
     std::lock_guard lock(node->stateMutex);
-    try{if(node->identity.classId.empty())node->identity=nativeInstrumentIdentity(*node->plugin);out={node->identity.classId,node->identity.version};return {};}
+    try
+    {
+        if(node->identity.classId.empty())
+        {
+            auto identity=nativeInstrumentIdentity(*node->plugin);
+            std::lock_guard mapLock(impl_->mutex);node->identity=std::move(identity);
+        }
+        out={node->identity.classId,node->identity.version};return {};
+    }
     catch(...){return {control::Error::pluginIdentityMismatch};}
 }
 namespace
@@ -778,6 +1167,14 @@ control::Result Vst3Host::captureInternal(model::ObjectId id,std::vector<std::ui
 {
     JUCE_ASSERT_MESSAGE_THREAD;
     diagnostics::GuiOperation guiOperation("PLUGIN_STATE_CAPTURE",0,{},true);
+    std::shared_ptr<localVst3::Processor> isolated;
+    {std::lock_guard lock(impl_->mutex);if(const auto local=impl_->isolatedNodes.find(id);local!=impl_->isolatedNodes.end())isolated=local->second;}
+    if(isolated)
+    {
+        if(!isolated->capture(out))return {control::Error::pluginUnavailable,id,"Local VST3 state unavailable"};
+        if(promote){std::lock_guard lock(impl_->mutex);isolated->slot.state=out;isolated->slot.stateCrc=model::pluginStateCrc(out);}
+        return {};
+    }
     std::shared_ptr<Node> owner;{std::lock_guard mapLock(impl_->mutex);const auto i=impl_->nodes.find(id);if(i==impl_->nodes.end() || impl_->failures.contains(id))return {control::Error::pluginUnavailable};owner=i->second;}auto& n=*owner;
     diagnostics::Operation captureOperation("plugin_load",n.operationId);captureOperation.phase("STATE_CAPTURE_BEGIN");
     guiOperation.phase("PLUGIN_STATE_LOCK_WAIT");
@@ -805,6 +1202,24 @@ control::Result Vst3Host::action(const control::PluginAction& a,std::uint64_t re
     if(a.kind==A::cancel){impl_->scanner.cancel();return {};}
     if(a.kind==A::skipAutomatic){impl_->scanner.skipAutomatic(a.parameter,a.value!=0);return {};}
     if(a.kind==A::favourite){impl_->scanner.favourite(a.parameter,a.value!=0);return {};}
+    if(a.kind==A::stopIsolated)
+    {
+        std::lock_guard lock(impl_->mutex);
+        if(const auto launch=impl_->isolatedStarting.find(a.slot);launch!=impl_->isolatedStarting.end())
+        {
+            launch->second.request_stop();
+            return {control::Error::none,a.slot};
+        }
+        const auto local=impl_->isolatedNodes.find(a.slot);
+        if(local==impl_->isolatedNodes.end())return {control::Error::pluginUnavailable,a.slot};
+        local->second->close();
+        return {control::Error::none,a.slot};
+    }
+    {
+        std::lock_guard lock(impl_->mutex);
+        if(const auto local=impl_->isolatedNodes.find(a.slot);local!=impl_->isolatedNodes.end() && a.kind==A::editor)
+            return local->second->showEditor()?control::Result{}:control::Result{control::Error::pluginUnavailable};
+    }
     std::shared_ptr<Node> n;{std::lock_guard lock(impl_->mutex);const auto i=impl_->nodes.find(a.slot);if(i==impl_->nodes.end() || impl_->failures.contains(a.slot)){if(a.kind==A::editor)impl_->progress.editor(a.slot,"EDITOR_FAILED",control::PluginOperationState::failed);return {control::Error::pluginUnavailable};}n=i->second;}
     if(a.kind==A::editor)
     {
@@ -866,23 +1281,55 @@ void Vst3Host::timerCallback()
     guiOperation.phase("PLUGIN_DISPOSALS_BEGIN");drainDisposals();guiOperation.phase("PLUGIN_DISPOSALS_OK");
     {std::vector<std::shared_ptr<Node>> nodes;{std::lock_guard lock(impl_->mutex);for(const auto& [id,node]:impl_->nodes)nodes.push_back(node);}for(const auto& node:nodes)node->reportInvalidCallbacks();}
     auto* commands=impl_->commands;if(!commands)return;
-    auto slots=commands->pluginSlots();const auto rev=commands->snapshot().revision;
+    const auto rev=commands->snapshot().revision;
+    if(impl_->progressModelRevision!=rev)impl_->modelSlots=commands->pluginSlots();
+    const auto& slots=impl_->modelSlots.items;
     const auto catalogRevision=impl_->scanner.catalogGeneration();
     if(!impl_->scanner.running() && catalogRevision!=impl_->restoreCatalogGeneration && !commands->audioBuildStatus()->building)
     {
         impl_->restoreCatalogGeneration=catalogRevision;
         const auto catalog=impl_->scanner.entriesView();model::ObjectId retry{};
-        if(catalog){std::lock_guard lock(impl_->mutex);for(const auto& s:slots.items)
+        if(catalog){std::lock_guard lock(impl_->mutex);for(const auto& s:slots)
             if(impl_->failures.contains(s.id) && impl_->failures.at(s.id).missing && std::any_of(catalog->begin(),catalog->end(),[&](const auto& e){return e.metadataValidated && ((!s.classId.empty() && !e.classId.empty())?e.classId==s.classId:e.description.key==s.description.key);})){retry=s.id;break;}}
-        if(retry)for(const auto& s:slots.items)if(s.id==retry)
+        if(retry)for(const auto& s:slots)if(s.id==retry)
             (void)commands->execute(control::PluginTransaction{{control::RelinkPlugin{s.id,s.description}}});
     }
-    for(const auto& [id,slot]:impl_->presetReservations)if(std::none_of(slots.items.begin(),slots.items.end(),[&](const auto& s){return s.id==id;}))slots.items.push_back(slot);
-    if(impl_->progressModelRevision!=rev){impl_->progress.model(slots.items);impl_->progressModelRevision=rev;}
+    std::unordered_set<model::ObjectId> retained;
+    retained.reserve(slots.size()+impl_->presetReservations.size());
+    for(const auto& slot:slots)retained.insert(slot.id);
+    if(impl_->progressModelRevision!=rev)
+    {
+        auto visible=slots;
+        for(const auto& [id,slot]:impl_->presetReservations)
+            if(!retained.contains(id))visible.push_back(slot);
+        impl_->progress.model(visible);
+        impl_->progressModelRevision=rev;
+    }
+    for(const auto& [id,slot]:impl_->presetReservations)retained.insert(id);
     std::vector<std::shared_ptr<Node>> nodes,retired;std::vector<std::unique_ptr<EditorWindow>> editors;
-    {std::lock_guard lock(impl_->mutex);auto absent=[&](const auto& item){return std::none_of(slots.items.begin(),slots.items.end(),[&](const auto& s){return s.id==item.first;});};std::erase_if(impl_->failures,absent);std::erase_if(impl_->captures,absent);std::erase_if(impl_->editorGestures,absent);for(auto i=impl_->nodes.begin();i!=impl_->nodes.end();){if(absent(*i)){retired.push_back(std::move(i->second));const auto editor=impl_->editors.find(i->first);if(editor!=impl_->editors.end()){editors.push_back(std::move(editor->second));impl_->editors.erase(editor);}i=impl_->nodes.erase(i);}else{nodes.push_back(i->second);++i;}}}
+    std::vector<model::ObjectId> isolatedReady;
+    {
+        std::lock_guard lock(impl_->mutex);
+        std::erase_if(impl_->isolatedNodes,[&](const auto& item)
+        {
+            return !retained.contains(item.first);
+        });
+        for(const auto& [id,node]:impl_->isolatedNodes)if(!node->runtimeUnavailable())isolatedReady.push_back(id);
+    }
+    {std::lock_guard lock(impl_->mutex);auto absent=[&](const auto& item){return !retained.contains(item.first);};std::erase_if(impl_->failures,absent);std::erase_if(impl_->captures,absent);std::erase_if(impl_->editorGestures,absent);for(auto i=impl_->nodes.begin();i!=impl_->nodes.end();){if(absent(*i)){retired.push_back(std::move(i->second));const auto editor=impl_->editors.find(i->first);if(editor!=impl_->editors.end()){editors.push_back(std::move(editor->second));impl_->editors.erase(editor);}i=impl_->nodes.erase(i);}else{nodes.push_back(i->second);++i;}}}
     editors.clear();retired.clear();
-    const auto graph=commands->audioBuildStatus();std::vector<model::ObjectId> ready;for(const auto& n:nodes)ready.push_back(n->slot.id);
+    const auto graph=commands->audioBuildStatus();
+    auto ready=std::move(isolatedReady);
+    for(const auto& node:nodes)ready.push_back(node->slot.id);
+    const auto& issues=graph->readiness.issues;
+    std::erase_if(ready,[&](const auto id)
+    {
+        return std::any_of(issues.begin(),issues.end(),[&](const auto& issue)
+        {
+            return issue.resource==id && issue.type=="plugin" &&
+                (issue.category=="pluginPending" || issue.category=="pluginInitialization" || issue.category=="pluginLatency");
+        });
+    });
     if(!graph->staged)impl_->progress.published(graph->revision,graph->building,graph->error,ready);
     for(const auto& n:nodes)if(!commands->nativePluginNotificationsHeld(n->slot.id) && !impl_->presetReservations.contains(n->slot.id) && n->latencyChanged.exchange(false))(void)commands->execute(control::PluginAction{control::PluginActionKind::capture,n->slot.id});
     const auto stateTime=control::pluginProgressClock();unsigned stateBudget=2;
@@ -914,10 +1361,10 @@ void Vst3Host::timerCallback()
             // A native preset may notify thousands of values without gestures.
             // Preserve it in opaque state (captured on save), rather than turn
             // every value into a persistent model override or GUI command.
-            const auto slot=std::find_if(slots.items.begin(),slots.items.end(),[&](const auto& s){return s.id==n->slot.id;});
-            const bool tracked=slot!=slots.items.end() && std::any_of(slot->parameters.begin(),slot->parameters.end(),[&](const auto& a){return a.id==p.id;});
+            const auto slot=std::find_if(slots.begin(),slots.end(),[&](const auto& s){return s.id==n->slot.id;});
+            const bool tracked=slot!=slots.end() && std::any_of(slot->parameters.begin(),slot->parameters.end(),[&](const auto& a){return a.id==p.id;});
             if(!(flags&(2|4|8)) && !tracked)continue;
-            if(!tracked && slot!=slots.items.end() && slot->parameters.size()>=model::maxStoredPluginParameters)continue;
+            if(!tracked && slot!=slots.end() && slot->parameters.size()>=model::maxStoredPluginParameters)continue;
             --commandBudget;(void)commands->execute(control::PluginTransaction{{control::SetPluginParameter{n->slot.id,p.id,p.name,value}}},commands->snapshot().revision);
         }
     }

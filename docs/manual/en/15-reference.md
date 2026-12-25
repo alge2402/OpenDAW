@@ -6,7 +6,7 @@
 
 | Format or file | Use |
 | --- | --- |
-| `.opendaw` | Song project. OpenDAW writes up to format 33. [Projects](04-projects.md) |
+| `.opendaw` | Song project. OpenDAW writes up to format 35. [Projects](04-projects.md) |
 | `.mid`, `.midi` | Standard MIDI file for notes, controllers, and timing. Import and export of types 0 and 1. [MIDI](06-midi-and-piano-roll.md) |
 | `.sf2`, `.sf3` | SoundFont instruments and banks. [Instruments](07-instruments-and-plugins.md) |
 | `.vst3` | Installed VST3 bundle for the host's operating system and architecture. [Plugins](07-instruments-and-plugins.md) |
@@ -33,7 +33,7 @@
 
 ## Further references
 
-- [All 419 MCP tools and input schemas](../reference/README.md)
+- [All 461 MCP tools and input schemas](../reference/README.md)
 - [OpenCode configuration examples](12-mcp-and-opencode.md)
 - [Keyboard shortcuts and interface areas](03-user-interface.md)
 - [Screenshots and their sources](../assets/README.md)

@@ -167,12 +167,24 @@ bool runVst3IntegrationTests(CommandService& api,engine::AudioEngine& engine,plu
         command(MixerTransaction{{SetAutomationMode{track,AutomationMode::write}}});ready();const auto revision=api.snapshot().revision;command(PluginAction{PluginActionKind::beginWrite,first,{},gainId,.8});render(480);command(PluginAction{PluginActionKind::updateWrite,first,{},gainId,.2});render(480);command(PluginAction{PluginActionKind::endWrite,first,{},gainId,.2});render(1);check(api.pollPluginWrites() && api.snapshot().revision==revision+1,"Write gesture one atomic undo step");check(api.pluginPoints(first,gainId).items.size()>=3,"Write points retained");command(Undo{});command(Redo{});ready();pass("sample-clock Write / range merge / one undo step / redo");
         command(Stop{});render(32);command(PluginAction{PluginActionKind::capture,first});check(!api.pluginState(first).items.empty(),"Native binary state captured");const auto savedBlob=api.pluginState(first).items;const auto project=directory/"vst3-song.opendaw";command(SaveProject{project});command(LoadProject{project});ready();check(api.pluginState(first).items==savedBlob,"Format9 plugin-state roundtrip preserves actual binary bytes");pass("binary state capture / project save-load / state retained");
         for(int n=0;n<3;++n)editorCycle(first,"QA Gain");pass("generic editor / close button / reopen / destruction with retained native Toggle providers");
-        // Reload with a genuinely absent path; never discard state or other channels.
+        // The original and the Unicode copy both match this class. Without a
+        // valid saved path the host must request an unambiguous selection.
         auto absent=gain->description;absent.path=fixtures::utf8(directory/"absent.vst3");
         command(PluginTransaction{{RelinkPlugin{first,absent}}});ready();
-        {const auto moved=host.statuses();check(std::any_of(moved.begin(),moved.end(),[&](const auto& s){return s.slot==first && s.loaded && !s.missing;}),"Stable registry identity restores plugin after path change");}
-        // A stale path alone is recoverable now. Exercise a genuinely absent
-        // identity as well, retaining every state byte and the missing status.
+        {
+            const auto ambiguous=host.statuses();
+            check(std::any_of(ambiguous.begin(),ambiguous.end(),[&](const auto& s)
+                {return s.slot==first && s.missing && !s.loaded;}),"Ambiguous local VST3 path must not choose an instance");
+            check(api.pluginState(first).items==savedBlob,"Ambiguous VST3 lookup preserves the saved state");
+        }
+        command(PluginTransaction{{RelinkPlugin{first,gain->description}}});ready();
+        {
+            const auto restored=host.statuses();
+            check(std::any_of(restored.begin(),restored.end(),[&](const auto& s)
+                {return s.slot==first && s.loaded && !s.missing;}),"Explicit VST3 path resolves the ambiguity");
+            check(api.pluginState(first).items==savedBlob,"Explicit VST3 relink preserves the saved state");
+        }
+        // Exercise a genuinely absent identity as well, retaining its state.
         absent.key="vst3:unavailable:restore-regression";
         const auto missingSlot=command(PluginTransaction{{LoadPlugin{track,0,false,absent}}});
         command(PluginTransaction{{SetPluginState{missingSlot,savedBlob}}});ready();

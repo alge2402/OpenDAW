@@ -33,7 +33,7 @@ void AudioEngine::receiveControlPreviews() noexcept
         {
             const bool master=v.kind==ControlKind::masterVolume || v.kind==ControlKind::masterPan;
             std::size_t i=graph_->tracks.size();if(!master){i=0;while(i<graph_->tracks.size() && graph_->tracks[i].id!=v.object)++i;if(i==graph_->tracks.size())continue;}
-            auto& m=state.mixer[i];switch(v.kind){case ControlKind::trackVolume:case ControlKind::masterVolume:m.volume=v.value;m.flags|=1;break;case ControlKind::trackPan:case ControlKind::masterPan:m.pan=v.value;m.flags|=2;break;case ControlKind::trackMute:m.mute=v.value>=.5;m.flags|=4;break;case ControlKind::trackSolo:if(graph_->tracks[i].clusterProxy)break;m.solo=v.value>=.5;m.flags|=8;state.soloPreview=true;break;default:break;}
+            auto& m=state.mixer[i];switch(v.kind){case ControlKind::trackVolume:case ControlKind::masterVolume:m.volume=v.value;m.flags|=1;break;case ControlKind::trackPan:case ControlKind::masterPan:m.pan=v.value;m.flags|=2;break;case ControlKind::trackMute:m.mute=v.value>=.5;m.flags|=4;break;case ControlKind::trackSolo:if(graph_->tracks[i].clusterExternal)break;m.solo=v.value>=.5;m.flags|=8;state.soloPreview=true;break;default:break;}
         }
     }
     bool solo=false;for(std::size_t i=0;i<graph_->tracks.size();++i)solo|=(state.mixer[i].flags&8)?state.mixer[i].solo:graph_->tracks[i].base.solo;

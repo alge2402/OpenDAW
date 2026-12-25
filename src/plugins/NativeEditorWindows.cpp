@@ -262,7 +262,7 @@ private:
         }
         if(input.modifiers)
         {
-            error="Native Tastenkombinationen mit globalem Tastaturstatus nicht sicher unterstuetzt";
+            error=juce::String::fromUTF8("Native Tastenkombinationen mit globalem Tastaturstatus nicht sicher unterstützt");
             return false;
         }
         if(!input.text.empty())

@@ -196,6 +196,15 @@ struct Hotfix1TestAccess
             auto& pane = *paneFromPing;
             check(!pane.enabled_.getToggleState() && pane.sessionTimeout_.getValue() == 5,
                   "Access ping leaves the bridge disabled and the GUI shows the five-minute default");
+            click(pane.showTools_);
+            const auto* tools = pane.toolList_.getModel();
+            const auto lastTool = static_cast<int>(bridge::tools().size()) - 1;
+            pane.toolList_.scrollToEnsureRowIsOnscreen(lastTool);
+            check(pane.toolList_.isVisible() && !pane.status_.isVisible() && tools
+                  && pane.toolList_.getVerticalPosition() > 0.9,
+                  "The tool catalog opens and scrolls independently of the live status");
+            click(pane.showTools_);
+            check(!pane.toolList_.isVisible() && pane.status_.isVisible(), "Return to the live Bridge status");
             check(pane.sessionTimeout_.getMinimum() == 1 && pane.sessionTimeout_.getMaximum() == 60,
                   "GUI accepts the inclusive one-to-sixty-minute range");
             pane.sessionTimeout_.setValue(17, juce::sendNotificationSync);
@@ -410,6 +419,12 @@ struct Hotfix1TestAccess
         check(bool(exchange(request("add_midi_note",bridge::object({{"clip_id",clip["data"]["id"]},{"pitch",60},{"start_tick",0},{"length_ticks",960},{"velocity",100}})))["ok"]),"Authorized MIDI note edit");
         settings.revoke_.onClick();check(exchange(request("rename_track",bridge::object({{"track_id",created["data"]["id"]},{"name","Denied"}})))["code"].toString()=="permission_denied","GUI revocation reliably denies further writes");
         settings.mode_.setSelectedId(2,juce::dontSendNotification);settings.mode_.onChange();
+        const auto rejected = request("rename_track", bridge::object({{"track_id", created["data"]["id"]}, {"name", "Rejected"}}));
+        check(exchange(rejected)["code"].toString() == "approval_required", "Confirm-each-write mode queues a request for rejection");
+        settings.timerCallback();
+        settings.pending_.setSelectedId(1, juce::dontSendNotification);
+        settings.reject_.onClick();
+        check(exchange(rejected)["code"].toString() == "permission_denied", "GUI rejection denies the exact retry");
         auto once=request("rename_track",bridge::object({{"track_id",created["data"]["id"]},{"name","Approved once"}}));
         check(exchange(once)["code"].toString()=="approval_required","Confirm-each-write mode queues exact action");
         settings.timerCallback();settings.pending_.setSelectedId(1,juce::dontSendNotification);settings.approve_.onClick();

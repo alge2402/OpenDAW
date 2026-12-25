@@ -4,7 +4,7 @@
 
 ## Noten und Ereignisse
 
-![Piano Roll aus dem RC6-Testprojekt](../assets/piano-roll.png)
+![Piano Roll aus dem QA-Testprojekt](../assets/piano-roll.png)
 
 Wähle einen MIDI-Clip und öffne die Piano Roll. Ein Klick ins leere Gitter erstellt eine Note mit Rasterlänge und aktueller Velocity. Ziehe den Körper zum Verschieben und den rechten Rand für die Länge. Ziehe mit Umschalt im freien Bereich ein Auswahlrechteck. **Velocity** reicht von 1 bis 127 und wirkt auf die Auswahl oder auf neue Noten. In der unteren Velocity-Spur kannst du die Werte ziehen. Der MIDI-Kanal wird pro Note geführt. Quantisiere ausgewählte Noten mit **Q** und prüfe die Übergänge im Loop. Die Controller-Ansicht dient der Bearbeitung unterstützter MIDI-Ereignisse.
 

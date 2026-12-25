@@ -1,6 +1,8 @@
 #include "MixerRuntime.h"
 #include <opendaw/engine/SignalDiagnosis.h>
 #include "ControlRuntime.h"
+#include "DspAudioRuntime.h"
+#include "DspProfiler.h"
 #include <algorithm>
 #include <cmath>
 namespace opendaw::engine
@@ -92,7 +94,13 @@ void AudioEngine::beginMixerSample() noexcept
         const auto& panCurve=automation[1];
         const bool read=mode!=model::AutomationMode::off;
         const bool remoteControl=external || (!master && graph_->tracks[i].clusterLive);
-        const auto controlTick=(master || remoteControl) && actualPlaying_ && !graph_->clusterLiveTracks.empty()?graphSecondsTick(*graph_,std::max(0.,graphTickSeconds(*graph_,tick_)-clusterStream_->latencyFrames()/std::max(1.,rate_))):tick_;
+        auto controlTick=tick_;
+        if(read && actualPlaying_ && (!curves.points.empty() || !panCurve.points.empty() || (!master && !automation[2].points.empty())))
+        {
+            auto latency=master?graph_->pluginLatency:remoteControl?0:graph_->tracks[i].mixerLatency;
+            if((master || remoteControl) && !graph_->clusterLiveTracks.empty())latency+=clusterStream_->latencyFrames();
+            if(latency)controlTick=graphSecondsTick(*graph_,std::max(0.,graphTickSeconds(*graph_,tick_)-latency/rate_));
+        }
         if(read){volume=model::automationValue(curves,model::AutomationTarget::volume,controlTick,volume);pan=model::automationValue(panCurve,model::AutomationTarget::pan,controlTick,pan);if(!master)mute=model::automationValue(automation[2],model::AutomationTarget::mute,controlTick,double(mute))>=.5;}
         const auto& control=controls_->mixer[i];
         if(control.flags&1)volume=control.volume;if(control.flags&2)pan=control.pan;if(control.flags&4)mute=control.mute;
@@ -117,8 +125,22 @@ void AudioEngine::routeMixerSample(model::ObjectId id,std::size_t hint,double l,
     if(hint<graph_->tracks.size()){mixer_->left[hint]+=l;mixer_->right[hint]+=r;}
     else{mixer_->orphanLeft+=l*fallbackL;mixer_->orphanRight+=r*fallbackR;}
 }
-std::array<float,2> AudioEngine::finishMixerSample() noexcept
+PluginContext AudioEngine::mixerPluginContext(double tick, std::uint64_t frame) const noexcept
 {
+    PluginContext context{tick,graph_->tempo,rate_,graph_->baseMeter,frame,actualPlaying_};
+    context.looping=context.playing && graph_->songRegion.loop && !captureLoopSuspended_.load(std::memory_order_relaxed) && !sessionMode_;context.loopStartTick=double(graph_->songRegion.in);context.loopEndTick=double(graph_->songRegion.out);
+    context.songSeconds=graphTickSeconds(*graph_,tick);context.revision=graph_->revision;
+    applyPluginTempoAndMeter(*graph_,context);
+    return context;
+}
+
+std::array<float,2> AudioEngine::finishMixerSample(int dspFrame) noexcept
+{
+    auto* profile = DspProfiler::current();
+    if (profile && deviceFrame_ % dspQuantumFrames != 0)
+        profile = nullptr;
+    if (profile)
+        ++profile->sampledFrames;
     auto& m=*mixer_;
     auto measure=[&](MixerRuntime::State& s,double left,double right)
     {
@@ -131,11 +153,7 @@ std::array<float,2> AudioEngine::finishMixerSample() noexcept
         }
         if(s.frames>=m.rmsFrames)s.frames=0;
     };
-    PluginContext context{tick_,graph_->tempo,rate_,graph_->baseMeter,deviceFrame_,actualPlaying_};
-    context.looping=graph_->songRegion.loop && !captureLoopSuspended_.load(std::memory_order_relaxed) && !sessionMode_;context.loopStartTick=double(graph_->songRegion.in);context.loopEndTick=double(graph_->songRegion.out);
-    context.songSeconds=graphTickSeconds(*graph_,tick_);context.revision=graph_->revision;
-    if(!graph_->tempoSegments.empty()){const auto i=std::upper_bound(graph_->tempoSegments.begin(),graph_->tempoSegments.end(),tick_,[](double t,const auto& s){return t<s.tick;});context.tempo=(i==graph_->tempoSegments.begin()?i:(i-1))->ticksPerSecond/16.0;}
-    for(const auto& meter:graph_->meters){if(meter.tick>tick_)break;context.meter=meter.meter;}
+    auto context=mixerPluginContext(tick_,deviceFrame_);
     double l=m.orphanLeft,r=m.orphanRight;
     for(const auto i:graph_->mixerOrder)
     {
@@ -147,23 +165,62 @@ std::array<float,2> AudioEngine::finishMixerSample() noexcept
         }
         const auto& s=m.states[i];const auto gain=panGains(s.volume,s.pan);const auto gate=s.soloGain*s.muteGain;
         auto inputL=static_cast<float>(m.left[i]),inputR=static_cast<float>(m.right[i]);
-        const auto& track=graph_->tracks[i];if(track.pluginInstrument.processor){float a=0,b=0;track.pluginInstrument.process(a,b,context);const auto fading=transitionGraph_ && transitionRemaining_ && std::none_of(transitionGraph_->tracks.begin(),transitionGraph_->tracks.end(),[&](const auto& old){return old.pluginInstrument.processor==track.pluginInstrument.processor;});const auto fade=fading?1-double(transitionRemaining_)/releaseFrames_:1;inputL+=static_cast<float>(a*fade);inputR+=static_cast<float>(b*fade);}
+        const auto& track=graph_->tracks[i];if(track.pluginInstrument.processor)
+        {
+            float a=0,b=0;
+            const auto ready=dspFrame>=0 ? dspRuntime_->sources[i].instrument : std::span<const DspFrame>{};
+            if(!ready.empty())
+            {
+                const auto& out=ready[static_cast<std::size_t>(dspFrame)];
+                a=static_cast<float>(out[0]);b=static_cast<float>(out[1]);
+            }
+            else track.pluginInstrument.process(a,b,context);
+            const auto fading=transitionGraph_ && transitionRemaining_ && std::none_of(transitionGraph_->tracks.begin(),transitionGraph_->tracks.end(),[&](const auto& old){return old.pluginInstrument.processor==track.pluginInstrument.processor;});
+            const auto fade=fading?1-double(transitionRemaining_)/releaseFrames_:1;inputL+=static_cast<float>(a*fade);inputR+=static_cast<float>(b*fade);
+        }
         if(signalProbe_)signalProbe_->tracks[i].instrument.add(inputL,inputR);
-        for(const auto& effect:track.plugins)effect.process(inputL,inputR,context);
+        const auto effects=dspFrame>=0 ? dspRuntime_->sources[i].effects : std::span<const DspFrame>{};
+        if(effects.empty())
+        {
+            DspProfiler::Measure inserts(track.plugins.empty() ? nullptr : profile, &DspProfiler::Callback::trackInsertSampleNs);
+            for(const auto& effect:track.plugins)
+                effect.process(inputL,inputR,compensatedPluginContext(*graph_,context,effect.inputLatency));
+        }
+        else
+        {
+            const auto& out=effects[static_cast<std::size_t>(dspFrame)];
+            inputL=static_cast<float>(out[0]);inputR=static_cast<float>(out[1]);
+        }
         if(signalProbe_)signalProbe_->tracks[i].effects.add(inputL,inputR);
         const auto delayed=track.compensation.process(inputL,inputR);inputL=delayed[0];inputR=delayed[1];
         const auto tl=(graph_->hasPlugins?inputL:m.left[i])*gain[0]*gate,tr=(graph_->hasPlugins?inputR:m.right[i])*gain[1]*gate;if(!track.clusterLive)measure(m.states[i],tl,tr);
         if(signalProbe_)signalProbe_->tracks[i].mixer.add(tl,tr);
-        if(track.output<graph_->tracks.size()){m.left[track.output]+=tl;m.right[track.output]+=tr;}else{l+=tl;r+=tr;}
+        if(track.output<graph_->tracks.size())
+        {
+            // Scheduled bus inserts already consumed this contribution. The
+            // signal probe still needs the original pre-insert mix for diagnosis.
+            if (dspFrame < 0 || signalProbe_ || dspRuntime_->sources[track.output].effects.empty())
+            {
+                DspProfiler::Measure route(profile, &DspProfiler::Callback::busRouteSampleNs);
+                m.left[track.output]+=tl;m.right[track.output]+=tr;
+            }
+        }
+        else{l+=tl;r+=tr;}
     }
     const auto preview=renderInstrumentPreview();l+=preview[0];r+=preview[1];
     std::array<double,clusterStreamSlots> remoteSolo{};unsigned remoteIndex{};
     for(std::size_t i=0;i<graph_->tracks.size();++i)if(graph_->tracks[i].clusterLive && remoteIndex<remoteSolo.size())remoteSolo[remoteIndex++]=m.states[i].soloGain;
     const auto clustered=clusterStream_->mix(*graph_,tick_,actualPlaying_,{static_cast<float>(l),static_cast<float>(r)},std::span(remoteSolo).first(remoteIndex));
     for(std::size_t i=0;i<graph_->tracks.size();++i)if(graph_->tracks[i].clusterLive){const auto audio=clusterStream_->sample(graph_->tracks[i].id);measure(m.states[i],audio[0],audio[1]);}
-    if(actualPlaying_ && !graph_->clusterLiveTracks.empty()){context.songSeconds=std::max(0.,context.songSeconds-clusterStream_->latencyFrames()/std::max(1.,rate_));context.tick=graphSecondsTick(*graph_,context.songSeconds);}
+    if(!graph_->clusterLiveTracks.empty())
+        context=compensatedPluginContext(*graph_,context,clusterStream_->latencyFrames());
     if(signalProbe_)signalProbe_->master.instrument.add(clustered[0],clustered[1]);
-    float masterL=clustered[0],masterR=clustered[1];for(const auto& effect:graph_->masterPlugins)effect.process(masterL,masterR,context);l=masterL;r=masterR;
+    float masterL=clustered[0],masterR=clustered[1];
+    DspProfiler::Measure masterInserts(graph_->masterPlugins.empty() ? nullptr : profile, &DspProfiler::Callback::masterSampleNs);
+    for(const auto& effect:graph_->masterPlugins)
+        effect.process(masterL,masterR,compensatedPluginContext(*graph_,context,effect.inputLatency));
+    masterInserts.finish();
+    l=masterL;r=masterR;
     if(signalProbe_)signalProbe_->master.effects.add(l,r);
     auto& master=m.states[graph_->tracks.size()];const auto gain=panGains(master.volume,master.pan);l*=gain[0];r*=gain[1];measure(master,l,r);
     if(signalProbe_)signalProbe_->master.mixer.add(l,r);

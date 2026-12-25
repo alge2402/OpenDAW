@@ -9,3 +9,6 @@
 *.user
 .DS_Store
 __pycache__/
+
+# Local dependency checkout. The release includes a separate JUCE source archive.
+out/vendor/juce/

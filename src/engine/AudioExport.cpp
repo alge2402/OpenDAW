@@ -82,17 +82,19 @@ bool exportableStem(const model::ProjectState& project,const model::Track& track
 }
 void isolateStem(model::ProjectState& project,model::ObjectId target,const AudioExportOptions& options)
 {
-    const bool solo=std::any_of(project.tracks.begin(),project.tracks.end(),[](const auto& t){return t.mixer.solo;});
+    const auto soloed=[](const auto& t){return !t.clusterHostId && t.mixer.solo;};
+    const bool solo=std::any_of(project.tracks.begin(),project.tracks.end(),soloed);
     const auto original=project.tracks;const auto originalProject=project;
     const auto selected=std::find_if(original.begin(),original.end(),[&](const auto& t){return t.id==target;});
     const bool group=selected!=original.end() && selected->kind==model::TrackKind::submix;
     const auto kept=[&](model::ObjectId id){for(const auto& t:original)if(t.id==id)return t.id==target || (group && model::trackDescendsFrom(originalProject,t.id,target));return false;};
-    const auto audible=[&](const model::Track& t){bool result=t.mixer.solo;for(const auto& peer:original)if(model::trackDescendsFrom(originalProject,t.id,peer.id) || model::trackDescendsFrom(originalProject,peer.id,t.id))result|=peer.mixer.solo;return !solo || result;};
+    const auto audible=[&](const model::Track& t){bool result=soloed(t);for(const auto& peer:original)if(model::trackDescendsFrom(originalProject,t.id,peer.id) || model::trackDescendsFrom(originalProject,peer.id,t.id))result|=soloed(peer);return !solo || result;};
     for(auto& track:project.tracks)
     {
         if(track.kind==model::TrackKind::clusterHost && track.id!=target)
         {
             track.clusterPlayback={};
+            track.mixer.solo=false;
             continue;
         }
         if(!kept(track.id)){track.clips.clear();track.audioClips.clear();track.instrument={};track.effects.clear();track.automation={};track.automationMode=model::AutomationMode::off;track.mixer={1,0,true,false};}
@@ -138,7 +140,9 @@ model::ProjectState clusterProcessingProject(const model::ProjectState& source,m
     }
     return project;
 }
-static AudioExportResult renderAudio(const model::ProjectState& source,const AudioExportOptions& options,PluginFactory* plugins,std::stop_token stop,std::function<void(std::uint64_t,std::uint64_t)> progress,StreamingConfig config,model::ObjectId stem=0)
+static AudioExportResult renderAudio(const model::ProjectState& source,const AudioExportOptions& options,PluginFactory* plugins,std::stop_token stop,std::function<void(std::uint64_t,std::uint64_t)> progress,StreamingConfig config,model::ObjectId stem=0,
+                                     unsigned dspWorkers=0, AudioEngine::DspTestSources dspSources=AudioEngine::DspTestSources::residentAudio,
+                                     const std::function<void(unsigned)>& dspReady={})
 {
     AudioExportResult result;
     try
@@ -163,8 +167,17 @@ static AudioExportResult renderAudio(const model::ProjectState& source,const Aud
         auto project=source;project.songRegion={};if(stem)isolateStem(project,stem,options);
         // Remove future starts outside OUT while allowing already active voices/effects to decay in explicit tail.
         // A bounded gate in AudioEngine ends source events at OUT (see setOfflineEnd).
-        auto audio=std::make_unique<AudioEngine>(config);if(!audio->prepare(options.sampleRate))throw std::runtime_error("Offline-Engine konnte nicht vorbereitet werden");
-        AssetCache cache;cache.streaming=audio->streamingCache();auto built=buildRenderGraph(project,1,cache,stop);
+        auto audio=std::make_unique<AudioEngine>(config);
+        if(dspWorkers && !audio->configureDspTestWorkers(dspWorkers,dspSources))
+            throw std::runtime_error("DSP-Testpool konnte nicht gestartet werden");
+        if(!audio->prepare(options.sampleRate))throw std::runtime_error("Offline-Engine konnte nicht vorbereitet werden");
+        AssetCache cache;cache.streaming=audio->streamingCache();
+        auto built=[&]
+        {
+            model::DirectoryAccess::Scope sources(options.sourceDirectoryAccess?
+                options.sourceDirectoryAccess:model::DirectoryAccess::current());
+            return buildRenderGraph(project,1,cache,stop);
+        }();
         if(!built.graph)throw std::runtime_error(built.error.empty()?"Rendergraph nicht verfügbar":built.error);
         compilePlugins(*built.graph,project,plugins,options.sampleRate,stop);
         // One typed readiness policy for live and export; UI text is not a contract.
@@ -174,6 +187,16 @@ static AudioExportResult renderAudio(const model::ProjectState& source,const Aud
         for(const auto& font:built.graph->fonts)if(!font.warnings.empty() && fontNotices.empty())fontNotices=font.name+": "+font.warnings.front();
         const auto latency=built.graph->pluginLatency;
         if(!audio->installOfflineGraph(std::move(built.graph)))throw std::runtime_error("Offline-Graph nicht installiert");
+        if (!dspWorkers && options.offlineDsp.mode != DspMode::serial &&
+            !audio->configureOfflineDsp(options.offlineDsp, options.dspCategories, offlineDspBlockFrames, stop))
+        {
+            result.failure="dsp_configuration_failed";
+            throw std::runtime_error("DSP-Worker konnten für den Offline-Export nicht gestartet werden");
+        }
+        const auto effectiveWorkers=audio->dspStatus().effectiveWorkers;
+        if (dspReady) dspReady(effectiveWorkers);
+        if (options.offlineDsp.mode != DspMode::serial)
+            diagnostics::record("audio","DSP_OFFLINE_APPLIED",std::to_string(effectiveWorkers));
         audio->setOfflineEnd(range.out);(void)audio->seek(0);audio->setPlaying(true);audio->render(nullptr,nullptr,0);
         result.failure="destination_exists_or_unwritable";
         ExportWriter writer;if(!writer.open(options,source.songMetadata,selected+tail))throw std::runtime_error("Zieldatei existiert oder kann nicht exklusiv geschrieben werden");
@@ -183,9 +206,24 @@ static AudioExportResult renderAudio(const model::ProjectState& source,const Aud
         while(done<total)
         {
             if(stop.stop_requested() || options.directoryAccess && !options.directoryAccess->active()){result.cancelled=true;result.message="Export abgebrochen; keine fertige Datei angelegt";return result;}
-            const auto count=static_cast<int>(std::min<std::uint64_t>(64,skip?skip:total-done));
+            const auto count=static_cast<int>(std::min<std::uint64_t>(offlineDspBlockFrames,skip?skip:total-done));
             if(!audio->warmOfflineBlock(count,stop)){if(stop.stop_requested()){result.cancelled=true;result.message="Export abgebrochen";return result;}throw std::runtime_error("Streaming-Seite konnte nicht vorbereitet werden");}
             const auto before=audio->samplerStreamingStats();audio->render(l.data(),r.data(),count);const auto after=audio->samplerStreamingStats();
+            if (stop.stop_requested())
+            {
+                result.cancelled=true;
+                result.message="Export abgebrochen";
+                return result;
+            }
+            if (dspWorkers || options.offlineDsp.mode != DspMode::serial)
+            {
+                const auto dsp=audio->dspTestStats();
+                if (dsp.misses || dsp.droppedFrames || dsp.blockedFrames)
+                {
+                    result.failure="dsp_deadline";
+                    throw std::runtime_error("DSP-Deadline beim Offline-Export verfehlt");
+                }
+            }
             if(!audio->offlinePluginsHealthy() || audio->telemetry().fault!=RenderFault::none || after.underruns!=before.underruns || after.decodeErrors)throw std::runtime_error("Export gestoppt: Render-/Streamingfehler");
             if(skip)skip-=count;
             else{if(!writer.write(l.data(),r.data(),count,result)){result.failure="encoder_write_failed";throw std::runtime_error("Audioencoder-/Schreibfehler");}done+=count;}
@@ -193,6 +231,8 @@ static AudioExportResult renderAudio(const model::ProjectState& source,const Aud
             if(options.realtimePacing)std::this_thread::sleep_until(started+std::chrono::duration_cast<std::chrono::steady_clock::duration>(std::chrono::duration<double>(processed/double(options.sampleRate))));
         }
         if(stop.stop_requested()){result.cancelled=true;result.message="Export abgebrochen";return result;}
+        if (done != total || processed != processingFrames)
+            throw std::runtime_error("Offline-Export hat den vereinbarten Bereich nicht vollständig verarbeitet");
         result.failure="destination_publication_failed";
         restrictPath(options);auto publication=model::DirectoryAccess::publication(options.path);
         if(!writer.finish(result))throw std::runtime_error("Audiodatei konnte nicht abgeschlossen werden; Ziel wurde nicht überschrieben");
@@ -204,10 +244,24 @@ static AudioExportResult renderAudio(const model::ProjectState& source,const Aud
     catch(...){result.cancelled=stop.stop_requested() || options.directoryAccess && !options.directoryAccess->active();result.message=result.cancelled?"Export wegen Abbruch oder widerrufener Ordnerfreigabe beendet":"Unbekannter Exportfehler";}
     return result;
 }
-AudioExportResult exportAudio(const model::ProjectState& source,const AudioExportOptions& options,PluginFactory* plugins,std::stop_token stop,std::function<void(std::uint64_t,std::uint64_t)> progress,StreamingConfig config)
+AudioExportResult exportAudioDspTest(const model::ProjectState& source, const AudioExportOptions& options,
+                                    PluginFactory* plugins, unsigned workers, AudioEngine::DspTestSources sources)
 {
     model::DirectoryAccess::Scope access(options.directoryAccess);
-    if(!options.stems)return renderAudio(source,options,plugins,stop,std::move(progress),config);
+    if(options.stems)
+    {
+        AudioExportResult result;
+        result.failure="unsupported_dsp_test_export";
+        result.message="DSP-Testexport unterstützt eine einzelne Ausgabedatei";
+        return result;
+    }
+    return renderAudio(source,options,plugins,{}, {},defaultStreamingConfig(),0,workers,sources);
+}
+AudioExportResult exportAudio(const model::ProjectState& source,const AudioExportOptions& options,PluginFactory* plugins,std::stop_token stop,std::function<void(std::uint64_t,std::uint64_t)> progress,StreamingConfig config,std::function<void(unsigned)> dspReady)
+{
+    model::DirectoryAccess::Scope access(options.directoryAccess);
+    if(!options.stems)return renderAudio(source,options,plugins,stop,std::move(progress),config,0,0,
+        AudioEngine::DspTestSources::residentAudio,dspReady);
     AudioExportResult result;
     struct Staging {std::filesystem::path path;~Staging(){if(!path.empty()){if(auto access=model::DirectoryAccess::current())access->releaseOwnedDirectory(path);std::error_code ec;std::filesystem::remove_all(path,ec);}}} staging;
     try
@@ -241,7 +295,7 @@ AudioExportResult exportAudio(const model::ProjectState& source,const AudioExpor
             auto name=selected[i]->name;for(char& c:name)if(std::strchr("<>:\"/\\|?*",c))c='_';while(!name.empty() && (name.back()=='.' || name.back()==' '))name.pop_back();if(name.empty())name="Spur";
             std::ostringstream filename;filename<<std::setfill('0')<<std::setw(3)<<i+1<<" - "<<name<<" - "<<selected[i]->id<<exportExtension(options.format);
             const auto file=filename.str();auto single=options;single.stems=false;single.path=directory/std::filesystem::u8path(file);
-            auto item=renderAudio(source,single,plugins,stop,[&](auto n,auto total){if(progress)progress(i*1000000+(total?std::min<std::uint64_t>(1000000,n*1000000/total):0),selected.size()*1000000);},config,selected[i]->id);
+            auto item=renderAudio(source,single,plugins,stop,[&](auto n,auto total){if(progress)progress(i*1000000+(total?std::min<std::uint64_t>(1000000,n*1000000/total):0),selected.size()*1000000);},config,selected[i]->id,0,AudioEngine::DspTestSources::residentAudio,dspReady);
             if(!item.ok){result.cancelled=item.cancelled;result.message=item.message;result.failure=std::move(item.failure);return result;}
             if(notice.empty()){const auto at=item.message.find(" | ");if(at!=item.message.npos)notice=item.message.substr(at);}
             if(i && item.frames!=result.frames){result.failure="inconsistent_stem_length";throw std::runtime_error("Uneinheitliche Stem-Länge; Batch verworfen");}

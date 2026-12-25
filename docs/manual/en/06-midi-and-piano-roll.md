@@ -4,7 +4,7 @@
 
 ## Notes and events
 
-![Piano roll from the RC6 test project](../assets/piano-roll.png)
+![Piano roll from OpenDAW 1.0.1 QA project](../assets/piano-roll.png)
 
 Select a MIDI clip and open the piano roll. Click the empty grid to create a note of the grid length at the current velocity. Drag the body to move a note and its right edge to change the length. Shift-drag in an empty area to draw a selection box. **Velocity** ranges from 1 to 127 and applies to selected or newly created notes. Drag values in the lower velocity lane. Each note has a MIDI channel. Use **Q** to quantize the selection and listen to transitions in a loop. The controller view edits supported MIDI events.
 

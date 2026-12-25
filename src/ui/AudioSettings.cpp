@@ -6,11 +6,18 @@
 
 namespace opendaw::ui
 {
-AudioSettings::AudioSettings(control::CommandService& commands):commands_(commands)
+AudioSettings::AudioSettings(control::CommandService& commands):commands_(commands),dspSettings_(commands)
 {
-    for(auto* c:std::initializer_list<juce::Component*>{&backend_,&device_,&outputs_,&input_,&inputChannels_,&rate_,&buffer_,&apply_,&start_,&stop_,&scan_,&status_})addAndMakeVisible(c);
+    addAndMakeVisible(devicePage_);addChildComponent(dspSettings_);
+    addAndMakeVisible(deviceTab_);addAndMakeVisible(dspTab_);
+    deviceTab_.setRadioGroupId(1);dspTab_.setRadioGroupId(1);
+    deviceTab_.setClickingTogglesState(true);dspTab_.setClickingTogglesState(true);
+    deviceTab_.setComponentID("dsp.tab.device");dspTab_.setComponentID("dsp.tab.settings");
+    deviceTab_.onClick=[this]{selectPage(false);};dspTab_.onClick=[this]{selectPage(true);};
+    selectPage(false);
+    for(auto* c:std::initializer_list<juce::Component*>{&backend_,&device_,&outputs_,&input_,&inputChannels_,&rate_,&buffer_,&apply_,&start_,&stop_,&scan_,&status_})devicePage_.addAndMakeVisible(c);
     const std::vector<l10n::Text> titles{"Backend",l10n::tr("audio.output"),l10n::tr("audio.output_channels"),l10n::tr("audio.input"),l10n::tr("audio.input_channels"),l10n::tr("audio.rate"),l10n::tr("audio.buffer")};
-    for(int i=0;i<7;++i){labels_[i].setText(titles[i],juce::dontSendNotification);addAndMakeVisible(labels_[i]);}
+    for(int i=0;i<7;++i){labels_[i].setText(titles[i],juce::dontSendNotification);devicePage_.addAndMakeVisible(labels_[i]);}
     rate_.setEditableText(true);buffer_.setEditableText(true);
     backend_.onChange=[this]{rebuildDevices();};device_.onChange=[this]{rebuildOptions();rebuildInputs();};input_.onChange=[this]{rebuildInputChannels();};
     apply_.onClick=[this]
@@ -34,7 +41,7 @@ AudioSettings::AudioSettings(control::CommandService& commands):commands_(comman
     scan_.onClick=[this]{(void)commands_.execute(control::RescanAudioDevices{});};
     status_.setColour(l10n::Label::textColourId,theme::text);status_.setJustificationType(juce::Justification::topLeft);
     input_.setTooltip(juce::String::fromUTF8("Eingänge werden erst mit Anwenden geöffnet. Bluetooth kann dabei in den Freisprechmodus wechseln; ggf. Mono-Ausgang und gemeinsame Rate wählen."));
-    setSize(700,530);scan_.onClick();startTimerHz(5);timerCallback();
+    setSize(720,626);scan_.onClick();startTimerHz(5);timerCallback();
 }
 void AudioSettings::timerCallback()
 {
@@ -118,10 +125,22 @@ void AudioSettings::rebuildInputChannels()
         else rate_.setSelectedId(1,juce::dontSendNotification);
     }
 }
-void AudioSettings::paint(juce::Graphics& g){g.fillAll(theme::background);}
+void AudioSettings::selectPage(bool dsp)
+{
+    deviceTab_.setToggleState(!dsp,juce::dontSendNotification);
+    dspTab_.setToggleState(dsp,juce::dontSendNotification);
+    devicePage_.setVisible(!dsp);
+    dspSettings_.setVisible(dsp);
+}
+void AudioSettings::paint(juce::Graphics& g){g.fillAll(findColour(juce::ResizableWindow::backgroundColourId));}
 void AudioSettings::resized()
 {
-    auto area=getLocalBounds().reduced(20);
+    auto area=getLocalBounds().reduced(10);
+    auto tabs=area.removeFromTop(38);
+    deviceTab_.setBounds(tabs.removeFromLeft(170).reduced(2));
+    dspTab_.setBounds(tabs.removeFromLeft(170).reduced(2));
+    devicePage_.setBounds(area);dspSettings_.setBounds(area);
+    area=devicePage_.getLocalBounds().reduced(10);
     int index=0;for(auto* box:{&backend_,&device_,&outputs_,&input_,&inputChannels_,&rate_,&buffer_})
     {auto row=area.removeFromTop(40);labels_[index++].setBounds(row.removeFromLeft(170));box->setBounds(row.reduced(0,5));}
     auto buttons=area.removeFromTop(40);for(auto* button:{&apply_,&start_,&stop_,&scan_})button->setBounds(buttons.removeFromLeft(140).reduced(3));

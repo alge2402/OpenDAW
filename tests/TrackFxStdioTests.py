@@ -29,7 +29,7 @@ try:
     while "nextCursor" in listing:
         listing = client.call("tools/list", {"cursor": listing["nextCursor"]})["result"]
         catalog += listing["tools"]
-    assert len(catalog) == 419
+    assert len(catalog) >= 419
     actual = {t["name"]: t["inputSchema"] for t in catalog}
     frozen = json.loads((Path(__file__).parent/"fixtures/mcp-pre-track-fx-schemas.json").read_text(encoding="utf8"))
     assert len(frozen) == 144 and all(actual[t["name"]] == t["inputSchema"] for t in frozen)
@@ -96,7 +96,7 @@ try:
     write("undo")
     assert len(call("list_track_fx", {"track_id":track})["data"]["items"]) == 3
     assert call("list_automation_points", {"target_id":target})["data"]["items"] == points
-    assert call("get_application_info")["data"]["active_tool_count"] == 415
+    assert call("get_application_info")["data"]["active_tool_count"] == 457
     (root/"stop.txt").write_text("stop")
     assert host.wait(timeout=15) == 0
     client.close()

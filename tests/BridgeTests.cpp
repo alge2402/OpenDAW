@@ -1,6 +1,7 @@
 #include <opendaw/bridge/Bridge.h>
 #include <opendaw/bridge/Cluster.h>
 #include <opendaw/control/ProjectFile.h>
+#include <opendaw/control/SoundFontEditor.h>
 #include <opendaw/model/Diagnostics.h>
 #include "SoundFontFixtures.h"
 #include "WaveFixtures.h"
@@ -11,6 +12,8 @@
 #include <iostream>
 #include <thread>
 #if JUCE_WINDOWS
+#include <opendaw/bridge/HostResources.h>
+#include <opendaw/plugins/Vst3Host.h>
 #include <windows.h>
 #include <aclapi.h>
 #include <sddl.h>
@@ -24,8 +27,8 @@ std::uint64_t numberIdForTest(const Json& v){std::uint64_t n{};check(unsignedId(
 juce::String pathText(const std::filesystem::path& p){const auto s=p.u8string();return juce::String::fromUTF8(reinterpret_cast<const char*>(s.c_str()));}
 struct Environment
 {
-    std::unique_ptr<engine::AudioEngine> engine=std::make_unique<engine::AudioEngine>();control::CommandService commands{*engine};Bridge bridge{commands};std::filesystem::path root;int sequence{};
-    explicit Environment(std::filesystem::path p):commands(*engine,p/"instruments",p/"samplers"),root(std::move(p)){std::filesystem::create_directories(root);bridge.setPolicy({true,true,true,true,root});check(bridge.policy().enabled,"Test pipe starts");}
+    std::unique_ptr<engine::AudioEngine> engine=std::make_unique<engine::AudioEngine>();control::CommandService commands{*engine};Bridge bridge;std::filesystem::path root;int sequence{};
+    explicit Environment(std::filesystem::path p,std::filesystem::path identity={}):commands(*engine,p/"instruments",p/"samplers"),bridge(commands,std::move(identity)),root(std::move(p)){std::filesystem::create_directories(root);bridge.setPolicy({true,true,true,true,root});check(bridge.policy().enabled,"Test pipe starts");}
     Json request(const char* name,Json args=object({}),juce::String client="fixture",juce::String requestId={})
     {
         const auto* t=tool(name);check(t!=nullptr,"Known test command");if(requestId.isEmpty())requestId="r-"+juce::String(++sequence);
@@ -270,6 +273,166 @@ void transport(Environment& e)
 {
     good(e.call("set_tempo",object({{"bpm",120.0}})));good(e.call("play"));check(e.commands.snapshot().playing,"Existing transport plays");good(e.call("stop"));check(!e.commands.snapshot().playing,"Existing transport stops");good(e.call("set_song_position",object({{"tick",3840}})));good(e.call("get_transport"));good(e.call("get_tempo_map"));good(e.call("get_time_signature_map"));
     auto bad=e.request("set_tempo",object({{"bpm",10}}));check(e.bridge.post(bad)->wait()["code"].toString()=="invalid_request","Tempo range validation before control");
+    auto state=e.call("get_transport")["data"];
+    check(bool(state["auto_stop_at_out"]) && !bool(state["out_marker_set"]) && !bool(state["recording"])
+        && state["last_stop_reason"]==Json("requested"),"Transport exposes stop reason and default preference");
+    good(e.call("set_auto_stop_at_out",object({{"enabled",false}})));
+    good(e.call("set_loop_region",object({{"in_tick",0},{"out_tick",7680}})));
+    state=e.call("get_transport")["data"];
+    check(!bool(state["auto_stop_at_out"]) && bool(state["out_marker_set"]) && double(state["out_tick"])==7680,
+        "MCP sets auto stop and observes configured bounds");
+    const auto track=numberIdForTest(e.create("Transport stop PCM"));
+    const auto clip=e.commands.execute(control::AddMidiClip{track,{1,1,0},3840});
+    check(clip.ok() && e.commands.execute(control::CreateNotes{clip.id,{{60,0,3200,110,1}}}).ok(),"MCP stop MIDI fixture");
+    check(e.engine->prepare(48000) && e.engine->waitForGraph(e.commands.snapshot().revision),"MCP stop engine ready");
+    good(e.call("set_song_position",object({{"tick",0}})));good(e.call("play"));
+    std::array<float,256> left{},right{};
+    for(int n=0;n<4;++n)e.engine->render(left.data(),right.data(),int(left.size()));
+    check(e.engine->telemetry().peakLeft>.01f,"MCP play produces real PCM");
+    good(e.call("stop"));
+    check(e.call("get_transport")["data"]["stop"]["status"]==Json("pending"),"MCP reports a pending audio boundary");
+    e.engine->render(left.data(),right.data(),int(left.size()));
+    const auto stop=e.call("get_transport")["data"]["stop"];
+    check(stop["status"]==Json("applied") && int(stop["active_notes_at_stop"])==1
+          && double(stop["active_notes"])==0 && double(stop["output_peak"])==0,
+          "MCP reports cleared notes and actual output after the audio boundary");
+    check(std::all_of(left.begin(),left.end(),[](float sample){return sample==0;}) &&
+          std::all_of(right.begin(),right.end(),[](float sample){return sample==0;}),"MCP Stop silences both PCM channels");
+
+    good(e.call("set_auto_stop_at_out",object({{"enabled",true}})));
+    good(e.call("set_loop_region",object({{"in_tick",0},{"out_tick",1506}})));
+    check(e.engine->waitForGraph(e.commands.snapshot().revision),"MCP OUT graph ready");
+    good(e.call("set_song_position",object({{"tick",1500}})));
+    good(e.call("play"));
+    e.engine->render(left.data(),right.data(),int(left.size()));
+    state=e.call("get_transport")["data"];
+    check(!bool(state["playing"]) && double(state["tick"])==1506
+          && state["last_stop_reason"]==Json("out_marker") && state["stop"]["status"]==Json("applied"),
+          "MCP Play stops exactly at OUT through the central audio stop");
+    check(int(state["stop"]["active_notes_at_stop"])==1 && double(state["stop"]["active_notes"])==0
+          && left.back()==0 && right.back()==0,"MCP auto-stop clears a note held across OUT");
+}
+void projectSwitch(Environment& e)
+{
+    auto policy=e.bridge.policy();policy.allowDestructive=false;policy.sessionGate=true;policy.writeMode=2;e.bridge.setPolicy(policy);
+    auto send=[&](const char* name)
+    {
+        auto raw=e.request(name);
+        raw.getDynamicObject()->setProperty("session",object({{"token",juce::String::repeatedString("a",64)},
+            {"name","Project switch QA"},{"readOnly",false}}));
+        auto pending=e.bridge.post(raw,std::chrono::seconds(3),42);e.bridge.pump();return pending->wait();
+    };
+    auto grantMusic=[&]
+    {
+        good(send("get_project_info"));
+        const auto session=e.bridge.mcpPermissionStatus()["sessions"][0]["id"].toString();
+        check(e.bridge.grantMcpProfile(session,McpProfile::music,0,0,false,false),"User authorizes music profile");
+    };
+    check(send("new_project")["code"]==Json("permission_denied"),"No edit without a music grant");
+    grantMusic();good(send("new_project"));
+    check(e.commands.snapshot().trackCount==0 && !e.commands.snapshot().dirty,"Empty project replaced by normal edit permission");
+    grantMusic();
+    e.commands.setProjectFileBusy(true);
+    check(send("new_project")["code"]==Json("busy") && e.commands.snapshot().trackCount==0,
+        "Project switch is refused while the GUI owns a file job");
+    e.commands.setProjectFileBusy(false);
+    const auto track=e.commands.execute(control::AddTrack{model::TrackKind::midi,"Protected material"});check(track.ok(),"Create unsaved edits");
+    grantMusic();check(send("song_new")["code"]==Json("permission_denied"),"Alias preserves dirty project");
+    check(e.commands.snapshot().trackCount==1 && e.commands.snapshot().dirty,"Unsaved project survives denied switch");
+    const auto path=e.root/("saved-"+juce::Uuid().toString().toStdString()+".opendaw");
+    check(e.commands.execute(control::SaveProject{path}).ok(),"Save without exercising additional MCP file permissions");
+    good(send("song_new"));check(e.commands.snapshot().trackCount==0 && std::filesystem::is_regular_file(path),
+        "Clean saved project switches without altering the file");
+    grantMusic();good(send("close_project"));
+}
+void sampleWorkflow(Environment& e)
+{
+    const auto nested=e.root/"nested";
+    std::filesystem::create_directories(nested);
+    const auto kick=nested/"Kick QA.wav",hat=nested/"HiHat QA.wav";
+    fixtures::wave(kick,48000,1,std::vector<float>(8192,.125f));
+    fixtures::wave(hat,48000,2,std::vector<float>(16384,.0625f));
+    const auto sources=juce::Array<Json>{pathText(kick),pathText(hat)};
+    const auto libraries=e.call("list_sample_libraries");good(libraries);
+    const auto lib=libraries["data"]["items"][0]["library_id"];
+    auto awaitIndex=[&]
+    {
+        for(int i=0;i<500;++i)
+        {
+            const auto response=e.call("get_sample_index_status");good(response);
+            const auto status=response["data"]["status"].toString();
+            if(status=="completed")return;
+            check(status=="running",encode(response).toStdString());
+            std::this_thread::sleep_for(std::chrono::milliseconds(5));
+        }
+        throw std::runtime_error("Sample index operation timed out");
+    };
+    good(e.call("scan_sample_library",object({{"library_id",lib}})));awaitIndex();
+    auto page=e.call("search_samples",object({{"library_id",lib},{"limit",1}}));good(page);
+    check(page["data"]["items"].size()==1 && int(page["data"]["next_offset"])==1,"Sample pagination reports a continuation");
+    page=e.call("search_samples",object({{"library_id",lib},{"category","kick"}}));good(page);
+    check(page["data"]["items"].size()==1 && bool(page["data"]["items"][0]["category_estimated"]),"Nested WAV is indexed with estimated category");
+    const auto sample=page["data"]["items"][0]["sample_id"];
+    good(e.call("analyze_sample",object({{"library_id",lib},{"sample_id",sample}})));awaitIndex();
+    const auto info=e.call("get_sample_info",object({{"library_id",lib},{"sample_id",sample}}));good(info);
+    check(int(info["data"]["sample_rate"])==48000 && std::abs(double(info["data"]["rms"])-.125)<.001,
+        "Indexed audio measurements reflect decoded PCM");
+
+    check(e.engine->prepare(48000),"Prepare native sampler and SoundFont preview");
+    const auto track=e.create("Native sampler QA");
+    good(e.call("assign_sampler_instrument",object({{"track_id",track}})));
+    good(e.call("set_sampler_settings",object({{"track_id",track},{"drumkit",true},{"voices",8}})));
+    good(e.terminal(e.call("load_sampler_samples",object({{"track_id",track},{"paths",sources},{"first_note",36},{"one_shot",true}}))));
+    const auto zones=e.call("list_sampler_zones",object({{"track_id",track}}));good(zones);
+    check(zones["data"]["items"].size()==2 && int(zones["data"]["items"][1]["key_low"])==37,"Atomic native drum-mapping import");
+    for(const auto& zone:*zones["data"]["items"].getArray())
+        good(e.call("update_sampler_zone",object({{"track_id",track},{"zone_id",zone["zone_id"]},{"choke_group",1}})));
+    const auto projectFile=e.root/("Sampler-"+juce::Uuid().toString().toStdString()+".opendaw");
+    good(e.terminal(e.call("save_project_copy",object({{"path",pathText(projectFile)}}))));
+    model::ProjectState restored;
+    check(e.commands.snapshot().dirty && e.commands.snapshot().filePath.empty()
+        && control::readProjectFile(projectFile,restored).ok() && restored.tracks[0].instrument.sampler.zones[1].chokeGroup==1,
+        "Project copy retains the undisturbed working document and persists choke group");
+    const auto clip=e.call("create_midi_clip",object({{"track_id",track},{"name","Drums"},{"bar",1},{"length_ticks",960}}));good(clip);
+    good(e.call("add_midi_note",object({{"clip_id",clip["data"]["id"]},{"pitch",36},{"start_tick",0},{"length_ticks",1},{"velocity",127}})));
+    check(e.engine->waitForGraph(e.commands.snapshot().revision),"Sampler graph prepared");
+    std::array<float,256> left{},right{};
+    good(e.call("play"));
+    for(int i=0;i<8;++i)e.engine->render(left.data(),right.data(),256);
+    check(std::any_of(left.begin(),left.end(),[](float x){return std::abs(x)>.01;}),"Native one-shot remains audible after MIDI note-off");
+    good(e.call("stop"));e.engine->render(left.data(),right.data(),256);
+
+    auto editorStatus=[&]{auto result=e.call("get_soundfont_editor");good(result);return result["data"];};
+    auto awaitEditor=[&]
+    {
+        for(int i=0;i<500;++i)
+        {
+            const auto status=editorStatus();
+            if(!bool(status["busy"]))
+            {
+                check(status["job_state"]==Json("completed"),encode(status).toStdString());return status;
+            }
+            std::this_thread::sleep_for(std::chrono::milliseconds(5));
+        }
+        throw std::runtime_error("SoundFont editor operation timed out");
+    };
+    good(e.call("soundfont_import_samples",object({{"paths",sources},{"first_note",42},
+        {"expected_editor_revision",editorStatus()["editor_revision"]}})));
+    const auto sf=awaitEditor();
+    check(int(sf["samples"])==2 && int(sf["instruments"])==1 && int(sf["presets"])==1,"Shared editor imported a drumkit atomically");
+    const auto presets=e.call("get_soundfont_editor",object({{"section","presets"}}));good(presets);
+    const auto preset=presets["data"]["items"][0]["id"];
+    good(e.call("soundfont_editor_preview",object({{"action","prepare"},{"preset_id",preset},{"expected_editor_revision",sf["editor_revision"]}})));
+    awaitEditor();e.engine->render(left.data(),right.data(),256);
+    good(e.call("soundfont_editor_preview",object({{"action","note_on"},{"note",42},{"velocity",120},{"expected_editor_revision",sf["editor_revision"]}})));
+    for(int i=0;i<3;++i)e.engine->render(left.data(),right.data(),256);
+    check(std::any_of(left.begin(),left.end(),[](float x){return std::abs(x)>.001;}),"SoundFont preview emits audio through the existing engine");
+    good(e.call("soundfont_editor_preview",object({{"action","stop"},{"expected_editor_revision",sf["editor_revision"]}})));
+    const auto font=e.root/("Drums-"+juce::Uuid().toString().toStdString()+".sf2");
+    good(e.call("soundfont_file",object({{"action","export"},{"path",pathText(font)},{"expected_editor_revision",sf["editor_revision"]}})));
+    awaitEditor();
+    const auto inspected=instruments::inspectSf2(font);
+    check(inspected.status.ok() && inspected.presets.size()==1 && inspected.samples.size()==3,"Real SF2 round trip with mono and linked stereo samples");
 }
 void importSong(Environment& e)
 {
@@ -362,12 +525,28 @@ void clusterModel()
     cluster::Plugin p;p.id="fixture";p.platform=n.os;p.architecture=n.architecture;p.format="VST3";p.loadable=true;check(cluster::pluginMatches(p,n),"Matching plugin fixture");p.platform="other OS";check(!cluster::pluginMatches(p,n),"Cross-platform binaries not interchangeable");check(!cluster::Configuration{}.enabled,"Cluster remains disabled");
 }
 }
+#if JUCE_WINDOWS
+#include "LocalSampleQaCases.h"
+#include "McpVst3StressHost.h"
+#endif
 int main(int argc,char** argv)
 {
     try
     {
-        check(argc==3,"Mode and test directory");const std::string mode=argv[1];if(mode.starts_with("h3_"))hotfix3Case(mode,std::filesystem::absolute(std::filesystem::u8path(argv[2])));else if(mode.starts_with("h2_"))hotfix2Case(mode,std::filesystem::absolute(std::filesystem::u8path(argv[2])));else if(mode.starts_with("c310_")){Environment e(std::filesystem::absolute(std::filesystem::u8path(argv[2])));c310Case(e,mode);}else if(mode=="worker_stop")hotfix1WorkerStop(std::filesystem::absolute(argv[2]));else if(mode=="session_permissions")hotfix1McpPermissions();else if(mode=="schema")schema();else if(mode=="cluster")clusterModel();else
-        {Environment e(std::filesystem::absolute(std::filesystem::u8path(argv[2])));if(mode.starts_with("automation_") && mode!="automation_curves")automationEditing(e,mode);else if(mode=="style_tools"||mode=="style_paths"||mode=="lightguide_retired"||mode=="style_schema")styleTools(e,mode);else if(mode=="arranger")arranger(e);else if(mode=="keyboard")keyboard(e);else if(mode=="export_metadata")exportMetadata(e);else if(mode=="loop_export")loopExport(e);else if(mode=="tracks")tracks(e);else if(mode=="midi")editMidi(e);else if(mode=="markers")markers(e);else if(mode=="permissions")permissions(e);else if(mode=="automation_curves")automationCurves(e);else if(mode=="conflicts")conflicts(e);else if(mode=="idempotency")idempotency(e);else if(mode=="queue")queue(e);else if(mode=="files")files(e);else if(mode=="german_utf8")germanUtf8(e);else if(mode=="soundfont")soundfont(e);else if(mode=="transport")transport(e);else if(mode=="ipc")ipc(e);else if(mode=="realtime")realtime(e);else if(mode=="midi_import")importSong(e);else if(mode=="cancel_jobs")cancelJobs(e);else if(mode=="lifecycle")lifecycle(e);else throw std::runtime_error("Unknown mode");}
+        check(argc==3,"Mode and test directory");const std::string mode=argv[1];
+#if JUCE_WINDOWS
+        if(mode=="mcp_vst3_stress"){mcpVst3StressHost(std::filesystem::absolute(std::filesystem::u8path(argv[2])));return 0;}
+        if(mode=="local_qa_native" || mode=="local_qa_soundfont")
+        {
+            juce::ScopedJuceInitialiser_GUI gui;
+            const auto root=std::filesystem::absolute(std::filesystem::u8path(argv[2]));
+            Environment e(root,root/"profile"/"cluster-node-id");
+            localSampleQaCase(e,mode=="local_qa_soundfont");
+            std::cout<<"PASS bridge."<<mode<<'\n';return 0;
+        }
+#endif
+        if(mode.starts_with("h3_"))hotfix3Case(mode,std::filesystem::absolute(std::filesystem::u8path(argv[2])));else if(mode.starts_with("h2_"))hotfix2Case(mode,std::filesystem::absolute(std::filesystem::u8path(argv[2])));else if(mode.starts_with("c310_")){Environment e(std::filesystem::absolute(std::filesystem::u8path(argv[2])));c310Case(e,mode);}else if(mode=="worker_stop")hotfix1WorkerStop(std::filesystem::absolute(argv[2]));else if(mode=="session_permissions")hotfix1McpPermissions();else if(mode=="schema")schema();else if(mode=="cluster")clusterModel();else
+        {Environment e(std::filesystem::absolute(std::filesystem::u8path(argv[2])));if(mode.starts_with("automation_") && mode!="automation_curves")automationEditing(e,mode);else if(mode=="style_tools"||mode=="style_paths"||mode=="lightguide_retired"||mode=="style_schema")styleTools(e,mode);else if(mode=="arranger")arranger(e);else if(mode=="keyboard")keyboard(e);else if(mode=="export_metadata")exportMetadata(e);else if(mode=="loop_export")loopExport(e);else if(mode=="tracks")tracks(e);else if(mode=="midi")editMidi(e);else if(mode=="markers")markers(e);else if(mode=="permissions")permissions(e);else if(mode=="project_switch")projectSwitch(e);else if(mode=="sample_workflow")sampleWorkflow(e);else if(mode=="automation_curves")automationCurves(e);else if(mode=="conflicts")conflicts(e);else if(mode=="idempotency")idempotency(e);else if(mode=="queue")queue(e);else if(mode=="files")files(e);else if(mode=="german_utf8")germanUtf8(e);else if(mode=="soundfont")soundfont(e);else if(mode=="transport")transport(e);else if(mode=="ipc")ipc(e);else if(mode=="realtime")realtime(e);else if(mode=="midi_import")importSong(e);else if(mode=="cancel_jobs")cancelJobs(e);else if(mode=="lifecycle")lifecycle(e);else throw std::runtime_error("Unknown mode");}
         std::cout<<"PASS bridge."<<mode<<'\n';return 0;
     }catch(const std::exception& e){fontRealtime=false;std::cerr<<"FAIL bridge: "<<e.what()<<'\n';return 1;}
 }

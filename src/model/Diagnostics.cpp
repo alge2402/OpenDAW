@@ -341,6 +341,8 @@ void emit(Level level,std::string_view component,std::string_view code,std::stri
                 <<",\"helper_phase\":"<<quote(report->phase)<<",\"helper_last_successful_phase\":"<<quote(report->lastSuccessfulPhase)
                 <<",\"helper_process_id\":"<<report->processId<<",\"exit_code\":"<<report->exitCode
                 <<",\"elapsed_ms\":"<<report->durationMs<<",\"cpu_100ns\":"<<report->cpu100ns<<",\"peak_memory_bytes\":"<<report->peakMemoryBytes
+                <<",\"execution_mode\":"<<quote(report->executionMode)<<",\"timeout_kind\":"<<quote(report->timeoutKind)
+                <<",\"time_limit_ms\":"<<report->timeLimitMs<<",\"cleanup_status\":"<<quote(report->cleanupStatus)
                 <<",\"proven_cause\":"<<quote(report->proven)<<",\"suspected_cause\":"<<quote(report->suspected)
                 <<",\"dump_status\":"<<quote(report->dumpStatus)<<",\"thread_ids\":[";
             for(std::size_t i=0;i<report->threadIds.size() && i<128;++i){if(i)out<<',';out<<report->threadIds[i];}out<<"]}";

@@ -62,7 +62,7 @@ McpServerSettings::McpServerSettings(ManagedMcp& service, Run run)
     for (auto [component, id] : std::initializer_list<std::pair<juce::Component*, const char*>>{
         {&power_, "managed-mcp-power"}, {&port_, "managed-mcp-port"}, {&auth_, "managed-mcp-auth"}, {&writable_, "managed-mcp-writable"},
         {&autoStart_, "managed-mcp-autostart"}, {&generate_, "managed-mcp-generate"}, {&token_, "managed-mcp-token"},
-        {&copy_, "managed-mcp-copy"}, {&apply_, "managed-mcp-apply"}})
+        {&copy_, "managed-mcp-copy"}, {&apply_, "managed-mcp-apply"}, {&feedback_, "managed-mcp-feedback"}})
         component->setComponentID(id);
     clientVersion_.addItem("OpenCode 2.x", 1);
     clientVersion_.addItem("OpenCode 1.x", 2);

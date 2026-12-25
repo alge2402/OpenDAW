@@ -13,7 +13,7 @@ namespace opendaw::model
 class DirectoryAccess final
 {
 public:
-    explicit DirectoryAccess(const std::vector<std::filesystem::path>&);
+    explicit DirectoryAccess(const std::vector<std::filesystem::path>&,bool readOnly=false);
     ~DirectoryAccess();
     DirectoryAccess(const DirectoryAccess&)=delete;
     DirectoryAccess& operator=(const DirectoryAccess&)=delete;
@@ -43,6 +43,7 @@ private:
     std::vector<std::filesystem::path> roots_;
     std::vector<std::filesystem::path> verifiedReads_;
     std::atomic<bool> active_{true};
+    bool readOnly_{};
     mutable std::mutex mutex_;
     bool validate(const std::filesystem::path&,bool directory) const;
     bool allowsRead(const std::filesystem::path&) const;

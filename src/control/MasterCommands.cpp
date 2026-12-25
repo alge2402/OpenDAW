@@ -15,7 +15,9 @@ Result applyMasterCommand(model::ProjectState& project, const Command& command)
         {
             auto track = std::find_if(project.tracks.begin(),project.tracks.end(),[&](const auto& t){return t.id == value.trackId;});
             if (track == project.tracks.end()) return {Error::trackNotFound};
-            if(track->kind==model::TrackKind::clusterHost && value.parameter==model::MixerParameter::solo)return {Error::invalidMixerParameter};
+            // Shadow tracks can be edited in the authenticated view of their owner.
+            // Solo on the host strip itself belongs to this mix.
+            if(track->clusterHostId && value.parameter==model::MixerParameter::solo)return {Error::invalidMixerParameter};
             auto& mixer = track->mixer;
             switch (value.parameter)
             {

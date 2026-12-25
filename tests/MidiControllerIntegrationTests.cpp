@@ -1,5 +1,6 @@
 #include "PluginTestFixtures.h"
 #include "MidiControllerIntegrationTests.h"
+#include "WaveFixtures.h"
 #include <opendaw/ui/MidiSettings.h>
 #include <opendaw/ui/MainComponent.h>
 #include <opendaw/ui/Localization.h>
@@ -31,7 +32,7 @@ struct Fixture
         check(audio->prepare(48000),"prepare");ready();router.setTrack(track);commands.setControllerChannel(track);
         router.controllers().configure("KOMPLETE KONTROL - 1","qa-synthetic-main-midi11",true,false);check(router.controllers().reset().ok(),"isolated empty defaults");router.controllers().poll(0);
     }
-    void ready(){until([&]{const auto b=audio->buildStatus();return !b->building && b->revision==commands.snapshot().revision;});check(audio->buildStatus()->error.empty(),"graph build");audio->render(l.data(),r.data(),0);}
+    void ready(){until([&]{const auto b=audio->buildStatus();return !b->building && !b->pluginsPending && b->revision==commands.snapshot().revision;});check(audio->buildStatus()->error.empty(),"graph build");audio->render(l.data(),r.data(),0);}
     void render(int blocks=1){while(blocks--)audio->render(l.data(),r.data(),256);}
     void cc(int number,int value,int channel=1){router.handleIncomingMidiMessage(nullptr,juce::MidiMessage::controllerEvent(channel,number,value));router.controllers().poll(clock=juce::Time::getMillisecondCounterHiRes()*.001);render();}
     void bind(int cc,ControlKind kind,bool consume=false,MidiControlMode mode=MidiControlMode::absolute)
@@ -98,8 +99,145 @@ void vst(const juce::String& module,const juce::String& effectModule,const std::
     check(!f.commands.controlGesturePending() && f.commands.execute(SetTempo{125}).ok(),"parameter limit cannot strand the command API");f.ready();
     std::ofstream report(directory/"vst3-results.txt");report<<"qa_low_energy="<<low<<" qa_high_energy="<<high<<" ratio="<<high/low<<" effect_low_energy="<<effectLow<<" effect_bypassed_energy="<<effectBypassed<<" stable_parameter_id="<<gain.id<<" bypass_edges=verified undo_redo=verified\n";
 }
+
+void dspWorkersVst3(const juce::String& module, const std::filesystem::path& directory, bool effects, bool isolated)
+{
+    using TestSources = engine::AudioEngine::DspTestSources;
+    std::filesystem::create_directories(directory);
+    const auto wave = directory / "dsp-worker-input.wav";
+    if (effects)
+        fixtures::wave(wave, 48000, 2, std::vector<float>(48000, .0625f));
+    const auto run = [&](unsigned workers)
+    {
+        const auto root = directory / std::to_string(workers);
+        std::filesystem::create_directories(root);
+        auto audio = std::make_unique<engine::AudioEngine>();
+        check(audio->configureDspTestWorkers(workers, effects ? TestSources::vst3Effects : TestSources::vst3Instruments),
+              "Configure VST3 worker test");
+        check(audio->prepare(48000), "Prepare VST3 worker test");
+        CommandService commands(*audio, root / "presets");
+        auto host = std::make_shared<plugins::Vst3Host>(root / "host",
+            std::filesystem::u8path(fixtures::scannerExecutable().getFullPathName().toStdString()));
+        host->connect(&commands);
+        commands.setPluginController(host.get());
+        audio->setPluginFactory(host);
+        struct Cleanup
+        {
+            CommandService& commands;
+            engine::AudioEngine& audio;
+            plugins::Vst3Host& host;
+            ~Cleanup()
+            {
+                commands.setPluginController(nullptr);
+                host.connect(nullptr);
+                audio.shutdown();
+                audio.setPluginFactory({});
+                host.drainDisposals();
+            }
+        } cleanup{commands, *audio, *host};
+        const auto binary = juce::File(module.unquoted());
+        if (isolated)
+            host->isolatedModules({binary.getFileName().toStdString()});
+        check(commands.execute(PluginAction{PluginActionKind::scan, 0, {module.unquoted().toStdString()}}).ok(),
+              "Scan private QA VST3 module");
+        until([&] { return host->scanProgress().state == PluginOperationState::completed; });
+        PluginDescription description;
+        for (const auto& entry : host->catalog())
+            if (entry.processValidated && entry.description.instrument != effects)
+                description = entry.description;
+        check(!description.key.empty(), "Validated VST3 fixture");
+        const auto send = [&](const Command& command)
+        {
+            const auto response = commands.execute(command);
+            check(response.ok(), "VST3 worker project command");
+            return response.id;
+        };
+        std::array<ObjectId, 2> slots{};
+        for (unsigned index = 0; index < slots.size(); ++index)
+        {
+            const auto track = send(AddTrack{effects ? TrackKind::audio : TrackKind::midi, "DSP worker fixture"});
+            if (effects)
+                send(AttachAudioClip{track, {0, "Test source", {1, 1, 0}, 0, 48000, 2, 24000, fixtures::utf8(wave)}});
+            else
+            {
+                const auto clip = send(AddMidiClip{track, {1, 1, 0}, 960});
+                send(CreateNotes{clip, {{60 + int(index) * 7, 0, 576, 100, 1}}});
+            }
+            slots[index] = send(PluginTransaction{{LoadPlugin{track, 0, !effects, description}}});
+            check(slots[index] != 0, "VST3 fixture instance created");
+        }
+        const auto ready = [&]
+        {
+            until([&]
+            {
+                const auto status = audio->buildStatus();
+                return !status->building && !status->pluginsPending && status->revision == commands.snapshot().revision;
+            });
+            check(audio->buildStatus()->error.empty() && audio->buildStatus()->readiness.ready(), "VST3 render graph ready");
+            audio->render(nullptr, nullptr, 0);
+        };
+        ready();
+        const auto status = host->statuses();
+        for (const auto id : slots)
+            check(std::any_of(status.begin(), status.end(), [&](const auto& info)
+                { return info.slot == id && info.loaded && (info.mode == "local_isolated") == isolated; }),
+                "Expected VST3 backend mode");
+        send(Play{});
+        std::array<float, 480> left{}, right{};
+        std::vector<float> pcm;
+        pcm.reserve(60 * left.size());
+        for (unsigned block = 0; block < 60; ++block)
+        {
+            audio->render(left.data(), right.data(), int(left.size()));
+            pcm.insert(pcm.end(), left.begin(), left.end());
+            if (isolated)
+                juce::MessageManager::getInstance()->runDispatchLoopUntil(10);
+        }
+        const auto stats = audio->dspTestStats();
+        check((!workers || stats.quanta) && !stats.misses && !stats.blockedFrames, "VST3 worker dispatch completed");
+        send(Stop{});
+        audio->render(left.data(), right.data(), int(left.size()));
+        for (const auto id : slots)
+            send(PluginTransaction{{RemovePlugin{id}}});
+        ready();
+        check(commands.pluginSlots().items.empty(), "Unload processed VST3 instances");
+        return pcm;
+    };
+    const auto serial = run(0);
+    const auto parallel = run(2);
+    double energySerial = 0, energyParallel = 0;
+    for (std::size_t n = 0; n < serial.size(); ++n)
+    {
+        check(std::isfinite(serial[n]) && std::isfinite(parallel[n]), "Finite VST3 output");
+        energySerial += serial[n] * serial[n];
+        energyParallel += parallel[n] * parallel[n];
+    }
+    check(energySerial > .01 && energyParallel > .01, "Two actual VST3 fixtures produced audio");
+    if (isolated)
+        check(energyParallel / energySerial > .9 && energyParallel / energySerial < 1.1,
+              "Isolated VST3 energy agrees across helper timing");
+    else
+        check(serial == parallel, "Deterministic native VST3 matches sample by sample");
+    std::ofstream report(directory / "dsp-worker-vst3.txt");
+    report << "serial_energy=" << energySerial << " parallel_energy=" << energyParallel
+           << " pcm_equal=" << (serial == parallel) << " isolated=" << isolated << '\n';
+}
 }
 bool runMidiControllerIntegrationTests(const juce::StringArray& args)
 {
-    try{check(args.size()==5,"mode, QA module, directory, QA effect");const auto directory=std::filesystem::u8path(args[3].unquoted().toStdString());if(args[1]=="router")routerTest(directory);else if(args[1]=="gui")gui(directory);else if(args[1]=="vst3")vst(args[2],args[4],directory);else throw std::runtime_error("unknown mode");std::cout<<"PASS MIDI Learn integration (synthetic CC, no physical hardware claim)\n";return true;}catch(const std::exception& e){std::cerr<<"FAIL MIDI Learn: "<<e.what()<<'\n';return false;}
+    try
+    {
+        check(args.size()==5,"mode, QA module, directory, QA effect");
+        const auto directory=std::filesystem::u8path(args[3].unquoted().toStdString());
+        if(args[1]=="router")routerTest(directory);
+        else if(args[1]=="gui")gui(directory);
+        else if(args[1]=="vst3")vst(args[2],args[4],directory);
+        else if(args[1]=="dsp_vst3_instrument")dspWorkersVst3(args[2],directory,false,false);
+        else if(args[1]=="dsp_vst3_effect")dspWorkersVst3(args[4],directory,true,false);
+        else if(args[1]=="dsp_vst3_isolated")dspWorkersVst3(args[2],directory,false,true);
+        else throw std::runtime_error("unknown mode");
+        std::cout<<"PASS "<<args[1].toStdString()<<'\n';
+        return true;
+    }
+    catch(const std::exception& e){std::cerr<<"FAIL: "<<e.what()<<'\n';return false;}
 }

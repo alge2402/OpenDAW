@@ -59,7 +59,8 @@ public:
   file_=CreateFileW(path.c_str(),GENERIC_READ,FILE_SHARE_READ|FILE_SHARE_WRITE|FILE_SHARE_DELETE,nullptr,OPEN_EXISTING,FILE_FLAG_OVERLAPPED,nullptr);
   if(file_==INVALID_HANDLE_VALUE)return;LARGE_INTEGER size{};if(GetFileType(file_)!=FILE_TYPE_DISK || !GetFileSizeEx(file_,&size) || size.QuadPart<0)return;size_=static_cast<std::uint64_t>(size.QuadPart);event_=CreateEventW(nullptr,TRUE,FALSE,nullptr);good_=event_!=nullptr;
 #else
-  file_=::open(path.c_str(),O_RDONLY|O_NONBLOCK);if(file_<0)return;struct stat s{};if(::fstat(file_,&s) || !S_ISREG(s.st_mode) || s.st_size<0)return;size_=s.st_size;good_=true;
+  file_=pin_ ? ::fcntl(*static_cast<const int*>(pin_.get()),F_DUPFD_CLOEXEC,0) : ::open(path.c_str(),O_RDONLY|O_NONBLOCK);
+  if(file_<0)return;struct stat s{};if(::fstat(file_,&s) || !S_ISREG(s.st_mode) || s.st_size<0)return;size_=s.st_size;good_=true;
 #endif
   if(size_>maxAudioBytes)good_=false;
  }

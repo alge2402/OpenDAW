@@ -115,11 +115,30 @@ void testUi(const std::filesystem::path& directory)
     router.handleIncomingMidiMessage(nullptr,juce::MidiMessage::noteOn(2,60,static_cast<juce::uint8>(100)));
     audio->render(l.data(),r.data(),256);const auto n=audio->drainMidi(records);bool sixty=false;for(std::size_t i=0;i<n;++i)sixty|=records[i].on && records[i].pitch==60 && records[i].channel==2;check(sixty,"Actual hardware callback entry routes raw MIDI 60");
     router.handleIncomingMidiMessage(nullptr,juce::MidiMessage::noteOff(2,60));audio->render(l.data(),r.data(),256);
+    check(commands.execute(Play{}).ok(),"Start for MIDI transport stop");
+    audio->render(l.data(),r.data(),256);check(audio->telemetry().peakLeft>.01f,"MIDI transport fixture audible");
+    router.handleIncomingMidiMessage(nullptr,juce::MidiMessage::midiStop());
+    juce::MessageManager::getInstance()->runDispatchLoopUntil(80);
+    audio->render(l.data(),r.data(),256);
+    check(!audio->isPlaying() && audio->telemetry().peakLeft==0,"MIDI realtime Stop uses the normal PCM stop");
+    check(commands.execute(Play{}).ok(),"Restart for MMC Stop");
+    audio->render(l.data(),r.data(),256);
+    router.handleIncomingMidiMessage(nullptr,juce::MidiMessage::midiMachineControlCommand(juce::MidiMessage::mmc_stop));
+    juce::MessageManager::getInstance()->runDispatchLoopUntil(80);
+    audio->render(l.data(),r.data(),256);
+    check(!audio->isPlaying() && audio->telemetry().peakLeft==0,"MIDI Machine Control Stop uses the same path");
     panel.setSize(780,430);auto screenshot=panel.createComponentSnapshot(panel.getLocalBounds());juce::PNGImageFormat png;const auto screenshotPath=(directory/"midi-options.png").u8string();juce::FileOutputStream out(juce::File(juce::String::fromUTF8(reinterpret_cast<const char*>(screenshotPath.c_str()))));check(png.writeImageToStream(screenshot,out),"Save MIDI options snapshot");
     {
         // Exercise the actual Options > MIDI entry and its window lifecycle.
         ui::MainComponent main(commands,directory/"midi.preference");const auto options=main.getMenuForIndex(8,"Optionen");int action{};
         for(juce::PopupMenu::MenuItemIterator item(options,true);item.next();)if(item.getItem().text=="MIDI...")action=item.getItem().itemID;
+        check(commands.execute(Seek{0}).ok(),"Prepare keyboard transport check");
+        const juce::KeyPress space(juce::KeyPress::spaceKey);
+        check(main.keyPressed(space),"Space starts the main transport");
+        audio->render(l.data(),r.data(),256);check(audio->telemetry().peakLeft>.01f,"Keyboard transport starts real audio");
+        check(main.keyPressed(space),"Space stops the main transport");
+        audio->render(l.data(),r.data(),256);
+        check(!audio->isPlaying() && audio->telemetry().peakLeft==0,"Keyboard Stop silences PCM");
         check(action!=0,"Production Options MIDI entry");main.menuItemSelected(action,8);juce::DocumentWindow* midiWindow=nullptr;
         auto& desktop=juce::Desktop::getInstance();for(int i=0;i<desktop.getNumComponents();++i)if(auto* window=dynamic_cast<juce::DocumentWindow*>(desktop.getComponent(i));window && window->getName()=="OpenDAW - MIDI")midiWindow=window;
         check(midiWindow && midiWindow->isVisible() && !midiWindow->isCurrentlyModal(),"Production MIDI utility stays nonmodal beside native editors");
@@ -214,8 +233,122 @@ struct HostFixture
 #include "Phase5aVst3Case.h"
 #include "DynamicVst3Case.h"
 #endif
+void transportStopVst3(HostFixture& f,const juce::StringArray& args,const std::filesystem::path& directory)
+{
+    const bool isolated=args[1].endsWith("isolated");
+    const auto module=juce::File(args[2].unquoted());
+    if(isolated)f.host->isolatedModules({module.getFileName().toStdString()});
+    f.command(PluginAction{PluginActionKind::rescan,0,{module.getFullPathName().toStdString()}});
+    const auto deadline=std::chrono::steady_clock::now()+std::chrono::seconds(25);
+    do{juce::MessageManager::getInstance()->runDispatchLoopUntil(2);}
+    while((f.host->scanProgress().state==PluginOperationState::running || f.host->scanProgress().state==PluginOperationState::cancelling)
+          && std::chrono::steady_clock::now()<deadline);
+    std::ofstream report(directory/"stop-pcm.txt");
+    report<<"requested_mode="<<(isolated?"local_isolated":"native")<<std::endl;
+    model::PluginDescription description;
+    for(const auto& entry:f.host->catalog())
+        if(entry.processValidated && entry.description.instrument)
+        {description=entry.description;break;}
+    if(description.key.empty())report<<"blocked=scanner returned no validated instrument"<<std::endl;
+    check(!description.key.empty(),"Scanner returned no validated instrument");
+    const bool qa=description.vendor=="OpenDAW QA";
+    report<<"instrument="<<description.name<<std::endl;
+    const auto track=f.command(AddTrack{TrackKind::midi,"Transport stop VST3"});
+    const auto clip=f.command(AddMidiClip{track,{1,1,0},3840});
+    f.command(CreateNotes{clip,{{60,0,3200,106,1},{60,12,3000,95,1},{64,20,2800,106,1},{67,24,2800,106,2}}});
+    const auto slot=f.command(PluginTransaction{{LoadPlugin{track,0,true,description}}});
+    f.ready();
+    auto status=[&]
+    {
+        for(const auto& item:f.host->statuses())if(item.slot==slot)return item;
+        return PluginStatus{};
+    };
+    const auto initial=status();
+    report<<"mode="<<initial.mode<<" loaded="<<initial.loaded<<" latency="<<initial.latency<<" message="<<initial.message<<std::endl;
+    check(initial.loaded && initial.mode==(isolated?"local_isolated":"native"),"Selected VST3 mode loaded");
+    auto takeState=[&]
+    {
+        f.command(PluginAction{PluginActionKind::capture,slot});
+        std::vector<std::uint8_t> bytes;
+        std::size_t offset=0;
+        for(;;)
+        {
+            const auto part=f.commands.pluginState(slot,offset);
+            check(part.result.ok(),"Capture VST3 state for comparison");
+            bytes.insert(bytes.end(),part.items.begin(),part.items.end());
+            if(!part.nextOffset)return bytes;
+            offset=*part.nextOffset;
+        }
+    };
+    const auto stateBefore=qa?takeState():std::vector<std::uint8_t>{};
+    if(qa){check(!stateBefore.empty(),"Captured nonempty QA VST3 state");f.ready();}
+    struct Pcm {float peak{};double energy{};unsigned nz{},last{};double maxStep{};};
+    std::array<float,256> left{},right{};
+    float previous{};
+    auto measure=[&](const char* phase,int blocks)
+    {
+        Pcm pcm;auto next=std::chrono::steady_clock::now();
+        for(int block=0;block<blocks;++block)
+        {
+            f.audio->render(left.data(),right.data(),int(left.size()));
+            for(unsigned n=0;n<left.size();++n)
+            {
+                const auto l=left[n],r=right[n];
+                check(std::isfinite(l) && std::isfinite(r),"Finite PCM from VST3");
+                pcm.peak=std::max({pcm.peak,std::abs(l),std::abs(r)});
+                pcm.energy+=double(l)*l+double(r)*r;
+                pcm.nz+=unsigned(l!=0)+unsigned(r!=0);
+                if(l!=0 || r!=0)pcm.last=block*unsigned(left.size())+n+1;
+                pcm.maxStep=std::max(pcm.maxStep,std::abs(double(l)-previous));previous=l;
+            }
+            if(isolated){next+=std::chrono::microseconds(5333);std::this_thread::sleep_until(next);}
+        }
+        report<<phase<<" peak="<<pcm.peak<<" rms="<<std::sqrt(pcm.energy/(2*blocks*left.size()))
+              <<" nonzero="<<pcm.nz<<" last_ms="<<pcm.last/48.0<<" max_step="<<pcm.maxStep
+              <<" active="<<f.audio->telemetry().activeVoices<<" stopped_notes="<<f.audio->stoppedNotes()
+              <<" dropped_midi_or_blocks="<<status().droppedMidi<<std::endl;
+        return pcm;
+    };
+    check(f.audio->sendLiveMidi(track,0xb0,64,127,1),"Sustain input queued");
+    f.command(Play{});
+    const auto before=measure("playing_chord",48);
+    if(before.peak<=1e-5)report<<"blocked=instrument or default preset has no audible PCM"<<std::endl;
+    check(before.peak>1e-5,"Instrument or default preset has no audible PCM");
+    f.command(Stop{});
+    const auto stopped=measure("stopped",32);
+    check(stopped.last<=4800 && f.audio->telemetry().activeVoices==0,"Stop silences PCM within 100 ms and clears held notes");
+    f.command(Stop{});f.command(Stop{});
+    check(measure("repeated_stop",20).nz==0,"Repeated stop leaves silence");
+    if(qa)
+    {
+        check(takeState()==stateBefore,"QA component/controller state unchanged by Stop");
+        report<<"plugin_state_equal=true bytes="<<stateBefore.size()<<std::endl;
+        f.ready();
+    }
+    check(f.audio->sendLiveMidi(track,0x90,72,100,1),"New live key after stop queued");
+    check(measure("live_after_stop",36).peak>1e-5,"Live playing remains audible");
+    f.command(Stop{});
+    check(measure("live_stopped",32).last<=4800,"Stop also releases a live note");
+    f.command(Seek{0});f.command(Play{});
+    check(measure("replay",36).peak>1e-5,"Playback restarts successfully");
+    f.command(Stop{});f.command(Seek{3800});f.command(Play{});
+    check(measure("rapid_stop_play_empty",36).nz==0,"Rapid replay at an empty position has no stale PCM");
+    if(!qa)return;
+    f.command(SetLoopRegion{0,480});f.command(SetAutoStopAtOut{true});f.ready();
+    f.command(Stop{});f.command(Seek{0});f.command(Play{});
+    check(measure("before_out_marker",32).peak>1e-5,"OUT-marker playback is audible");
+    measure("out_marker_transition",22);
+    check(!f.audio->isPlaying() && f.audio->lastStopReason()==engine::TransportStopReason::outMarker
+          && measure("after_out_marker",20).nz==0,"OUT marker uses the same PCM stop");
+    f.command(SetAutoStopAtOut{false});f.command(Seek{0});f.command(Play{});
+    check(measure("before_project_switch",36).peak>1e-5,"Project still audible before switch");
+    f.command(NewProject{});f.ready();
+    check(measure("after_project_switch",32).last<=4800,"Project switch drops prior instrument audio");
+}
 void vst(const juce::StringArray& args,const std::filesystem::path& directory)
 {
+    if(args[1]=="stop_native" || args[1]=="stop_isolated")
+    {HostFixture fixture(directory);transportStopVst3(fixture,args,directory);return;}
     const bool recording=args[1]=="recording";const bool arranger=args[1]=="arranger";const bool keyboard=args[1]=="keyboard";const bool traceCase=args[1].startsWith("arranger_trace_");const bool audition=args[1]=="audition";const bool dynamic=args[1]=="dynamic_parts";const bool qa=args[1]=="qa" || recording || keyboard || arranger || traceCase || audition || dynamic;juce::VST3PluginFormat format;juce::OwnedArray<juce::PluginDescription> descriptions;format.findAllTypesForFile(descriptions,args[2].unquoted());
     juce::PluginDescription* selected=nullptr;for(auto* description:descriptions)if(description->isInstrument && (qa || description->name=="FM8")){selected=description;break;}
     check(selected!=nullptr,"Requested VST3 instrument found");auto description=plugins::description(*selected);

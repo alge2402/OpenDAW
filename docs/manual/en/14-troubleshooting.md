@@ -11,7 +11,7 @@
 | Different octave number in the plugin | Compare the MIDI note number. For sounding differences, check track and instrument transposition. For keyswitches, check channel, timing, and the instrument mapping. |
 | Empty recording | Check arm, input source, channel, meter, and transport. **Stop** finalizes the take. For audio, check free disk space and the media path. |
 | Clicks or interrupted audio | Check sample rate, buffer, device changes, and dropouts in **System Diagnostics…**. Try a larger buffer. A Bluetooth hands-free profile can change the active device and sound quality. |
-| Project or plugin sounds different after reopening | Check file references, the available VST3 version, and SoundFont bank/program. Open a copy in OpenDAW 1.0.0. Earlier builds may reject newer project formats. |
+| Project or plugin sounds different after reopening | Check file references, the available VST3 version, and SoundFont bank/program. Open a copy in OpenDAW 1.0.1. Earlier builds may reject newer project formats. |
 | Export incomplete or silent | Check IN/OUT versus **Entire song**, tail, channels, mute/solo, selected stems, destination, and free space. For cluster tracks, check for a current render. If MP3 encoding is unavailable, choose WAV or FLAC. |
 
 [Audio recording](09-audio-recording.md) · [MIDI and piano roll](06-midi-and-piano-roll.md) · [Instruments and plugins](07-instruments-and-plugins.md) · [Audio export](10-audio-export.md)

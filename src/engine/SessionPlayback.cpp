@@ -183,9 +183,9 @@ void AudioEngine::renderSession(std::size_t& events,std::size_t& bytes) noexcept
         for(unsigned turn=0;turn<2;++turn)
         {
             while(c.next<data.events.size() && c.origin+data.events[c.next].tick<=tick_+1e-7)
-            {currentSessionEpoch_=c.epoch;if(!dispatchEvent(data,data.events[c.next++],events,bytes,c.slot,c.cycle)){currentSessionSlot_=0;fault_.store(RenderFault::eventOverload);setPlaying(false);actualPlaying_=false;panic();cancelSession();return;}currentSessionSlot_=0;}
+            {currentSessionEpoch_=c.epoch;if(!dispatchEvent(data,data.events[c.next++],events,bytes,c.slot,c.cycle)){currentSessionSlot_=0;fault_.store(RenderFault::eventOverload);setPlaying(false,TransportStopReason::engineFault);applyTransportStop(requestedStop());return;}currentSessionSlot_=0;}
             if(tick_+1e-7<c.origin+source.length)break;
-            const auto passed=std::max(1.0,std::floor((tick_-c.origin+1e-7)/source.length));if(passed>1 && !data.events.empty()){fault_.store(RenderFault::eventOverload);setPlaying(false);actualPlaying_=false;panic();cancelSession();return;}c.origin+=passed*source.length;c.cycle+=static_cast<std::uint64_t>(passed);c.next=0;
+            const auto passed=std::max(1.0,std::floor((tick_-c.origin+1e-7)/source.length));if(passed>1 && !data.events.empty()){fault_.store(RenderFault::eventOverload);setPlaying(false,TransportStopReason::engineFault);applyTransportStop(requestedStop());return;}c.origin+=passed*source.length;c.cycle+=static_cast<std::uint64_t>(passed);c.next=0;
         }
     }
 }

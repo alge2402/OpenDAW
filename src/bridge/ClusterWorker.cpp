@@ -1,4 +1,5 @@
 #include <opendaw/BuildInfo.h>
+#include <opendaw/UpdateGate.h>
 #include "ClusterSecurity.h"
 #include <iostream>
 #include <csignal>
@@ -20,6 +21,7 @@ void waitReady(Service& service)
 }
 int main(int argc,char** argv)
 {
+    if(opendaw::update::pending())return 75;
     try
     {
         std::map<std::string,std::string> args;
@@ -99,6 +101,11 @@ int main(int argc,char** argv)
         std::signal(SIGINT,signalHandler);std::signal(SIGTERM,signalHandler);const auto start=std::chrono::steady_clock::now();const auto seconds=args.contains("--duration")?std::stoi(args.at("--duration")):0;
         while(!interrupted)
         {
+            if(opendaw::update::pending()
+            #if defined(OPENDAW_CLUSTER_C2_AUDIO)
+                && (!jobs || !jobs->hasActiveJobs())
+            #endif
+            )break;
             auto status=service.status();
            #if defined(OPENDAW_CLUSTER_C2_AUDIO)
             if(jobs){auto offline=jobs->status();const auto rows=offline["jobs"];if(rows.isArray())for(auto& row:*rows.getArray()){row.getDynamicObject()->removeProperty("result");row.getDynamicObject()->removeProperty("history");}status.getDynamicObject()->setProperty("offline",offline);status.getDynamicObject()->setProperty("jobsEnabled",true);}

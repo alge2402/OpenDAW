@@ -8,7 +8,7 @@ void hotfix3Case(const std::string& mode,const std::filesystem::path& root)
     if(mode=="h3_schema")
     {
         const auto frozen=juce::JSON::parse(juce::File(OPENDAW_C310_H3_BASELINE).loadFileAsString());
-        check(frozen.isArray() && frozen.size()==396 && tools().size()==419,"396 unchanged definitions, three Hotfix7 metronome tools and two read-only signal tools");
+        check(frozen.isArray() && frozen.size()==396 && tools().size()==461,"396 frozen definitions and 461 current tools");
         for(const auto* name:{"get_metronome","set_metronome","set_metronome_output"})check(tool(name)!=nullptr,"All three new metronome tools present");
         std::map<juce::String,Json> current;for(std::size_t at=0;;){std::size_t next{};const auto page=toolList(at,&next);for(const auto& row:*page.getArray())current[row["name"].toString()]=row;if(!next)break;at=next;}
         for(const auto& row:*frozen.getArray())check(encode(current.at(row["name"].toString()))==encode(row),"Complete published definition is unchanged");return;

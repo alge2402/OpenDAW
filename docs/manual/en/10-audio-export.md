@@ -4,7 +4,7 @@
 
 ## Exporting a master mix or stems
 
-![RC6 audio export dialog](../assets/audio-export-en.png)
+![OpenDAW 1.0.1 audio export dialog](../assets/audio-export-en.png)
 
 1. End active takes and open **File → Export Audio**.
 2. Choose **Entire Song** or **Between IN and OUT**. Check the transport boundaries before exporting a range. The **Loop** control governs playback. The range in the export dialog governs the file.

@@ -1,6 +1,5 @@
 """Bounded stdio black-box tests. This fixture is separate from real OpenCode validation."""
 import hashlib
-import hashlib
 import json
 from pathlib import Path
 import queue
@@ -105,13 +104,16 @@ def run(executable, mode):
             frozen = json.loads((Path(__file__).parent / 'fixtures' /
                                  'mcp-worker-permission-baseline-401.json').read_bytes())
             assert tools[:len(frozen)] == frozen
-            assert len(tools) == 419
+            assert len(tools) > 419
             prefix = json.dumps(tools[:417], sort_keys=True, separators=(',', ':'), ensure_ascii=True)
             assert hashlib.sha256(prefix.encode()).hexdigest() == '947a238f97bafbc865d4faf43109a1df64c6b55850fbb877204f52a5f2839a95'
-            assert tools[-2]['name'] == 'plugin_remote_window_get_frame'
-            assert tools[-1]['name'] == 'mcp_access_ping'
-            assert tools[-1]['inputSchema']['properties'] == {}
-            assert tools[-1]['annotations']['idempotentHint'] is False
+            assert tools[417]['name'] == 'plugin_remote_window_get_frame'
+            assert tools[418]['name'] == 'mcp_access_ping'
+            assert tools[418]['inputSchema']['properties'] == {}
+            assert tools[418]['annotations']['idempotentHint'] is False
+            assert {'set_auto_stop_at_out', 'search_samples', 'load_sampler_samples', 'soundfont_import_samples'} <= {
+                tool['name'] for tool in tools[419:]
+            }
             published = json.dumps(tools[:418], sort_keys=True, separators=(',', ':'), ensure_ascii=True)
             assert hashlib.sha256(published.encode()).hexdigest() == 'a6dafde7996aa0c3ecd1079bd1544fada2ad9b6491ba44d221ee73eaba58748e'
             prefix = json.dumps(tools[:408], sort_keys=True, separators=(',', ':'), ensure_ascii=True)

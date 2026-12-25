@@ -11,9 +11,9 @@ inline std::string sanitizedDiagnosticJson(const std::string& line)
 {
     const auto input=juce::JSON::parse(juce::String::fromUTF8(line.c_str()));if(!input.isObject())return {};
     auto object=new juce::DynamicObject;juce::var output(object);
-    for(const auto* key:{"schema","time_ms","monotonic_ms","process_id","native_thread_id","duration_ms","phase_duration_ms","dropped_total","io_errors_total","helper_process_id","exit_code","elapsed_ms","cpu_100ns","peak_memory_bytes","gui_thread_id","heartbeat_age_ms","queue_wait_us","execution_us","thread_cpu_us","active_queue_wait_us","active_execution_us","active_thread_cpu_us"})
+    for(const auto* key:{"schema","time_ms","monotonic_ms","process_id","native_thread_id","duration_ms","phase_duration_ms","dropped_total","io_errors_total","helper_process_id","exit_code","elapsed_ms","time_limit_ms","cpu_100ns","peak_memory_bytes","gui_thread_id","heartbeat_age_ms","queue_wait_us","execution_us","thread_cpu_us","active_queue_wait_us","active_execution_us","active_thread_cpu_us"})
         if(input.hasProperty(key) && (input[key].isInt() || input[key].isInt64() || input[key].isDouble()))object->setProperty(key,input[key]);
-    for(const auto* key:{"level","component","code","operation_id","parent_operation_id","phase","last_successful_phase","error_code","report_id","failure_kind","host_version","operation","helper_phase","helper_last_successful_phase","dump_status","last_completed_gui_phase","stack_status","live_stack_reason","process_state"})
+    for(const auto* key:{"level","component","code","operation_id","parent_operation_id","phase","last_successful_phase","error_code","report_id","failure_kind","host_version","operation","execution_mode","timeout_kind","cleanup_status","helper_phase","helper_last_successful_phase","dump_status","last_completed_gui_phase","stack_status","live_stack_reason","process_state"})
     {
         const auto text=input[key].toString();if(input.hasProperty(key) && text.length()<=128 && text.containsOnly("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-."))object->setProperty(key,text);
     }

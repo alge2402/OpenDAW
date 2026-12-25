@@ -318,7 +318,7 @@ struct ProjectLifecycle::Impl
             else if(!localDirty() && std::none_of(votes.begin(),votes.end(),[](const auto& v){return v.second.dirty;}))decide(2);else decisionNotice();
         }
         if(phase!="Committing" || !localInstalled)return;
-        const auto build=commands.audioBuildStatus();if(build->building || build->revision!=commands.snapshot().revision)return;
+        const auto build=commands.audioBuildStatus();if(build->building || build->pluginsPending || build->revision!=commands.snapshot().revision)return;
         if(!build->error.empty()){fail(juce::String::fromUTF8("Neuer Audiograph nicht verfügbar: ")+juce::String(build->error),true);return;}
         if(action=="open" && !build->readiness.ready()){fail("Projektressourcen nach Aktivierung nicht bereit: "+juce::String(build->readiness.failure),true);return;}
         if(worker){if(now()-lastRetry>200){installedReply(coordinator,"installed");lastRetry=now();}return;}

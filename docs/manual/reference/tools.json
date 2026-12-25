@@ -22523,5 +22523,2399 @@
       "openWorldHint": false,
       "idempotentHint": false
     }
+  },
+  {
+    "name": "set_auto_stop_at_out",
+    "description": "Persist automatic stop at OUT during linear arranger playback. OUT defaults to the end of the song content when no marker is saved. Read the setting with get_transport.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "enabled"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "close_project",
+    "description": "Close the current song and return to an empty project. A clean local song needs normal edit permission. Unsaved changes require explicit discard approval.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "save_project_copy",
+    "description": "Save a copy of the song to a new approved .opendaw path without changing the open project's path or saved revision. Poll get_operation.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": true,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "get_project_path",
+    "description": "Read the current project's file path if it is in a directory approved for this client's file access.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "list_sample_libraries",
+    "description": "List user-approved local directories available to this file-authorized session.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "get_sample_library_info",
+    "description": "Inspect one approved local sample library.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "library_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "library_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "get_sample_index_status",
+    "description": "Poll the state and progress of this client's latest sample scan or analysis.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "scan_sample_library",
+    "description": "Refresh the local sample index recursively. Existing analyzed rows keep their analysis while the underlying file is unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "library_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "library_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "cancel_sample_scan",
+    "description": "Cancel this client's active sample scan or analysis.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "search_samples",
+    "description": "Search indexed file names and folders with optional format and estimated category filters. Results are paginated.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "library_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "format": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 2000000.0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 64.0
+        }
+      },
+      "required": [
+        "library_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "get_sample_info",
+    "description": "Read one indexed sample including its approved source path and measured metadata when available.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "library_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "sample_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "library_id",
+        "sample_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "analyze_sample",
+    "description": "Queue decoded format metadata, peak and RMS analysis for one sample. Poll get_sample_index_status and then read get_sample_info.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "library_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "sample_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "library_id",
+        "sample_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "get_sampler_info",
+    "description": "Inspect the native sampler's mapping, voice limit, and most recent graph readiness for one MIDI track.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "track_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "list_sampler_zones",
+    "description": "List native sampler zones, with absolute MIDI notes and source-frame loop boundaries.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65536
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$"
+        }
+      },
+      "required": [
+        "track_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "assign_sampler_instrument",
+    "description": "Insert an empty native sampler on a MIDI track with no SoundFont or VST3 instrument. An existing native sampler is retained.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "track_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "set_sampler_settings",
+    "description": "Patch native sampler polyphony and mapping. Overlap is layer, round_robin, or exclusive.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "voices": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 64.0
+        },
+        "drumkit": {
+          "type": "boolean"
+        },
+        "overlap": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "track_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "load_sampler_sample",
+    "description": "Load a sample into a new zone, or replace a named zone. An optional MIDI note maps the new sample to that note. Poll get_operation.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "zone_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "note": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        },
+        "one_shot": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "track_id",
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": true,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "load_sampler_samples",
+    "description": "Load multiple approved samples as one undoable zone edit. Optional first_note maps successive paths to consecutive MIDI notes. Poll get_operation.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "paths": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 32,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          }
+        },
+        "first_note": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        },
+        "one_shot": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "track_id",
+        "paths"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": true,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "update_sampler_zone",
+    "description": "Patch a zone atomically. Gain is linear, pan is -1 to 1, fine tune is cents, loop frames are unsigned IDs with an exclusive end.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "zone_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "root_note": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        },
+        "key_low": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        },
+        "key_high": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        },
+        "velocity_low": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 127.0
+        },
+        "velocity_high": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 127.0
+        },
+        "transpose": {
+          "type": "integer",
+          "minimum": -48.0,
+          "maximum": 48.0
+        },
+        "fine_tune": {
+          "type": "number",
+          "minimum": -100.0,
+          "maximum": 100.0
+        },
+        "gain": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 2.0
+        },
+        "pan": {
+          "type": "number",
+          "minimum": -1.0,
+          "maximum": 1.0
+        },
+        "one_shot": {
+          "type": "boolean"
+        },
+        "loop": {
+          "type": "boolean"
+        },
+        "loop_start": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "loop_end": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "round_robin_group": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 32.0
+        },
+        "variant": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": -128.0,
+          "maximum": 127.0
+        },
+        "choke_group": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        },
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "track_id",
+        "zone_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "duplicate_sampler_zone",
+    "description": "Duplicate a zone with a fresh ID. The copy starts disabled for safe mapping.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "zone_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "track_id",
+        "zone_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "delete_sampler_zone",
+    "description": "Delete an undoable native sampler zone while leaving its source file intact.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "zone_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "track_id",
+        "zone_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "list_sampler_presets",
+    "description": "Read the current app-managed sampler preset catalog.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65536
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "refresh_sampler_presets",
+    "description": "Refresh the app-managed preset catalog in the background. Poll get_sampler_preset_status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "save_sampler_preset",
+    "description": "Save the assigned sampler as a new app-managed preset. Poll get_sampler_preset_status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "track_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "track_id",
+        "name"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "get_sampler_preset_status",
+    "description": "Poll the caller's last app-managed sampler preset operation.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    }
+  },
+  {
+    "name": "soundfont_import_samples",
+    "description": "Import approved audio files into the GUI SoundFont editor in one undo step. Optional first_note maps successive files to consecutive MIDI notes. Poll get_soundfont_editor.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "expected_editor_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "paths": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 32,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          }
+        },
+        "instrument_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "first_note": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "expected_editor_revision",
+        "paths"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": true,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "soundfont_editor_preview",
+    "description": "Prepare a preset, send note_on or note_off, send all_notes_off or stop. Preview shares the GUI audio engine and does not edit the song.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "expected_editor_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "action": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "preset_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "note": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 127.0
+        },
+        "velocity": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 127.0
+        },
+        "channel": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 16.0
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "expected_editor_revision",
+        "action"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "retry_plugin_slot",
+    "description": "Retry the last failed preparation for one assigned local VST3 slot. The project assignment remains the same. Read get_track for status and the native operation ID.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "slot_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "slot_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "stop_isolated_plugin",
+    "description": "Request a controlled stop of the isolated local process for this slot. The assignment and saved state are preserved. Read get_track for status and use retry_plugin_slot to restart.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "slot_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "slot_id"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    }
+  },
+  {
+    "name": "get_cpu_topology",
+    "description": "Read CPU topology and process-visible limits from the local audio engine.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "cpu_model": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "physical_cores": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "logical_processors": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "processor_groups": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "available_cores": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "available_logical_processors": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "available_processor_groups": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "realtime_worker_limit": {
+              "type": "integer"
+            },
+            "offline_worker_limit": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "get_dsp_engine_status",
+    "description": "Read requested and active DSP modes and worker counts, transport state and device timing.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "requested_mode": {
+              "type": "string"
+            },
+            "active_mode": {
+              "type": "string"
+            },
+            "change": {
+              "type": "string"
+            },
+            "offline_mode": {
+              "type": "string"
+            },
+            "last_stop_reason": {
+              "type": "string"
+            },
+            "active_graph_revision": {
+              "type": "string"
+            },
+            "settings_revision": {
+              "type": "string"
+            },
+            "active_realtime_workers": {
+              "type": "integer"
+            },
+            "offline_estimated_workers": {
+              "type": "integer"
+            },
+            "offline_effective_workers": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "buffer_frames": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "offline_export_running": {
+              "type": "boolean"
+            },
+            "playing": {
+              "type": "boolean"
+            },
+            "device_running": {
+              "type": "boolean"
+            },
+            "sample_rate_hz": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "callback_budget_us": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "get_dsp_settings",
+    "description": "Read the shared profile DSP settings, effective worker counts and DSP settings revision.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "settings_revision": {
+              "type": "string"
+            },
+            "preference_state": {
+              "type": "string"
+            },
+            "saved_configuration": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "realtime": {
+              "type": "object"
+            },
+            "offline": {
+              "type": "object"
+            },
+            "categories": {
+              "type": "object"
+            },
+            "allow_live_change": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "get_dsp_worker_status",
+    "description": "Read active-pool worker states, utilization and processing times. Worker IDs are generation-local, not CPU IDs.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "worker_id": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 32.0
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "pool_generation": {
+              "type": "string"
+            },
+            "sampled_at_us": {
+              "type": "string"
+            },
+            "effective_workers": {
+              "type": "integer"
+            },
+            "workers": {
+              "type": "array"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "get_dsp_performance",
+    "description": "Read shared rolling callback quantiles, worker and driver counters. A new measurement needs callback samples.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "measurement_generation": {
+              "type": "string"
+            },
+            "pool_generation": {
+              "type": "string"
+            },
+            "sampled_at_us": {
+              "type": "string"
+            },
+            "callbacks_since_reset": {
+              "type": "string"
+            },
+            "callback_deadlines": {
+              "type": "string"
+            },
+            "worker_deadlines": {
+              "type": "string"
+            },
+            "discarded_node_frames": {
+              "type": "string"
+            },
+            "muted_frames": {
+              "type": "string"
+            },
+            "processed_nodes": {
+              "type": "string"
+            },
+            "parallel_starts": {
+              "type": "string"
+            },
+            "lost_samples": {
+              "type": "string"
+            },
+            "first_callback_us": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "last_callback_us": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "driver_dropouts": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "window_ms": {
+              "type": "integer"
+            },
+            "sample_count": {
+              "type": "integer"
+            },
+            "callback_load_percent": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "mean_callback_us": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "callback_budget_us": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "p50_us": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "p95_us": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "p99_us": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "max_callback_us": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "get_dsp_graph_info",
+    "description": "Page through prepared DSP graph nodes or the full dependencies of one node. Pin graph_version when continuing.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "offset": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 65536.0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 32.0
+        },
+        "graph_version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "node_id": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 65535.0
+        },
+        "edge_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16,
+          "enum": [
+            "audio",
+            "prerequisite"
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "graph_version": {
+              "type": "string"
+            },
+            "graph_revision": {
+              "type": "string"
+            },
+            "active_graph_revision": {
+              "type": "string"
+            },
+            "edge_type": {
+              "type": "string"
+            },
+            "same_project_revision_as_active": {
+              "type": "boolean"
+            },
+            "node_count": {
+              "type": "integer"
+            },
+            "dependency_groups": {
+              "type": "integer"
+            },
+            "parallel_eligible_nodes": {
+              "type": "integer"
+            },
+            "largest_worker_group": {
+              "type": "integer"
+            },
+            "node_id": {
+              "type": "integer"
+            },
+            "next_offset": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "items": {
+              "type": "array"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "get_dsp_diagnostics",
+    "description": "Read DSP warnings and a bounded sampled history. Native VST3 state-lock conflicts are reported when observed.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "offset": {
+          "type": "integer",
+          "minimum": 0.0,
+          "maximum": 64.0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 32.0
+        },
+        "history_version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "measurement_generation": {
+              "type": "string"
+            },
+            "pool_generation": {
+              "type": "string"
+            },
+            "render_fault": {
+              "type": "string"
+            },
+            "change": {
+              "type": "string"
+            },
+            "last_stop_reason": {
+              "type": "string"
+            },
+            "late_dsp_nodes": {
+              "type": "string"
+            },
+            "callback_deadlines": {
+              "type": "string"
+            },
+            "worker_deadlines": {
+              "type": "string"
+            },
+            "history_version": {
+              "type": "string"
+            },
+            "native_vst3_state_lock_conflicts": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "history_size": {
+              "type": "integer"
+            },
+            "next_offset": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "events": {
+              "type": "array"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "get_dsp_mode_transition_status",
+    "description": "Check current or recent DSP operation status. Poll until the result is terminal.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "operation_id": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": true
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "operation_id": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "requested_mode": {
+              "type": "string"
+            },
+            "active_mode": {
+              "type": "string"
+            },
+            "offline_mode": {
+              "type": "string"
+            },
+            "active_realtime_revision": {
+              "type": "string"
+            },
+            "terminal": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "set_dsp_processing_mode",
+    "description": "Request a processing mode for realtime or offline. Requires exact approval in the DAW. Realtime activation can be deferred.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "expected_dsp_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8,
+          "enum": [
+            "realtime",
+            "offline"
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 6,
+          "enum": [
+            "SERIAL",
+            "AUTO",
+            "MANUAL"
+          ]
+        },
+        "allow_live_change": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "expected_dsp_revision",
+        "scope",
+        "mode"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "operation_id": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            },
+            "transition": {
+              "type": "object"
+            },
+            "settings": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "set_dsp_worker_count",
+    "description": "Set the manual worker count for one scope, within the engine limit. Does not select MANUAL mode. Requires exact local approval.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "expected_dsp_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8,
+          "enum": [
+            "realtime",
+            "offline"
+          ]
+        },
+        "worker_count": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 32.0
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "expected_dsp_revision",
+        "scope",
+        "worker_count"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "operation_id": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            },
+            "transition": {
+              "type": "object"
+            },
+            "settings": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "set_dsp_category_enabled",
+    "description": "Change eligibility for one DSP category at a safe boundary. Requires exact approval in the DAW.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "expected_dsp_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12,
+          "enum": [
+            "audio_tracks",
+            "sampler",
+            "soundfont",
+            "vsti",
+            "vst_fx"
+          ]
+        },
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "expected_dsp_revision",
+        "category",
+        "enabled"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "operation_id": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            },
+            "transition": {
+              "type": "object"
+            },
+            "settings": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "set_dsp_settings",
+    "description": "Validate and atomically persist one DSP settings patch. Requires exact local approval. Poll a pending activation by operation_id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "expected_dsp_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "realtime_mode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 6,
+          "enum": [
+            "SERIAL",
+            "AUTO",
+            "MANUAL"
+          ]
+        },
+        "offline_mode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 6,
+          "enum": [
+            "SERIAL",
+            "AUTO",
+            "MANUAL"
+          ]
+        },
+        "realtime_workers": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 32.0
+        },
+        "offline_workers": {
+          "type": "integer",
+          "minimum": 1.0,
+          "maximum": 32.0
+        },
+        "audio_tracks": {
+          "type": "boolean"
+        },
+        "sampler": {
+          "type": "boolean"
+        },
+        "soundfont": {
+          "type": "boolean"
+        },
+        "vsti": {
+          "type": "boolean"
+        },
+        "vst_fx": {
+          "type": "boolean"
+        },
+        "allow_live_change": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch",
+        "expected_dsp_revision"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "operation_id": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            },
+            "transition": {
+              "type": "object"
+            },
+            "settings": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "reset_dsp_performance_counters",
+    "description": "Start a new DSP measurement generation and clear sampled warnings. Requires exact local approval.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "request_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "expected_revision": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$",
+          "description": "Unsigned 64-bit ID/revision as decimal string."
+        },
+        "bridge_epoch": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        }
+      },
+      "required": [
+        "request_id",
+        "expected_revision",
+        "bridge_epoch"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false,
+      "idempotentHint": false
+    },
+    "outputSchema": {
+      "type": "object",
+      "required": [
+        "ok"
+      ],
+      "properties": {
+        "ok": {
+          "type": "boolean"
+        },
+        "code": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object",
+          "properties": {
+            "measurement_generation": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
   }
 ]

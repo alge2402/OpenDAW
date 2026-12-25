@@ -12,6 +12,7 @@
 #include <map>
 #include <mutex>
 #include <set>
+namespace opendaw::engine {class SampleCatalog;}
 namespace opendaw::bridge
 {
 class Kontakt8State;class BindingPermissions;class McpPermissions;class PersistentMcp;class PersistentMcpCredentials;class RemotePermissions;
@@ -78,6 +79,7 @@ public:
     Json clusterStatus() const;
     cluster::Jobs& clusterJobs();
     Json clusterJobsStatus() const;
+    bool updateWorkActive() const;
     cluster::MasterSync& clusterMasterSync();
     Json clusterMasterSyncStatus() const{return clusterSync_?clusterSync_->status():object({{"channels",array()},{"offers",array()},{"submixes",array()}});}
     Json clusterAssetProgress() const{return clusterSync_?clusterSync_->assetProgress():Json();}
@@ -98,6 +100,8 @@ public:
     std::vector<control::EditorStatus> activeRemoteEditors() const{return commands_.activeRemoteEditors();}
     control::RemotePluginPreferences& remotePluginPreferences(){return commands_.remotePluginPreferences;}
     std::shared_ptr<Pending> post(const Json&,std::chrono::milliseconds deadline=std::chrono::seconds(3),std::uint64_t peerPid=0);
+    engine::SampleCatalog& sampleCatalog();
+    std::shared_ptr<model::DirectoryAccess> sampleLibraryAccess() const {return sampleLibraryAccess_;}
     void pump(std::size_t maximum=4);void shutdown();
     Json diagnostics()const;
 private:
@@ -135,6 +139,7 @@ private:
     LocalServer accessPingIpc_;
     LocalServer ipc_;std::atomic<bool> accepting_{};mutable std::mutex queueMutex_;std::deque<std::shared_ptr<Pending>> queue_;
     std::map<juce::String,Json> completed_;std::deque<juce::String> completionOrder_;std::set<juce::String> consumed_;
+    std::map<juce::String,juce::String> inFlight_;
     std::map<juce::String,std::chrono::steady_clock::time_point> clients_;
     std::map<juce::String,std::chrono::steady_clock::time_point> connectedMcpClients_;
     void releaseMcpClient(const juce::String& client);
@@ -145,8 +150,32 @@ private:
     std::map<std::uint64_t,std::pair<juce::String,juce::String>> analysisOwners_;
     std::shared_ptr<model::DirectoryAccess> directoryAccess_;
     Json dispatch(const Request&);Json execute(const control::Command&,const Request&);
+    bool coordinatedProject() const;
+    Json startNewProject(const Request&);
+    Json dispatchSampleTools(const Request&);
+    Json dispatchSamplerTools(const Request&);
+    Json beginSamplerLoad(const Request&,std::vector<std::pair<std::filesystem::path,model::SamplerZone>>);
+    std::unique_ptr<engine::SampleCatalog> sampleCatalog_;
+    std::shared_ptr<model::DirectoryAccess> sampleLibraryAccess_;
+    std::filesystem::path sampleCatalogPath_;
+    juce::String sampleOperationOwner_,sampleOperationClient_;
+    juce::String samplerPresetClient_,samplerPresetEpoch_;
+    std::uint64_t samplerPresetOperation_{};
+    juce::String sfPreviewClient_,sfPreviewSession_;
+    std::uint64_t sfPreviewJob_{};
+    void releaseSoundFontPreview();
     Json dispatchStyle(const Request&);Json dispatchAutomation(const Request&);Json dispatchClips(const Request&);
     Json dispatchAnalyzer(const Request&);
+    Json dispatchDsp(const Request&);
+    void observeDspTransition();
+    struct DspOperation
+    {
+        std::uint64_t id{}, realtimeRevision{};
+        engine::DspMode requested{}, offline{};
+        juce::String state, reason;
+        bool terminal{};
+    };
+    std::deque<DspOperation> dspOperations_;
     Json dispatchCluster(const Request&);
     Json dispatchC39(const Request&);
     Json dispatchC310(const Request&);

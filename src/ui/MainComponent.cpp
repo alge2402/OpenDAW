@@ -10,6 +10,7 @@
 #include <opendaw/ui/StyleEditorView.h>
 #endif
 #include <opendaw/ui/AudioSettings.h>
+#include <opendaw/ui/DspMonitor.h>
 #include <opendaw/ui/PluginUtilityWindow.h>
 #include <opendaw/ui/SamplerEditor.h>
 #include <opendaw/ui/PluginBrowser.h>
@@ -34,8 +35,12 @@ MainComponent::MainComponent(control::CommandService& commands,std::filesystem::
     : commands_(commands),aiBridge_(commands,preference.empty()?std::filesystem::path{}:preference.parent_path()/"cluster-node-id"), pluginProgress_(commands,false), transport_(commands), arranger_(commands),mixer_(commands),automationView_(commands),pianoRoll_(commands),patternWorkspace_(commands),sessionView_(commands),workspacePreference_(std::move(preference))
 {
     for (auto* component : std::initializer_list<juce::Component*>
-         { &clusterTransfers_,&pluginProgress_,&menuBar_,&transport_, &arranger_, &automationView_, &automationResize_, &mixerResize_, &mixer_, &pianoRoll_, &patternWorkspace_, &sessionView_, &footer_, &load_, &save_, &saveAs_, &undo_, &redo_, &songTitle_, &hints_ })
+         { &clusterTransfers_,&pluginProgress_,&menuBar_,&transport_, &arranger_, &automationView_, &automationResize_, &mixerResize_, &mixer_, &pianoRoll_, &patternWorkspace_, &sessionView_, &footer_, &dspIndicator_, &load_, &save_, &saveAs_, &undo_, &redo_, &songTitle_, &hints_ })
         addAndMakeVisible(component);
+    dspIndicator_.setComponentID("dsp.indicator");
+    dspIndicator_.setTooltip(l10n::tr("dsp.monitor"));
+    dspIndicator_.onClick=[this]{showDspMonitor();};
+    refreshDspIndicator();
     arranger_.setClusterBridge(&aiBridge_);
     addAndMakeVisible(clusterNavigate_);addAndMakeVisible(homeNavigate_);addAndMakeVisible(hostContext_);addAndMakeVisible(instrumentNavigate_);
     instrumentNavigate_.onClick=[this]{showInstrumentBrowser();};
@@ -50,6 +55,7 @@ MainComponent::MainComponent(control::CommandService& commands,std::filesystem::
     configureManagedMcp();
     arranger_.onClusterDetails=[this]{menuItemSelected(clusterSettingsAction,0);};
     midiInput_=std::make_unique<MidiInputRouter>(commands_);
+    midiInput_->onTransportStop=[this]{dispatch(control::Stop{});};
     keyboardView_=std::make_unique<KeyboardPerformanceView>(commands_,*midiInput_);addChildComponent(*keyboardView_);addAndMakeVisible(keyboardMode_);
     keyboardMode_.onClick=[this]{setKeyboardMode(!commands_.keyboardPerformance().enabled);};keyboardView_->onDaw=[this]{setKeyboardMode(false);};
     keyboardView_->onInstrument=[this](model::ObjectId track){showInstrumentBrowser();if(instrumentWindow_)if(auto* browser=dynamic_cast<InstrumentBrowser*>(instrumentWindow_->getContentComponent()))browser->selectTarget(track);};
@@ -152,7 +158,7 @@ MainComponent::MainComponent(control::CommandService& commands,std::filesystem::
     l10n::Localization::instance().addChangeListener(this);
 
 }
-MainComponent::~MainComponent(){l10n::Localization::instance().removeChangeListener(this);delete languageWindow_.getComponent();delete aboutWindow_.getComponent();stopTimer();remoteView_.reset();flushDawViewPreference();delete soundFontWindow_.getComponent();delete analyzerWindow_.getComponent();delete signalWindow_.getComponent();delete styleEditorWindow_.getComponent();keyboardArrangerView_.reset();keyboardView_.reset();commands_.cancelAudioExport();delete exportWindow_.getComponent();delete songMetadataWindow_.getComponent();delete mcpServerWindow_.getComponent();if(managedMcp_)managedMcp_->prepareShutdown();aiBridge_.shutdown();managedMcp_.reset();delete clusterWindow_.getComponent();delete aiWindow_.getComponent();delete midiInformationWindow_.getComponent();delete markersWindow_.getComponent();if(fileJob_)fileJob_->cancelled.store(true);delete samplerWindow_.getComponent();delete settingsWindow_.getComponent();delete instrumentWindow_.getComponent();delete pluginWindow_.getComponent();delete diagnosticsWindow_.getComponent();delete midiWindow_.getComponent();midiInput_.reset();}
+MainComponent::~MainComponent(){l10n::Localization::instance().removeChangeListener(this);delete languageWindow_.getComponent();delete dspMonitorWindow_.getComponent();delete aboutWindow_.getComponent();stopTimer();remoteView_.reset();flushDawViewPreference();delete sampleBrowserWindow_.getComponent();delete soundFontWindow_.getComponent();delete analyzerWindow_.getComponent();delete signalWindow_.getComponent();delete styleEditorWindow_.getComponent();keyboardArrangerView_.reset();keyboardView_.reset();commands_.cancelAudioExport();delete exportWindow_.getComponent();delete songMetadataWindow_.getComponent();delete mcpServerWindow_.getComponent();if(managedMcp_)managedMcp_->prepareShutdown();aiBridge_.shutdown();managedMcp_.reset();delete clusterWindow_.getComponent();delete aiWindow_.getComponent();delete midiInformationWindow_.getComponent();delete markersWindow_.getComponent();if(fileJob_)fileJob_->cancelled.store(true);delete samplerWindow_.getComponent();delete settingsWindow_.getComponent();delete instrumentWindow_.getComponent();delete pluginWindow_.getComponent();delete diagnosticsWindow_.getComponent();delete midiWindow_.getComponent();midiInput_.reset();}
 void MainComponent::changeListenerCallback(juce::ChangeBroadcaster*)
 {
     instrumentNavigate_.setButtonText(l10n::tr("remote.instruments").render());
@@ -169,6 +175,7 @@ void MainComponent::mouseDown(const juce::MouseEvent&)
 void MainComponent::timerCallback()
 {
     diagnostics::GuiOperation operation("MAIN_COMPONENT_TIMER");
+    refreshDspIndicator();
     if(displayedViewGeneration_!=commands_.viewGeneration())applyViewPreferences(commands_.dawViewPreferences());
     if(dawViewSavePending_ && juce::Time::getMillisecondCounterHiRes()>=dawViewSaveAfter_)flushDawViewPreference();
 #if JUCE_MAC
@@ -233,7 +240,8 @@ void MainComponent::timerCallback()
     const auto write=commands_.automationWriteStatus();
     if(write.phase==control::AutomationWritePhase::cancelled && !write.result.ok()){footer_.setText(juce::String("Automation-Write abgebrochen: ")+l10n::errorText(write.result.error),juce::dontSendNotification);return;}
     if(!build->error.empty())footer_.setText(juce::String::fromUTF8(build->error.c_str()),juce::dontSendNotification);
-    else if(build->building)footer_.setText(juce::String::fromUTF8("Audio-Graph wird vorbereitet: Plugins werden geprüft und geladen..."),juce::dontSendNotification);
+    else if(build->building)footer_.setText("Audioplan wird vorbereitet...",juce::dontSendNotification);
+    else if(build->pluginsPending)footer_.setText(juce::String(u8"Plugins werden geprüft und geladen..."),juce::dontSendNotification);
     else if(!build->warnings.empty())footer_.setText(juce::String::fromUTF8(build->warnings[0].c_str()),juce::dontSendNotification);
     else if(auto description=arranger_.selectedAudioDescription();description.isNotEmpty())footer_.setText(description,juce::dontSendNotification);
     else if(commands_.engineTelemetry().fontFallbackStarts)footer_.setText(juce::String::fromUTF8("Ein nicht verfügbares SoundFont-Preset wurde durch den Sinus-Fallback ersetzt."),juce::dontSendNotification);
@@ -628,6 +636,12 @@ bool MainComponent::keyPressed(const juce::KeyPress& key)
     if(showAutomation_ && automationView_.hasKeyboardFocus(true) && automationView_.keyPressed(key))return true;
     if(pianoActive_ && !masterSelected_ && pianoRoll_.hasKeyboardFocus(true) && pianoRoll_.keyPressed(key))return true;
     if(!pianoActive_ && !masterSelected_ && workspace_==control::Workspace::classic && arranger_.keyPressed(key))return true;
+    if(key.getKeyCode()==juce::KeyPress::spaceKey && !key.getModifiers().isAnyModifierKeyDown())
+    {
+        const auto playing=commands_.snapshot().playing || commands_.midiRecordingStatus().recording || commands_.audioRecordingStatus().busy;
+        dispatch(playing?control::Command{control::Stop{}}:control::Command{control::Play{}});
+        return true;
+    }
     const auto command = key.getModifiers().isCommandDown() || key.getModifiers().isCtrlDown();
     const auto letter = juce::CharacterFunctions::toLowerCase(static_cast<juce::juce_wchar>(key.getKeyCode()));
     if (command && letter == 'z') { dispatch(key.getModifiers().isShiftDown() ? control::Command(control::Redo{}) : control::Command(control::Undo{})); return true; }
@@ -640,6 +654,39 @@ bool MainComponent::keyPressed(const juce::KeyPress& key)
     { if(!masterSelected_ && workspace_==control::Workspace::classic && !pianoActive_)arranger_.deleteSelection(); return true; }
     return false;
 }
+void MainComponent::refreshDspIndicator()
+{
+    const auto now=engine::AudioEngine::transportMicroseconds();
+    if (now<nextDspIndicatorUs_)
+        return;
+    nextDspIndicatorUs_=now+200000;
+    const auto callbacks=commands_.deviceCallbackStats();
+    const auto dsp=commands_.dspMonitorSnapshot();
+    const auto engineState=commands_.engineTelemetry();
+    const auto load=engineState.prepared && callbacks.budgetUs ? double(callbacks.lastUs)/double(callbacks.budgetUs) : 0.;
+    const auto fault=engineState.fault;
+    const bool critical=(fault!=engine::RenderFault::none && fault!=engine::RenderFault::dspDeadline) ||
+        dsp.status.change==engine::DspChangeState::awaitingWorker || dsp.status.change==engine::DspChangeState::poolUnavailable ||
+        dsp.status.change==engine::DspChangeState::suspended;
+    const bool late=callbacks.deadlineMisses>dspIndicatorDeviceMisses_ ||
+        (dsp.poolId==dspIndicatorPool_ && dsp.deadlineMisses>dspIndicatorMisses_);
+    const auto state=critical?"dsp.health.critical":late?"dsp.health.deadline":
+        load>=.8?"dsp.health.high":"dsp.health.normal";
+    dspIndicatorPool_=dsp.poolId;
+    dspIndicatorMisses_=dsp.deadlineMisses;
+    dspIndicatorDeviceMisses_=callbacks.deadlineMisses;
+    const auto text=l10n::tr("dsp.indicator",{{"mode",dspModeName(dsp.status.appliedMode)},
+        {"workers",juce::String(dsp.status.effectiveWorkers)},
+        {"load",engineState.prepared && callbacks.budgetUs?juce::String(load*100.,0)+" %":juce::String::fromUTF8("—")},
+        {"state",l10n::tr(state).render()}});
+    if (dspIndicator_.getButtonText()!=text.render())
+        dspIndicator_.setButtonText(text);
+    const auto ink=critical?juce::Colour(0xff802f46):late?juce::Colour(0xff855524):
+        load>=.8?juce::Colour(0xff655525):juce::Colour(0xff20574f);
+    dspIndicator_.setColour(juce::TextButton::buttonColourId,ink);
+    dspIndicator_.setColour(juce::TextButton::textColourOffId,ink.contrasting());
+}
+
 void MainComponent::paint(juce::Graphics& g) { g.fillAll(theme::background); }
 void MainComponent::resized()
 {
@@ -648,14 +695,14 @@ void MainComponent::resized()
     auto navigation=area.removeFromTop(32).reduced(8,2);clusterNavigate_.setBounds(navigation.removeFromLeft(85).reduced(2,0));homeNavigate_.setBounds(navigation.removeFromLeft(75).reduced(2,0));pluginNavigate_.setBounds(navigation.removeFromRight(145).reduced(2,0));instrumentNavigate_.setBounds(navigation.removeFromRight(175).reduced(2,0));hostContext_.setBounds(navigation);
     if(remoteView_)
     {
-        for(auto* c:std::initializer_list<juce::Component*>{&transport_,&load_,&save_,&saveAs_,&undo_,&redo_,&songTitle_,&keyboardMode_,&dawView_,&footer_,&hints_,&mixer_,&mixerResize_,&automationResize_,&automationView_,&arranger_,&pianoRoll_,&patternWorkspace_,&sessionView_,keyboardView_.get(),keyboardArrangerView_.get(),&pluginProgress_})if(c)c->setVisible(false);
+        for(auto* c:std::initializer_list<juce::Component*>{&transport_,&load_,&save_,&saveAs_,&undo_,&redo_,&songTitle_,&keyboardMode_,&dawView_,&footer_,&dspIndicator_,&hints_,&mixer_,&mixerResize_,&automationResize_,&automationView_,&arranger_,&pianoRoll_,&patternWorkspace_,&sessionView_,keyboardView_.get(),keyboardArrangerView_.get(),&pluginProgress_})if(c)c->setVisible(false);
         if(djView_)djView_->setVisible(false);
         if(managedMcp_)layoutManagedMcp(area.removeFromBottom(28),false);
         if(clusterTransfers_.isVisible())clusterTransfers_.setBounds(area.removeFromBottom(60).reduced(10,2));
         menuBar_.setEnabled(true);remoteView_->setBounds(area);remoteView_->toFront(false);return;
     }
     const bool dj=commands_.djIfCreated() && commands_.djIfCreated()->active();
-    for(auto* c:std::initializer_list<juce::Component*>{&transport_,&load_,&save_,&saveAs_,&undo_,&redo_,&songTitle_,&keyboardMode_,&dawView_,&footer_,&hints_})c->setVisible(!dj);
+    for(auto* c:std::initializer_list<juce::Component*>{&transport_,&load_,&save_,&saveAs_,&undo_,&redo_,&songTitle_,&keyboardMode_,&dawView_,&footer_,&dspIndicator_,&hints_})c->setVisible(!dj);
     if(djView_)djView_->setVisible(dj);
     if(dj && djView_)
     {
@@ -797,7 +844,8 @@ bool MainComponent::setDjMode(bool enabled)
     if(enabled)
     {
         auto& engine=commands_.dj();
-        if(!djView_){djView_=std::make_unique<DjView>(engine,&commands_,workspacePreference_.empty()?std::filesystem::path{}:workspacePreference_.parent_path()/"dj-layout.pref");addChildComponent(*djView_);djView_->onDaw=[this]{setDjMode(false);setKeyboardMode(false);};djView_->onKeyboard=[this]{if(setDjMode(false))setKeyboardMode(true);};djView_->onAudioSettings=[this]{if(settingsWindow_){settingsWindow_->toFront(true);return;}juce::DialogWindow::LaunchOptions options;options.dialogTitle=l10n::tr("window.audio");options.useNativeTitleBar=true;options.resizable=false;options.content.setOwned(new AudioSettings(commands_));settingsWindow_=options.launchAsync();};}
+        if(!djView_){djView_=std::make_unique<DjView>(engine,&commands_,workspacePreference_.empty()?std::filesystem::path{}:workspacePreference_.parent_path()/"dj-layout.pref");addChildComponent(*djView_);djView_->onDaw=[this]{setDjMode(false);setKeyboardMode(false);};djView_->onKeyboard=[this]{if(setDjMode(false))setKeyboardMode(true);};djView_->onAudioSettings=[this]{if(settingsWindow_){settingsWindow_->toFront(true);return;}juce::DialogWindow::LaunchOptions options;options.dialogTitle=l10n::tr("window.audio");options.useNativeTitleBar=true;options.resizable=true;options.content.setOwned(new AudioSettings(commands_));settingsWindow_=options.launchAsync();
+            if(settingsWindow_)settingsWindow_->setResizeLimits(556,430,2000,1600);};}
         engine.setActive(true);
     }
     else if(auto* engine=commands_.djIfCreated())engine->setActive(false);
@@ -846,6 +894,13 @@ void MainComponent::showStyleEditor(){
 }
 
 namespace opendaw::ui {
+juce::String MainComponent::updateShutdownBlocker() const
+{
+    if(styleEditorWindow_)return "Close the Style Editor after saving its changes.";
+    if(aiBridge_.updateWorkActive())return "Wait for the OpenDAW file or cluster operation to finish.";
+    return {};
+}
+
 bool MainComponent::resolveStyleEditorClose(std::function<void()> after){
 #if JUCE_WINDOWS || JUCE_LINUX
     if(styleEditorWindow_)if(auto* view=dynamic_cast<StyleEditorView*>(styleEditorWindow_->getContentComponent())){juce::Component::SafePointer<MainComponent> safe(this);view->requestClose([safe,after]{if(!safe)return;delete safe->styleEditorWindow_.getComponent();after();});return true;}

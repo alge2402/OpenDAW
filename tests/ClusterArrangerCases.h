@@ -121,7 +121,7 @@ struct ArrangerClusterTestAccess
             if(mode=="invalid")
             {
                 loaded=*saved.project;loaded.tracks[2].cluster.version=99;require(!validProject(loaded),"Reject unknown assignment version");
-                loaded=*saved.project;loaded.tracks[2].cluster.nodeId="192.168.50.21";require(!validProject(loaded),"Reject IP as node identity");
+                loaded=*saved.project;loaded.tracks[2].cluster.nodeId="10.77.50.21";require(!validProject(loaded),"Reject IP as node identity");
                 loaded=*saved.project;loaded.tracks[0].clusterHostId=midi;require(!validProject(loaded),"Reject non-host metadata link");
                 const auto revision=view.commands_.snapshot().revision;
                 require(!view.commands_.execute(MixerTransaction{{SetSubmixParent{host,audio}}}).ok() && view.commands_.snapshot().revision==revision,"Host cannot silently become routed audio");
@@ -133,7 +133,7 @@ struct ArrangerClusterTestAccess
         if(mode=="peers" || mode=="trust" || mode=="identity")
         {
             auto choices=view.clusterChoices(status);require(choices.size()==1 && choices[0].nodeId==nodeId && choices[0].label.contains("Test OS") && choices[0].available,"Dynamic trusted peer identity OS role and state");
-            snapshotNode.getDynamicObject()->setProperty("name","Renamed");snapshotNode.getDynamicObject()->setProperty("address","192.168.50.99");
+            snapshotNode.getDynamicObject()->setProperty("name","Renamed");snapshotNode.getDynamicObject()->setProperty("address","10.77.50.99");
             status=object({{"nodes",juce::var(juce::Array<juce::var>{snapshotNode})}});choices=view.clusterChoices(status);require(choices[0].nodeId==nodeId && choices[0].name=="Renamed","Rename and IP changes retain node identity");
             for(const auto* property:{"registered","trusted","online","computeCompatible"})
             {

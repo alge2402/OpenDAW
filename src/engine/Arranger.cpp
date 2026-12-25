@@ -79,7 +79,7 @@ void AudioEngine::finishArrangerTake() noexcept
 void AudioEngine::panicArranger() noexcept
 {
     if(!arranger_)return;auto& a=*arranger_;flushArrangerNotes();
-    if(!playing_.load()){finishArrangerTake();a.running=false;a.sync=false;}
+    if(!isPlaying()){finishArrangerTake();a.running=false;a.sync=false;}
     else if(a.running&&a.lastTick>=0&&graph_&&!graph_->arranger.style.id.empty()){beginArrangerSection(a.variation+1,std::floor(tick_/3840.0)*3840.0);a.chase=true;a.lastTick=tick_;}
     else a.chase=a.running;
 }
@@ -186,7 +186,7 @@ void AudioEngine::arrangerBlock() noexcept
         if(!a.running){a.ownsTransport=request.value!=0;a.running=true;a.eventCount=a.cursor=0;}
         a.pending=section;const double quantum=cfg.style.sections[section].quantization;a.pendingAt=request.value?std::ceil(tick_):(std::floor(tick_/quantum)+1)*quantum;
     }
-    if(a.sync&&a.recognized.valid&&!a.held&&a.inputSequence>a.syncSequence){a.sync=false;a.ownsTransport=!playing_.load();setPlaying(true);a.pending=cfg.startWithIntro?0:cfg.variation+1;a.pendingAt=a.ownsTransport?std::ceil(tick_):std::ceil(tick_/960.0)*960.0;a.origin=a.pendingAt;a.running=true;a.eventCount=a.cursor=0;}
+    if(a.sync&&a.recognized.valid&&!a.held&&a.inputSequence>a.syncSequence){a.sync=false;a.ownsTransport=!isPlaying();setPlaying(true);a.pending=cfg.startWithIntro?0:cfg.variation+1;a.pendingAt=a.ownsTransport?std::ceil(tick_):std::ceil(tick_/960.0)*960.0;a.origin=a.pendingAt;a.running=true;a.eventCount=a.cursor=0;}
     if(a.failed)flushArrangerNotes();publishArranger();if(acknowledgeCapture)a.capturePending.store(false,std::memory_order_release);
 }
 void AudioEngine::applyArrangerChord() noexcept

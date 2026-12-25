@@ -1,11 +1,21 @@
 #include <opendaw/bridge/LocalIpc.h>
 #include <opendaw/bridge/McpIdleTimeout.h>
+#include <opendaw/UpdateGate.h>
+#include <array>
 #include <condition_variable>
 #include <deque>
 #include <iostream>
 #include <mutex>
 #include <set>
 #include <thread>
+#if JUCE_WINDOWS
+#include <winsock2.h>
+#include <windows.h>
+#elif JUCE_LINUX
+#include <cerrno>
+#include <poll.h>
+#include <unistd.h>
+#endif
 #if OPENDAW_MCP_HTTPS
 #include "McpHttpServer.h"
 #include <mbedtls/entropy.h>
@@ -15,6 +25,45 @@ namespace opendaw::bridge
 {
 namespace
 {
+class StdioInput
+{
+public:
+    bool get(char& ch)
+    {
+        while(next_==size_)
+        {
+            if(update::pending())return false;
+#if JUCE_WINDOWS
+            const auto input=GetStdHandle(STD_INPUT_HANDLE);
+            if(GetFileType(input)==FILE_TYPE_CHAR)return bool(std::cin.get(ch));
+            DWORD available=static_cast<DWORD>(bytes_.size()),count{};
+            if(GetFileType(input)==FILE_TYPE_PIPE && !PeekNamedPipe(input,nullptr,0,nullptr,&available,nullptr))
+                return false;
+            if(!available){std::this_thread::sleep_for(std::chrono::milliseconds(25));continue;}
+            if(!ReadFile(input,bytes_.data(),juce::jmin(available,static_cast<DWORD>(bytes_.size())),&count,nullptr) || !count)
+                return false;
+#elif JUCE_LINUX
+            pollfd input{STDIN_FILENO,POLLIN,0};
+            const auto ready=poll(&input,1,100);
+            if(!ready || (ready<0 && errno==EINTR))continue;
+            if(ready<0)return false;
+            const auto count=::read(STDIN_FILENO,bytes_.data(),bytes_.size());
+            if(count<0 && errno==EINTR)continue;
+            if(count<=0)return false;
+#else
+            return bool(std::cin.get(ch));
+#endif
+#if JUCE_WINDOWS || JUCE_LINUX
+            next_=0;size_=static_cast<std::size_t>(count);
+#endif
+        }
+        ch=bytes_[next_++];return true;
+    }
+private:
+    std::array<char,4096> bytes_{};
+    std::size_t next_{},size_{};
+};
+
 Json rpcError(const Json& id,int code,const juce::String& message,Json data={}){auto e=object({{"code",code},{"message",message}});if(!data.isVoid())e.getDynamicObject()->setProperty("data",data);return object({{"jsonrpc","2.0"},{"id",id},{"error",e}});}
 Json rpcResult(const Json& id,Json value){return object({{"jsonrpc","2.0"},{"id",id},{"result",value}});}
 Json serverInfo(){return object({{"name","OpenDAW-MCP-Server"},{"version",OPENDAW_VERSION}});}
@@ -355,7 +404,8 @@ int run()
         }
     });
     std::string line;line.reserve(maxMessageBytes);bool oversized=false;char ch{};
-    while(std::cin.get(ch))
+    StdioInput input;
+    while(input.get(ch))
     {
         if(ch!='\n'){if(line.size()<maxMessageBytes)line.push_back(ch);else oversized=true;continue;}
         if(oversized){emit(rpcError({},-32700,"Message exceeds 65536 bytes"));line.clear();oversized=false;continue;}
@@ -369,7 +419,7 @@ int run()
         }
         if(full&&request.hasProperty("id"))emit(rpcError(request["id"],1002,"Bounded MCP request queue is full"));cv.notify_one();
     }
-    {std::lock_guard lock(mutex);eof=true;}cv.notify_all();worker.join();
+    {std::lock_guard lock(mutex);eof=true;if(update::pending())queue.clear();}cv.notify_all();worker.join();
     if (server.usedBridge)
         (void)server.localCommand(closeLocalMcp,object({}),juce::Uuid().toString(),false,500);
     return 0;
@@ -377,6 +427,7 @@ int run()
 }
 int main(int argc,char** argv)
 {
+    if(opendaw::update::pending()){std::cerr<<"OpenDAW installation is being updated.\n";return 75;}
     if(argc==2&&std::string_view(argv[1])=="--version")
     {
         std::cerr<<"OpenDAW-MCP-Server "<<OPENDAW_VERSION<<"; MCP 2026-07-28 + legacy\n";

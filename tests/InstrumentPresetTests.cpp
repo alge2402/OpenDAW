@@ -192,9 +192,22 @@ int main(int argc,char** argv)
                 f.load(b);slot=f.api.pluginSlots().items.front().id;
                 check(f.api.execute(Play{}).ok(),"Play");std::array<float,256> l{},r{};f.audio->render(l.data(),r.data(),256);
                 check(std::any_of(l.begin(),l.end(),[](float x){return std::isfinite(x) && std::abs(x)>1e-5f;}),"Restored MIDI/audio is silent");
-                {std::lock_guard lock(f.backend->mutex);check(f.backend->nodes[slot]->pitch==84,"Transpose applied twice or lost");}
+                std::shared_ptr<Processor> processor;
+                {std::lock_guard lock(f.backend->mutex);processor=f.backend->nodes.at(slot);}
+                check(processor->pitch==84 && processor->on,"Restored note and transpose");
+                const auto lastLeft=l.back(),lastRight=r.back();
                 check(f.api.execute(Stop{}).ok(),"Stop");f.audio->render(l.data(),r.data(),256);
-                check(std::all_of(l.begin(),l.end(),[](float x){return x==0;}),"Notes remain on after stop");
+                check(!processor->on && !f.audio->isPlaying() && f.audio->telemetry().activeVoices==0,"Stop releases the plugin and clears held notes");
+                constexpr std::size_t fadeFrames=240; // Five milliseconds at 48 kHz.
+                for(std::size_t i=0;i<fadeFrames;++i)
+                {
+                    const auto gain=float(fadeFrames-i)/float(fadeFrames);
+                    check(std::abs(l[i]-gain*lastLeft)<1e-6f && std::abs(r[i]-gain*lastRight)<1e-6f,"Stop de-click ramp");
+                }
+                const auto silent=[](float sample){return sample==0;};
+                check(std::all_of(l.begin()+fadeFrames,l.end(),silent) && std::all_of(r.begin()+fadeFrames,r.end(),silent),"Exact silence after the stop ramp");
+                f.audio->render(l.data(),r.data(),256);
+                check(std::all_of(l.begin(),l.end(),silent) && std::all_of(r.begin(),r.end(),silent),"Stop cannot leave sounding notes");
             }
             else throw std::runtime_error("Unknown test mode");
         }

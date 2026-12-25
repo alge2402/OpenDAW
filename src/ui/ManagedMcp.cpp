@@ -71,47 +71,63 @@ struct ManagedMcp::Impl
         publish();
     }
 
+    juce::String readToken() const
+    {
+        if (!validReference(reference)) throw std::runtime_error("invalid token reference");
+        auto secret = bridge::cluster::detail::readPrivate(storage / reference.toStdString(), true, 4096);
+        const auto value = juce::String::fromUTF8(secret.data(), static_cast<int>(secret.size()));
+        mbedtls_platform_zeroize(secret.data(), secret.size());
+        if (!validToken(value)) throw std::runtime_error("invalid token");
+        return value;
+    }
+
     void load()
     {
         using namespace bridge;
+        const char* error = "PROFILE";
         try
         {
-            if (!storage.empty() && std::filesystem::exists(storage / "settings.json"))
+            if (!storage.empty() && std::filesystem::exists(storage))
             {
                 cluster::detail::secureDirectory(storage);
-                Json saved;
-                const auto raw = cluster::detail::readPrivate(storage / "settings.json", false, 12288);
-                if (!decode(juce::String::fromUTF8(raw.c_str()), saved) || !Settings::parse(saved, state.settings) ||
-                    !saved["tokenReference"].isString()) throw std::runtime_error("invalid");
-                reference = saved["tokenReference"].toString();
-                if (reference.isNotEmpty())
+                error = "LOAD";
+                if (std::filesystem::exists(storage / "settings.json"))
                 {
-                    if (!validReference(reference)) throw std::runtime_error("invalid reference");
-                    auto secret = cluster::detail::readPrivate(storage / reference.toStdString(), true, 4096);
-                    token = juce::String::fromUTF8(secret.data(), static_cast<int>(secret.size()));
-                    mbedtls_platform_zeroize(secret.data(), secret.size());
-                    if (!validToken(token)) throw std::runtime_error("invalid token");
+                    Json saved;
+                    Settings loaded;
+                    const auto raw = cluster::detail::readPrivate(storage / "settings.json", false, 12288);
+                    if (!decode(juce::String::fromUTF8(raw.c_str()), saved) || !Settings::parse(saved, loaded))
+                        throw std::runtime_error("invalid settings");
+                    state.settings = std::move(loaded);
+                    const auto storedReference = saved["tokenReference"].toString();
+                    if (validReference(storedReference)) reference = storedReference;
+                    if (state.settings.authentication &&
+                        (state.settings.enabled || storedReference.isNotEmpty() || !saved["tokenReference"].isString()))
+                    {
+                        error = "TOKEN_READ";
+                        token = readToken();
+                    }
                 }
             }
         }
         catch (...)
         {
             state.settings.enabled = false;
-            state.error = "LOAD";
+            state.error = error;
             state.phase = Phase::error;
             token.clear();
-            reference.clear();
         }
-        state.hasToken = token.isNotEmpty();
+        state.hasToken = token.isNotEmpty() || (!state.settings.authentication && validReference(reference));
         state.loaded = true;
         publish();
     }
 
-    bool save(const Settings& settings, const juce::String& tokenEdit)
+    const char* save(const Settings& settings, const juce::String& tokenEdit)
     {
         using namespace bridge;
         auto nextReference = reference;
-        const bool changed = tokenEdit.isNotEmpty() && tokenEdit != token;
+        const bool changed = settings.authentication && tokenEdit.isNotEmpty() && tokenEdit != token;
+        const char* error = "PROFILE";
         try
         {
             if (!storage.empty())
@@ -120,6 +136,7 @@ struct ManagedMcp::Impl
                 cluster::detail::secureDirectory(storage);
                 if (changed)
                 {
+                    error = "TOKEN_WRITE";
                     nextReference = "token-" + juce::Uuid().toString();
                     if (!validReference(nextReference)) throw std::runtime_error("invalid reference");
                     auto temporaryCleartext = tokenEdit.toStdString();
@@ -127,6 +144,7 @@ struct ManagedMcp::Impl
                         wipe{temporaryCleartext};
                     cluster::detail::writePrivate(storage / nextReference.toStdString(), temporaryCleartext, true);
                 }
+                error = "SAVE";
                 auto config = settings.json();
                 config.getDynamicObject()->setProperty("tokenReference", nextReference);
                 cluster::detail::writePrivate(storage / "settings.json", encode(config).toStdString());
@@ -139,7 +157,7 @@ struct ManagedMcp::Impl
                 std::error_code ec;
                 std::filesystem::remove(storage / nextReference.toStdString(), ec);
             }
-            return false;
+            return error;
         }
         if (!storage.empty() && changed && validReference(reference))
         {
@@ -149,8 +167,8 @@ struct ManagedMcp::Impl
         if (changed) token = tokenEdit;
         reference = nextReference;
         state.settings = settings;
-        state.hasToken = token.isNotEmpty();
-        return true;
+        state.hasToken = token.isNotEmpty() || (!settings.authentication && validReference(reference));
+        return nullptr;
     }
 
     void stopChild()
@@ -180,7 +198,7 @@ struct ManagedMcp::Impl
             state.error.clear();
             auto disabled = state.settings;
             disabled.enabled = false;
-            if (!save(disabled, {})) { fail("SAVE"); return; }
+            if (const auto* error = save(disabled, {})) { fail(error); return; }
             publish();
             return;
         }
@@ -194,11 +212,21 @@ struct ManagedMcp::Impl
             else fail(error);
             return;
         }
+        if (!item.settings.authentication) item.token.clear();
+        const auto reject = [this](const char* error)
+        {
+            if (child) { state.error = error; publish(); }
+            else fail(error);
+        };
+        if (!checkOnly && item.settings.authentication && item.token.isEmpty() && token.isEmpty() && validReference(reference))
+        {
+            try { token = readToken(); }
+            catch (...) { reject("TOKEN_READ"); return; }
+        }
         if (!checkOnly && ((item.token.isNotEmpty() && !validToken(item.token)) ||
             (shouldStart && item.settings.authentication && !validToken(item.token.isEmpty() ? token : item.token))))
         {
-            if (child) { state.error = "TOKEN"; publish(); }
-            else fail("TOKEN");
+            reject("TOKEN");
             return;
         }
         if (shouldStart && juce::Uuid(item.epoch).isNull())
@@ -211,10 +239,9 @@ struct ManagedMcp::Impl
         if (!checkOnly)
         {
             item.settings.enabled = shouldStart;
-            if (!save(item.settings, item.token))
+            if (const auto* error = save(item.settings, item.token))
             {
-                if (child) { state.error = "SAVE"; publish(); }
-                else fail("SAVE");
+                reject(error);
                 return;
             }
         }

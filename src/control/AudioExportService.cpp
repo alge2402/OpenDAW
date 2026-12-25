@@ -27,7 +27,7 @@ struct CommandService::ExportJob
 {
     std::uint64_t id{};engine::AudioExportOptions options;
     std::shared_ptr<const model::ProjectState> project;std::shared_ptr<engine::PluginFactory> factory;
-    std::atomic<bool> done{};std::atomic<std::uint64_t> completed{},total{};
+    std::atomic<bool> done{};std::atomic<std::uint64_t> completed{},total{};std::atomic<int> effectiveDspWorkers{-1};
     engine::AudioExportResult result;std::jthread worker;
 };
 Result CommandService::startAudioExport(engine::AudioExportOptions options)
@@ -36,12 +36,20 @@ Result CommandService::startAudioExport(engine::AudioExportOptions options)
     const auto live=engine_.arrangerStatus();if(live.running||live.recording||live.takeReady)return {Error::busy};
     if(exportJob_ && !exportJob_->done.load(std::memory_order_acquire))return {Error::busy};
     const auto source=history_.current();
+    const auto liveBuild=engine_.buildStatus();
+    const auto sourceRevision=revision_;
     const bool cluster=source->identity.type==model::ProjectType::cluster ||
         std::any_of(source->tracks.begin(),source->tracks.end(),[](const auto& track)
         {return !track.clusterMaster.id.empty() || track.clusterPlayback.mode!=model::ClusterPlaybackMode::disabled;});
+    const auto dsp=engine_.dspConfiguration();
+    options.offlineDsp=dsp.offline;
+    options.dspCategories=dsp.categories;
     auto job=std::make_shared<ExportJob>();job->options=std::move(options);
     if(cluster)
     {
+        // The cluster validator pins individual verified checkpoint assets
+        // into the existing destination scope.
+        job->options.sourceDirectoryAccess.reset();
         if(!projectSwitchBlocker(true).empty() || projectLifecycleLocked_)return {Error::busy};
         if(!clusterExportValidator_)return {Error::clusterExportUnsynchronized};
         if(const auto validated=clusterExportValidator_(*source,nullptr);!validated.ok())return validated;
@@ -68,19 +76,44 @@ Result CommandService::startAudioExport(engine::AudioExportOptions options)
         job->project=std::move(snapshot.project);
     }
     job->id=nextExportId_++;
+    if(!job->options.stems && !cluster)
+    {
+        if(liveBuild->revision==sourceRevision && !liveBuild->building && !liveBuild->pluginsPending)
+        {
+            const auto& issues=liveBuild->readiness.issues;
+            const auto failed=std::find_if(issues.begin(),issues.end(),[](const auto& issue)
+                {return issue.fatal && issue.type=="plugin" && issue.category=="pluginInitialization";});
+            if(failed!=issues.end())
+            {
+                job->result.failure=failed->category;
+                job->result.message="Plugin-Slot "+std::to_string(failed->resource)+" ("+failed->asset+") konnte nicht vorbereitet werden";
+                job->done.store(true,std::memory_order_release);
+                exportJob_=std::move(job);
+                return {Error::none,exportJob_->id};
+            }
+        }
+    }
     if(!job->project->plugins.empty()){job->factory=engine_.offlinePluginFactory(job->options.realtimePacing);if(!job->factory)return {Error::pluginUnavailable};}
     auto* raw=job.get();job->worker=std::jthread([raw](std::stop_token stop)
     {
-        raw->result=engine::exportAudio(*raw->project,raw->options,raw->factory.get(),stop,[raw](auto n,auto total){raw->completed.store(n);raw->total.store(total);});
+        raw->result=engine::exportAudio(*raw->project,raw->options,raw->factory.get(),stop,[raw](auto n,auto total){raw->completed.store(n);raw->total.store(total);},
+            engine::defaultStreamingConfig(),[raw](unsigned workers){raw->effectiveDspWorkers.store(static_cast<int>(workers));});
+        // Completed jobs retain their result for polling. Release the VST3 host
+        // before reporting completion so its GUI disposal and scanner shutdown can run.
+        raw->factory.reset();
         raw->done.store(true,std::memory_order_release);
     });
     exportJob_=std::move(job);(void)rememberExportTail(exportJob_->options.tailSeconds);return {Error::none,exportJob_->id};
 }
+int CommandService::effectiveOfflineDspWorkers() const noexcept
+{return exportJob_ ? exportJob_->effectiveDspWorkers.load(std::memory_order_relaxed) : -1;}
+
 AudioExportStatus CommandService::audioExportStatus() const
 {
     AudioExportStatus out;if(!exportJob_)return out;out.id=exportJob_->id;out.options=exportJob_->options;
     out.done=exportJob_->done.load(std::memory_order_acquire);out.running=!out.done;
     out.completedFrames=exportJob_->completed.load();out.totalFrames=exportJob_->total.load();
+    out.effectiveDspWorkers=exportJob_->effectiveDspWorkers.load();
     if(out.done)out.result=exportJob_->result;
     return out;
 }

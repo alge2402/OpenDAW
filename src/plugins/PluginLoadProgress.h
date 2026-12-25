@@ -29,7 +29,9 @@ public:
     {
         std::lock_guard lock(mutex_);
         if(records_.size()>=4096 && !records_.contains(slot))std::erase_if(records_,[](const auto& item){return !item.second.worker && !item.second.value.nativeCallActive;});
-        auto& r=records_[slot];r={};r.value.slot=slot;r.value.name=name;r.value.revision=revision;
+        auto& r=records_[slot];
+        if((r.worker || r.value.nativeCallActive) && r.value.revision==revision)return;
+        r={};r.value.slot=slot;r.value.name=name;r.value.revision=revision;
         r.value.operationId="queued-"+std::to_string(slot)+"-"+std::to_string(revision);r.value.startedMs=control::pluginProgressClock();r.value.state=State::running;r.value.phase="INSTANCE_REQUESTED";publish();
     } catch(...) {}
     void begin(model::ObjectId slot,const std::string& name,const std::string& id) noexcept
@@ -66,7 +68,11 @@ public:
     try
     {
         if(building)return;std::lock_guard lock(mutex_);bool changed=false;
-        for(auto& [id,r]:records_)if(r.value.state==State::running && r.value.phase=="GRAPH_HANDOFF" && revision>=r.value.revision && std::find(ready.begin(),ready.end(),id)!=ready.end())
+        // A no-op relink can publish an already prepared instance without
+        // asking the factory to create it. The published graph confirms reuse.
+        for(auto& [id,r]:records_)if(r.value.state==State::running &&
+            (r.value.phase=="GRAPH_HANDOFF" || (r.value.phase=="INSTANCE_REQUESTED" && !r.worker && !r.value.nativeCallActive)) &&
+            revision>=r.value.revision && std::find(ready.begin(),ready.end(),id)!=ready.end())
         {r.value.state=error.empty()?State::completed:State::failed;r.value.message=error;r.value.phase=error.empty()?"GRAPH_PUBLISHED":"GRAPH_FAILED";r.value.finishedMs=control::pluginProgressClock();changed=true;}
         if(changed)publish();
     } catch(...) {}

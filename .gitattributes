@@ -1,0 +1,5 @@
+# CMake verifies these pinned dependencies byte for byte.
+third_party/lame/lame-RELEASE__4_0/** -text
+third_party/dr_libs/dr_mp3.h -text
+third_party/signalsmith-linear/** -text
+third_party/signalsmith-stretch/** -text

@@ -121,7 +121,7 @@ def exercise(server, host, root, env):
                 assert other.info()['http_client_id'] != identity and not other.info()['write_authorized']
                 assert not other.write('create_midi_track', 'wrong-identity', name='Denied')['ok']
                 assert other.request('DELETE', headers={'Mcp-Session-Id':client.session})[0] == 403
-            assert len(collect(client)) == 419
+            assert len(collect(client)) >= 419
     with fixture(host, root, env, reference, audit) as (proof, issue):
         with listener(server, env, proof, reference, bearer, audit) as endpoint:
             client = Client(endpoint, bearer, audit, key)

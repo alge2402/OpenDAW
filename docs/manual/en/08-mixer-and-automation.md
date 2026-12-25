@@ -21,7 +21,7 @@
 3. Enable the curve and set the channel to **Read**. Playback follows the curve. **Off** uses the base values. Lane visibility and curve activation are separate.
 4. Set **Write** and start the transport. Deliberately move a supported control. Finish the gesture and inspect the written points. Switch to **Read** to play the curve. Solo is not a writable automation parameter.
 
-![Automation curve from the RC6 test](../assets/automation.png)
+![Automation curve from OpenDAW 1.0.1 QA](../assets/automation.png)
 
 ## Cluster faders
 

@@ -2,7 +2,9 @@ cmake_minimum_required(VERSION 3.24)
 
 include(cmake/OpenDAWVersion.cmake)
 project(OpenDAW VERSION ${OPENDAW_PRODUCT_VERSION} LANGUAGES C CXX)
+include(cmake/WindowsVersionResource.cmake)
 configure_file(cmake/BuildInfo.h.in generated/opendaw/BuildInfo.h @ONLY)
+configure_file(cmake/UpdateGate.h generated/opendaw/UpdateGate.h COPYONLY)
 include_directories("${CMAKE_CURRENT_BINARY_DIR}/generated")
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -10,6 +12,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 # Source files and narrow model/persistence strings use UTF-8 on every target.
 # JUCE-facing non-ASCII literals additionally use char8_t (u8) explicitly.
 add_compile_options("$<$<CXX_COMPILER_ID:MSVC>:/utf-8>")
+include(cmake/RealtimeDebugDsp.cmake)
 option(OPENDAW_CLUSTER_WORKER_ONLY "Build experimental C1 worker without the audio engine or GUI" OFF)
 if(OPENDAW_CLUSTER_WORKER_ONLY)
     include(cmake/ClusterWorkerOnly.cmake)

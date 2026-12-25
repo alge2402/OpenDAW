@@ -21,7 +21,7 @@
 3. Aktiviere die Kurve und setze den Kanal auf **Read**. Die Kurve steuert den Parameter beim Abspielen. **Off** verwendet die Basiswerte. Sichtbarkeit und Kurvenaktivierung sind getrennte Einstellungen.
 4. Wähle **Write** und starte den Transport. Bewege einen unterstützten Regler bewusst. Beende die Bewegung und kontrolliere die geschriebenen Punkte. Schalte auf **Read**, wenn du die Kurve abspielen willst. Solo ist kein schreibbarer Automationsparameter.
 
-![Automationskurve aus dem RC6-Test](../assets/automation.png)
+![Automationskurve aus dem QA-Test](../assets/automation.png)
 
 ## Cluster-Fader
 

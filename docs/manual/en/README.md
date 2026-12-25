@@ -1,8 +1,8 @@
-# OpenDAW 1.0.0 – Contents
+# OpenDAW 1.0.1 – Contents
 
 [Next](01-installation.md) · [Deutsch](../de/README.md)
 
-Chapters 1–18 cover **OpenDAW 1.0.0** for Windows x64 and Ubuntu Linux x64. **Help → About OpenDAW** shows product version **1.0.0**.
+The chapters cover **OpenDAW 1.0.1** for Windows x64 and Ubuntu Linux x64. **Help → About OpenDAW** shows product version **1.0.1**.
 
 Start with [Getting started](02-getting-started.md) to make your first piece of music. The steps work with the built-in sine instrument. Separate chapters cover external MIDI devices, your own instruments, and distributed projects.
 
@@ -26,9 +26,15 @@ Start with [Getting started](02-getting-started.md) to make your first piece of 
 16. [MCP Server – Setup and management](16-mcp-server.md)
 17. [Keyboard Performance and Keyboard Arranger](17-keyboard.md)
 18. [DJ mode](18-dj.md)
+19. [Multicore DSP](19-dsp.md)
+20. [Validation and limitations](20-validation.md)
 
 ## Reading the manual
 
 Menu paths appear as **File → New Song**. Shortcuts refer to Windows and Linux. Some controls use the same labels across languages, such as **Play**, **Stop**, and **REC**. The [screenshots](../assets/README.md) come from test projects and profiles. The [MCP catalogue](../reference/README.md) is a technical reference.
 
 > **Important:** Before editing an existing project, keep a copy of the project file and its associated media. External plugins and your own SoundFonts form part of the project's playback environment.
+
+- [Quickstart](quickstart.md)
+- [MCP 461](mcp-reference.md)
+- [PDF](../../PDF/README.md)

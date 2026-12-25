@@ -41,11 +41,11 @@ template<class IO> void content(IO& io,SamplerPreset& p)
  io.fields(p.schemaVersion,p.id,p.name,p.savedUtc);auto& s=p.settings;common(io,s);io.fields(s.voices,s.nextZoneId,s.overlap,s.drumkit);
  std::uint32_t count=static_cast<std::uint32_t>(s.zones.size());io.field(count);
  if constexpr(std::is_same_v<IO,Reader>){if(count>model::maxSamplerZones){io.ok=false;return;}s.zones.resize(count);}
- for(auto& z:s.zones){io.field(z.id);common(io,z);io.fields(z.keyLow,z.keyHigh,z.velocityLow,z.velocityHigh,z.pan,z.fineTune,z.enabled,z.roundRobinGroup,z.variant,z.priority);}
+ for(auto& z:s.zones){io.field(z.id);common(io,z);io.fields(z.keyLow,z.keyHigh,z.velocityLow,z.velocityHigh,z.pan,z.fineTune,z.enabled,z.roundRobinGroup,z.variant,z.priority);if(p.schemaVersion>=3)io.field(z.chokeGroup);}
 }
 bool valid(const SamplerPreset& p)
 {
- if((p.schemaVersion!=1 && p.schemaVersion!=2) || !validInstrumentPresetId(p.id) || !model::validName(p.name) || p.savedUtc.size()!=20 || !model::validSampler(p.settings))return false;
+ if((p.schemaVersion<1 || p.schemaVersion>3) || !validInstrumentPresetId(p.id) || !model::validName(p.name) || p.savedUtc.size()!=20 || !model::validSampler(p.settings))return false;
  auto path=[](const std::string& s){return s.empty() || (s.find('\0')==std::string::npos && std::filesystem::u8path(s).is_absolute());};
  if(!path(p.settings.path))return false;for(const auto& z:p.settings.zones)if(!path(z.path))return false;return true;
 }
@@ -63,7 +63,7 @@ Result SamplerPresetStore::read(const std::string& id,SamplerPreset& out) const
  if(!in.read(reinterpret_cast<char*>(bytes.data()),static_cast<std::streamsize>(size)) || in.peek()!=std::char_traits<char>::eof())return {Error::ioFailure};
  if(std::memcmp(bytes.data(),magic,8))return {Error::invalidSamplerPreset};
  Reader tail{bytes,bytes.size()-4};std::uint32_t crc{};tail.field(crc);if(crc!=crc32(bytes.data(),bytes.size()-4))return {Error::invalidSamplerPreset};
- Reader r{bytes};SamplerPreset p;content(r,p);if((p.schemaVersion!=1 && p.schemaVersion!=2))return {Error::unsupportedVersion};
+ Reader r{bytes};SamplerPreset p;content(r,p);if(p.schemaVersion<1 || p.schemaVersion>3)return {Error::unsupportedVersion};
  if(!r.ok || r.at+4!=bytes.size() || !valid(p))return {Error::invalidSamplerPreset};if(p.id!=id)return {Error::invalidPresetId};out=std::move(p);return {};
 }
 Result SamplerPresetStore::write(const SamplerPreset& p,bool replace,std::stop_token stop)
@@ -79,7 +79,7 @@ Result SamplerPresetStore::save(SamplerPreset& p,std::stop_token stop)
  if(root_.empty() || !root_.is_absolute())return {Error::ioFailure};
  std::error_code ec;std::size_t count=0,examined=0;
  if(std::filesystem::exists(root_,ec))for(const auto& e:std::filesystem::directory_iterator(root_)){if(++examined>4096 || (e.path().extension()==".odsampler" && ++count>=maxSavedSamplerPresets))return {Error::limitExceeded};}
- p.schemaVersion=model::samplerNeedsPhaseCFormat(p.settings)?2u:1u;p.id=presetfiles::newId();p.savedUtc=presetfiles::utcNow();return write(p,false,stop);
+ p.schemaVersion=model::samplerHasChokeGroups(p.settings)?3u:model::samplerNeedsPhaseCFormat(p.settings)?2u:1u;p.id=presetfiles::newId();p.savedUtc=presetfiles::utcNow();return write(p,false,stop);
 }
 std::vector<SavedSamplerPreset> SamplerPresetStore::list(std::stop_token stop) const
 {

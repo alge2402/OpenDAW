@@ -704,6 +704,10 @@
       "text": "Tambah penanda"
     },
     {
+      "key": "transport.auto_stop_at_out",
+      "text": "Stop playback automatically at the OUT marker"
+    },
+    {
       "key": "transport.invalid_region",
       "text": "IN/OUT tidak valid: Birama:Ketukan:Tick"
     },
@@ -4768,6 +4772,18 @@
       "text": "Could not load MCP settings or the token safely."
     },
     {
+      "key": "managed.problem.PROFILE",
+      "text": "Folder profil MCP tidak dapat diakses dengan aman."
+    },
+    {
+      "key": "managed.problem.TOKEN_READ",
+      "text": "Token MCP yang dilindungi tidak dapat dimuat."
+    },
+    {
+      "key": "managed.problem.TOKEN_WRITE",
+      "text": "Token MCP yang dilindungi tidak dapat disimpan."
+    },
+    {
       "key": "managed.problem.SPAWN",
       "text": "Could not start the bundled MCP worker."
     },
@@ -5106,6 +5122,206 @@
     {
       "key": "mcp.permissions.idle_minutes",
       "text": "Batas waktu sesi MCP tidak aktif (mnt)"
+    },
+    {
+      "key": "dsp.title",
+      "text": "Multicore DSP"
+    },
+    {
+      "key": "dsp.monitor",
+      "text": "DSP Performance Monitor"
+    },
+    {
+      "key": "dsp.device_tab",
+      "text": "Audio device"
+    },
+    {
+      "key": "dsp.mode",
+      "text": "Processing mode"
+    },
+    {
+      "key": "dsp.workers",
+      "text": "Manual workers"
+    },
+    {
+      "key": "dsp.realtime",
+      "text": "Realtime processing"
+    },
+    {
+      "key": "dsp.offline",
+      "text": "Offline audio export"
+    },
+    {
+      "key": "dsp.system",
+      "text": "CPU and audio device"
+    },
+    {
+      "key": "dsp.categories",
+      "text": "Parallel processing by category"
+    },
+    {
+      "key": "dsp.audio_tracks",
+      "text": "Audio tracks"
+    },
+    {
+      "key": "dsp.sampler",
+      "text": "Native samplers"
+    },
+    {
+      "key": "dsp.soundfont",
+      "text": "SoundFonts"
+    },
+    {
+      "key": "dsp.vsti",
+      "text": "VST instruments"
+    },
+    {
+      "key": "dsp.vst_fx",
+      "text": "VST effects"
+    },
+    {
+      "key": "dsp.allow_live",
+      "text": "Allow changes during playback"
+    },
+    {
+      "key": "dsp.defaults",
+      "text": "Restore defaults"
+    },
+    {
+      "key": "dsp.cpu",
+      "text": "{cpu}\nSystem: {physical} physical cores, {logical} logical CPUs, {groups} groups\nAvailable to OpenDAW: {coresFree} cores, {logicalFree} CPUs, {groupsFree} groups"
+    },
+    {
+      "key": "dsp.geometry",
+      "text": "{rate} Hz · {frames} frames · {budget} ms callback budget"
+    },
+    {
+      "key": "dsp.device_closed",
+      "text": "Audio device closed"
+    },
+    {
+      "key": "dsp.current",
+      "text": "Requested {requested} · Active {active} · {workers} effective workers"
+    },
+    {
+      "key": "dsp.offline_estimate",
+      "text": "Estimate for this graph at {rate} Hz: {workers} workers"
+    },
+    {
+      "key": "dsp.offline_measured",
+      "text": "Workers reported by the export: {workers}"
+    },
+    {
+      "key": "dsp.save_failed",
+      "text": "Settings could not be saved"
+    },
+    {
+      "key": "dsp.apply",
+      "text": "Apply"
+    },
+    {
+      "key": "dsp.applied",
+      "text": "Configuration active"
+    },
+    {
+      "key": "dsp.pending",
+      "text": "Change pending at callback boundary"
+    },
+    {
+      "key": "dsp.await_stop",
+      "text": "Change pending until playback stops"
+    },
+    {
+      "key": "dsp.await_worker",
+      "text": "Waiting for a late DSP task to release its resources"
+    },
+    {
+      "key": "dsp.pool_failed",
+      "text": "Change failed: DSP worker pool unavailable"
+    },
+    {
+      "key": "dsp.deadline",
+      "text": "DSP worker deadline missed"
+    },
+    {
+      "key": "dsp.pool_suspended",
+      "text": "DSP workers suspended. Start playback again."
+    },
+    {
+      "key": "dsp.health.critical",
+      "text": "DSP fault"
+    },
+    {
+      "key": "dsp.health.deadline",
+      "text": "Deadline missed"
+    },
+    {
+      "key": "dsp.health.high",
+      "text": "High load"
+    },
+    {
+      "key": "dsp.health.normal",
+      "text": "Normal"
+    },
+    {
+      "key": "dsp.indicator",
+      "text": "DSP {mode} · {workers} workers · {load} · {state}"
+    },
+    {
+      "key": "dsp.monitor_state",
+      "text": "{mode} · {workers} active workers · {health} · {change}"
+    },
+    {
+      "key": "dsp.timing",
+      "text": "Callback {load} · mean {avg} · P95 {p95} · P99 {p99} · max {max} · budget {budget} ms"
+    },
+    {
+      "key": "dsp.losses",
+      "text": "Callback overruns {device} · Driver dropouts {xruns}\nPool deadlines {worker} · Late nodes {late} · Discarded node frames {discard} · Muted frames {muted}"
+    },
+    {
+      "key": "dsp.no_xruns",
+      "text": "not reported"
+    },
+    {
+      "key": "dsp.counts",
+      "text": "DSP pool: nodes processed {tasks} · started in parallel {overlap} · peak concurrency {peak} · lost samples {lost}"
+    },
+    {
+      "key": "dsp.worker_columns",
+      "text": "Worker|State|Utilization|Nodes|Avg ms|Max ms|Overdue"
+    },
+    {
+      "key": "dsp.history",
+      "text": "History"
+    },
+    {
+      "key": "dsp.seconds",
+      "text": "{n} s"
+    },
+    {
+      "key": "dsp.worker_busy",
+      "text": "Running"
+    },
+    {
+      "key": "dsp.worker_idle",
+      "text": "Idle"
+    },
+    {
+      "key": "dsp.graph_load",
+      "text": "Callback load (%) · dashed: 100 %"
+    },
+    {
+      "key": "dsp.graph_duration",
+      "text": "Callback duration (ms) · dashed: budget"
+    },
+    {
+      "key": "dsp.graph_workers",
+      "text": "Average worker load (%)"
+    },
+    {
+      "key": "dsp.graph_deadlines",
+      "text": "Callback overruns (green) · DSP deadlines (orange)"
     }
   ]
 }

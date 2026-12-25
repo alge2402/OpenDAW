@@ -41,7 +41,7 @@ try:
         catalog.update({t['name']:t['inputSchema'] for t in page['tools']})
         cursor=page.get('nextCursor')
         if cursor is None:break
-    assert len(catalog) == 419
+    assert len(catalog) >= 419
     frozen=json.loads((Path(__file__).parent/'fixtures/mcp-pre-analyzer-schemas.json').read_text(encoding='utf8'))
     assert all(catalog[t['name']]==t['inputSchema'] for t in frozen)
     def call(name,args=None,expect=True):

@@ -13,7 +13,7 @@
 
 Eine Projektdatei speichert unter anderem Spuren, Clips, Tempo, Mischpult, Instrumentenzuweisungen und Automation. Audioquellen, Samples und SoundFonts können als externe Dateien referenziert sein. VST3-Status setzt das passende installierte Plugin voraus. Sammle beim Umzug die benutzten Medien mit der Projektdatei und öffne am Ziel zuerst eine Kopie. Lade oder verknüpfe fehlende SoundFonts über den Instrumentenbrowser. Beim Cluster bleiben manche Ressourcen auf dem zuständigen Worker. Prüfe sie dort.
 
-> **Wichtig:** OpenDAW 1.0.0 schreibt abhängig vom Projektinhalt bis zu Format 33 und liest Formate 1 bis 33. Bearbeite ältere Projekte auf einer Kopie, wenn sie noch mit älteren Builds genutzt werden sollen.
+> **Wichtig:** OpenDAW 1.0.1 schreibt abhängig vom Projektinhalt bis zu Format 35 und liest Formate 1 bis 35. Bearbeite ältere Projekte auf einer Kopie, wenn sie noch mit älteren Builds genutzt werden sollen.
 
 ## Projekte sicher wechseln
 

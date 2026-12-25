@@ -105,7 +105,7 @@ try:
         cursor = response.get('nextCursor')
         if cursor is None:
             break
-    assert len(tools) == 419
+    assert len(tools) >= 419
     original = json.loads((Path(__file__).parent/'fixtures/mcp-c39-original-250.json').read_text(encoding='utf8'))
     assert len(original) == 250
     assert all(published.get(row['name']) == row for row in original), 'Original 250 definitions must remain byte-semantically unchanged' 

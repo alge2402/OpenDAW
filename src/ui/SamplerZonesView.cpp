@@ -10,8 +10,8 @@ SamplerZonesView::SamplerZonesView(CommandService& commands,ObjectId track):comm
     for(auto* c:std::initializer_list<juce::Component*>{&list_,&add_,&remove_,&duplicate_,&apply_,&drum_,&enabled_,&overlap_,&overview_,&hint_,&error_})addAndMakeVisible(c);
     list_.setRowHeight(36);list_.setMultipleSelectionEnabled(false);list_.setComponentID("sampler-zones");
     add_.setComponentID("sampler-add-zones");remove_.setComponentID("sampler-remove-zone");duplicate_.setComponentID("sampler-duplicate-zone");apply_.setComponentID("sampler-zone-apply");drum_.setComponentID("sampler-drumkit");
-    const juce::String names[]={"Key unten (MIDI)","Key oben (MIDI)","Velocity min","Velocity max","Pan (-1..1)","Fein (Cent)","RR-Gruppe (0=Layer)","RR-Variante",juce::String::fromUTF8("Priorität")};
-    const char* ids[]={"zone-key-low","zone-key-high","zone-velocity-low","zone-velocity-high","zone-pan","zone-fine","zone-rr-group","zone-variant","zone-priority"};
+    const juce::String names[]={"Key unten (MIDI)","Key oben (MIDI)","Velocity min","Velocity max","Pan (-1..1)","Fein (Cent)","RR-Gruppe (0=Layer)","RR-Variante",juce::String::fromUTF8("Priorität"),"Choke-Gruppe"};
+    const char* ids[]={"zone-key-low","zone-key-high","zone-velocity-low","zone-velocity-high","zone-pan","zone-fine","zone-rr-group","zone-variant","zone-priority","zone-choke-group"};
     for(std::size_t i=0;i<fields_.size();++i)
     {
         auto& f=fields_[i];f.setComponentID(ids[i]);f.setSliderStyle(l10n::Slider::IncDecButtons);f.setTextBoxStyle(l10n::Slider::TextBoxLeft,false,65,24);f.setRange(i==2 || i==3?1:0,127,1);
@@ -49,20 +49,20 @@ void SamplerZonesView::editControls()
     const auto at=std::find_if(settings_.zones.begin(),settings_.zones.end(),[&](const auto& z){return z.id==selected_;});const bool valid=at!=settings_.zones.end();
     for(auto& f:fields_)f.setEnabled(valid);for(auto* c:std::initializer_list<juce::Component*>{&remove_,&duplicate_,&apply_,&enabled_})c->setEnabled(valid);
     error_.setText({},juce::dontSendNotification);if(!valid)return;const auto& z=*at;
-    const double values[]={double(z.keyLow),double(z.keyHigh),double(z.velocityLow),double(z.velocityHigh),z.pan,z.fineTune,double(z.roundRobinGroup),double(z.variant),double(z.priority)};
+    const double values[]={double(z.keyLow),double(z.keyHigh),double(z.velocityLow),double(z.velocityHigh),z.pan,z.fineTune,double(z.roundRobinGroup),double(z.variant),double(z.priority),double(z.chokeGroup)};
     for(std::size_t i=0;i<fields_.size();++i)fields_[i].setValue(values[i],juce::dontSendNotification);enabled_.setToggleState(z.enabled,juce::dontSendNotification);
     for(const auto& item:info_)if(item.zoneId==z.id)error_.setText(juce::String::fromUTF8(item.error.c_str()),juce::dontSendNotification);
     error_.setTooltip(juce::String::fromUTF8(z.path.c_str()));
 }
 bool SamplerZonesView::hasUnappliedChanges() const
 {
- for(const auto& z:settings_.zones)if(z.id==selected_){const double values[]={double(z.keyLow),double(z.keyHigh),double(z.velocityLow),double(z.velocityHigh),z.pan,z.fineTune,double(z.roundRobinGroup),double(z.variant),double(z.priority)};for(std::size_t i=0;i<fields_.size();++i)if(std::abs(fields_[i].getValue()-values[i])>1e-6)return true;return enabled_.getToggleState()!=z.enabled;}return false;
+ for(const auto& z:settings_.zones)if(z.id==selected_){const double values[]={double(z.keyLow),double(z.keyHigh),double(z.velocityLow),double(z.velocityHigh),z.pan,z.fineTune,double(z.roundRobinGroup),double(z.variant),double(z.priority),double(z.chokeGroup)};for(std::size_t i=0;i<fields_.size();++i)if(std::abs(fields_[i].getValue()-values[i])>1e-6)return true;return enabled_.getToggleState()!=z.enabled;}return false;
 }
 void SamplerZonesView::apply()
 {
     const auto at=std::find_if(settings_.zones.begin(),settings_.zones.end(),[&](const auto& z){return z.id==selected_;});if(at==settings_.zones.end())return;auto z=*at;
     z.keyLow=static_cast<int>(fields_[0].getValue());z.keyHigh=static_cast<int>(fields_[1].getValue());z.velocityLow=static_cast<int>(fields_[2].getValue());z.velocityHigh=static_cast<int>(fields_[3].getValue());
-    z.pan=fields_[4].getValue();z.fineTune=fields_[5].getValue();z.roundRobinGroup=static_cast<int>(fields_[6].getValue());z.variant=static_cast<int>(fields_[7].getValue());z.priority=static_cast<int>(fields_[8].getValue());z.enabled=enabled_.getToggleState();send(UpdateSamplerZone{track_,z});
+    z.pan=fields_[4].getValue();z.fineTune=fields_[5].getValue();z.roundRobinGroup=static_cast<int>(fields_[6].getValue());z.variant=static_cast<int>(fields_[7].getValue());z.priority=static_cast<int>(fields_[8].getValue());z.chokeGroup=static_cast<int>(fields_[9].getValue());z.enabled=enabled_.getToggleState();send(UpdateSamplerZone{track_,z});
 }
 void SamplerZonesView::paintListBoxItem(int row,juce::Graphics& g,int width,int height,bool selected)
 {

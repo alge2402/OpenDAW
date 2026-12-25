@@ -255,7 +255,7 @@ bool validProject(const ProjectState& project)
             if(track.clusterMaster.worker ? track.kind!=TrackKind::submix : track.kind!=TrackKind::clusterHost || track.clusterMaster.masterTrack!=track.id || track.cluster.mode!=ClusterExecution::worker || track.cluster.nodeId!=track.clusterMaster.workerNode)return false;
             if(std::count_if(project.tracks.begin(),project.tracks.end(),[&](const auto& t){return t.clusterMaster.id==track.clusterMaster.id;})!=1)return false;
         }
-        if(track.kind==TrackKind::clusterHost && (track.submixId || track.clusterHostId || !track.clips.empty() || !track.audioClips.empty() || !track.instances.empty() || track.instrument!=InstrumentState{} || !track.effects.empty() || track.mixer.solo))return false;
+        if(track.kind==TrackKind::clusterHost && (track.submixId || track.clusterHostId || !track.clips.empty() || !track.audioClips.empty() || !track.instances.empty() || track.instrument!=InstrumentState{} || !track.effects.empty()))return false;
         if(track.clusterHostId && ((track.kind!=TrackKind::audio && track.kind!=TrackKind::midi && track.kind!=TrackKind::submix) || std::none_of(project.tracks.begin(),project.tracks.end(),[&](const auto& host){return host.id==track.clusterHostId && host.kind==TrackKind::clusterHost;})))return false;
         if(track.submixCollapsed && track.kind!=TrackKind::submix && track.kind!=TrackKind::clusterHost)return false;
         if(track.kind==TrackKind::submix && (!track.clips.empty() || !track.audioClips.empty() || !track.instances.empty() || track.instrument!=InstrumentState{}))return false;
@@ -364,8 +364,11 @@ bool validSamplerZone(const SamplerZone& z) noexcept
     return z.id && validSamplerSample(z) && z.keyLow>=0 && z.keyLow<=z.keyHigh && z.keyHigh<=127
         && z.velocityLow>=1 && z.velocityLow<=z.velocityHigh && z.velocityHigh<=127
         && std::isfinite(z.pan) && z.pan>=-1 && z.pan<=1 && std::isfinite(z.fineTune) && z.fineTune>=-100 && z.fineTune<=100
-        && z.roundRobinGroup>=0 && z.roundRobinGroup<=static_cast<int>(maxSamplerRoundRobinGroups) && z.variant>=0 && z.variant<=127 && z.priority>=-128 && z.priority<=127;
+        && z.roundRobinGroup>=0 && z.roundRobinGroup<=static_cast<int>(maxSamplerRoundRobinGroups) && z.variant>=0 && z.variant<=127 && z.priority>=-128 && z.priority<=127
+        && z.chokeGroup>=0 && z.chokeGroup<=127;
 }
+bool samplerHasChokeGroups(const SamplerSettings& settings) noexcept
+{return std::any_of(settings.zones.begin(),settings.zones.end(),[](const auto& zone){return zone.chokeGroup!=0;});}
 bool validSampler(const SamplerSettings& s) noexcept
 {
     if(!validSamplerSample(s) || s.voices<1 || s.voices>static_cast<int>(maxSamplerVoices) || s.zones.size()>maxSamplerZones || !s.nextZoneId || static_cast<unsigned>(s.overlap)>2)return false;

@@ -120,7 +120,8 @@ try:
     assert {Path(x['path']).name for x in approved['items']} == {'projects', 'fonts', 'exports'}
     assert all(x['available'] for x in approved['items'])
     info = call('get_application_info')['data']
-    assert info['tool_count'] == 419 and info['active_tool_count'] == 415 and info['unsupported_tool_count'] == 4
+    assert info['tool_count'] >= 419 and info['unsupported_tool_count'] == 4
+    assert info['active_tool_count'] == info['tool_count'] - info['unsupported_tool_count']
     denied = write('export_audio', {'path': str(root/'outside.wav')}, False)
     assert denied['code'] == 'path_denied' and not (root/'outside.wav').exists()
     original = (root/'ready.txt').read_text().strip()

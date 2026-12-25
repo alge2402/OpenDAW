@@ -10,6 +10,6 @@ std::uint32_t pluginStateCrc(const std::vector<std::uint8_t>& data) noexcept
 bool validPluginDescription(const PluginDescription& d) noexcept
 {
     return validName(d.key) && validName(d.name) && validName(d.vendor) && validSourcePath(d.path)
-        && (d.category.empty() || validName(d.category)) && d.inputs>=0 && d.inputs<=64 && d.outputs>=0 && d.outputs<=64;
+        && (d.category.empty() || validName(d.category)) && (d.version.empty() || validName(d.version)) && d.inputs>=0 && d.inputs<=64 && d.outputs>=0 && d.outputs<=64;
 }
 }

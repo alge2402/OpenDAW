@@ -1274,6 +1274,7 @@ struct MasterSync::Impl
     }
     void pump()
     {
+        if(worker)processing.setLocalDspConfiguration(commands.dspConfiguration());
         std::vector<juce::String> projectPeers;for(const auto& [key,c]:channels)projectPeers.push_back(c.peer);
         lifecycle->participants(std::move(projectPeers),[this]() -> juce::String
         {

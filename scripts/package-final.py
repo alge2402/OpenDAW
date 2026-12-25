@@ -10,6 +10,8 @@ import shutil
 import struct
 import subprocess
 import tempfile
+import tarfile
+import zipfile
 
 
 def sha(path):
@@ -33,7 +35,7 @@ def stage_payload(args, stage, windows, version, rows):
     source = args.source
     names = binary_names(windows)
     for name in names:
-        original = (args.bridge if name.startswith('OpenDAW-Cluster-Worker') else args.app) / name
+        original = (args.bridge if name.startswith('OpenDAW-Cluster-') else args.app) / name
         with original.open('rb') as stream:
             header = stream.read(64)
             if windows:
@@ -67,10 +69,17 @@ def stage_payload(args, stage, windows, version, rows):
     shutil.copy2(source / 'LICENSE', stage / 'licenses/AGPL-3.0.txt')
     shutil.copy2(args.notes, stage / 'RELEASE_NOTES.md')
     shutil.copy2(args.manifest, stage / 'SOURCE_MANIFEST.json')
-    write(stage / 'BUILD_INFO.json', json.dumps(dict(
-        productName='OpenDAW', productVersion=version, source='C3.12', sourceFileCount=len(rows),
+    build_info = dict(
+        productName='OpenDAW', productVersion=version, buildRevision=args.source_commit[:12],
+        sourceCommit=args.source_commit, sourceFileCount=len(rows),
         sourceManifestSha256=sha(args.manifest), platform='Windows x64' if windows else 'Ubuntu Linux x64',
-        binaries={name: sha(stage / name) for name in names}), indent=2) + '\n')
+        binaries={name: sha(stage / name) for name in names})
+    if args.candidate_label:
+        build_info.update(releaseCandidate=args.candidate_label, baseSourceCommit=args.source_commit,
+                          sourceCommit=None, buildRevision=build_info['sourceManifestSha256'][:12])
+    if args.final_release:
+        build_info['binarySourceManifestSha256'] = sha(args.binary_source_manifest)
+    write(stage / 'BUILD_INFO.json', json.dumps(build_info, indent=2) + '\n')
 
 
 def finish_stage(stage):
@@ -96,14 +105,14 @@ start "OpenDAW" "%~dp0OpenDAW.exe" %*
     write(stage / 'INSTALLATION.txt', f'''OpenDAW {version} · Windows x64
 
 Windows
-OpenDAW-{version}-Windows-x64-Setup.exe ausführen. Anschließend OpenDAW im Startmenü
+{args.package_name}-Windows-x64-Setup.exe ausführen. Anschließend OpenDAW im Startmenü
 öffnen oder Start-OpenDAW.cmd im Installationsordner starten. OpenDAW wird für den
 aktuellen Windows-Benutzer installiert. Zum Entfernen OpenDAW unter Installierte
 Apps auswählen oder Uninstall.exe im Installationsordner ausführen.
 Projekte und Benutzereinstellungen bleiben erhalten.
 
 English
-Run OpenDAW-{version}-Windows-x64-Setup.exe. Open OpenDAW from the Start menu or
+Run {args.package_name}-Windows-x64-Setup.exe. Open OpenDAW from the Start menu or
 run Start-OpenDAW.cmd from the installation directory. The installer is per user.
 Remove it through Installed apps or Uninstall.exe in the installation directory.
 Projects and user settings are preserved.
@@ -122,8 +131,31 @@ English: docs/manual/en/README.html
     manifest = stage.parent / 'owned.nsh'
     write(manifest, ''.join(deletes))
     nsi = args.source / 'scripts/OpenDAW.nsi'
-    subprocess.run([args.makensis, '/V3', f'/DStage={stage}', f'/DOutput={target}',
-                    f'/DUninstallManifest={manifest}', nsi], check=True, timeout=600)
+    updater_defines = [f'/DFromVersion={",".join(args.update_from) or version}',
+                       f'/DUpdateScript={args.source / "scripts/update-windows.ps1"}',
+                       f'/DProcessScript={args.source / "scripts/update-windows-processes.ps1"}']
+    if args.final_release:
+        updater_defines.append('/DFinalRelease')
+    encoding = ['/INPUTCHARSET', 'UTF8'] if args.final_release else []
+    subprocess.run([args.makensis, *encoding, '/V3', f'/DStage={stage}', f'/DOutput={target}', f'/DProductVersion={version}',
+                    f'/DUninstallManifest={manifest}', *updater_defines, nsi], check=True, timeout=600)
+    if args.update_from:
+        if args.candidate_label or args.final_release:
+            update = args.output / f'{args.package_name}-Windows-x64-Update.exe'
+        else:
+            update = args.output / f'OpenDAW-{args.update_from[0]}-to-{version}-Windows-x64-Update.exe'
+        if update.exists():
+            raise FileExistsError(update)
+        pending = update.with_suffix('.exe.partial')
+        subprocess.run([args.makensis, *encoding, '/V3', f'/DStage={stage}', f'/DOutput={pending}',
+                        f'/DProductVersion={version}', f'/DUninstallManifest={manifest}', *updater_defines,
+                        args.source / 'scripts/OpenDAWUpdate.nsi'], check=True, timeout=600)
+        pending.replace(update)
+    portable = args.output / f'{args.package_name}-Windows-x64-Portable.zip'
+    with zipfile.ZipFile(portable, 'x', zipfile.ZIP_DEFLATED) as archive:
+        for path in sorted(stage.rglob('*')):
+            if path.is_file():
+                archive.write(path, path.relative_to(stage))
 
 
 def package_linux(args, stage, version, target):
@@ -165,14 +197,14 @@ exec "$HERE/OpenDAW" "$@"
 
 Linux
 Im Ordner des Pakets ausführen:
-  sudo apt install ./OpenDAW-{version}-Linux-x64.deb
+  sudo apt install ./{args.package_name}-Linux-x86_64.deb
 OpenDAW im Anwendungsmenü auswählen oder im Terminal opendaw eingeben.
 Zum Entfernen sudo apt remove opendaw ausführen. Projekte und Benutzereinstellungen
 bleiben erhalten.
 
 English
 From the package directory run:
-  sudo apt install ./OpenDAW-{version}-Linux-x64.deb
+  sudo apt install ./{args.package_name}-Linux-x86_64.deb
 Open OpenDAW from the applications menu or run opendaw in a terminal.
 To uninstall, run sudo apt remove opendaw. Projects and user settings are preserved.
 
@@ -183,12 +215,13 @@ English: /opt/opendaw/docs/manual/en/README.html
     finish_stage(stage)
     control = package_root / 'DEBIAN/control'
     write(control, f'''Package: opendaw
-Version: {version}
+Version: {args.deb_version}
 Architecture: amd64
 Maintainer: OpenDAW
 Section: sound
 Priority: optional
-Depends: libc6 (>= 2.39), libstdc++6 (>= 13), libasound2t64, libx11-6, libxext6, libfreetype6, libfontconfig1, libgl1, xdg-utils
+Pre-Depends: python3
+Depends: libc6 (>= 2.39), libstdc++6 (>= 13), libasound2t64, libx11-6, libxext6, libfreetype6, libfontconfig1, libgl1, libsqlite3-0, xdg-utils
 Description: OpenDAW digital audio workstation
  Audio and MIDI production with VST3, MCP and cluster support.
 ''')
@@ -207,8 +240,47 @@ Icon=opendaw
 Terminal=false
 Categories=AudioVideo;Audio;Midi;
 ''')
+    install_linux_maintainer_scripts(args, package_root, version, '')
     subprocess.run(['dpkg-deb', '--build', '--root-owner-group', '-Zzstd', '-z10',
                     package_root, target], check=True, timeout=600)
+    portable_suffix = '-Portable' if args.candidate_label or args.final_release else ''
+    archive_path = args.output / f'{args.package_name}-Linux-x86_64{portable_suffix}.tar.gz'
+    with tarfile.open(archive_path, 'x:gz') as archive:
+        archive.add(stage, arcname=args.package_name)
+    if args.candidate_label or args.final_release:
+        update = args.output / f'{args.package_name}-Linux-x86_64-Update.deb'
+        with target.open('rb') as original, update.open('xb') as copy:
+            shutil.copyfileobj(original, copy)
+    if args.update_from:
+        package_linux_update(args, package_root, version)
+
+
+def install_linux_maintainer_scripts(args, package_root, version, baseline):
+    template = (args.source / 'scripts/update-linux-processes.py').read_text(encoding='utf-8')
+    for phase in ('preinst', 'postinst', 'postrm'):
+        script = package_root / 'DEBIAN' / phase
+        write(script, template.replace('@PHASE@', phase).replace('@FROM_VERSION@', baseline)
+              .replace('@TO_VERSION@', version).replace('@TO_PACKAGE_VERSION@', args.deb_version))
+        script.chmod(0o755)
+
+
+def package_linux_update(args, package_root, version):
+    baseline = args.update_from[0]
+    install_linux_maintainer_scripts(args, package_root, version, baseline)
+    payload = package_root.parent / 'update'
+    payload.mkdir()
+    deb = payload / f'opendaw_{version}_amd64.deb'
+    subprocess.run(['dpkg-deb', '--build', '--root-owner-group', '-Zzstd', '-z10',
+                    package_root, deb], check=True, timeout=600)
+    script = payload / 'install-update.sh'
+    shutil.copy2(args.source / 'scripts/update-linux.sh', script)
+    script.chmod(0o755)
+    shutil.copy2(args.source / 'UPDATE.md', payload / 'UPDATE.md')
+    write(payload / 'VERSION', f'{baseline}\n{version}\n{deb.name}\n')
+    finish_stage(payload)
+    archive_path = args.output / f'OpenDAW-{baseline}-to-{version}-Linux-x86_64-Update.tar.gz'
+    with tarfile.open(archive_path, 'x:gz') as archive:
+        archive.add(payload, arcname=f'OpenDAW-{args.update_from}-to-{version}-Linux-x86_64-Update')
 
 
 def main():
@@ -217,18 +289,46 @@ def main():
         parser.add_argument('--' + name, type=lambda s: Path(s).resolve(), required=True)
     for name in ('makensis', 'vc-redist', 'sdk'):
         parser.add_argument('--' + name, type=lambda s: Path(s).resolve())
+    parser.add_argument('--update-from', action='append', default=[])
+    parser.add_argument('--candidate-label', default='', help='Package label such as RC1')
+    parser.add_argument('--final-release', action='store_true',
+                        help='Use the final package names and a final Debian revision')
+    parser.add_argument('--binary-source-manifest', type=lambda s: Path(s).resolve(),
+                        help='Source manifest for the verified release binaries')
+    parser.add_argument('--source-commit')
     args = parser.parse_args()
     version = re.search(r'OPENDAW_PRODUCT_VERSION "([0-9.]+)"',
                         (args.source / 'cmake/OpenDAWVersion.cmake').read_text(encoding='utf-8'))[1]
     rows = json.loads(args.manifest.read_bytes())
+    windows = os.name == 'nt'
+    if any(not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', origin) for origin in args.update_from):
+        parser.error('--update-from requires a three-part product version')
+    if len(args.update_from) > 1 and not (windows and (args.candidate_label or args.final_release)):
+        parser.error('Multiple update origins require labeled Windows release packaging')
+    if args.candidate_label and not re.fullmatch(r'RC[1-9][0-9]*', args.candidate_label):
+        parser.error('--candidate-label must have the form RC1')
+    if (args.candidate_label or args.final_release) and args.update_from and not windows:
+        parser.error('This Linux DEB serves for both installation and upgrade')
+    if args.final_release and (args.candidate_label or not args.binary_source_manifest):
+        parser.error('--final-release requires --binary-source-manifest and excludes --candidate-label')
+    if not args.source_commit:
+        args.source_commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=args.source, text=True).strip()
+    if not re.fullmatch(r'[0-9a-f]{40}', args.source_commit):
+        parser.error('--source-commit requires a 40-character Git commit ID')
     for name, digest in rows.items():
         assert sha(args.source / name) == digest, name
-    windows = os.name == 'nt'
     if windows and not all((args.makensis, args.vc_redist)):
         parser.error('Windows requires --makensis and --vc-redist')
     args.output.mkdir(parents=True, exist_ok=True)
-    suffix = 'Windows-x64-Setup.exe' if windows else 'Linux-x64.deb'
-    target = args.output / f'OpenDAW-{version}-{suffix}'
+    suffix = 'Windows-x64-Setup.exe' if windows else 'Linux-x86_64.deb'
+    args.package_name = f'OpenDAW-{version}'
+    args.deb_version = version
+    if args.candidate_label:
+        args.package_name += '-' + args.candidate_label
+        args.deb_version += '-1~' + args.candidate_label.lower()
+    if args.final_release:
+        args.deb_version += '-1'
+    target = args.output / f'{args.package_name}-{suffix}'
     if target.exists():
         raise FileExistsError(target)
     with tempfile.TemporaryDirectory(prefix='od-final-') as name:

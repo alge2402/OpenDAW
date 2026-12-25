@@ -130,7 +130,7 @@ try:
         cursor = page.get('nextCursor')
         if cursor is None:
             break
-    assert len(catalog) == 419
+    assert len(catalog) >= 419
     baseline = json.loads((Path(__file__).parent/'fixtures/mcp-pre-dj-schemas.json').read_text(encoding='utf8'))
     assert len(baseline) == 154 and all(catalog[name] == schema for name, schema in baseline.items())
     before = call('get_project_info')['data']

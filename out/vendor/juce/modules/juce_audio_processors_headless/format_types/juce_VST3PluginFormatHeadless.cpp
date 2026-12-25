@@ -45,6 +45,12 @@ JUCE_BEGIN_NO_SANITIZE ("vptr")
 
 void VST3PluginFormatHeadless::findAllTypesForFile (OwnedArray<PluginDescription>& results, const String& fileOrIdentifier)
 {
+    findAllTypesForFile (results, fileOrIdentifier, {});
+}
+
+void VST3PluginFormatHeadless::findAllTypesForFile (OwnedArray<PluginDescription>& results, const String& fileOrIdentifier,
+                                                   const std::function<void (const OwnedArray<PluginDescription>&)>& discovered)
+{
     if (! fileMightContainThisPluginType (fileOrIdentifier))
         return;
 
@@ -52,6 +58,9 @@ void VST3PluginFormatHeadless::findAllTypesForFile (OwnedArray<PluginDescription
     {
         for (const auto& d : fast)
             results.add (new PluginDescription (d));
+
+        if (discovered)
+            discovered (results);
 
         return;
     }
@@ -78,6 +87,9 @@ void VST3PluginFormatHeadless::findAllTypesForFile (OwnedArray<PluginDescription
 
         for (const auto& d : DescriptionLister::findDescriptionsSlow (*host, *pluginFactory, File (file)))
             results.add (new PluginDescription (d));
+
+        if (discovered)
+            discovered (results);
     }
 }
 

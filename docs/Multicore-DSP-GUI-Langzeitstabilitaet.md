@@ -1,0 +1,35 @@
+# OpenDAW 1.0.1 · GUI-Langzeitstabilität
+
+Phase H erfasste in F-32 mit Loop und in F-16 bei linearer Wiedergabe die gleiche maximale GUI-Pause von 1,961 s auf Windows QA. Um 11:12:41 Uhr Ortszeit fiel die Windows-Nachrichtenverarbeitung beider gleichzeitig aktiven QA-Fenster ab und erholte sich wieder. Die benachbarten F-16-Samples meldeten null Audio-Fristverletzungen. Der zeitliche Zusammenhang ist nachvollziehbar. Die Ursache bleibt offen. [Phase-H-Korrelation](../out/qa/dsp-h/gui-pause-investigation.json)
+
+Im Zeitfenster von 11:12:34 bis 11:12:49 protokollierte Windows drei Informationsereignisse von VSS und SecurityCenter im Anwendungsprotokoll. Die Ereignisdaten enthalten weder Warteketten noch CPU- oder Datei-I/O-Stacks der QA-Prozesse. [Windows-Ereignisabfrage](../out/qa/dsp-h1/gui-historical-windows-events.json)
+
+## Erfassung in Phase H.1
+
+Der QA-Runner erfasst die längste Lücke der JUCE-Nachrichtenschleife mit Start und Ende in derselben monotonen Zeitbasis wie den Callback-Trace. Die Messwerte lassen sich mit Worker-Zustand, Diagnostics, Speicher, CPU und den MCP-Antwortzeiten desselben Laufs korrelieren. Im 22-Sekunden-Pilotlauf lag die größte gemessene Lücke bei 47,38 ms.
+
+Im sichtbaren Dauerlauf prüft ein separater Prozess-Thread das Fenster der privaten QA-Instanz mit einer Nachrichtenfrist von 900 ms. Bei einer fehlenden Antwort protokolliert er den Zeitraum und versucht, die momentanen Thread-Kontexte als Minidump zu erfassen. Bei einer absichtlich ausgelösten Pause eines unsichtbaren QA-Testfensters schrieb das Verfahren einen gültigen Minidump. Die Anwendungsdiagnostik kann parallel laufende GUI-Operationen ausweisen. Ihre Eintritts-Stacks und ein Thread-Dump während der Pause sind unterschiedliche Belege. [Erfassung](../out/qa/dsp-h1/gui_watch.py) · [Selbsttest](../out/qa/dsp-h1/gui-watch-selftest/gui-watch.ndjson) · [Laufdaten](../out/qa/dsp-h1/runs/release/F-32)
+
+Die GUI-Regression beobachtet den JUCE-Heartbeat während der Loop-Wiedergabe mit wiederholtem Öffnen, Aktualisieren und Schließen des DSP-Monitors. Die größte Lücke lag in Debug bei 82,19 ms und in Release bei 38,31 ms. Bei geschlossenem Monitor liefen die Audiocallbacks weiter und die Monitor-Erfassung endete. Die Zuordnung der historischen Pause zu Message-Thread, Monitor-Abfragen, Dateizugriffen, Plugin-Editoren, MCP, Synchronisation oder Betriebssystemlast erfordert eine Reproduktion mit Belegen. [Debug-Testprotokoll](../out/qa/dsp-h1/targeted-debug.xml) · [Release-Testprotokoll](../out/qa/dsp-h1/targeted-release.xml)
+
+Der DSP-Monitor erstellt zehnmal pro Sekunde eine Ansicht aus atomar gelesenen DSP-Zählern. Die Telemetrie reserviert beim ersten Erfassen ihre Sample-Vektoren und sortiert pro Aktualisierung die Callback-Dauern des letzten Zeitfensters. Der QA-Runner schreibt auf dem beobachteten Thread zusätzlich den Geräte-Trace. Diese Arbeit ist bei der Deutung des QA-Heartbeats zu berücksichtigen. [Telemetrie](../src/control/DspTelemetry.cpp) · [Monitor](../src/ui/DspMonitor.cpp)
+
+Im ersten Zehn-Minuten-Lauf lag die größte GUI-Lücke bei 53,37 ms. Der Audio-Trace zeigte keinen Callback über 10 ms. Der Schutzpfad reagierte trotzdem auf eine Worker-Fristverletzung und schaltete 160 Frames stumm. Der Diagnoseeintrag lag rund 548,22 s nach Beginn des Traces. Etwa 103 ms vor diesem Eintrag ist ein Callback von 9,010 ms erfasst. Der Zähler für native VST3-State-Lock-Konflikte blieb bei null. Der äußere Fenstertest protokollierte beim Schließen des Testfensters Win32-Fehler 1400 und erfasste während der Wiedergabe keine 900-ms-Blockade. [Dauerlauf](../out/qa/dsp-h1/runs/release/F-32/soak-10m/continuous-result.json) · [DSP-Diagnose](../out/qa/dsp-h1/runs/release/F-32/soak-10m/continuous-diagnostics.json) · [Fenstermessung](../out/qa/dsp-h1/runs/release/F-32/soak-10m/gui-watch.ndjson)
+
+Der Vierstundenlauf erfasste die längste GUI-Lücke um 19:33:38 Uhr mit 942,4 ms. Im Zeitfenster mit je 30 ms Rand liefen 101 Audiocallbacks. Ihr maximaler Abstand betrug 10,324 ms und die längste Callback-Dauer 4,866 ms. Der Fenstertest mit 250 ms Abstand zwischen Abfragen und 900 ms Antwortfrist löste dabei keinen Thread-Dump aus. Die historische 1,961-s-Pause bleibt offen. [GUI-Audio-Korrelation](../out/qa/dsp-h1/runs/release/F-32/soak-240m/gui-checkpoint-60m-correlation.json) · [Fenstermessung](../out/qa/dsp-h1/runs/release/F-32/soak-240m/gui-watch.ndjson)
+
+Die drei DSP-Diagnoseeinträge im Vierstundenlauf liegen bei rund 260,5, 1.233,2 und 9.202,7 s seit Play. Kurz vor jedem Eintrag ist ein Callback mit etwa 9,01 ms Laufzeit erfasst. Die Diagnose erfasste acht verspätete Einzelaufgaben und zusammen 274 stummgeschaltete Frames. Die 31 erfassten nativen VST3-State-Lock-Konflikte stammen aus der Startphase. Eine Ursache für die drei späteren Fristverletzungen lässt sich allein aus diesen Zeitstempeln nicht zuordnen. [Worker-Korrelation](../out/qa/dsp-h1/runs/release/F-32/soak-240m/worker-deadline-correlation.json) · [DSP-Diagnose](../out/qa/dsp-h1/runs/release/F-32/soak-240m/continuous-diagnostics.json)
+
+Im Vierstundenlauf lag der private Speicher vor Play bei 2.290,47 MiB, beim höchsten 15-Sekunden-Sample bei 2.304,35 MiB und am Ende bei 2.303,99 MiB. OpenDAW nutzte im Mittel 1,10 logische Kerne, die System-CPU-Auslastung lag bei 10,14 Prozent. Die längste gemessene MCP-Antwort dauerte 31,16 ms. [Prozess- und CPU-Samples](../out/qa/dsp-h1/runs/release/F-32/soak-240m/continuous-samples.ndjson) · [Hardware-Samples](../out/qa/dsp-h1/runs/release/F-32/soak-240m/hardware.ndjson)
+
+<!-- phase-h1-measured-start -->
+## F-32-Langzeitmessung, Release AUTO
+
+| Soll, min | Versuch | Status | Ist, s | P50, ms | P95, ms | P99, ms | Max., ms | Callback-Fristen | Worker-Fristen | Verworfene Frames | Stummgeschaltete Frames | Parallele Starts | Privatspeicher Δ MiB | Logische Kerne | GUI-Lücke, ms | MCP max., ms | Beleg |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | 1 | Freigabekriterien verfehlt | 600,0 | 2,476 | 3,362 | 3,894 | 9,010 | 0 | 1 | 0 | 160 | 13394300 | 11,9 | 1,06 | 53,4 | 27,9 | [Rohdaten](<../out/qa/dsp-h1/runs/release/F-32/soak-10m/continuous-result.json>) |
+| 10 | 2 | bestanden | 600,0 | 2,467 | 3,008 | 3,314 | 8,318 | 0 | 0 | 0 | 0 | 13617871 | 11,9 | 1,22 | 39,5 | 29,9 | [Rohdaten](<../out/qa/dsp-h1/runs/release/F-32/soak-10m-retry2/continuous-result.json>) |
+| 30 | 1 | bestanden | 1 800,0 | 2,438 | 3,160 | 3,616 | 8,360 | 0 | 0 | 0 | 0 | 40281114 | 11,5 | 1,04 | 43,4 | 29,6 | [Rohdaten](<../out/qa/dsp-h1/runs/release/F-32/soak-30m/continuous-result.json>) |
+| 60 | 1 | bestanden | 3 600,0 | 2,479 | 3,372 | 3,966 | 9,870 | 0 | 0 | 0 | 0 | 81618130 | 12,7 | 1,10 | 41,3 | 30,1 | [Rohdaten](<../out/qa/dsp-h1/runs/release/F-32/soak-60m/continuous-result.json>) |
+| 240 | 1 | Freigabekriterien verfehlt | 14 400,0 | 2,463 | 3,205 | 3,698 | 9,729 | 0 | 3 | 0 | 274 | 322472041 | 13,5 | 1,10 | 942,4 | 31,2 | [Rohdaten](<../out/qa/dsp-h1/runs/release/F-32/soak-240m/continuous-result.json>) |
+<!-- phase-h1-measured-end -->

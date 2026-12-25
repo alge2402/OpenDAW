@@ -7,7 +7,7 @@
 #include <opendaw/model/Diagnostics.h>
 #include <stop_token>
 #include <thread>
-#include <map>
+#include <functional>
 
 namespace opendaw::plugins
 {
@@ -15,10 +15,13 @@ namespace opendaw::plugins
 // the host and never acquires a JUCE MessageManagerLock.
 inline std::string preflightPlugin(const std::filesystem::path& directory,
     const std::filesystem::path& executable,const model::PluginSlot& slot,double rate,
-    std::chrono::milliseconds timeout,std::stop_token stop,std::atomic<std::uint32_t>& pid,std::chrono::milliseconds inactivity=std::chrono::seconds(20),std::string* failureReportId=nullptr,bool* terminationConfirmed=nullptr,const std::string& expectedClassId={})
+    std::chrono::milliseconds timeout,std::stop_token stop,std::atomic<std::uint32_t>& pid,std::chrono::milliseconds inactivity=std::chrono::seconds(20),std::string* failureReportId=nullptr,bool* terminationConfirmed=nullptr,const std::string& expectedClassId={},
+    const std::function<void(const std::string&)>& onPhase={})
 {
     ScanFailureReport report(std::filesystem::u8path(slot.description.path),"preflight");
     report.report.pluginName=slot.description.name;report.report.vendor=slot.description.vendor;
+    if(!expectedClassId.empty())report.report.classId=expectedClassId;
+    report.report.executionMode="preflight_helper";
     auto finish=[&](diagnostics::FailureKind kind,std::uint32_t exit){auto id=report.finish(kind,exit);if(failureReportId)*failureReportId=std::move(id);};
     std::error_code ec;std::filesystem::create_directories(directory,ec);
     if(ec){finish(diagnostics::FailureKind::hostError,0);return "Plugin-Vorabprüfung: Verzeichnis nicht verfügbar";}
@@ -27,6 +30,19 @@ inline std::string preflightPlugin(const std::filesystem::path& directory,
     const auto request=scratch.path()/(nonce.toStdString()+".preflight.xml");
     const auto result=scratch.path()/(nonce.toStdString()+".result.xml");
     auto progress=result;progress+=".phase";
+    std::string phase="start";
+    auto observePhase=[&]
+    {
+        std::error_code fileError;
+        const auto size=std::filesystem::file_size(progress,fileError);
+        if(fileError || size>16384)return;
+        auto xml=juce::XmlDocument::parse(juce::File(fileString(progress)));
+        if(!xml || !xml->hasTagName("OPENDAW_PREFLIGHT_PHASE") || xml->getStringAttribute("nonce")!=nonce)return;
+        const auto current=xml->getStringAttribute("phase").substring(0,64).toStdString();
+        if(current.empty() || current==phase)return;
+        phase=current;
+        if(onPhase)onPhase(phase);
+    };
     struct Cleanup
     {
         std::filesystem::path request,result,progress;std::atomic<std::uint32_t>& pid;
@@ -50,25 +66,42 @@ inline std::string preflightPlugin(const std::filesystem::path& directory,
         while(failure.empty() && child.running())
         {
             if(stop.stop_requested()){failure="Abgebrochen";cancelled=true;break;}
-            const auto now=std::chrono::steady_clock::now();if(now>=nextSample){report.sample(child);watch.sample(child.cpuTime());nextSample=now+std::chrono::milliseconds(100);}
+            const auto now=std::chrono::steady_clock::now();
+            if(now>=nextSample)
+            {
+                report.sample(child);
+                watch.sample(child.cpuTime());
+                observePhase();
+                nextSample=now+std::chrono::milliseconds(100);
+            }
             if(now>=nextReport){diagnostics::record("plugin_load","PREFLIGHT_ACTIVITY",watch.detail());nextReport=now+std::chrono::seconds(5);}
-            if(now>=deadline){failure="Timeout / Gesamtzeitlimit";timedOut=true;diagnostics::event(diagnostics::Level::warn,"plugin_load",watch.active()?"PREFLIGHT_DEADLINE_WITH_ACTIVITY":"PREFLIGHT_DEADLINE_WITHOUT_ACTIVITY",watch.detail(),"TOTAL_TIMEOUT");break;}
-            if(inactivity.count()>0 && watch.idleFor()>=inactivity){failure="Timeout / keine beobachtbare Aktivität";timedOut=true;diagnostics::event(diagnostics::Level::warn,"plugin_load","PREFLIGHT_STALLED",watch.detail(),"INACTIVITY_TIMEOUT");break;}
+            if(now>=deadline){failure="Timeout / Gesamtzeitlimit";timedOut=true;report.timeout("total",timeout);diagnostics::event(diagnostics::Level::warn,"plugin_load",watch.active()?"PREFLIGHT_DEADLINE_WITH_ACTIVITY":"PREFLIGHT_DEADLINE_WITHOUT_ACTIVITY",watch.detail(),"TOTAL_TIMEOUT");break;}
+            if(inactivity.count()>0 && watch.idleFor()>=inactivity){failure="Timeout / keine beobachtbare Aktivität";timedOut=true;report.timeout("inactivity",inactivity);diagnostics::event(diagnostics::Level::warn,"plugin_load","PREFLIGHT_STALLED",watch.detail(),"INACTIVITY_TIMEOUT");break;}
             std::this_thread::sleep_for(std::chrono::milliseconds(5));
         }
         if(timedOut)
         {
-            const auto size=std::filesystem::file_size(progress,ec);
-            if(!ec && size<4096)if(auto xml=juce::XmlDocument::parse(juce::File(fileString(progress)));xml && xml->getStringAttribute("nonce")==nonce)
-            {
-                diagnostics::Operation::currentPhase(xml->getStringAttribute("phase").substring(0,64).toStdString(),xml->getStringAttribute("last_successful_phase").substring(0,64).toStdString());
-                diagnostics::event(diagnostics::Level::warn,"plugin_load","LAST_HELPER_PHASE",xml->getStringAttribute("phase").substring(0,64).toStdString());
-            }
+            report.phaseFile(progress,nonce);
+            diagnostics::Operation::currentPhase(report.report.phase,report.report.lastSuccessfulPhase);
+            diagnostics::event(diagnostics::Level::warn,"plugin_load","LAST_HELPER_PHASE",report.report.phase);
             diagnostics::captureHang("plugin preflight deadline exceeded",child.id());
         }
         report.sample(child);
-        if(!failure.empty() && !child.kill()){if(terminationConfirmed)*terminationConfirmed=false;failure+="; Prozessende nicht bestätigt";diagnostics::record("plugin_load","PREFLIGHT_TERMINATION_FAILED",{},slot.description.key);}
         exit=child.exitCode();
+#if JUCE_WINDOWS
+        const bool cleaned=child.kill();
+#else
+        const bool cleaned=failure.empty() || child.kill();
+#endif
+        if(!failure.empty())exit=child.exitCode();
+        report.cleanup(cleaned);
+        if(!cleaned)
+        {
+            if(terminationConfirmed)*terminationConfirmed=false;
+            if(failure.empty())failure="Prozessende nicht bestätigt";
+            else failure+=" / Prozessende nicht bestätigt";
+            diagnostics::record("plugin_load","PREFLIGHT_TERMINATION_FAILED",{},slot.description.key);
+        }
     }
     if(failure.empty() && exit!=0)failure=exit==13?"Plugin-Konfiguration / Metadaten abgewiesen":
         exit==11?"Instanziierung fehlgeschlagen":"Hilfsprozess beendet / Fehlercode "+std::to_string(exit);
@@ -85,17 +118,15 @@ inline std::string preflightPlugin(const std::filesystem::path& directory,
     }
     scratch.retainLog(pid.load(),!failure.empty());
     if(failure.empty()){diagnostics::record("plugin_load","PREFLIGHT_OK",{},slot.description.key);return {};}
-    std::string phase="start";
-    const auto size=std::filesystem::file_size(progress,ec);
-    if(!ec && size<4096)
-        if(auto xml=juce::XmlDocument::parse(juce::File(fileString(progress)));xml && xml->getStringAttribute("nonce")==nonce)
-        {
-            phase=xml->getStringAttribute("phase").substring(0,64).toStdString();
-            diagnostics::Operation::currentPhase(phase,xml->getStringAttribute("last_successful_phase").substring(0,64).toStdString());
-        }
+    observePhase();
     report.phaseFile(progress,nonce);
+    if(!report.report.phase.empty() && report.report.phase!="unavailable")
+    {
+        phase=report.report.phase;
+        diagnostics::Operation::currentPhase(phase,report.report.lastSuccessfulPhase);
+    }
     finish(diagnostics::classifyFailure(timedOut,cancelled,startFailed,exit,exit==0 && !timedOut && !cancelled && !startFailed),exit);
     diagnostics::record("plugin_load",cancelled?"PREFLIGHT_CANCELLED":"PREFLIGHT_FAILED",phase+": "+failure,slot.description.key);
-    return "Plugin-Vorabprüfung "+phase+": "+failure;
+    return "Plugin-Vorabprüfung: "+failure+report.phaseSummary();
 }
 }

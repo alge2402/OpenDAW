@@ -7,6 +7,7 @@
 #include "Hotfix1UITests.h"
 #include "AutomationLayoutTests.h"
 #include "WaveFixtures.h"
+#include "ClusterPhaseK.h"
 #include <opendaw/plugins/Vst3Host.h>
 #include <opendaw/devices/JuceAudioService.h>
 #include "../src/ui/RemoteEditorView.h"
@@ -118,8 +119,15 @@ void writeQa(const std::filesystem::path& path,const Json& value)
 }
 model::ObjectId run(CommandService& commands,const Command& command)
 {const auto result=commands.execute(command);if(!result.ok())throw std::runtime_error(errorMessage(result.error));return result.id;}
-Json summary(CommandService& commands)
+Json summary(CommandService& commands,bool detail=true)
 {
+    if(!detail)
+    {
+        const auto snapshot=commands.snapshot();
+        return object({{"tracks",int(snapshot.trackCount)},{"clips",int(snapshot.clipCount)},
+            {"notes",int(snapshot.noteCount)},{"revision",id(snapshot.revision)},
+            {"playing",snapshot.playing},{"dirty",snapshot.dirty}});
+    }
     const auto project=commands.clusterProject();auto tracks=array();std::size_t notes{},clips{},audioClips{};
     for(const auto& track:project->tracks)
     {
@@ -157,6 +165,8 @@ bool runClusterC38Lan(const juce::StringArray& args)
         const auto plan=readQa(std::filesystem::u8path(args[index+2].unquoted().toStdString()));
         output=std::filesystem::u8path(plan["output"].toString().toStdString());const auto profile=std::filesystem::u8path(plan["profile"].toString().toStdString());
         require(output.is_absolute() && profile.is_absolute() && output!=profile && (juce::String(output.string()).toLowerCase().contains("c3-8") || juce::String(output.string()).toLowerCase().contains("c3-9") || juce::String(output.string()).toLowerCase().contains("c3-10")),"Explicit C3.8 QA directories required");
+        const bool phaseKEnabled=bool(plan["phaseK"]) && juce::String(output.string()).toLowerCase().contains("c3-10-k-");
+        const bool compact=phaseKEnabled && bool(plan["compactStatus"]);
         require(profile.parent_path()==output.parent_path() && profile.filename().string().ends_with("-profile"),"QA profile must be adjacent to this isolated endpoint");
         std::filesystem::create_directories(output);std::filesystem::create_directories(profile);diagnostics::configure(output/"diagnostics");
         auto audio=std::make_unique<engine::AudioEngine>();CommandService commands(*audio,profile/"instruments",profile/"samplers");
@@ -224,6 +234,21 @@ bool runClusterC38Lan(const juce::StringArray& args)
             const auto deadline=juce::Time::getMillisecondCounterHiRes()+15000;
             while(hardware->state()->phase!=engine::DevicePhase::running && hardware->state()->phase!=engine::DevicePhase::failed && juce::Time::getMillisecondCounterHiRes()<deadline)juce::MessageManager::getInstance()->runDispatchLoopUntil(10);
             require(hardware->state()->phase==engine::DevicePhase::running,("Physical output: "+hardware->state()->error).c_str());
+            if(phaseKEnabled)
+            {
+                auto selected=hardware->state()->config;
+                if(!config.backend.empty())selected.backend=config.backend;
+                if(!config.outputDevice.empty())selected.outputDevice=config.outputDevice;
+                selected.sampleRate=config.sampleRate;
+                selected.bufferSize=config.bufferSize;
+                const auto request=hardware->state()->requestId;
+                run(commands,ConfigureAudioDevice{selected});
+                const auto deadline=juce::Time::getMillisecondCounterHiRes()+15000;
+                while((hardware->state()->requestId<=request || hardware->state()->phase==engine::DevicePhase::starting)
+                    && juce::Time::getMillisecondCounterHiRes()<deadline)juce::MessageManager::getInstance()->runDispatchLoopUntil(10);
+                require(hardware->state()->requestId>request && hardware->state()->phase==engine::DevicePhase::running,
+                    ("Phase K configured output: "+hardware->state()->error).c_str());
+            }
         }
         auto remoteAudio=std::make_unique<engine::AudioEngine>();CommandService remoteCommands(*remoteAudio);remoteCommands.enableRemoteView();std::uint64_t remoteSerial=UINT64_MAX,remoteOwn{},remoteRevision{};
         std::atomic<std::uint64_t> callbacks{},misses{},nonFinite{},clipped{};std::atomic<double> peak{},maxUs{};
@@ -246,16 +271,21 @@ bool runClusterC38Lan(const juce::StringArray& args)
         bool acceptBindings=bool(plan["acceptQaBindings"]);bool stop{},crashOnCommit{},disconnectOnPrepare{},networkEnabled=true;std::uint64_t sequence{};Json response=object({});double lastReport{};
         if(std::filesystem::exists(output/"handled-sequence.json")){const auto saved=readQa(output/"handled-sequence.json");require(unsignedId(saved["sequence"],sequence),"Saved QA command sequence");}
         const auto started=juce::Time::getMillisecondCounterHiRes();
+        if(phaseKEnabled && hardware)commands.monitorDeviceCallbacks(true);
+        std::ofstream phaseKSamples;
+        if(phaseKEnabled)
+            phaseKSamples.open(output/"phase-k-samples.jsonl",std::ios::out|std::ios::app);
+        double nextSample{},previousPump=started,maxPumpGap{};
         const auto state=[&]
         {
             auto meters=array();const auto page=commands.mixerChannels();if(page.result.ok())for(const auto& m:page.items)meters.append(object({{"track",id(m.id)},{"peakL",m.meter.peak[0]},{"peakR",m.meter.peak[1]},{"rmsL",m.meter.rms[0]},{"rmsR",m.meter.rms[1]}}));
             Json actualDevice;
             if(hardware){const auto d=hardware->state();actualDevice=object({{"backend",juce::String::fromUTF8(d->config.backend.c_str())},{"output",juce::String::fromUTF8(d->config.outputDevice.c_str())},{"sampleRate",d->config.sampleRate},{"bufferFrames",d->config.bufferSize},{"inputLatencyFrames",d->inputLatencySamples},{"outputLatencyFrames",d->outputLatencySamples}});}
-            const auto stream=audio->clusterStream().stats();const auto device=audio->deviceCallbackStats();const auto actual=audio->telemetry();return object({{"cpuSeconds",cpuSeconds()},{"elapsedMs",juce::Time::getMillisecondCounterHiRes()-started},{"pluginScan",juce::String(commands.pluginScanStatus())},{"remoteModel",summary(remoteCommands)},{"nonFinite",id(nonFinite.load())},{"clipped",id(clipped.load())},{"latencyFrames",id(stream.latencyFrames)},{"host",name},{"node",bridge.localNodeId()},{"sequence",id(sequence)},{"response",response},{"model",summary(commands)},{"sync",sync.status()},{"network",bridge.clusterStatus()},{"meters",meters},{"peak",hardware?double(std::max(actual.peakLeft,actual.peakRight)):peak.load()},{"callbacks",id(hardware?device.calls:callbacks.load())},{"callbackDeadlineMisses",id(hardware?device.deadlineMisses:misses.load())},{"maxCallbackUs",hardware?double(device.maxUs):maxUs.load()},{"pcmReceived",id(stream.received)},{"pcmLate",id(stream.late)},{"underruns",id(stream.underruns)},{"epoch",id(stream.epoch)},{"physicalAudioDevice",bool(hardware)},{"actualDevice",actualDevice},{"softwareCallbackFrames",hardware?0:256},{"softwareSampleRate",actual.sampleRate}});
+            const auto stream=audio->clusterStream().stats();const auto device=audio->deviceCallbackStats();const auto actual=audio->telemetry();return object({{"cpuSeconds",cpuSeconds()},{"elapsedMs",juce::Time::getMillisecondCounterHiRes()-started},{"pluginScan",juce::String(commands.pluginScanStatus())},{"remoteModel",summary(remoteCommands,!compact)},{"nonFinite",id(nonFinite.load())},{"clipped",id(clipped.load())},{"latencyFrames",id(stream.latencyFrames)},{"host",name},{"node",bridge.localNodeId()},{"sequence",id(sequence)},{"response",response},{"model",summary(commands,!compact)},{"sync",sync.status()},{"network",bridge.clusterStatus()},{"meters",meters},{"peak",hardware?double(std::max(actual.peakLeft,actual.peakRight)):peak.load()},{"callbacks",id(hardware?device.calls:callbacks.load())},{"callbackDeadlineMisses",id(hardware?device.deadlineMisses:misses.load())},{"maxCallbackUs",hardware?double(device.maxUs):maxUs.load()},{"pcmReceived",id(stream.received)},{"pcmLate",id(stream.late)},{"underruns",id(stream.underruns)},{"epoch",id(stream.epoch)},{"physicalAudioDevice",bool(hardware)},{"actualDevice",actualDevice},{"softwareCallbackFrames",hardware?0:256},{"softwareSampleRate",actual.sampleRate}});
         };
         const auto filename=[&](const Json& request)
         {const auto text=request["filename"].toString().toStdString();const auto leaf=std::filesystem::u8path(text);require(!text.empty() && !leaf.is_absolute() && leaf==leaf.filename() && text!="." && text!="..","QA filename must stay under output");return output/leaf;};
-        const auto end=std::chrono::steady_clock::now()+std::chrono::minutes(std::clamp(plan.hasProperty("qaMinutes")?int(plan["qaMinutes"]):40,1,180));
+        const auto end=std::chrono::steady_clock::now()+std::chrono::minutes(std::clamp(plan.hasProperty("qaMinutes")?int(plan["qaMinutes"]):40,1,phaseKEnabled?300:180));
         std::map<juce::String,std::unique_ptr<juce::DocumentWindow>> viewers;
         while(!stop && std::chrono::steady_clock::now()<end)
         {
@@ -282,7 +312,75 @@ bool runClusterC38Lan(const juce::StringArray& args)
                     sequence=next;writeQa(output/"handled-sequence.json",object({{"sequence",id(sequence)}}));juce::String error;auto data=object({});const auto action=request["action"].toString();
                     try
                     {
-                        if(action=="hotfixGui")
+                        if(phaseKEnabled && action=="phaseKDsp")
+                        {
+                            const auto mode=int(request["mode"]),workers=int(request["workers"]);
+                            require(mode>=0 && mode<=2 && workers>=0 && workers<=31,"Explicit local DSP selection");
+                            const engine::DspConfiguration next{{static_cast<engine::DspMode>(mode),unsigned(workers)},
+                                {static_cast<engine::DspMode>(mode),unsigned(workers)},{}};
+                            audio->configureDsp(next);
+                            data=phaseK::controls(commands);
+                        }
+                        else if(phaseKEnabled && action=="phaseKSeed")
+                            data=phaseK::seed(commands,output,request,master);
+                        else if(phaseKEnabled && action=="phaseKMixer")
+                        {
+                            std::uint64_t track{};
+                            require(unsignedId(request["track"],track),"Explicit local mixer channel");
+                            const auto key=request["parameter"].toString();
+                            require(key=="volume" || key=="pan" || key=="mute" || key=="solo","Known mixer parameter");
+                            const auto parameter=key=="volume"?model::MixerParameter::volume:key=="pan"?model::MixerParameter::pan:
+                                key=="mute"?model::MixerParameter::mute:model::MixerParameter::solo;
+                            run(commands,SetTrackMixerParameter{track,parameter,double(request["value"])});
+                        }
+                        else if(phaseKEnabled && action=="phaseKNative")
+                        {
+                            std::uint64_t track{};
+                            require(unsignedId(request["track"],track),"Explicit QA plugin destination");
+                            const auto key=request["plugin"].toString();
+                            const auto entries=native->catalog();
+                            const auto plugin=std::find_if(entries.begin(),entries.end(),[&](const auto& entry){
+                                return entry.status=="OK" && entry.description.name==key.toStdString();
+                            });
+                            require(plugin!=entries.end(),"Requested scanned native class exists on this host");
+                            const bool isInstrument=plugin->description.instrument;
+                            const auto channel=isInstrument?model::ObjectId{}:run(commands,MixerTransaction{{AddChannelEffect{
+                                track,plugin->description.name,plugin->description.key}}});
+                            const auto slot=run(commands,PluginTransaction{{LoadPlugin{track,channel,isInstrument,
+                                plugin->description,plugin->classId}}});
+                            data=object({{"class_id",juce::String(plugin->classId)},{"slot",id(slot)}});
+                        }
+                        else if(phaseKEnabled && action=="phaseKNativeCatalog")
+                        {
+                            auto rows=array();
+                            for(const auto& item:native->catalog())
+                                rows.append(object({{"name",juce::String(item.description.name)},
+                                    {"class_id",juce::String(item.classId)},{"status",juce::String(item.status)},
+                                    {"instrument",item.description.instrument}}));
+                            data=object({{"classes",rows}});
+                        }
+                        else if(phaseKEnabled && action=="phaseKExport")
+                        {
+                            engine::AudioExportOptions options;
+                            options.path=filename(request);options.allowedDirectory=output;options.format=engine::AudioExportFormat::wave;
+                            options.encoding=engine::WaveEncoding::float32;options.sampleRate=48000;options.stems=bool(request["stems"]);
+                            run(commands,ExportAudio{options});
+                        }
+                        else if(phaseKEnabled && action=="phaseKExportStatus")
+                        {
+                            const auto e=commands.audioExportStatus();
+                            data=object({{"running",e.running},{"ok",e.result.ok},{"cancelled",e.result.cancelled},
+                                {"frames",id(e.result.frames)},{"peak",e.result.peak},{"workers",e.effectiveDspWorkers},
+                                {"message",juce::String(e.result.message)}});
+                        }
+                        else if(phaseKEnabled && action=="phaseKCancelExport")run(commands,CancelAudioExport{});
+                        else if(phaseKEnabled && action=="phaseKLoop")
+                        {
+                            require(master && int(request["out"])>int(request["in"]),"Master owns the musical loop");
+                            run(commands,SetLoopRegion{int(request["in"]),int(request["out"])});
+                            run(commands,SetLoopEnabled{bool(request["enabled"])});
+                        }
+                        else if(action=="hotfixGui")
                         {
                             require(bool(plan["allowGuiPermissionDriver"]),"Explicit isolated QA GUI permission driver required");
                             data=performHotfix1GuiAction(bridge,request,juce::File(juce::String::fromUTF8(fixtures::utf8(output).c_str())));
@@ -510,7 +608,24 @@ bool runClusterC38Lan(const juce::StringArray& args)
                     response=object({{"action",action},{"ok",error.isEmpty()},{"error",error},{"data",data},{"networkEnabled",networkEnabled}});writeQa(output/"response.json",object({{"sequence",id(sequence)},{"response",response}}));
                 }
             }
-            const auto now=juce::Time::getMillisecondCounterHiRes();if(now-lastReport>100)
+            const auto now=juce::Time::getMillisecondCounterHiRes();
+            maxPumpGap=std::max(maxPumpGap,now-previousPump);previousPump=now;
+            if(phaseKEnabled && phaseKSamples && now>=nextSample)
+            {
+                const auto tracked=sync.status();
+                const auto device=hardware?hardware->state():std::shared_ptr<const engine::DeviceState>{};
+                auto connections=array();
+                const auto current=bridge.clusterStatus();
+                if(const auto* nodes=current["nodes"].getArray())
+                    for(const auto& node:*nodes)connections.append(object({
+                        {"connected",bool(node["online"])},{"rtt_ms",node["rttMs"]},{"wire",node["wireMajor"]}}));
+                phaseKSamples<<juce::JSON::toString(object({{"time_ms",now-started},{"gui_pump_max_gap_ms",maxPumpGap},{"cpu_seconds",cpuSeconds()},
+                    {"device_rate",device?device->config.sampleRate:0.0},{"device_frames",device?device->config.bufferSize:0},
+                    {"local_dsp",phaseK::controls(commands)},{"processing",tracked["processing"]},{"live",tracked["liveAudio"]},
+                    {"transport",tracked["transport"]},{"network",connections}}),true,17)<<'\n'<<std::flush;
+                nextSample=now+1000;
+            }
+            if(now-lastReport>(compact?2000:phaseKEnabled?500:100))
             {
                 if(audioTrace.is_open())sync.drainQaAudioTrace(audioTrace);
                 writeQa(output/"status.json",state());lastReport=now;

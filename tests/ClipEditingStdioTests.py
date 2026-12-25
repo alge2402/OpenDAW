@@ -103,7 +103,7 @@ try:
         cursor = response.get('nextCursor')
         if cursor is None:
             break
-    assert len(tools) == 419
+    assert len(tools) >= 419
     required={'move_midi_clip','move_audio_clip','resize_midi_clip','resize_audio_clip','delete_midi_clip','delete_audio_clip','copy_clips','cut_clips','paste_clips','duplicate_clips','edit_clips','get_clip_editing_info','list_selected_clips'}
     assert required <= tools.keys()
     def call(name, args=None, expect=True):

@@ -61,6 +61,23 @@ bool nativeFocus(HWND window)
     GUITHREADINFO info{sizeof(info)};
     return GetGUIThreadInfo(GetWindowThreadProcessId(window,nullptr),&info) && (info.hwndFocus==window || IsChild(window,info.hwndFocus));
 }
+
+bool hitsWindow(HWND target, HWND hit)
+{
+    return target && (target == hit || IsChild(target, hit));
+}
+
+void moveMouse(POINT point)
+{
+    INPUT move{};
+    move.type = INPUT_MOUSE;
+    move.mi.dx = MulDiv(point.x - GetSystemMetrics(SM_XVIRTUALSCREEN), 65535,
+                        GetSystemMetrics(SM_CXVIRTUALSCREEN) - 1);
+    move.mi.dy = MulDiv(point.y - GetSystemMetrics(SM_YVIRTUALSCREEN), 65535,
+                        GetSystemMetrics(SM_CYVIRTUALSCREEN) - 1);
+    move.mi.dwFlags = MOUSEEVENTF_MOVE | MOUSEEVENTF_ABSOLUTE | MOUSEEVENTF_VIRTUALDESK;
+    check(SendInput(1, &move, sizeof(move)) == 1, "Raw mouse move failed");
+}
 template<class T> T* find(juce::Component& c)
 {
     if (auto* result=dynamic_cast<T*>(&c)) return result;
@@ -114,28 +131,81 @@ private:
         if(modifier)add(modifier,false);add(keyCode,false);add(keyCode,true);if(modifier)add(modifier,true);
         check(SendInput(static_cast<UINT>(inputs.size()),inputs.data(),sizeof(INPUT))==inputs.size(),"Raw keyboard input failed");
     }
+    void reportInputWait(const char* reason, HWND target, POINT point, HWND hit)
+    {
+        const auto foreground = GetForegroundWindow();
+        if (inputWait_ == reason && inputHit_ == hit && inputForeground_ == foreground) return;
+        inputWait_ = reason;
+        inputHit_ = hit;
+        inputForeground_ = foreground;
+        DWORD targetPid{}, hitPid{}, foregroundPid{};
+        GetWindowThreadProcessId(target, &targetPid);
+        GetWindowThreadProcessId(hit, &hitPid);
+        GetWindowThreadProcessId(foreground, &foregroundPid);
+        RECT bounds{};
+        GetWindowRect(target, &bounds);
+        report_ << "input_wait step=" << completedSteps_ + 1 << " reason=" << reason
+                << " point=" << point.x << ',' << point.y << " target=" << target
+                << " target_pid=" << targetPid << " dpi=" << GetDpiForWindow(target)
+                << " bounds=" << bounds.left << ',' << bounds.top << ',' << bounds.right << ',' << bounds.bottom
+                << " hit=" << hit << " hit_pid=" << hitPid << " foreground=" << foreground
+                << " foreground_pid=" << foregroundPid << '\n';
+        report_.flush();
+    }
+
+    bool deliverClick(HWND target, POINT point, bool& moved, juce::Component* activate)
+    {
+        DWORD pid{};
+        GetWindowThreadProcessId(target, &pid);
+        check(pid == GetCurrentProcessId(), "Mouse target is not this QA process");
+        const auto hit = WindowFromPoint(point);
+        if (GetAncestor(target, GA_ROOT) != GetForegroundWindow() || !hitsWindow(target, hit))
+        {
+            reportInputWait("target covered or not in foreground", target, point, hit);
+            moved = false;
+            if (activate && now() >= nextActivation_)
+            {
+                fixtures::requestOwnedForeground(*activate);
+                nextActivation_ = now() + 250;
+            }
+            return false;
+        }
+
+        POINT cursor{};
+        if (!moved || !GetCursorPos(&cursor)
+            || std::abs(cursor.x - point.x) > 1 || std::abs(cursor.y - point.y) > 1
+            || !hitsWindow(target, WindowFromPoint(cursor)))
+        {
+            if (moved) reportInputWait("cursor did not reach target", target, cursor, WindowFromPoint(cursor));
+            moveMouse(point);
+            moved = true;
+            return false;
+        }
+
+        if (GetAsyncKeyState(VK_LBUTTON) & 0x8000)
+        {
+            reportInputWait("mouse already held", target, cursor, WindowFromPoint(cursor));
+            return false;
+        }
+        INPUT down{};
+        down.type = INPUT_MOUSE;
+        down.mi.dwFlags = MOUSEEVENTF_LEFTDOWN;
+        check(SendInput(1, &down, sizeof(down)) == 1, "Raw mouse down failed");
+        held_ = true;
+        return false;
+    }
+
     void nativeClick(std::function<HWND()> target)
     {
-        auto phase=std::make_shared<int>(0);
-        wait([this,target=std::move(target),phase]
+        wait([this, target = std::move(target), moved = false]() mutable
         {
-            const auto h=target();check(IsWindow(h) && IsWindowVisible(h) && IsWindowEnabled(h),"Native button unavailable");
-            check(GetAncestor(h,GA_ROOT)==GetForegroundWindow(),"Native dialog is not foreground");
-            if((*phase)++==0)
-            {
-                RECT r{};GetWindowRect(h,&r);POINT p{(r.left+r.right)/2,(r.top+r.bottom)/2};
-                check(WindowFromPoint(p)==h || IsChild(h,WindowFromPoint(p)),"Native button is occluded");
-                INPUT i{};i.type=INPUT_MOUSE;i.mi.dx=MulDiv(p.x-GetSystemMetrics(SM_XVIRTUALSCREEN),65535,GetSystemMetrics(SM_CXVIRTUALSCREEN)-1);
-                i.mi.dy=MulDiv(p.y-GetSystemMetrics(SM_YVIRTUALSCREEN),65535,GetSystemMetrics(SM_CYVIRTUALSCREEN)-1);
-                i.mi.dwFlags=MOUSEEVENTF_MOVE|MOUSEEVENTF_ABSOLUTE|MOUSEEVENTF_VIRTUALDESK;
-                check(SendInput(1,&i,sizeof(i))==1,"Native mouse move failed");return false;
-            }
-            if(*phase==2)
-            {
-                INPUT i{};i.type=INPUT_MOUSE;i.mi.dwFlags=MOUSEEVENTF_LEFTDOWN;
-                check(SendInput(1,&i,sizeof(i))==1,"Native mouse down failed");held_=true;return false;
-            }
-            release();++clicks_;return true;
+            if (held_) { release(); ++clicks_; return true; }
+            const auto h = target();
+            check(IsWindow(h) && IsWindowVisible(h) && IsWindowEnabled(h), "Native button unavailable");
+            RECT bounds{};
+            check(GetWindowRect(h, &bounds), "Native button has no bounds");
+            return deliverClick(h, {(bounds.left + bounds.right) / 2, (bounds.top + bounds.bottom) / 2},
+                                moved, nullptr);
         });
         pause(100);
     }
@@ -146,42 +216,28 @@ private:
     }
     void click(std::function<juce::Component*()> target,bool activate,bool waitForEnabled=false)
     {
-        auto phase=std::make_shared<int>(0);
-        wait([this,target=std::move(target),activate,phase,waitForEnabled]
+        wait([this, target = std::move(target), activate, waitForEnabled, moved = false]() mutable
         {
+            if (held_) { release(); ++clicks_; return true; }
             auto* c=target();
-            // Preset CRUD follows an asynchronous catalogue refresh. Wait in
-            // this same step/deadline before the first click phase, then keep
-            // every existing target, foreground and hit-test assertion.
-            if(waitForEnabled && *phase==0 && c && c->isShowing() && !c->isEnabled())return false;
+            // Preset CRUD becomes enabled after the asynchronous catalogue refresh.
+            if(waitForEnabled && !moved && c && c->isShowing() && !c->isEnabled())return false;
             if(!c || !c->isShowing() || !c->isEnabled())
             {
                 auto* b=dynamic_cast<juce::Button*>(c);
                 std::cerr<<"QA_CLICK_TARGET text="<<(b?b->getButtonText():juce::String("missing"))<<" showing="<<(c&&c->isShowing())<<" enabled="<<(c&&c->isEnabled())<<std::endl;
                 check(false,"Click target unavailable");
             }
-            auto* root=c->getTopLevelComponent(); const auto h=native(*root);
-            if (*phase==0 && activate && !fixtures::requestOwnedForeground(*root))return false;
-            if ((*phase)++==0)return false;
-            check(GetForegroundWindow()==h,"Raw click target is not the foreground window");
-            if (*phase==2)
-            {
-                const auto local=root->getLocalPoint(c,c->getLocalBounds().getCentre()); RECT client{}; GetClientRect(h,&client);
-                POINT p{MulDiv(local.x,client.right,root->getWidth()),MulDiv(local.y,client.bottom,root->getHeight())}; ClientToScreen(h,&p);
-                check(WindowFromPoint(p)==h || IsChild(h,WindowFromPoint(p)),"Raw click hit another window");
-                INPUT move{}; move.type=INPUT_MOUSE;
-                move.mi.dx=MulDiv(p.x-GetSystemMetrics(SM_XVIRTUALSCREEN),65535,GetSystemMetrics(SM_CXVIRTUALSCREEN)-1);
-                move.mi.dy=MulDiv(p.y-GetSystemMetrics(SM_YVIRTUALSCREEN),65535,GetSystemMetrics(SM_CYVIRTUALSCREEN)-1);
-                move.mi.dwFlags=MOUSEEVENTF_MOVE|MOUSEEVENTF_ABSOLUTE|MOUSEEVENTF_VIRTUALDESK;
-                check(SendInput(1,&move,sizeof(move))==1,"Raw mouse move failed"); return false;
-            }
-            if (*phase==3)
-            {
-                check(!(GetAsyncKeyState(VK_LBUTTON)&0x8000),"Mouse is already held");
-                INPUT down{}; down.type=INPUT_MOUSE; down.mi.dwFlags=MOUSEEVENTF_LEFTDOWN;
-                check(SendInput(1,&down,sizeof(down))==1,"Raw mouse down failed"); held_=true; return false;
-            }
-            release(); ++clicks_; return true;
+            auto* root = c->getTopLevelComponent();
+            const auto h = native(*root);
+            RECT client{};
+            check(GetClientRect(h, &client) && root->getWidth() > 0 && root->getHeight() > 0,
+                  "Click target has no native client area");
+            const auto local = root->getLocalPoint(c, c->getLocalBounds().getCentre());
+            POINT point{MulDiv(local.x, client.right, root->getWidth()),
+                        MulDiv(local.y, client.bottom, root->getHeight())};
+            check(ClientToScreen(h, &point), "Unable to map click target to the screen");
+            return deliverClick(h, point, moved, activate ? root : nullptr);
         });
         pause(100);
     }
@@ -483,7 +539,10 @@ private:
             });
             wait([this]{for(const auto& e:host_->catalog())if(e.status=="OK" && e.description.instrument){plugin_=e.description;return true;}return false;});
             step([this]{check(commands_->execute(control::PluginTransaction{{control::LoadPlugin{track_,0,true,plugin_}}}).ok(),"QA VST3 load failed");});
-            wait([this]{return !sampler() && !audio_->buildStatus()->building && audio_->buildStatus()->revision==commands_->snapshot().revision;});
+            wait([this]{
+                const auto build=audio_->buildStatus();
+                return !sampler() && !build->building && !build->pluginsPending && build->revision==commands_->snapshot().revision;
+            });
             step([this]{bool ready=false;for(const auto& s:host_->statuses())ready|=s.loaded;check(ready,"QA VST3 did not actually instantiate");});
             openSampler();
             step([this]{check(instrument()==saved_ && commands_->pluginSlots().items.empty(),"Returning from VST3 did not preserve/reassign stored sampler");});
@@ -544,9 +603,18 @@ private:
         {
             const auto t=now(); if (last_) { gaps_.push_back(t-last_); maxGap_=std::max(maxGap_,t-last_); } last_=t;
             if (!started_) { started_=true; setup(); stepStart_=now(); return; }
-            check(now()-stepStart_<20000,"Sampler window step exceeded 20 seconds");
+            if (now() - stepStart_ >= 20000)
+                throw std::runtime_error("Sampler window step " + std::to_string(completedSteps_ + 1)
+                    + " exceeded 20 seconds" + (inputWait_.empty() ? "" : ": " + inputWait_));
             if (steps_.empty()) { check(maxGap_<2000,"GUI heartbeat exceeded production hang threshold"); finish(true); return; }
-            if (steps_.front()()) { steps_.pop_front(); stepStart_=now(); }
+            if (steps_.front()())
+            {
+                steps_.pop_front();
+                ++completedSteps_;
+                stepStart_ = now();
+                nextActivation_ = 0;
+                inputWait_.clear();
+            }
         }
         catch (const std::exception& e) { finish(false,e.what()); }
     }
@@ -558,6 +626,10 @@ private:
     std::string presetId_;model::InstrumentState saved_;model::PluginDescription plugin_;
     std::unique_ptr<ui::MidiInputRouter> router_;std::jthread renderer_;std::atomic<bool> audible_{};std::atomic<unsigned> blocks_{};
     std::deque<std::function<bool()>> steps_; std::ofstream report_; std::vector<double> gaps_;
+    std::string inputWait_;
+    HWND inputHit_{}, inputForeground_{};
+    double nextActivation_{};
+    unsigned completedSteps_{};
     double stepStart_{},last_{},maxGap_{}; unsigned clicks_{}; bool started_{},held_{};
 };
 }

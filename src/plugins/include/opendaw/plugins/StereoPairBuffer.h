@@ -8,6 +8,7 @@ class StereoPairBuffer
 {
 public:
     int offset() const noexcept{return offset_;}
+    void reset() noexcept{output={};offset_=0;}
     template<class Process> void process(float& left,float& right,Process&& full)
     {
         input[0][offset_]=left;input[1][offset_]=right;
@@ -22,6 +23,7 @@ class StereoBlockBuffer
 {
 public:
     int offset() const noexcept{return offset_;}
+    void reset() noexcept{output={};offset_=0;}
     template<class Process> void process(float& left,float& right,Process&& full)
     {
         input[0][offset_]=left;input[1][offset_]=right;left=output[0][offset_];right=output[1][offset_];

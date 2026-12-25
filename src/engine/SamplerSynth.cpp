@@ -76,6 +76,13 @@ bool SamplerSynth::noteOn(model::ObjectId id,int channel,int pitch,int velocity)
         for(std::size_t i=0;i<count;++i)if(take[candidates[i]])selected[chosen++]=candidates[i];
     }
     std::array<std::size_t,model::maxSamplerVoices> started{};std::size_t startedCount=0;
+    std::array<bool,128> groups{};
+    for(std::size_t i=0;i<chosen;++i)groups[zones_[selected[i]].zone.chokeGroup]=true;
+    groups[0]=false;
+    for(auto& voice:voices_)if(voice.active && voice.channel==channel && groups[zones_[voice.zone].zone.chokeGroup])
+    {
+        voice.active=false;voice.keyDown=false;voice.tail=voice.last;voice.cursor.reset();
+    }
     for(std::size_t i=0;i<chosen && startedCount<static_cast<std::size_t>(voiceLimit_);++i)
     {
         const auto at=selected[i];const auto& e=zones_[at];const auto& z=e.zone;bool duplicate=false;
@@ -83,7 +90,8 @@ bool SamplerSynth::noteOn(model::ObjectId id,int channel,int pitch,int velocity)
         {
             const auto& old=zones_[started[j]];const auto& x=old.zone;
             if(e.audio.get()==old.audio.get() && z.rootKey==x.rootKey && z.semitones==x.semitones && z.fineTune==x.fineTune && z.gain==x.gain && z.pan==x.pan
-                && z.mode==x.mode && z.loop==x.loop && z.loopStart==x.loopStart && z.loopEnd==x.loopEnd){duplicate=true;break;}
+                && z.mode==x.mode && z.loop==x.loop && z.loopStart==x.loopStart && z.loopEnd==x.loopEnd
+                && z.chokeGroup==x.chokeGroup){duplicate=true;break;}
         }
         if(!duplicate){start(id,channel,pitch,velocity,at);started[startedCount++]=at;}
     }
@@ -142,7 +150,9 @@ std::array<float,2> SamplerSynth::render() noexcept
     std::array<float,2> out{};
     for(int i=0;i<voiceLimit_;++i)
     {
-        auto& v=voices_[i];for(int ch=0;ch<2;++ch){out[ch]+=v.tail[ch];v.tail[ch]*=tailDecay_;if(std::abs(v.tail[ch])<1.0e-12f)v.tail[ch]=0;}
+        auto& v=voices_[i];
+        if(v.tail[0]!=0 || v.tail[1]!=0)
+            for(int ch=0;ch<2;++ch){out[ch]+=v.tail[ch];v.tail[ch]*=tailDecay_;if(std::abs(v.tail[ch])<1.0e-12f)v.tail[ch]=0;}
         if(!v.active)continue;
         const auto& settings_=zones_[v.zone].zone;const auto& audio_=zones_[v.zone].audio;
         if(settings_.loop && v.position>=static_cast<double>(settings_.loopEnd))v.position=settings_.loopStart+std::fmod(v.position-settings_.loopStart,static_cast<double>(settings_.loopEnd-settings_.loopStart));
@@ -154,7 +164,15 @@ std::array<float,2> SamplerSynth::render() noexcept
         const auto& c=channels_[v.channel-1];const float gain=static_cast<float>(settings_.gain)*v.velocity*v.envelope*c.volume*c.expression;const float pan=std::clamp(c.pan+static_cast<float>(settings_.pan),-1.0f,1.0f);
         std::array<float,2> x{},y{};bool ready=true;
         if(audio_->stream)ready=v.cursor.read(*audio_->stream,a,b,consumerBase_+static_cast<std::uint32_t>(i),x,y,settings_.loop?settings_.loopStart:0,settings_.loop?settings_.loopEnd:0);
-        else for(int ch=0;ch<2;++ch){const auto source=std::min(ch,static_cast<int>(audio_->channels)-1);x[ch]=audio_->samples[a*audio_->channels+source];y[ch]=audio_->samples[b*audio_->channels+source];}
+        else
+        {
+            const auto channels=audio_->channels;
+            const auto right=channels>1?1u:0u;
+            const auto* samples=audio_->samples.data();
+            const auto* first=samples+a*channels;
+            const auto* second=samples+b*channels;
+            x={first[0],first[right]};y={second[0],second[right]};
+        }
         if(!ready){v.streamGain=0;for(int ch=0;ch<2;++ch){v.last[ch]*=tailDecay_;out[ch]+=v.last[ch];}}
         else
         {

@@ -127,9 +127,17 @@ void renderTests(const std::filesystem::path& dir)
     AudioEngine automation;publish(automation,song,1,8);automation.setPlaying(true);automation.render(l.data(),r.data(),3);
     near(l[0],0,"Automation first point");near(r[0],0,"Automation initial pan");near(l[1],0.05,"Gain/pan curves interpolate sample by sample");near(r[1],0.1,"Automation midpoint");near(l[2],0,"Master automation right edge");near(r[2],0.2,"Master automation overrides base gain");
 
-    song=waveSong(stereo,8,2,4);song.tracks[0].audioClips[0].position={1,2,0};AudioEngine delayed;publish(delayed,song,1,8);delayed.setPlaying(true);delayed.render(l.data(),r.data(),8);
+    const auto seekWave=dir/"seek-stereo.wav";
+    fixtures::wave(seekWave,8,2,std::vector<float>{.1f,.2f,.3f,.4f,.5f,.6f,.7f,.8f});
+    song=waveSong(seekWave,8,2,4);
+    song.tracks[0].audioClips[0].position={1,2,0};
+    song.songRegion={0,3840,false}; // Seek while still playing, beyond the inferred content OUT.
+    AudioEngine delayed;publish(delayed,song,1,8);delayed.setPlaying(true);delayed.render(l.data(),r.data(),8);
     near(l[3],0,"Audio waits for clip position");near(l[4],0.1,"Audio starts at exact clip position");
-    delayed.seek(1200);delayed.render(l.data(),r.data(),1);near(r[0],0.2,"Seek enters WAV at correct source offset");
+    check(delayed.isPlaying() && delayed.seek(1200),"Seek from an active transport");
+    delayed.render(l.data(),r.data(),1);
+    near(l[0],0.3,"Seek enters WAV at correct left source offset");
+    near(r[0],0.4,"Seek enters WAV at correct right source offset");
 
     // Synth output must be deterministic regardless of callback partitioning.
     song=midiSong();song.tracks[0].clips[0].notes={note(3,0,960,69,127)};

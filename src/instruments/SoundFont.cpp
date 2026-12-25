@@ -245,11 +245,14 @@ struct SoundFontSynth::Impl
     std::array<model::ObjectId,fontVoices> ids{};std::array<float,fontVoices> pressureOffset{};
     std::array<int,16> bankMsb{},bankLsb{},programs{},pressure{};std::array<std::array<int,128>,16> poly{};
     std::array<bool,16> playable{};
-    std::array<tsf_voice,fontVoices> tails{};std::array<std::array<float,2>,fontVoices> residual{};std::array<unsigned,fontVoices> residualFrames{};std::size_t nextTail{};
+    std::array<tsf_voice,fontVoices> tails{};std::array<std::array<float,2>,fontVoices> residual{};std::array<unsigned,fontVoices> residualFrames{};
+    std::size_t nextTail{}, tailExtent{};
+    int voiceExtent{};
     void steal(unsigned index) noexcept
     {
         auto& tail=tails[nextTail];if(tail.playingPreset>=0){float sample[2]{};tsf_voice_render(f,&tail,sample,1);residual[nextTail][0]+=sample[0];residual[nextTail][1]+=sample[1];residualFrames[nextTail]=std::max(1u,static_cast<unsigned>(f->outSampleRate*.01f));}
-        tail=f->voices[index];tsf_voice_endquick(f,&tail);f->voices[index].playingPreset=-1;nextTail=(nextTail+1)%fontVoices;
+        tail=f->voices[index];tsf_voice_endquick(f,&tail);f->voices[index].playingPreset=-1;
+        tailExtent=std::max(tailExtent,nextTail+1);nextTail=(nextTail+1)%fontVoices;
     }
     ~Impl(){if(source){std::lock_guard lock(source->impl->owners);tsf_close(f);}}
     void choose(int ch) noexcept {const auto bank=ch==9 && bankMsb[ch]==0 && bankLsb[ch]==0?128:bankMsb[ch]*128+bankLsb[ch];playable[ch]=tsf_channel_set_bank_preset(f,ch,bank,programs[ch])!=0;}
@@ -285,7 +288,8 @@ bool SoundFontSynth::noteOn(model::ObjectId id,int channel,int pitch,int velocit
         if(oldest<0)break;const auto victim=i.f->voices[oldest].playIndex;for(int n=0;n<i.f->voiceNum;++n)if(i.f->voices[n].playingPreset>=0 && i.f->voices[n].playIndex==victim)i.steal(n);
     }
     tsf_channel_note_on(i.f,ch,pitch,velocity/127.0f);
-    for(int n=0;n<i.f->voiceNum;++n)if(i.f->voices[n].playingPreset>=0 && i.f->voices[n].playIndex==play){i.ids[n]=id;i.pressureOffset[n]=0;}
+    for(int n=0;n<i.f->voiceNum;++n)if(i.f->voices[n].playingPreset>=0 && i.f->voices[n].playIndex==play)
+    {i.ids[n]=id;i.pressureOffset[n]=0;i.voiceExtent=std::max(i.voiceExtent,n+1);}
     i.updatePressure(ch);return true;
 }
 void SoundFontSynth::noteOff(model::ObjectId id) noexcept
@@ -317,8 +321,37 @@ void SoundFontSynth::silence(int channel) noexcept{auto& i=*impl;for(int n=0;n<i
 void SoundFontSynth::releaseAll() noexcept{for(int ch=0;ch<16;++ch){tsf_channel_set_sustain(impl->f,ch,0);tsf_channel_note_off_all(impl->f,ch);}}
 std::array<float,2> SoundFontSynth::render() noexcept
 {
-    std::array<float,2> out{};auto& i=*impl;tsf_render_float(i.f,out.data(),1,0);
-    for(std::size_t n=0;n<fontVoices;++n){if(i.tails[n].playingPreset>=0)tsf_voice_render(i.f,&i.tails[n],out.data(),1);if(i.residualFrames[n]){out[0]+=i.residual[n][0];out[1]+=i.residual[n][1];const auto remaining=i.residualFrames[n]--;for(auto& value:i.residual[n])value*=float(remaining-1)/remaining;}}
+    std::array<float,2> out{};
+    auto& i=*impl;
+    // Use TSF's original ascending render order, bounded by the last live
+    // voice. The reserved slots above it are only needed by note allocation.
+    int liveVoices=0;
+    for(int n=0;n<i.voiceExtent;++n)
+    {
+        auto& voice=i.f->voices[n];
+        if(voice.playingPreset<0)continue;
+        tsf_voice_render(i.f,&voice,out.data(),1);
+        if(voice.playingPreset>=0)liveVoices=n+1;
+    }
+    i.voiceExtent=liveVoices;
+
+    std::size_t liveTails=0;
+    for(std::size_t n=0;n<i.tailExtent;++n)
+    {
+        auto& tail=i.tails[n];
+        auto& frames=i.residualFrames[n];
+        if(tail.playingPreset>=0)tsf_voice_render(i.f,&tail,out.data(),1);
+        if(frames)
+        {
+            auto& fade=i.residual[n];
+            out[0]+=fade[0];
+            out[1]+=fade[1];
+            const auto remaining=frames--;
+            for(auto& value:fade)value*=float(remaining-1)/remaining;
+        }
+        if(tail.playingPreset>=0 || frames)liveTails=n+1;
+    }
+    i.tailExtent=liveTails;
     return out;
 }
 int SoundFontSynth::bank(int ch) const noexcept{return ch>=1 && ch<=16 && impl->playable[ch-1]?impl->f->presets[impl->f->channels->channels[ch-1].presetIndex].bank:-1;}

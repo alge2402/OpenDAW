@@ -55,7 +55,7 @@ struct TransportSync::Impl
     juce::String generation,client=juce::Uuid().toString(),master,lastError,recordOwner,recordRequest;
     std::uint64_t projectGeneration{},sequence{},audioSequence{},serial{},lastBroadcast{},lastPing{},pingSerial{},pingSent{},recordStart{},recordEnd{};
     bool pingOutstanding{},wasPrepared{};Result lastCommitResult;
-    bool playing{},recording{},captureObserved{};double anchorTick{};std::uint64_t anchorUs{};
+    bool playing{},recording{},captureObserved{},autoStopAtOut{},stoppedAtOut{};double anchorTick{};std::uint64_t anchorUs{};
     int timeDisplay{}; // Session presentation: 0 SMPTE NDF, 1 seconds, 2 musical.
     struct Pending {Json message;std::uint64_t sent{};};std::deque<Pending> pending;
     struct AudioTrack
@@ -93,7 +93,12 @@ struct TransportSync::Impl
         if(commands.transportCommand)throw std::runtime_error("MasterSync transport owner already installed");
         commands.transportCommand=[this](const Command& command){return intercept(command);};
     }
-    ~Impl(){commands.transportCommand={};commands.clusterAudioEngine().cancelScheduledTransport();}
+    ~Impl()
+    {
+        commands.transportCommand={};
+        auto& audio=commands.clusterAudioEngine();
+        audio.cancelScheduledTransport();audio.setSynchronizedAutoStop({});
+    }
     double latencyUs() const
     {
         const auto t=commands.engineTelemetry();const auto d=commands.deviceState();
@@ -212,7 +217,7 @@ struct TransportSync::Impl
     }
     Json snapshot(const juce::String& request={},const juce::String& error={}) const
     {
-        return object({{"version",1},{"op","state"},{"generation",generation},{"sequence",id(sequence)},{"audioSequence",id(audioSequence)},{"display",timeDisplay},{"request",request},{"error",error},{"playing",playing},{"recording",recording},{"recordOwner",recordOwner},{"recordRequest",recordRequest},{"recordStart",id(recordStart)},{"recordEnd",id(recordEnd)},{"tick",anchorTick},{"at",id(anchorUs)},{"timeline",canonical}});
+        return object({{"version",1},{"op","state"},{"generation",generation},{"sequence",id(sequence)},{"audioSequence",id(audioSequence)},{"display",timeDisplay},{"request",request},{"error",error},{"playing",playing},{"recording",recording},{"recordOwner",recordOwner},{"recordRequest",recordRequest},{"recordStart",id(recordStart)},{"recordEnd",id(recordEnd)},{"tick",anchorTick},{"at",id(anchorUs)},{"timeline",canonical},{"autoStopAtOut",autoStopAtOut},{"stoppedAtOut",stoppedAtOut}});
     }
     void broadcast(const juce::String& request={},const juce::String& error={})
     {const auto state=snapshot(request,error);for(const auto& p:links)if(p.online)send(p.node,state);lastBroadcast=nowUs();}
@@ -284,7 +289,8 @@ struct TransportSync::Impl
         const auto current=nowUs();const auto at=std::uint64_t(std::max(double(current),localAt));
         auto target=anchorTick;
         if(playing && localAt<double(current))target=position(double(current)+(worker?clock.offset:0)+latencyUs());
-        if(!audio.scheduleTransport({0,audioSequence,at,target,playing,recording})){lastError="audioQueueFull";return false;}
+        const auto reason=stoppedAtOut?engine::TransportStopReason::outMarker:engine::TransportStopReason::requested;
+        if(!audio.scheduleTransport({0,audioSequence,at,target,playing,recording,reason})){lastError="audioQueueFull";return false;}
         scheduledSequence=audioSequence;scheduledAt=at;return true;
     }
     void commit(const juce::String& origin,const Json& m,const juce::String& startError={},bool prefilled=false)
@@ -378,6 +384,7 @@ struct TransportSync::Impl
             }
         }
         const bool wasRecording=recording;playing=nextPlaying;recording=nextRecording;
+        stoppedAtOut=false;
         if(op=="record"){recordOwner=origin;recordRequest=request;recordStart=anchorUs;recordEnd=0;}
         if(op=="stop" && wasRecording){recordEnd=anchorUs;stopCaptureAt=anchorUs;}
         if(recordOwner==node && op=="record")startLocalRecord();
@@ -404,6 +411,8 @@ struct TransportSync::Impl
         SharedTimeline timeline;std::uint64_t seq{},at{},start{},end{},audioSeq{};
         if(!uuid(v["generation"]) || !unsignedId(v["sequence"],seq) || !unsignedId(v["at"],at) || !at || !numeric(v["tick"],0,model::maxTimelineTicks) || !v["playing"].isBool() || !v["recording"].isBool() || !v["error"].isString() || !v["request"].isString() || !unsignedId(v["recordStart"],start) || !unsignedId(v["recordEnd"],end) || !v["recordOwner"].isString() || !v["recordRequest"].isString() || !parseTimeline(v["timeline"],timeline))return false;
         if(!unsignedId(v["audioSequence"],audioSeq) || audioSeq>seq || !smallInt(v["display"],0,2))return false;
+        if((v.hasProperty("autoStopAtOut") && !v["autoStopAtOut"].isBool())
+            || (v.hasProperty("stoppedAtOut") && !v["stoppedAtOut"].isBool()))return false;
         const auto nextGen=v["generation"].toString();const bool fresh=!initialized || generation!=nextGen;
         if(!fresh && seq<sequence)return true;
         if(!fresh && seq==sequence)
@@ -432,6 +441,8 @@ struct TransportSync::Impl
         }
         markerIds=std::move(nextIds);generation=nextGen;sequence=seq;audioSequence=audioSeq;timeDisplay=int(v["display"]);canonical=v["timeline"].clone();initialized=true;master=peer;
         playing=bool(v["playing"]);recording=bool(v["recording"]);recordOwner=v["recordOwner"].toString();recordRequest=v["recordRequest"].toString();recordStart=start;recordEnd=end;
+        autoStopAtOut=bool(v["autoStopAtOut"]);stoppedAtOut=bool(v["stoppedAtOut"]);
+        commands.clusterAudioEngine().setSynchronizedAutoStop(autoStopAtOut);
         anchorTick=double(v["tick"]);anchorUs=at;
         if(!recording && (commands.midiRecordingStatus().recording || commands.audioRecordingStatus().busy))stopCaptureAt=std::uint64_t(std::max(0.0,double(at)-clock.offset));
         if(recording && recordOwner==node && clock.ready)startLocalRecord();
@@ -491,6 +502,7 @@ struct TransportSync::Impl
             for(const auto& p:pending)if(!preserve(p.message,"transportDetached"))return;
             pending.clear();start.reset();engaged=false;initialized=false;clock={};generation.clear();master.clear();
             commands.clusterAudioEngine().cancelScheduledTransport();
+            commands.clusterAudioEngine().setSynchronizedAutoStop({});
         }
         links=std::move(peers);
         std::set<juce::String> unique;for(const auto& p:links)unique.insert(p.node);
@@ -498,7 +510,7 @@ struct TransportSync::Impl
         if(!links.empty())engaged=true;
         if(!engaged)return;
         if(!worker && !initialized)
-        {generation=juce::Uuid().toString();initialized=true;anchorUs=nowUs();anchorTick=commands.engineTelemetry().positionTicks;playing=commands.snapshot().playing;canonical=timelineJson(commands.sharedTimeline());}
+        {generation=juce::Uuid().toString();initialized=true;anchorUs=nowUs();anchorTick=commands.engineTelemetry().positionTicks;playing=commands.snapshot().playing;canonical=timelineJson(commands.sharedTimeline());autoStopAtOut=commands.autoStopAtOut();stoppedAtOut=false;}
         if(worker && unique.size()==1)master=*unique.begin();
         for(const auto& p:links)if(p.online && bindings[p.node]!=p.binding)
         {
@@ -517,7 +529,8 @@ struct TransportSync::Impl
             // so every worker correctly rejects the new stopped snapshot.
             sequence=audioSequence=scheduledSequence=scheduledAt=stopCaptureAt=0;
             recordStart=recordEnd=0;pingOutstanding=false;lastPing=0;resync=conflict=captureObserved=wasPrepared=false;lastError.clear();failedAudioTracks.clear();lastAudioStart=Json{};canonical=Json{};anchorTick=0;anchorUs=0;
-            recording=false;playing=false;projectGeneration=commands.projectGeneration();return;
+            commands.clusterAudioEngine().setSynchronizedAutoStop({});
+            recording=false;playing=false;stoppedAtOut=false;projectGeneration=commands.projectGeneration();return;
         }
         if(!engaged || !initialized && !worker)return;const auto now=nowUs();
         if(start)
@@ -558,6 +571,21 @@ struct TransportSync::Impl
         {pingSent=now;++pingSerial;pingOutstanding=send(master,object({{"version",1},{"op","ping"},{"ping",id(pingSerial)},{"t0",id(pingSent)}}));lastPing=now;}
         const auto prepared=commands.engineTelemetry().prepared;
         if(prepared && !wasPrepared && initialized && (!worker || clock.ready))schedule();wasPrepared=prepared;
+        if(!worker && initialized && sequence<UINT64_MAX)
+        {
+            if(playing && !recording && !commands.engineTelemetry().playing
+                && commands.lastStopReason()==engine::TransportStopReason::outMarker
+                && commands.clusterAudioEngine().transportTiming().appliedSequence==audioSequence)
+            {
+                anchorTick=commands.engineTelemetry().positionTicks;anchorUs=now;
+                playing=false;stoppedAtOut=true;audioSequence=++sequence;
+                broadcast();
+            }
+            if(autoStopAtOut!=commands.autoStopAtOut() && sequence<UINT64_MAX)
+            {
+                autoStopAtOut=commands.autoStopAtOut();++sequence;broadcast();
+            }
+        }
         if(worker && clock.ready && recording && recordOwner==node && localRecordRequest==recordRequest && !localRecordRequest.isEmpty())startLocalRecord();
         if(recording && recordOwner==node && captureObserved && !commands.midiRecordingStatus().recording && !commands.audioRecordingStatus().busy)
         {

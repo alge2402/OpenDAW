@@ -1,4 +1,5 @@
 #pragma once
+#include <chrono>
 #include <filesystem>
 #include <juce_core/juce_core.h>
 #if JUCE_LINUX || JUCE_MAC
@@ -20,6 +21,7 @@ public:
     ~ScanProcess()
     {
 #if JUCE_WINDOWS
+        if(process_ && !assigned_ && running())TerminateProcess(process_,90);
         if(job_)CloseHandle(job_);
         if(process_)CloseHandle(process_);
 #else
@@ -50,9 +52,10 @@ public:
             CREATE_SUSPENDED|CREATE_NO_WINDOW|CREATE_UNICODE_ENVIRONMENT|BELOW_NORMAL_PRIORITY_CLASS,nullptr,directory.c_str(),&startup,&info))return false;
         process_=info.hProcess;pid_=info.dwProcessId;
         if(!AssignProcessToJobObject(job_,process_))
-        {TerminateProcess(process_,90);CloseHandle(info.hThread);return false;}
+        {CloseHandle(info.hThread);return false;}
+        assigned_=true;
         const auto resumed=ResumeThread(info.hThread);CloseHandle(info.hThread);
-        if(resumed==static_cast<DWORD>(-1)){TerminateJobObject(job_,91);return false;}
+        if(resumed==static_cast<DWORD>(-1))return false;
         return true;
 #else
         (void)directory;return child_.start(args,0);
@@ -69,7 +72,30 @@ public:
     bool kill()
     {
 #if JUCE_WINDOWS
-        return !running() || (TerminateJobObject(job_,92) && WaitForSingleObject(process_,2000)==WAIT_OBJECT_0);
+        if(!process_)return true;
+        constexpr auto cleanupBudget=std::chrono::milliseconds(2000);
+        const auto deadline=std::chrono::steady_clock::now()+cleanupBudget;
+        if(!assigned_)
+        {
+            if(running())TerminateProcess(process_,90);
+            return WaitForSingleObject(process_,static_cast<DWORD>(cleanupBudget.count()))==WAIT_OBJECT_0;
+        }
+        // The helper may have exited before its descendants. Confirm the
+        // entire job is empty before reporting cleanup or starting a retry.
+        JOBOBJECT_BASIC_ACCOUNTING_INFORMATION accounting{};
+        const auto empty=[&]
+        {
+            return QueryInformationJobObject(job_,JobObjectBasicAccountingInformation,&accounting,sizeof(accounting),nullptr)
+                && accounting.ActiveProcesses==0 && WaitForSingleObject(process_,0)==WAIT_OBJECT_0;
+        };
+        if(empty())return true;
+        TerminateJobObject(job_,92);
+        while(std::chrono::steady_clock::now()<deadline)
+        {
+            if(empty())return true;
+            Sleep(5);
+        }
+        return empty();
 #else
         return child_.kill();
 #endif
@@ -121,7 +147,7 @@ public:
     }
 private:
 #if JUCE_WINDOWS
-    HANDLE process_{},job_{};DWORD pid_{};
+    HANDLE process_{},job_{};DWORD pid_{};bool assigned_{};
 #else
     mutable juce::ChildProcess child_;
 #endif

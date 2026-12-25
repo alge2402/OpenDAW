@@ -1,5 +1,6 @@
 #include <opendaw/bridge/Bridge.h>
 #include <opendaw/control/SoundFontEditor.h>
+#include "McpPermissions.h"
 #include <algorithm>
 #include <set>
 
@@ -22,6 +23,16 @@ Json zone5(const instruments::Sf2Zone& z)
 {
     return object({{"id",id(z.id)},{"sample_id",id(z.sampleId)},{"name",text5(z.name)},{"enabled",z.enabled},{"key_low",z.keyLow},{"key_high",z.keyHigh},{"velocity_low",z.velocityLow},{"velocity_high",z.velocityHigh},{"root_key",z.rootKey},{"coarse_tune",z.coarseTune},{"fine_tune",z.fineTune},{"attenuation",z.attenuation},{"pan",z.pan},{"start",double(z.start)},{"end",double(z.end)},{"loop_start",double(z.loopStart)},{"loop_end",double(z.loopEnd)},{"loop_mode",z.loopMode},{"delay",z.envelope.delay},{"attack",z.envelope.attack},{"hold",z.envelope.hold},{"decay",z.envelope.decay},{"sustain",z.envelope.sustain},{"release",z.envelope.release},{"generators",generators5(z.generators)}});
 }
+}
+void Bridge::releaseSoundFontPreview()
+{
+    if(auto* editor=commands_.soundFontEditorIfCreated();editor && sfPreviewJob_)
+    {
+        const auto status=editor->status();
+        if(status.job==sfPreviewJob_)editor->cancel();
+        if(status.previewJob==sfPreviewJob_)editor->closePreview();
+    }
+    sfPreviewClient_.clear();sfPreviewSession_.clear();sfPreviewJob_=0;
 }
 Json Bridge::dispatchPhase5(const Request& request)
 {
@@ -74,10 +85,22 @@ Json Bridge::dispatchPhase5(const Request& request)
         else if(action=="import"){if(!uid5(a,"clip_id"))return failure("invalid_arguments","Import requires clip_id");edit.action=StylePattern::Action::importClip;edit.clip=uid5(a,"clip_id");edit.referenceMidi=a.hasProperty("reference_midi")?int(a["reference_midi"]):36;edit.referenceType=model::ChordType(int(a["chord_type"]));edit.allowChromatic=bool(a["allow_chromatic"]);}
         else return failure("invalid_arguments","Unknown pattern action");return execute(edit,request);
     }
-    if(n!="get_soundfont_editor" && n!="edit_soundfont_editor" && n!="soundfont_file")return Json{};
-    auto& editor=commands_.soundFontEditor();const auto status=editor.status();const auto& project=editor.project();
-    const auto permitted=[this](const Sf2Project& p){for(const auto& sample:p.samples)if(!sample.sourcePath.empty() && !djPathAllowed(std::filesystem::u8path(sample.sourcePath)))return false;return true;};
-    const auto currentAllowed=[&]{return permitted(project) && (status.file.empty() || djPathAllowed(status.file));};
+    if(n!="get_soundfont_editor" && n!="edit_soundfont_editor" && n!="soundfont_file"
+        && n!="soundfont_import_samples" && n!="soundfont_editor_preview")return Json{};
+    auto& editor=commands_.soundFontEditor();editor.poll();const auto status=editor.status();const auto& project=editor.project();
+    const auto clientAccess=mcpPermissions_->clientContentScope(request);
+    const auto sourceAccess=sampleLibraryAccess();
+    const auto allowed=[this,sourceAccess,clientAccess](const auto& path)
+    {
+        return policy_.allowExternal && sourceAccess && sourceAccess->allows(path)
+            && (!clientAccess || clientAccess->allows(path));
+    };
+    const auto writable=[this,clientAccess](const auto& path)
+    {
+        return djPathAllowed(path) && (!clientAccess || clientAccess->allows(path));
+    };
+    const auto permitted=[allowed](const Sf2Project& p){for(const auto& sample:p.samples)if(!sample.sourcePath.empty() && !allowed(std::filesystem::u8path(sample.sourcePath)))return false;return true;};
+    const auto currentAllowed=[&]{return permitted(project) && (status.file.empty() || allowed(status.file));};
     const auto denied=[] {return failure("path_denied","SoundFont document and sample origins require the current local folder grant");};
     const auto respond=[&](Result r){auto out=result5(r);out.getDynamicObject()->setProperty("editor_revision",id(editor.status().revision));return out;};
     if(n=="get_soundfont_editor")
@@ -85,8 +108,8 @@ Json Bridge::dispatchPhase5(const Request& request)
         if(a.hasProperty("revision") && uid5(a,"revision")!=commands_.snapshot().revision)return failure("stale_revision","DAW revision changed while reading editor metadata");
         if(a.hasProperty("editor_revision") && uid5(a,"editor_revision")!=status.revision)return failure("stale_editor_revision","SoundFont editor changed while paging");
         auto section=a.hasProperty("section")?a["section"].toString():juce::String("status");
-        if(section=="status"){auto warnings=array();for(const auto& w:status.warnings)if(warnings.size()<32)warnings.append(text5(w));return ok5(object({{"progress",int(status.progress)},{"warnings",warnings},{"editor_revision",id(status.revision)},{"job_id",id(status.job)},{"busy",status.busy},{"dirty",status.dirty},{"read_only",status.readOnly},{"can_undo",status.canUndo},{"can_redo",status.canRedo},{"operation",text5(status.operation)},{"error_code",int(status.lastError.error)},{"preview_ready",status.previewReady},{"preview_midi",status.previewMidi},{"samples",int(project.samples.size())},{"instruments",int(project.instruments.size())},{"presets",int(project.presets.size())}}));}
-        const bool inspect=section.startsWith("inspection");if(inspect){if(!editor.inspection())return failure("not_found","No read-only inspection is open");if(!djPathAllowed(status.inspectedFile))return denied();}else if(!currentAllowed())return denied();
+        if(section=="status"){auto warnings=array();for(const auto& w:status.warnings)if(warnings.size()<32)warnings.append(text5(w));return ok5(object({{"progress",int(status.progress)},{"warnings",warnings},{"editor_revision",id(status.revision)},{"job_id",id(status.job)},{"last_job_id",id(status.lastJob)},{"job_state",status.busy?"running":!status.lastJob?"idle":status.lastError.ok()?"completed":status.lastError.error==Sf2Error::cancelled?"cancelled":"failed"},{"busy",status.busy},{"dirty",status.dirty},{"read_only",status.readOnly},{"can_undo",status.canUndo},{"can_redo",status.canRedo},{"operation",text5(status.operation)},{"error_code",int(status.lastError.error)},{"preview_ready",status.previewReady},{"preview_midi",status.previewMidi},{"samples",int(project.samples.size())},{"instruments",int(project.instruments.size())},{"presets",int(project.presets.size())}}));}
+        const bool inspect=section.startsWith("inspection");if(inspect){if(!editor.inspection())return failure("not_found","No read-only inspection is open");if(!allowed(status.inspectedFile))return denied();}else if(!currentAllowed())return denied();
         if(section=="project")return ok5(object({{"editor_revision",id(status.revision)},{"name",text5(project.name)},{"author",text5(project.author)},{"description",text5(project.description)},{"read_only",false}}));
         if(section=="inspection"){const auto& p=*editor.inspection();auto unsupported=array();for(auto k:p.unsupportedGenerators)unsupported.append(k);return ok5(object({{"editor_revision",id(status.revision)},{"name",text5(p.name)},{"author",text5(p.author)},{"description",text5(p.description)},{"read_only",true},{"has_modulators",p.hasModulators},{"unsupported_generators",unsupported},{"samples",int(p.samples.size())},{"instruments",int(p.instruments.size())},{"presets",int(p.presets.size())},{"zones",int(p.zones.size())}}));}
         const auto offset=a.hasProperty("offset")?std::size_t(int(a["offset"])):0,limit=a.hasProperty("limit")?std::size_t(int(a["limit"])):64;auto items=array();std::size_t count{},next{},bytes{};
@@ -101,12 +124,67 @@ Json Bridge::dispatchPhase5(const Request& request)
         else return failure("invalid_arguments","Unknown SoundFont metadata section");
         if(offset>count)return failure("invalid_arguments","Page offset exceeds item count");return ok5(object({{"items",items},{"editor_revision",id(status.revision)},{"total",int(count)},{"next_offset",next?Json(int(next)):Json()}}));
     }
-    const auto expected=uid5(a,"expected_editor_revision");if(expected!=status.revision)return failure("stale_editor_revision","Refresh shared SoundFont editor revision before editing");
     const auto action=a["action"].toString();
+    if(n=="soundfont_file" && action=="cancel" &&
+       (!sfJob_ || status.job!=sfJob_ || sfJobClient_!=request.clientId || sfJobEpoch_!=epoch_))
+        return failure("soundfont_job_not_owned","No pending SoundFont operation belongs to this client and epoch");
+    const auto expected=uid5(a,"expected_editor_revision");if(expected!=status.revision)return failure("stale_editor_revision","Refresh shared SoundFont editor revision before editing");
+    if(n=="soundfont_import_samples")
+    {
+        if(!currentAllowed())return denied();
+        std::vector<std::filesystem::path> paths;
+        for(const auto& path:*a["paths"].getArray())
+        {
+            paths.push_back(std::filesystem::u8path(path.toString().toStdString()));
+            if(!allowed(paths.back()))return denied();
+        }
+        model::DirectoryAccess::Scope sourceScope(sampleLibraryAccess());
+        const auto note=a.hasProperty("first_note")?std::optional<int>{int(a["first_note"])}:std::optional<int>{};
+        const auto r=editor.importSamples(paths,uid5(a,"instrument_id"),expected,note);
+        if(!r.ok())return respond(r);
+        sfJob_=r.id;sfJobClient_=request.clientId;sfJobEpoch_=epoch_;sfJobPermit_=std::make_shared<std::atomic<bool>>(true);
+        editor.setJobCommitGuard(r.id,[this,permit=sfJobPermit_,epoch=epoch_,revision=request.revision,paths=std::move(paths),permitted,allowed](const Sf2Project& p)
+        {
+            return permit->load() && epoch==epoch_ && commands_.snapshot().revision==revision
+                && permitted(p) && std::all_of(paths.begin(),paths.end(),allowed);
+        });
+        return ok5(object({{"job_id",id(r.id)},{"status","pending"},{"editor_revision",id(expected)}}));
+    }
+    if(n=="soundfont_editor_preview")
+    {
+        const auto session=policy_.sessionGate?mcpPermissions_->observe(request):request.clientId;
+        if(action=="prepare")
+        {
+            if(status.readOnly?!allowed(status.inspectedFile):!currentAllowed())return denied();
+            if(!uid5(a,"preset_id"))return failure("invalid_arguments","Preview prepare requires a preset_id");
+            model::DirectoryAccess::Scope scope(status.readOnly?sampleLibraryAccess():nullptr);
+            const auto r=editor.preparePreview(uid5(a,"preset_id"),expected);
+            if(!r.ok())return respond(r);
+            sfPreviewJob_=r.id;sfPreviewClient_=request.clientId;sfPreviewSession_=session;
+            editor.setJobCommitGuard(r.id,[this,epoch=epoch_,job=r.id,permitted,path=status.inspectedFile,allowed](const Sf2Project& p)
+            {return epoch==epoch_ && job==sfPreviewJob_ && (path.empty()?permitted(p):allowed(path));});
+            return ok5(object({{"job_id",id(r.id)},{"status","pending"}}));
+        }
+        if(!sfPreviewJob_ || sfPreviewSession_!=session || (status.job!=sfPreviewJob_ && status.previewJob!=sfPreviewJob_))
+            return failure("not_found","Prepare a preview in this session first");
+        if(action=="stop"){releaseSoundFontPreview();return ok5();}
+        if(action=="all_notes_off"){editor.stopPreview();return ok5();}
+        if(!status.previewReady)return failure("not_ready","Wait for SoundFont preview preparation");
+        if(!a.hasProperty("note") || (action!="note_on" && action!="note_off"))return failure("invalid_arguments","Select note_on or note_off and supply a MIDI note");
+        const int channel=a.hasProperty("channel")?int(a["channel"])-1:0;
+        const int velocity=a.hasProperty("velocity")?int(a["velocity"]):100;
+        if(!editor.previewMidi((action=="note_on"?0x90:0x80)+channel,int(a["note"]),action=="note_on"?velocity:0))
+            return failure("not_ready","Preview MIDI was not delivered");
+        return ok5();
+    }
     if(n=="soundfont_file")
     {
-        if(action=="cancel"){if(!sfJob_ || status.job!=sfJob_ || sfJobClient_!=request.clientId || sfJobEpoch_!=epoch_)return failure("soundfont_job_not_owned","No pending SoundFont operation belongs to this client and epoch");editor.cancel();return respond({});}
-        if(!a.hasProperty("path"))return failure("invalid_arguments","File operation requires path");const auto path=std::filesystem::u8path(a["path"].toString().toStdString());if(!djPathAllowed(path))return denied();
+        if(action=="cancel"){editor.cancel();return respond({});}
+        if(!a.hasProperty("path"))return failure("invalid_arguments","File operation requires path");
+        const auto path=std::filesystem::u8path(a["path"].toString().toStdString());
+        const bool writing=action=="save" || action=="export";
+        if(writing?!writable(path):!allowed(path))return denied();
+        model::DirectoryAccess::Scope sourceScope(writing?directoryAccess_:sourceAccess);
         const bool overwrite=bool(a["overwrite"]),discard=bool(a["discard"]);
         if((overwrite || discard && status.dirty) && !policy_.allowDestructive)return failure("permission_denied","Explicit file replacement or dirty discard requires Destructive permission");
         if(action!="open" && action!="inspect" && action!="import_font" && !currentAllowed())return denied();
@@ -120,10 +198,17 @@ Json Bridge::dispatchPhase5(const Request& request)
         else return failure("invalid_arguments","Unknown SoundFont file action");
         if(!r.ok())return respond(r);sfJob_=editor.status().job;sfJobClient_=request.clientId;sfJobEpoch_=epoch_;sfJobPermit_=std::make_shared<std::atomic<bool>>(true);
         if(action=="open" || action=="import" || action=="import_font" || action=="inspect")
-        {const auto permit=sfJobPermit_;const auto revision=request.revision;const auto capturedEpoch=epoch_;editor.setJobCommitGuard(sfJob_,[this,permit,revision,capturedEpoch,path,action](const Sf2Project& p){return permit->load() && epoch_==capturedEpoch && policy_.enabled && policy_.allowEdit && policy_.allowExternal && commands_.snapshot().revision==revision && djPathAllowed(path) && (action=="inspect" || [&]{for(const auto& s:p.samples)if(!s.sourcePath.empty() && !djPathAllowed(std::filesystem::u8path(s.sourcePath)))return false;return true;}());});}
+        {
+            const auto permit=sfJobPermit_;const auto revision=request.revision;const auto capturedEpoch=epoch_;
+            editor.setJobCommitGuard(sfJob_,[this,permit,revision,capturedEpoch,path,action,allowed,permitted](const Sf2Project& p)
+            {
+                return permit->load() && epoch_==capturedEpoch && policy_.enabled && policy_.allowEdit
+                    && commands_.snapshot().revision==revision && allowed(path) && (action=="inspect" || permitted(p));
+            });
+        }
         return ok5(object({{"job_id",id(sfJob_)},{"queued",true},{"editor_revision",id(expected)}}));
     }
-    const auto scope=a["scope"].toString();if(scope=="project" && action=="new")
+    const auto scope=a["scope"].toString();if(scope=="project" && (action=="new" || action=="close"))
     {const bool discard=bool(a["discard"]);if(discard && status.dirty && !policy_.allowDestructive)return failure("permission_denied","Discard requires Destructive permission");return respond(editor.newProject(a.hasProperty("name")?a["name"].toString().toStdString():"OpenDAW SoundFont",discard,expected));}
     if(scope=="project" && action=="return")return respond(editor.returnToEditing(expected));
     if(!currentAllowed())return denied();

@@ -3,6 +3,12 @@
 #include <opendaw/control/CommandService.h>
 #include <opendaw/ui/MainComponent.h>
 #include <opendaw/ui/AudioSettings.h>
+#include <opendaw/ui/DspMonitor.h>
+#include "DspMcpQa.h"
+#if JUCE_WINDOWS
+#include <windows.h>
+#include <psapi.h>
+#endif
 #include <array>
 #include <iostream>
 #include <stdexcept>
@@ -38,26 +44,28 @@ template<class F> bool until(F condition,int timeout=4000)
 struct Audit
 {
     void control(){if(!juce::MessageManager::getInstance()->isThisTheMessageThread())++wrongThread;}
-    std::atomic<int> wrongThread{},renders{},liveDevices{},managers{},opens{};
+    std::atomic<int> wrongThread{},renders{},liveDevices{},managers{},opens{},xruns{-1};
     std::atomic<bool> fail{},hold{},holding{};
     juce::CriticalSection* callbackLock{};
     bool input{},separate{true},mono{};
+    juce::String backend{"Thread QA"};
+    int forcedFrames{};
 };
 // Real AudioDeviceManager, MIDI connection, callback locking and change delivery;
 // only the OS audio backend is replaced. The driver renders on a separate thread.
 class Device final : public juce::AudioIODevice
 {
 public:
-    Device(const juce::String& name,Audit& audit):AudioIODevice(name,"Thread QA"),audit_(audit)
+    Device(const juce::String& name,Audit& audit):AudioIODevice(name,audit.backend),audit_(audit)
     {audit_.control();++audit_.liveDevices;}
     ~Device() override {audit_.control();close();--audit_.liveDevices;}
     juce::StringArray getOutputChannelNames() override {audit_.control();return audit_.mono?juce::StringArray{"Mono"}:juce::StringArray{"Left","Right"};}
     juce::StringArray getInputChannelNames() override {audit_.control();return audit_.input?juce::StringArray{"Mic L","Mic R"}:juce::StringArray{};}
     juce::Array<double> getAvailableSampleRates() override {audit_.control();return {44100,48000};}
-    juce::Array<int> getAvailableBufferSizes() override {audit_.control();return {64,128};}
+    juce::Array<int> getAvailableBufferSizes() override {audit_.control();return {64,128,256};}
     int getDefaultBufferSize() override {audit_.control();return 64;}
     juce::String open(const juce::BigInteger& inputs,const juce::BigInteger& outputs,double rate,int size) override
-    {audit_.control();inputs_=inputs;outputs_=outputs;rate_=rate;size_=size;open_=true;++audit_.opens;return {};}
+    {audit_.control();inputs_=inputs;outputs_=outputs;rate_=rate;size_=audit_.forcedFrames?audit_.forcedFrames:size;open_=true;++audit_.opens;return {};}
     void close() override {audit_.control();stop();open_=false;}
     bool isOpen() override {audit_.control();return open_;}
     void start(juce::AudioIODeviceCallback* callback) override
@@ -66,8 +74,8 @@ public:
         callback_=callback;callback_->audioDeviceAboutToStart(this);
         thread_=std::jthread([this](std::stop_token stop)
         {
-            std::array<float,128> left{},right{};float* channels[]{left.data(),right.data()};
-            std::array<float,128> micL{},micR{};micL.fill(.125f);micR.fill(-.375f);
+            std::array<float,256> left{},right{};float* channels[]{left.data(),right.data()};
+            std::array<float,256> micL{},micR{};micL.fill(.125f);micR.fill(-.375f);
             const float* inputs[]{micL.data(),micR.data()};
             while(!stop.stop_requested())
             {
@@ -108,6 +116,7 @@ public:
     juce::BigInteger getActiveOutputChannels() const override {audit_.control();return outputs_;}
     juce::BigInteger getActiveInputChannels() const override {audit_.control();return inputs_;}
     int getOutputLatencyInSamples() override {audit_.control();return 0;}
+    int getXRunCount() const noexcept override {return audit_.xruns.load();}
     int getInputLatencyInSamples() override {audit_.control();return 0;}
 private:
     Audit& audit_;
@@ -120,7 +129,7 @@ private:
 class Type final : public juce::AudioIODeviceType
 {
 public:
-    explicit Type(Audit& audit):AudioIODeviceType("Thread QA"),audit_(audit){audit_.control();}
+    explicit Type(Audit& audit):AudioIODeviceType(audit.backend),audit_(audit){audit_.control();}
     ~Type() override {audit_.control();}
     void scanForDevices() override {audit_.control();}
     juce::StringArray getDeviceNames(bool input=false) const override
@@ -181,6 +190,307 @@ struct Fixture
         check(audit.renders==renders,"Callback survived service destruction");
     }
 };
+void directSoundTiming()
+{
+    using enum engine::DeviceAction;
+    using enum engine::DevicePhase;
+    Fixture fixture;
+    fixture.audit.backend="DirectSound";
+    engine::DeviceConfig config{"DirectSound","Output A",48000,64,0};
+    for (const int frames : {64,128})
+    {
+        config.bufferSize=frames;
+        fixture.request(configure,failed,config);
+        check(fixture.audit.opens==0 && fixture.audit.renders==0 &&
+              fixture.service->state()->error.find("DirectSound")!=std::string::npos,
+              "Unreliable requested geometry is rejected before the callback starts");
+    }
+    config.bufferSize=256;
+    fixture.audit.forcedFrames=128;
+    fixture.request(configure,failed,config);
+    check(fixture.engine.deviceCallbackStats().calls==0, "Unsafe negotiated geometry is rejected before engine attachment");
+    fixture.audit.forcedFrames=0;
+    fixture.request(configure,running,config);
+    check(until([&]{return fixture.engine.deviceCallbackStats().calls>2;}), "Accepted DirectSound delivers callbacks");
+    const auto stats=fixture.engine.deviceCallbackStats();
+    check(stats.frames==256 && stats.budgetUs==5333 && fixture.engine.telemetry().sampleRate==48000,
+          "Engine timing comes from device geometry and delivered frames");
+    const auto project=std::make_shared<model::ProjectState>();
+    project->songRegion={0,192,false};
+    check(fixture.engine.submitProject(project,15) && fixture.engine.waitForGraph(15,std::chrono::seconds(4)), "Install OUT test graph");
+    fixture.engine.setAutoStopAtOut(true);
+    fixture.engine.setPlaying(true);
+    check(until([&]{return fixture.engine.lastStopReason()==engine::TransportStopReason::outMarker;}) &&
+          fixture.engine.telemetry().positionTicks==192, "Sample-clock playback reaches exact OUT");
+}
+void dspPreferences()
+{
+    const auto path=juce::File::getSpecialLocation(juce::File::tempDirectory).getNonexistentChildFile("opendaw-dsp", ".json");
+    auto save=[&](const juce::String& value)
+    {
+        juce::TemporaryFile tmp(path);
+        check(tmp.getFile().replaceWithText(value) && tmp.overwriteTargetFileWithTemporary(), "Save DSP preferences");
+    };
+    struct Remove {juce::File path;~Remove(){path.deleteFile();}} remove{path};
+    for (const auto mode:{"SERIAL","AUTO","MANUAL"})
+    {
+        save(juce::String(R"({"version":1,"offline_mode":"AUTO","vsti":false,"realtime_workers":2,"realtime_mode":")")
+             +mode+R"("})");
+        Fixture fixture;
+        fixture.service->setDspPreferenceFile(path);
+        fixture.start();
+        const auto expected=juce::String(mode)=="AUTO"?engine::DspMode::automatic:
+            juce::String(mode)=="MANUAL"?engine::DspMode::manual:engine::DspMode::serial;
+        auto applied=[&]{return fixture.engine.dspStatus().appliedMode==expected &&
+            fixture.engine.dspStatus().change==engine::DspChangeState::applied;};
+        check(until(applied) && fixture.engine.dspConfiguration().offline.mode==engine::DspMode::automatic &&
+            !fixture.engine.dspConfiguration().categories.vst3Instruments, "Restore realtime, offline and category settings");
+        fixture.request(engine::DeviceAction::configure,engine::DevicePhase::running,
+            {"Thread QA","Output B",44100,128,0});
+        check(until(applied) && fixture.engine.telemetry().sampleRate==44100, "Rate, buffer and endpoint change");
+        fixture.request(engine::DeviceAction::stop,engine::DevicePhase::closed);
+        fixture.start();
+        check(until(applied) && fixture.engine.telemetry().prepared, "Restart with restored mode");
+        if (expected==engine::DspMode::manual)
+        {
+            const auto utf8=path.getFullPathName();
+            const auto preferences=std::filesystem::path(reinterpret_cast<const char8_t*>(utf8.toRawUTF8()));
+            const auto original=std::filesystem::last_write_time(preferences);
+            const auto second=std::chrono::floor<std::chrono::seconds>(original);
+            const auto tenMillis=std::chrono::milliseconds(10);
+            const auto replacement=second+(original==second+tenMillis?tenMillis*2:tenMillis);
+            save(R"({"version":1,"realtime_mode":"SERIAL","allow_live_change":true})");
+            // POSIX JUCE file timestamps discard subsecond changes. Exercise an
+            // atomic replacement in the same wall-clock second on all platforms.
+            std::filesystem::last_write_time(preferences,replacement);
+            check(until([&]{return fixture.engine.dspStatus().appliedMode==engine::DspMode::serial;}),
+                "Reload DSP preferences after a same-second replacement while the device is open");
+        }
+        fixture.service.reset();
+        fixture.destroyed();
+    }
+}
+juce::DialogWindow* dspWindow(const char* contentId)
+{
+    auto& desktop=juce::Desktop::getInstance();
+    for (int i=0;i<desktop.getNumComponents();++i)
+        if (auto* dialog=dynamic_cast<juce::DialogWindow*>(desktop.getComponent(i)))
+            if (dialog->getContentComponent() && dialog->getContentComponent()->findChildWithID(contentId))
+                return dialog;
+    return nullptr;
+}
+
+class Pulse final:private juce::Timer
+{
+public:
+    Pulse(){startTimer(5);}unsigned count{};double maxGap{};
+private:
+    void timerCallback() override{const auto now=juce::Time::getMillisecondCounterHiRes();if(last_)maxGap=std::max(maxGap,now-last_);last_=now;++count;}
+    double last_{};
+};
+
+void dspGui()
+{
+    auto& localization=ui::l10n::Localization::instance();
+    check(localization.setLanguage("de-DE"), "German catalog");
+    const auto env=juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_DSP_GUI_DIR",{});
+    const auto output=env.isEmpty()?juce::File::getSpecialLocation(juce::File::tempDirectory).getNonexistentChildFile("opendaw-dsp-gui",{}):juce::File(env);
+    check(output.createDirectory().wasOk(),"Create DSP GUI evidence directory");
+    const auto settings=output.getChildFile("dsp.json");
+    check(settings.deleteFile(),"Clear the isolated DSP GUI fixture");
+    auto render=[&](juce::Component& content,const char* name,double scale)
+    {
+        const auto image=content.createComponentSnapshot(content.getLocalBounds(),true,float(scale));
+        juce::FileOutputStream stream(output.getChildFile(name));
+        check(stream.openedOk() && stream.setPosition(0) && stream.truncate().wasOk() &&
+              image.isValid() && juce::PNGImageFormat{}.writeImageToStream(image,stream),"Save DSP screenshot");
+    };
+
+    {
+        Fixture fixture;
+        fixture.service->setDspPreferenceFile(settings);
+        fixture.start();
+        control::CommandService commands(fixture.engine);
+        commands.setDeviceController(fixture.service.get());
+        juce::LookAndFeel_V4 look(juce::LookAndFeel_V4::getDarkColourScheme());
+        auto* previousLook=&juce::LookAndFeel::getDefaultLookAndFeel();
+        struct RestoreLook {juce::LookAndFeel* previous;~RestoreLook(){juce::LookAndFeel::setDefaultLookAndFeel(previous);}} restore{previousLook};
+        juce::LookAndFeel::setDefaultLookAndFeel(&look);
+        juce::DocumentWindow main("OpenDAW DSP QA",juce::Colours::black,0);
+        auto* editor=new ui::MainComponent(commands);
+        main.setContentOwned(editor,false);main.centreWithSize(1100,710);main.setVisible(true);
+        auto openMenu=[&](int index,const ui::l10n::Text& label)
+        {
+            const auto menu=editor->getMenuForIndex(index,editor->getMenuBarNames()[index]);
+            for (juce::PopupMenu::MenuItemIterator item(menu);item.next();)
+                if (item.getItem().text==label.render())
+                {
+                    if (item.getItem().action) item.getItem().action();
+                    else editor->menuItemSelected(item.getItem().itemID,index);
+                    return;
+                }
+            check(false,"Expected menu entry");
+        };
+        openMenu(8,ui::l10n::tr("options.audio"));
+        check(until([]{return dspWindow("dsp.tab.settings")!=nullptr;}),"Open Audio settings from the menu");
+        auto* dialog=dspWindow("dsp.tab.settings");
+        auto* content=dialog->getContentComponent();
+        const auto find=[](auto&& self,juce::Component& parent,const char* id)->juce::Component*
+        {
+            if (parent.getComponentID()==id) return &parent;
+            for (auto* child:parent.getChildren())
+                if (auto* found=self(self,*child,id)) return found;
+            return nullptr;
+        };
+        auto button=[&](const char* id)
+        {
+            auto* control=dynamic_cast<juce::Button*>(find(find,*content,id));
+            check(control && control->onClick,"DSP control");
+            return control;
+        };
+        auto combo=[&](const char* id)
+        {
+            auto* control=dynamic_cast<juce::ComboBox*>(find(find,*content,id));
+            check(control!=nullptr,"DSP combo");
+            return control;
+        };
+        double dpiScale=1.;
+#if JUCE_WINDOWS
+        const auto dpi=GetDpiForWindow(static_cast<HWND>(dialog->getWindowHandle()));
+        check(dpi>=96,"Native settings window DPI");
+        const auto wanted=juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_DSP_NATIVE_DPI",{}).getIntValue();
+        check(!wanted || dpi==unsigned(wanted),"Actual Windows DPI must match the requested test point");
+        dpiScale=double(dpi)/96.;
+        std::cout<<"NATIVE_DPI "<<dpi<<" JUCE_SCALE "<<juce::Desktop::getInstance().getGlobalScaleFactor()<<std::endl;
+#endif
+        button("dsp.tab.settings")->onClick();
+        const auto rt=combo("dsp.realtime.mode");
+        const auto off=combo("dsp.offline.mode");
+        const auto workers=combo("dsp.realtime.workers");
+        check(rt->getSelectedId()==1 && off->getSelectedId()==1 && !workers->isEnabled(),"SERIAL defaults disable manual workers");
+        rt->setSelectedId(3,juce::sendNotificationSync);
+        off->setSelectedId(2,juce::sendNotificationSync);
+        workers->setSelectedId(2,juce::sendNotificationSync);
+        check(button("dsp.apply")->isEnabled(),"Editable configuration before commit");
+        button("dsp.cancel")->onClick();
+        check(rt->getSelectedId()==1 && !settings.existsAsFile(),"Cancel discards edits");
+        rt->setSelectedId(3,juce::sendNotificationSync);workers->setSelectedId(2,juce::sendNotificationSync);
+        off->setSelectedId(2,juce::sendNotificationSync);button("dsp.apply")->onClick();
+        check(until([&]{return commands.dspStatus().effectiveWorkers==2;}),"Apply live device configuration");
+        auto stored=juce::JSON::parse(settings.loadFileAsString());
+        check(stored["realtime_mode"]=="MANUAL" && int(stored["realtime_workers"])==2 &&
+              stored["offline_mode"]=="AUTO","Persist independent modes in dsp.json");
+        button("dsp.defaults")->onClick();
+        check(rt->getSelectedId()==1 && off->getSelectedId()==1 && commands.dspStatus().effectiveWorkers==2,
+            "Restore Defaults changes the draft");
+        button("dsp.apply")->onClick();
+        check(until([&]{return commands.dspStatus().appliedMode==engine::DspMode::serial;}),
+            "Default mode reaches the running device");
+        rt->setSelectedId(3,juce::sendNotificationSync);workers->setSelectedId(4,juce::sendNotificationSync);
+        off->setSelectedId(2,juce::sendNotificationSync);button("dsp.apply")->onClick();
+        check(until([&]{return commands.dspStatus().effectiveWorkers==4;}),"Update the saved manual worker count");
+        auto loopProject=std::make_shared<model::ProjectState>();
+        loopProject->songRegion={0,53,true};
+        check(commands.installLoadedProject({},loopProject,commands.snapshot().revision).ok(), "Load private loop project");
+        const auto revision=commands.snapshot().revision;
+        check(until([&]{return fixture.engine.telemetry().activeRevision==revision;}), "Adopt loop project");
+        fixture.engine.setPlaying(true);
+        rt->setSelectedId(2,juce::sendNotificationSync);
+        button("dsp.apply")->onClick();
+        check(until([&]{return commands.dspStatus().change==engine::DspChangeState::awaitingStop;}),
+            "Pending mode change during playback");
+        button("dsp.allow_live")->setToggleState(true,juce::sendNotificationSync);
+        button("dsp.apply")->onClick();
+        check(until([&]{return commands.dspStatus().appliedMode==engine::DspMode::automatic && fixture.engine.isPlaying();}),
+            "Deliberate live switch without restarting the device");
+        auto* change=dynamic_cast<juce::Label*>(find(find,*content,"dsp.change"));
+        check(change && until([&]{return change->getText()==ui::l10n::tr("dsp.applied").render();}),
+            "Settings display the completed live mode change");
+        render(*content,"multicore-dsp-settings.png",dpiScale);
+        look.setColourScheme(juce::LookAndFeel_V4::getLightColourScheme());
+        content->sendLookAndFeelChange();
+        render(*content,"multicore-dsp-settings-light.png",dpiScale);
+        dialog->closeButtonPressed();
+        check(until([]{return !dspWindow("dsp.tab.settings");}),"Close settings");
+
+        const auto automatic=commands.dspConfiguration();
+        auto manual=automatic;
+        manual.realtime={engine::DspMode::manual,4};
+        check(commands.saveDspConfiguration(manual,true) &&
+              until([&]{return commands.dspStatus().effectiveWorkers==4;}),"Use an active worker pool for monitor coverage");
+        auto* indicator=dynamic_cast<juce::TextButton*>(editor->findChildWithID("dsp.indicator"));
+        check(indicator && indicator->isVisible(),"DSP status in the main window");
+        const auto discontinuities=fixture.engine.transportDiscontinuity();
+        Pulse pulse;
+        for (int round=0;round<8;++round)
+        {
+            if (round==0) openMenu(2,ui::l10n::tr("dsp.monitor"));
+            else indicator->onClick();
+            check(until([]{return dspWindow("dsp.history")!=nullptr;}),"Open the nonmodal monitor");
+            auto* monitor=dspWindow("dsp.history");
+            auto* panel=monitor->getContentComponent();
+            auto* list=dynamic_cast<juce::ListBox*>(panel->findChildWithID("dsp.workers.list"));
+            check(list && until([&]{return list->getRowContainingPosition(10,list->getRowPosition(3,true).getCentreY())==3;}),
+                "Monitor shows each worker of an already active pool");
+            auto* losses=dynamic_cast<juce::Label*>(panel->findChildWithID("dsp.monitor.losses"));
+            check(losses!=nullptr,"Find separate dropouts row");
+            fixture.audit.xruns=7;
+            check(until([&]{return losses->getText().contains("Treiber-Dropouts 7");}),"Read driver dropouts independently");
+            auto* range=dynamic_cast<juce::ComboBox*>(panel->findChildWithID("dsp.history"));
+            for (int rangeId:{10,30,60}) range->setSelectedId(rangeId,juce::sendNotificationSync);
+            if (round==0) render(*panel,"dsp-monitor-light.png",dpiScale);
+            const juce::Component::SafePointer<juce::Component> weakPanel(panel);
+            monitor->closeButtonPressed();
+            check(!weakPanel && until([]{return !dspWindow("dsp.history");}),
+                "Monitor releases the panel and native window after close");
+            auto prior=fixture.audit.renders.load();
+            check(until([&]{return fixture.audit.renders.load()>prior+2;}),"Device callbacks continue after monitor close");
+            std::array<engine::DspCallbackSample,128> closedSamples;
+            while (commands.drainDeviceCallbacks(closedSamples)) {}
+            prior=fixture.audit.renders.load();
+            check(until([&]{return fixture.audit.renders.load()>prior+2;}) && !commands.drainDeviceCallbacks(closedSamples),
+                "Closed monitor stops collecting callback samples");
+#if JUCE_WINDOWS
+            PROCESS_MEMORY_COUNTERS_EX memory{};
+            if (K32GetProcessMemoryInfo(GetCurrentProcess(),reinterpret_cast<PROCESS_MEMORY_COUNTERS*>(&memory),sizeof(memory)))
+                std::cout<<"DSP_MONITOR_CLOSED "<<round+1<<" WORKING_SET "<<memory.WorkingSetSize
+                         <<" PRIVATE_BYTES "<<memory.PrivateUsage<<std::endl;
+#endif
+        }
+        check(pulse.count>=5 && pulse.maxGap<500 && fixture.engine.transportDiscontinuity()>discontinuities,
+              "JUCE heartbeat and loop transport advance during monitor polling");
+        std::cout<<"DSP_LOOP_GUI_PULSES "<<pulse.count<<" MAX_GAP_MS "<<pulse.maxGap<<std::endl;
+        check(commands.saveDspConfiguration(automatic,true) &&
+              until([&]{return commands.dspStatus().appliedMode==engine::DspMode::automatic;}),"Restore AUTO before restart");
+        check(fixture.engine.telemetry().prepared && fixture.engine.isPlaying(),"UI leaves device and transport running");
+        render(*indicator,"dsp-statusleiste.png",dpiScale);
+    }
+    {
+        Fixture restarted;
+        restarted.service->setDspPreferenceFile(settings);
+        restarted.start();
+        check(until([&]{return restarted.engine.dspStatus().appliedMode==engine::DspMode::automatic;}) &&
+              restarted.engine.allowsLiveDspChange(),"Reload applied GUI settings after service restart");
+    }
+}
+void dspMcp()
+{
+    const auto root=juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_DSP_MCP_DIR",{});
+    check(root.isNotEmpty() && juce::SystemStats::getEnvironmentVariable("OPENDAW_TEST_MODE",{})=="1",
+          "DSP MCP fixture requires an isolated test profile");
+    const juce::File dir(root);
+    Fixture fixture;
+    fixture.service->setDspPreferenceFile(dir.getChildFile("dsp.json"));
+    fixture.audit.xruns=7;
+    fixture.start();
+    control::CommandService commands(fixture.engine,dspMcpQa::path(dir.getChildFile("presets")));
+    commands.setDeviceController(fixture.service.get());
+    const auto track=commands.execute(control::AddTrack{model::TrackKind::midi,"MCP DSP fixture"});
+    check(track.ok(),"Create the DSP test graph");
+    check(until([&]{return commands.engineTelemetry().activeRevision==commands.snapshot().revision;}),"Publish the test graph");
+    dspMcpQa::serve(dir,fixture.engine,commands);
+}
+
 void initialization()
 {
     // Exercise the production constructor and native MIDI broadcaster repeatedly.
@@ -271,14 +581,6 @@ template<class T> T* childOf(juce::Component& root)
     if(auto* v=dynamic_cast<T*>(&root))return v;
     for(auto* child:root.getChildren())if(auto* v=childOf<T>(*child))return v;return nullptr;
 }
-class Pulse final:private juce::Timer
-{
-public:
-    Pulse(){startTimer(5);}unsigned count{};double maxGap{};
-private:
-    void timerCallback() override{const auto now=juce::Time::getMillisecondCounterHiRes();if(last_)maxGap=std::max(maxGap,now-last_);last_=now;++count;}
-    double last_{};
-};
 void inputTest(const juce::String& group)
 {
     const auto dir=std::filesystem::current_path()/"out"/"audio-device-recording"/diagnostics::newOperationId();
@@ -377,6 +679,10 @@ bool runDeviceThreadTests(const juce::String& group)
         else if(group=="changes")changes();
         else if(group=="shutdown")shutdown();
         else if(group=="reopen")reopen();
+        else if(group=="directsound_timing")directSoundTiming();
+        else if(group=="dsp_preferences")dspPreferences();
+        else if(group=="dsp_gui")dspGui();
+        else if(group=="dsp_mcp")dspMcp();
         else if(group.startsWith("input_"))inputTest(group);
         else check(false,"Unknown device test group");
         check(log.assertions==0,"JUCE assertion logged during device lifecycle");

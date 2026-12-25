@@ -143,3 +143,52 @@ mcp.stdio.store_error|STDIO authorization store could not be read|STDIO-Freigabe
 mcp.stdio.stored_selection|Stored STDIO grant selected.|Gespeicherte STDIO-Freigabe ausgewählt.
 mcp.client.details|Session {session} · Client ID {id} · Current groups: {current} · Saved groups: {saved} · Last successful authentication: {used}|Sitzung {session} · Clientkennung {id} · Aktuelle Gruppen: {current} · Gespeicherte Gruppen: {saved} · Letzte erfolgreiche Authentifizierung: {used}
 mcp.stdio.key_verified|Client key verified|Client-Schlüssel geprüft
+
+dsp.title|Multicore DSP|Multicore-DSP
+dsp.monitor|DSP Performance Monitor|DSP-Leistungsmonitor
+dsp.device_tab|Audio device|Audiogerät
+dsp.mode|Processing mode|Verarbeitungsmodus
+dsp.workers|Manual workers|Manuelle Worker
+dsp.realtime|Realtime processing|Echtzeit-Verarbeitung
+dsp.offline|Offline audio export|Offline-Audioexport
+dsp.system|CPU and audio device|CPU und Audiogerät
+dsp.categories|Parallel processing by category|Parallele Verarbeitung nach Kategorie
+dsp.audio_tracks|Audio tracks|Audio-Spuren
+dsp.sampler|Native samplers|Native Sampler
+dsp.soundfont|SoundFonts|SoundFonts
+dsp.vsti|VST instruments|VSTi-Instrumente
+dsp.vst_fx|VST effects|VST-FX-Effekte
+dsp.allow_live|Allow changes during playback|Wechsel bei Wiedergabe zulassen
+dsp.defaults|Restore defaults|Standard wiederherstellen
+dsp.cpu|{cpu}\nSystem: {physical} physical cores, {logical} logical CPUs, {groups} groups\nAvailable to OpenDAW: {coresFree} cores, {logicalFree} CPUs, {groupsFree} groups|{cpu}\nSystem: {physical} physische Kerne, {logical} logische CPUs, {groups} Gruppen\nFür OpenDAW verfügbar: {coresFree} Kerne, {logicalFree} CPUs, {groupsFree} Gruppen
+dsp.geometry|{rate} Hz · {frames} frames · {budget} ms callback budget|{rate} Hz · {frames} Frames · {budget} ms Callback-Budget
+dsp.device_closed|Audio device closed|Audiogerät geschlossen
+dsp.current|Requested {requested} · Active {active} · {workers} effective workers|Angefordert {requested} · Aktiv {active} · {workers} effektive Worker
+dsp.offline_estimate|Estimate for this graph at {rate} Hz: {workers} workers|Schätzung für diesen Graphen bei {rate} Hz: {workers} Worker
+dsp.offline_measured|Workers reported by the export: {workers}|Vom Export gemeldete Worker: {workers}
+dsp.save_failed|Settings could not be saved|Einstellungen konnten nicht gespeichert werden
+dsp.applied|Configuration active|Konfiguration aktiv
+dsp.pending|Change pending at callback boundary|Wechsel an Callback-Grenze ausstehend
+dsp.await_stop|Change pending until playback stops|Wechsel bis zum Transportstopp ausstehend
+dsp.await_worker|Waiting for a late DSP task to release its resources|Warte auf Ressourcenfreigabe eines verspäteten DSP-Tasks
+dsp.pool_failed|Change failed: DSP worker pool unavailable|Wechsel fehlgeschlagen: DSP-Worker-Pool nicht verfügbar
+dsp.deadline|DSP worker deadline missed|DSP-Worker-Frist verpasst
+dsp.health.critical|DSP fault|DSP-Fehler
+dsp.health.deadline|Deadline missed|Frist verpasst
+dsp.health.high|High load|Hohe Last
+dsp.health.normal|Normal|Normal
+dsp.indicator|DSP {mode} · {workers} workers · {load} · {state}|DSP {mode} · {workers} Worker · {load} · {state}
+dsp.monitor_state|{mode} · {workers} active workers · {health} · {change}|{mode} · {workers} aktive Worker · {health} · {change}
+dsp.timing|Callback {load} · mean {avg} · P95 {p95} · P99 {p99} · max {max} · budget {budget} ms|Callback {load} · Mittel {avg} · P95 {p95} · P99 {p99} · Max {max} · Budget {budget} ms
+dsp.losses|Callback overruns {device} · Driver dropouts {xruns}\nPool deadlines {worker} · Late nodes {late} · Discarded node frames {discard} · Muted frames {muted}|Callback-Überschreitungen {device} · Treiber-Dropouts {xruns}\nPool-Fristen {worker} · Verspätete Knoten {late} · Verworfene Knoten-Frames {discard} · Stumme Frames {muted}
+dsp.no_xruns|not reported|nicht gemeldet
+dsp.counts|Current pool: tasks {tasks} · started in parallel {overlap} · peak concurrency {peak} · skipped measurements {lost}|Aktueller Pool: Tasks {tasks} · parallel begonnen {overlap} · gleichzeitig max. {peak} · ausgelassene Messwerte {lost}
+dsp.worker_columns|Worker     State             Load                         Tasks   /   Mean ms   /   Max ms   /   Late|Worker     Zustand          Auslastung                    Tasks   /   Mittel ms   /   Max ms   /   Verspätet
+dsp.history|History|Verlauf
+dsp.seconds|{n} s|{n} s
+dsp.worker_busy|Running|Aktiv
+dsp.worker_idle|Idle|Wartet
+dsp.graph_load|Callback load (%) · dashed: 100 %|Callback-Auslastung (%) · gestrichelt: 100 %
+dsp.graph_duration|Callback duration (ms) · dashed: budget|Callback-Dauer (ms) · gestrichelt: Budget
+dsp.graph_workers|Average worker load (%)|Mittlere Worker-Auslastung (%)
+dsp.graph_deadlines|Callback overruns (green) · DSP deadlines (orange)|Callback-Überschreitungen (grün) · DSP-Fristen (orange)

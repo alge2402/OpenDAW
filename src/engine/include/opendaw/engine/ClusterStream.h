@@ -43,7 +43,8 @@ struct ClusterStreamStats
 struct QaAudioTraceEntry
 {
     enum class Stage { reset, transport, midi, request, received, playout, mixer, device, workerCallback,
-                       workerBlock, workerSend, dropped, fader, route, firstPlayout, firstSignal, midiPanic, workerMidi };
+                       workerBlock, workerSend, dropped, fader, route, firstPlayout, firstSignal, midiPanic, workerMidi,
+                       requestQueued, receiveRejected };
     Stage stage{};
     std::uint64_t atUs{},epoch{},frame{},channel{};
     std::uint32_t frames{},elapsedUs{},budgetUs{},flags{};

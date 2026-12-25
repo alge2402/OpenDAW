@@ -42,6 +42,7 @@ target_sources(opendaw_ui INTERFACE
     ${CMAKE_CURRENT_SOURCE_DIR}/SongNavigation.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/SamplerPresetBar.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/SamplerEditor.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/SampleBrowser.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/SamplerZonesView.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/MidiControllerMappingsView.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/MidiSettings.cpp
@@ -63,6 +64,8 @@ target_sources(opendaw_ui INTERFACE
     ${CMAKE_CURRENT_SOURCE_DIR}/PatternWorkspace.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/PatternUITests.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/AudioSettings.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/DspSettings.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/DspMonitor.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/AudioUITests.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/TransportBar.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/WorkspacePanels.cpp

@@ -13,7 +13,7 @@
 
 A project file stores tracks, clips, tempo, mixer settings, instrument assignments, and automation, among other data. Audio sources, samples, and SoundFonts can be external references. Restoring VST3 state requires the matching installed plugin. When moving a project, take the media it uses and open a copy on the destination computer first. Load or relink missing SoundFonts in the instrument browser. In a cluster, some resources stay on their owning worker. Check them there.
 
-> **Important:** OpenDAW 1.0.0 writes up to format 33 depending on project content. It reads formats 1 through 33. Work on a copy of an earlier project if you still need it in an older build.
+> **Important:** OpenDAW 1.0.1 writes up to format 35 depending on project content. It reads formats 1 through 35. Work on a copy of an earlier project if you still need it in an older build.
 
 ## Switching projects safely
 

@@ -27,12 +27,13 @@ public:
     bool routeCurrent() const noexcept{return routeGeneration_.load()==commands_.midiRouteGeneration();}
     model::ObjectId track() const noexcept {return track_.load();}
     bool virtualNote(int pitch,int velocity,bool on);
+    std::function<void()> onTransportStop;
     void handleIncomingMidiMessage(juce::MidiInput*,const juce::MidiMessage&) override;
 private:
     void timerCallback() override;
     control::CommandService& commands_;
     std::atomic<model::ObjectId> track_{};
-    std::atomic<std::uint64_t> routeGeneration_{};
+    std::atomic<std::uint64_t> routeGeneration_{},pendingTransportStop_{};
     std::mutex routing_;
     std::unique_ptr<juce::MidiInput> input_;
     std::atomic<bool> diagnosticOnly_{};

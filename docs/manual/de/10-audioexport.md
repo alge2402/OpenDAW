@@ -4,7 +4,7 @@
 
 ## Mastermix oder Stems exportieren
 
-![RC6-Dialog für den Audioexport](../assets/audio-export-de.png)
+![QA-Dialog für den Audioexport](../assets/audio-export-de.png)
 
 1. Beende Aufnahmen und öffne **Datei → Audio exportieren**.
 2. Wähle **Gesamter Song** oder **Zwischen IN und OUT**. Prüfe für einen Bereich vorher die Transportgrenzen. Die **Loop**-Schaltfläche steuert die Wiedergabe. Die Bereichsauswahl im Exportdialog steuert die Datei.

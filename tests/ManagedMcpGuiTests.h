@@ -46,7 +46,7 @@ inline int initialize(int port, const juce::String& token = {})
     return juce::String::fromUTF8(status.data() + 9, 3).getIntValue();
 }
 
-inline void run(const juce::File& output)
+inline void run(const juce::File& output, bool monitorOpen=false)
 {
     using namespace opendaw;
     auto& locale = ui::l10n::Localization::instance();
@@ -68,6 +68,13 @@ inline void run(const juce::File& output)
             commands->execute(control::CreateNotes{clip.id,{{60,0,7000,100,1}}}).ok(), "audible MIDI test fixture");
     auto editor = std::make_unique<ui::MainComponent>(*commands, preference);
     editor->setSize(1250, 780);
+    if (monitorOpen)
+    {
+        auto* monitor = dynamic_cast<juce::TextButton*>(editor->findChildWithID("dsp.indicator"));
+        require(monitor!=nullptr,"DSP status button");
+        monitor->onClick();
+        require(juce::Desktop::getInstance().getNumComponents()>0,"DSP monitor window created");
+    }
 
     std::atomic<int> blocks{}, sounding{};
     std::atomic<double> worstMs{};
@@ -78,6 +85,9 @@ inline void run(const juce::File& output)
         {
             const auto time = juce::Time::getMillisecondCounterHiRes();
             engine->render(left.data(), right.data(), left.size());
+            if (monitorOpen)
+                engine->recordDeviceCallback(static_cast<std::uint64_t>(1000*(juce::Time::getMillisecondCounterHiRes()-time)),
+                                             static_cast<unsigned>(left.size()));
             worstMs = std::max(worstMs.load(), juce::Time::getMillisecondCounterHiRes()-time);
             if (std::any_of(left.begin(),left.end(),[](float v){return std::abs(v)>0.001f;})) ++sounding;
             ++blocks;
@@ -170,12 +180,22 @@ inline void run(const juce::File& output)
     until([&]{return requested.load();}, "managed HTTP during render completes");
     reader.join();
     require(valid && blocks > 30 && sounding > 3 && worstMs < 120, "HTTP succeeds with live, nonsilent synthetic render");
+    const auto beforeBusyGui = sounding.load();
+    require(commands->execute(control::Seek{0}).ok() && commands->execute(control::Play{}).ok(),
+            "restart the audible fixture for the GUI stall");
+    // Exceed the interval for three listener heartbeats without pumping the
+    // message queue. Playback and the managed listener have separate owners.
+    std::this_thread::sleep_for(std::chrono::seconds(9));
+    require(initialize(port) == 200 && sounding > beforeBusyGui,
+            "temporary GUI stall must not stop the managed listener or the audio callback");
 
     const auto preferences = profile.getChildFile("mcp-server/settings.json");
     const auto raw = preferences.loadFileAsString();
     const auto saved = juce::JSON::parse(raw);
-    require(saved["tokenReference"].toString().startsWith("token-") && !raw.contains(secret),
-            "token reference only in config");
+    require(saved["tokenReference"].toString().isEmpty() && !raw.contains(secret),
+            "token-free configuration ignores the pending token edit");
+    require(preferences.getParentDirectory().findChildFiles(juce::File::findFiles, false, "token-*").isEmpty(),
+            "token-free start never writes a secret");
     require(bool(saved["autoStart"]) && bool(saved["enabled"]), "save explicit automatic start opt-in");
     require(bool(saved["writable"]) && !bool(saved["authentication"]), "save explicitly enabled token-free approval mode");
     const auto apply = [&] { dynamic_cast<juce::TextButton*>(control("managed-mcp-apply"))->onClick(); };
@@ -183,6 +203,9 @@ inline void run(const juce::File& output)
     apply();
     until([&]{return state("Aktiv") && initialize(port) == 401 && initialize(port, secret) == 200;},
           "apply enforces bearer authentication on the replacement listener");
+    const auto authenticatedReference = juce::JSON::parse(preferences.loadFileAsString())["tokenReference"].toString();
+    require(authenticatedReference.startsWith("token-") && preferences.getSiblingFile(authenticatedReference).existsAsFile(),
+            "authenticated configuration writes a protected token and stores its reference");
     until([&]{return control("managed-mcp-generate")->isEnabled();}, "token rotation is available");
     dynamic_cast<juce::TextButton*>(control("managed-mcp-generate"))->onClick();
     const auto rotated = masked->getText();
@@ -192,7 +215,7 @@ inline void run(const juce::File& output)
           "only the new token connects after rotation");
     const auto rotatedJson = preferences.loadFileAsString();
     require(!rotatedJson.contains(rotated) && !rotatedJson.contains(secret) &&
-            !preferences.getSiblingFile(saved["tokenReference"].toString()).exists(),
+            !preferences.getSiblingFile(authenticatedReference).exists(),
             "rotation removes the obsolete private token and config carries only a reference");
     const auto current = ui::ManagedMcp::Settings{};
     require(!ui::ManagedMcp::openCode(current,false).contains(secret) &&
@@ -229,5 +252,41 @@ inline void run(const juce::File& output)
     power();
     until([&]{return state("Deaktiviert");}, "disable persisted after the recreated editor stops the worker");
     require(!bool(juce::JSON::parse(preferences.loadFileAsString())["enabled"]), "disabled persisted");
+
+    editor.reset();
+    auto legacy = juce::JSON::parse(preferences.loadFileAsString());
+    const auto legacyToken = preferences.getSiblingFile(legacy["tokenReference"].toString());
+    require(legacyToken.replaceWithText("invalid protected data"), "corrupt an isolated QA token");
+    legacy.getDynamicObject()->setProperty("authentication", false);
+    legacy.getDynamicObject()->setProperty("enabled", true);
+    require(preferences.replaceWithText(juce::JSON::toString(legacy)), "seed legacy token-free autostart");
+
+    editor = std::make_unique<ui::MainComponent>(*commands, preference);
+    editor->setSize(1250, 780);
+    until([&]{return state("Aktiv") || state("Fehler");}, "legacy token-free autostart was attempted");
+    require(state("Aktiv") && initialize(port) == 200, "token-free autostart ignores a corrupted dormant token");
+    panel = page();
+    dynamic_cast<juce::ToggleButton*>(control("managed-mcp-auth"))->setToggleState(true, juce::sendNotificationSync);
+    apply();
+    until([&]{
+        auto* feedback = dynamic_cast<juce::Label*>(control("managed-mcp-feedback"));
+        return feedback && feedback->getText().contains(ui::l10n::tr("managed.problem.TOKEN_READ").render());
+    }, "reactivating auth reports protected token read error");
+    require(initialize(port) == 200 && !bool(juce::JSON::parse(preferences.loadFileAsString())["authentication"]),
+            "failed authenticated apply leaves the active token-free listener and configuration intact");
+    power();
+    until([&]{return state("Deaktiviert");}, "legacy token-free worker shuts down");
+    editor.reset();
+
+    const auto blockedRoot = profile.getChildFile("blocked-profile");
+    require(blockedRoot.replaceWithText("regular file"), "create an unusable profile path");
+    ui::ManagedMcp blocked(std::filesystem::u8path(
+        blockedRoot.getChildFile("workspace.pref").getFullPathName().toStdString()));
+    until([&]{return blocked.status().loaded;}, "load blocked profile fixture");
+    ui::ManagedMcp::Settings tokenFree;
+    tokenFree.authentication = false;
+    blocked.request(ui::ManagedMcp::Action::apply, tokenFree);
+    until([&]{return blocked.status().phase == ui::ManagedMcp::Phase::error;}, "blocked profile rejects settings save");
+    require(blocked.status().error == "PROFILE", "profile errors are distinct from protected token errors");
 }
 }

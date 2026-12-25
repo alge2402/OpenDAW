@@ -22,10 +22,14 @@ public:
     virtual void resetMidi() noexcept {} // Baseline program before chasing historical MIDI events.
     virtual void parameter(int,double) noexcept=0;
     virtual void midi(std::uint8_t,std::span<const std::uint8_t>) noexcept=0;
+    virtual void note(std::uint64_t,std::uint8_t status,std::span<const std::uint8_t> data) noexcept {midi(status,data);}
     virtual void process(float&,float&,const PluginContext&) noexcept=0;
     virtual void stop() noexcept=0;
+    virtual void transportStop(const PluginContext&) noexcept {stop();}
+    virtual bool runtimeUnavailable() const noexcept{return false;}
     virtual bool exportHealthy() const noexcept{return true;}
     virtual int latency() const noexcept=0;
+    virtual bool needsReconfiguration() const noexcept{return false;}
     // Optional owner-thread metadata/state for independent DJ FX. Rendering
     // never calls these methods or constructs their returned containers.
     virtual std::vector<DjEffectParameter> effectParameters(std::size_t,std::size_t) const{return {};}
@@ -36,6 +40,10 @@ class PluginFactory
 public:
     virtual ~PluginFactory()=default;
     virtual std::shared_ptr<PluginProcessor> create(const model::PluginSlot&,double,std::string&,std::stop_token)=0;
+    // A prepared live node can be shared by successive immutable render plans.
+    virtual std::shared_ptr<PluginProcessor> existingLive(const model::PluginSlot&,double){return {};}
+    virtual std::shared_ptr<PluginProcessor> retryLive(const model::PluginSlot& slot,double rate,std::string& error,std::stop_token stop)
+    {return create(slot,rate,error,stop);}
     // Same host/registry, fresh FX processor outside the DAW node namespace.
     virtual std::shared_ptr<PluginProcessor> createIndependentEffect(const model::PluginSlot&,double,std::string& error,std::stop_token)
     {error="Independent FX instances are not supported by this factory";return {};}
@@ -67,10 +75,14 @@ struct RenderPlugin
     mutable int controlEnabled{-1};
     std::shared_ptr<PluginProcessor> processor;
     std::vector<RenderPluginParameter> parameters;
+    int inputLatency{};
     bool enabled{true},bypassed{},instrument{};
     model::AutomationMode mode{model::AutomationMode::read};
     mutable double wet{1};
+    mutable bool waitingForInput{},hasNoteInput{};
     StereoDelay dry;
     void process(float&,float&,const PluginContext&) const noexcept;
+    void note(std::uint64_t id,std::uint8_t status,std::span<const std::uint8_t> data) const noexcept;
+    void stopTransport(const PluginContext&) const noexcept;
 };
 }

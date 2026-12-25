@@ -1,4 +1,5 @@
 #include <opendaw/bridge/ClusterAudio.h>
+#include <opendaw/UpdateGate.h>
 #include <iostream>
 #include <map>
 #include <fstream>
@@ -23,6 +24,7 @@ using namespace opendaw::bridge::cluster;
 using namespace opendaw::bridge;
 int main(int argc,char** argv)
 {
+    if(opendaw::update::pending())return 75;
     std::filesystem::path workspace;const char* phase="process_start";
     auto failed=[&](Json diagnostic,int code)
     {

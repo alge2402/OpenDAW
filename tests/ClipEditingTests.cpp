@@ -29,7 +29,26 @@ struct Fixture {
 void test(Fixture& f,const std::string& mode){
  const auto original=f.project();
  if(mode=="schemas"){
-  const auto text=juce::File(OPENDAW_PRE_CLIP_SCHEMAS).loadFileAsString();auto old=juce::JSON::parse(text);check(old.isArray() && old.getArray()->size()==118,"118 frozen schemas");for(const auto& row:*old.getArray()){const auto* t=tool(row["name"].toString());check(t && encode(t->schema)==encode(row["inputSchema"]),"Existing schema unchanged");}check(tools().size()==419,"237 total tools with all prior clip schemas retained");return;
+  const auto text=juce::File(OPENDAW_PRE_CLIP_SCHEMAS).loadFileAsString();
+  const auto frozen=juce::JSON::parse(text);
+  check(frozen.isArray() && frozen.size()==118,"Complete frozen schema fixture");
+  for(const auto& row:*frozen.getArray())
+  {
+   const auto* entry=tool(row["name"].toString());
+   check(entry && encode(entry->schema)==encode(row["inputSchema"]),"Existing schema unchanged");
+  }
+  std::set<juce::String> names;
+  for(const auto& entry:tools())
+  {
+   check(entry.name.isNotEmpty() && names.insert(entry.name).second,"Catalog tool names are unique");
+   check(tool(entry.name)==&entry && entry.schema["properties"].isObject(),"Catalog entry resolves to its schema");
+  }
+  for(const auto* name:{"get_clip_editing_info","edit_clips","clip_duplicate","clip_resize"})
+  {
+   const auto* entry=tool(name);
+   check(entry && entry->schema["type"].toString()=="object","Required clip editing tool is advertised");
+  }
+  return;
  }
  if(mode=="move_midi" || mode=="move_audio"){
   f.run(AddMasterAutomationPoint{MasterParameter::volume,960,.7});const auto beforeMove=f.project();auto id=mode=="move_midi"?f.midi:f.sound;auto target=mode=="move_midi"?f.m2:f.a2;const auto revision=f.api.snapshot().revision;f.run(ClipTransaction{{{ClipChangeKind::move,id,target,960}}});check(f.api.snapshot().revision==revision+1,"One revision");if(mode=="move_midi"){check(f.api.clips(f.m1).items.empty() && f.api.clips(f.m2).items[0].id==id,"Stable cross-track MIDI ID");check(f.clip().notes==original.tracks[0].clips[0].notes,"Source notes unchanged");}else check(f.api.audioClips(f.a2).items[0].sourceOffsetFrames==0 && f.api.audioClips(f.a2).items[0].gain==.5,"Audio reference and gain preserved");check(f.project().master.automation==beforeMove.master.automation,"Global master automation remains at its song ticks");f.run(Undo{});check(f.project()==beforeMove,"Undo move");f.run(Redo{});return;

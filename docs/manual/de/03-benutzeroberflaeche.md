@@ -33,3 +33,7 @@ Im Menü **Ansicht → Arbeitsbereich** findest du den klassischen Arbeitsbereic
 Kürzel sind kontextabhängig. Verwende bei fokussierten Textfeldern, Dialogen oder in der Remote-Ansicht die sichtbaren Bedienelemente.
 
 [Zurück](02-erste-schritte.md) · [Inhaltsverzeichnis](README.md) · [Weiter](04-projekte.md) · [English](../en/03-user-interface.md)
+
+## Automatischer OUT-Stopp
+
+Aktiviere unter **Optionen** den automatischen Stopp am OUT-Marker. Setze IN und OUT im Arranger und starte vor OUT. Die Wiedergabe endet am Marker. Prüfe Loop und den gewählten Transportbereich, wenn der Transport vorher zurückspringt. Der OUT-Stopp arbeitet unabhängig von der Bereichsauswahl im WAV-Export.

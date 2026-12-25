@@ -1,4 +1,9 @@
 add_executable(OpenDAWClusterMasterSyncTests ClusterMasterSyncTests.cpp)
+# The unoptimized cluster fixture and its render cases share the main thread's stack.
+# Give this test executable enough stack for nested render fixtures.
+if(MSVC)
+    target_link_options(OpenDAWClusterMasterSyncTests PRIVATE "$<$<CONFIG:Debug>:/STACK:2097152>")
+endif()
 add_executable(OpenDAWClusterC36Tests ClusterC36Tests.cpp)
 add_executable(OpenDAWClusterC36Lan ClusterC36Lan.cpp)
 add_executable(OpenDAWClusterC37Lan ClusterC37Lan.cpp)
@@ -35,6 +40,13 @@ target_include_directories(OpenDAWClusterWorkerLoopTests PRIVATE "${PROJECT_SOUR
 target_link_libraries(OpenDAWClusterWorkerLoopTests PRIVATE opendaw_cluster_master_sync)
 add_test(NAME cluster_audio_stability.worker_loop COMMAND OpenDAWClusterWorkerLoopTests "${CMAKE_CURRENT_BINARY_DIR}/cluster-worker-loop")
 set_tests_properties(cluster_audio_stability.worker_loop PROPERTIES TIMEOUT 45 RUN_SERIAL TRUE)
+add_executable(OpenDAWClusterWorkerDspTests ClusterWorkerDspTests.cpp)
+target_include_directories(OpenDAWClusterWorkerDspTests PRIVATE "${PROJECT_SOURCE_DIR}/src/bridge")
+target_link_libraries(OpenDAWClusterWorkerDspTests PRIVATE opendaw_cluster_master_sync)
+add_test(NAME cluster_audio_stability.worker_dsp COMMAND OpenDAWClusterWorkerDspTests "${CMAKE_CURRENT_BINARY_DIR}/cluster-worker-dsp")
+set_tests_properties(cluster_audio_stability.worker_dsp PROPERTIES TIMEOUT 45 RUN_SERIAL TRUE
+    SKIP_RETURN_CODE 77 FAIL_REGULAR_EXPRESSION "JUCE Assertion failure;Leaked objects detected:")
+
 target_include_directories(OpenDAWClusterSoundFontProbe PRIVATE "${PROJECT_SOURCE_DIR}/src/bridge")
 target_link_libraries(OpenDAWClusterSoundFontProbe PRIVATE opendaw_cluster_master_sync)
 add_executable(OpenDAWClusterC35AudioLan ClusterC35AudioLan.cpp)

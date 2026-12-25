@@ -124,7 +124,74 @@ void loops(const std::string& mode,const std::filesystem::path& dir)
     check(energy>1 && f.audio->telemetry().fault==engine::RenderFault::none,"Audible loop without render fault");
     if(mode=="midi")
     {std::array<engine::MidiRecord,2048> records{};const auto n=f.audio->drainMidi(records);std::size_t on=0,off=0;for(std::size_t i=0;i<n;++i)(records[i].on?on:off)++;check(on>5 && off>=on-1,"Chased notes get note-off at each OUT");}
-    f.send(SetLoopEnabled{false});check(f.audio->waitForGraph(f.api.snapshot().revision),"Loop-off graph");f.audio->render(l.data(),r.data(),256);for(int i=0;i<250;++i)f.audio->render(l.data(),r.data(),256);check(f.audio->telemetry().positionTicks>1920,"Off continues linear");
+    f.send(Stop{});
+    f.audio->render(l.data(),r.data(),256);
+    check(std::all_of(l.begin(),l.end(),[](float x){return x==0;}) &&
+          std::all_of(r.begin(),r.end(),[](float x){return x==0;}),"Manual stop silences the active loop on both channels");
+    check(f.audio->stoppedNotes()>=1 && f.audio->telemetry().activeVoices==0,"Manual loop stop clears the held notes");
+    f.send(Play{});
+    f.send(SetLoopEnabled{false});check(f.audio->waitForGraph(f.api.snapshot().revision),"Loop-off graph");f.audio->render(l.data(),r.data(),256);for(int i=0;i<250;++i)f.audio->render(l.data(),r.data(),256);
+    check(f.audio->telemetry().positionTicks==1920 && !f.audio->isPlaying(),"Leaving loop stops at OUT");
+    f.send(SetAutoStopAtOut{false});f.send(Play{});f.audio->render(l.data(),r.data(),256);
+    check(f.audio->telemetry().positionTicks>1920,"Disabling auto stop continues linear");
+}
+void outMarker(const std::filesystem::path& dir)
+{
+    Fixture f;
+    f.noteTrack();
+    const auto source=dir/"linear.wav";
+    fixtures::wave(source,48000,2,std::vector<float>(48000*2,.125f));
+    const auto audio=f.send(AddTrack{TrackKind::audio,"Audio spans OUT"});
+    f.send(AttachAudioClip{audio,{0,"Linear",{1,1,0},0,48000,2,48000,fixtures::utf8(source)}});
+    f.send(SetTempoMap{{{0,500000},{960,400000}}});
+    f.send(SetMeterMap{{{0,{4,4}},{960,{3,8}}}});
+    f.send(SetLoopRegion{0,1440});
+    f.ready();f.send(Play{});
+    const auto boundary=std::uint64_t(std::llround(f.api.songSeconds(1440)*48000));
+    std::array<float,511> l{},r{};
+    std::uint64_t frame{};
+    for(unsigned block=0;frame<boundary+1024;++block)
+    {
+        const auto size=std::array{137,511,79}[block%3];
+        f.audio->render(l.data(),r.data(),size);
+        for(int i=0;i<size;++i,++frame)
+        {
+            if(frame+5>=boundary && frame<boundary)check(std::abs(l[i])>.001f,"Audio reaches OUT");
+            if(frame>=boundary)check(l[i]==0 && r[i]==0,"Audio source stops at OUT");
+        }
+    }
+    check(f.api.lastStopReason()==engine::TransportStopReason::outMarker && !f.audio->isPlaying()
+        && f.audio->telemetry().positionTicks==1440,"OUT position and reason held after the stop");
+    std::array<engine::MidiRecord,16> records{};
+    const auto count=f.audio->drainMidi(records);
+    check(count==2 && records[0].on && !records[1].on && records[1].sampleFrame==boundary,
+        "MIDI note and audio sources stop on the same frame");
+    f.send(Play{});f.audio->render(l.data(),r.data(),79);
+    check(!f.audio->isPlaying() && f.audio->telemetry().positionTicks==1440,"Play at OUT does not rewind or emit song notes");
+    f.send(Undo{});check(f.audio->waitForGraph(f.api.snapshot().revision),"Graph after clearing OUT");
+    f.send(Seek{3838});f.send(Play{});f.audio->render(l.data(),r.data(),511);
+    check(!f.audio->isPlaying() && f.audio->telemetry().positionTicks==3840
+        && f.api.lastStopReason()==engine::TransportStopReason::outMarker,
+        "Auto-stop uses the displayed OUT at the content end when no region was saved");
+    check(f.audio->telemetry().activeVoices==0 && l.back()==0 && r.back()==0,
+        "Implicit OUT clears the held note and audio");
+    check(f.api.sharedTimeline().region==SongRegion{},"Automatic OUT leaves the saved region untouched");
+
+    const auto preference=dir/"auto-stop-preference.txt";
+    f.api.configureMetronomePreference(preference);
+    f.send(SetAutoStopAtOut{false});
+    f.send(Seek{3838});f.send(Play{});f.audio->render(l.data(),r.data(),511);
+    check(f.audio->isPlaying() && f.audio->telemetry().positionTicks>3840,"Disabled auto-stop allows playing past implicit OUT");
+    Fixture restarted;
+    restarted.api.configureMetronomePreference(preference);
+    check(!restarted.api.autoStopAtOut(),"Disabled auto-stop restored on restart");
+    restarted.send(SetAutoStopAtOut{true});
+    f.api.configureMetronomePreference(preference);
+    check(f.api.autoStopAtOut(),"Enabled auto-stop restored on restart");
+
+    restarted.ready();restarted.send(Play{});restarted.audio->render(l.data(),r.data(),79);
+    check(restarted.audio->isPlaying() && restarted.audio->telemetry().positionTicks>0,
+        "An empty arrangement has no effective OUT");
 }
 ProjectState song()
 {Fixture f;f.noteTrack("Piano");return f.state();}
@@ -269,6 +336,7 @@ int main(int argc,char** argv)
         else if(mode=="recording_audio")audioRecording(dir);else if(mode=="recording")recording();else if(mode=="follow")follow();else if(mode=="realtime")realtime();
         else if(mode=="metronome" || mode=="metronome_persistence")metronome(dir,mode=="metronome_persistence");
         else if(mode=="remote_jitter")remoteJitter();
+        else if(mode=="out_marker")outMarker(dir);
         else if(mode.starts_with("loop_"))loops(mode.substr(5),dir);
         else if(mode.starts_with("export_"))exports(mode.substr(7),dir);
         else throw std::runtime_error("Unknown mode");

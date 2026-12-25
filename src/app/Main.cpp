@@ -1,5 +1,6 @@
 #include <opendaw/ui/FontSupport.h>
 #include <opendaw/BuildInfo.h>
+#include <opendaw/UpdateGate.h>
 #include <opendaw/control/CommandService.h>
 #include <opendaw/control/SoundFontEditor.h>
 #include <opendaw/engine/AudioEngine.h>
@@ -103,13 +104,16 @@ class MessageHeartbeat final:private juce::Timer
 public:
     MessageHeartbeat(){startTimer(100);}
     ~MessageHeartbeat() override{stopTimer();}
+    std::function<void()> updateCheck;
 private:
     void timerCallback() override
     {
         heartbeat_.pulse();input_.pulse();const auto violations=diagnostics::realtimeViolations();
         if(violations!=lastViolations_){lastViolations_=violations;diagnostics::event(diagnostics::Level::error,"diagnostics","REALTIME_LOG_CALL_REJECTED","count="+std::to_string(violations),"REALTIME_LOG_FORBIDDEN");}
+        if(updateCheck && ++updateTicks_==5){updateTicks_=0;updateCheck();}
     }
     std::uint64_t lastViolations_{};
+    int updateTicks_{};
     diagnostics::Heartbeat heartbeat_;
     diagnostics::InputMonitor input_;
 };
@@ -153,8 +157,40 @@ public:
 #endif
     }
 
+    void requestUpdateClose()
+    {
+        juce::String reason;
+        if(const auto project=commands_.projectSwitchBlocker(true);!project.empty())
+            reason=juce::String::fromUTF8(project.c_str());
+        else if(commands_.projectLifecycleLocked())
+            reason="Wait for the coordinated project operation to finish.";
+        else if(commands_.analyzer().status().running)
+            reason="Wait for the audio analysis to finish.";
+        else if(const auto* editor=commands_.soundFontEditorIfCreated();editor && (editor->status().dirty || editor->status().busy))
+            reason="Save the SoundFont project or wait for its current operation to finish.";
+        else if(auto* workspace=commands_.djWorkspaceIfCreated();workspace &&
+            (workspace->status().dirty || workspace->status().phase==engine::DjJobPhase::running))
+            reason="Save the DJ workspace or wait for its current operation to finish.";
+        else if(auto* dj=commands_.djIfCreated();dj && dj->recordingStatus().phase!=engine::RecordingPhase::idle
+            && dj->recordingStatus().phase!=engine::RecordingPhase::complete)
+            reason="Finish the DJ recording.";
+        else if(commands_.snapshot().dirty)
+            reason="Save the current song.";
+        else if(auto* main=dynamic_cast<ui::MainComponent*>(getContentComponent()))
+            reason=main->updateShutdownBlocker();
+
+        if(reason.isEmpty()){juce::JUCEApplication::getInstance()->quit();return;}
+        if(updateNoticeShown_)return;
+        updateNoticeShown_=true;
+        juce::AlertWindow::showAsync(juce::MessageBoxOptions().withIconType(juce::MessageBoxIconType::InfoIcon)
+            .withTitle("OpenDAW Update").withMessage(reason+" The installer is waiting.").withButton("OK"),[](int){});
+    }
+
+    void resetUpdateNotice(){updateNoticeShown_=false;}
+
     void closeButtonPressed() override
     {
+        if(update::pending()){requestUpdateClose();return;}
         if(auto* dj=commands_.djIfCreated()){const auto phase=dj->recordingStatus().phase;if(phase!=engine::RecordingPhase::idle && phase!=engine::RecordingPhase::complete){dj->stopRecording();return;}}
         if(auto* workspace=commands_.djWorkspaceIfCreated())
         {
@@ -187,6 +223,7 @@ private:
     diagnostics::InputWindowRegistration inputWindow_;
     control::CommandService& commands_;
     std::optional<std::uint64_t> discardedDjRevision_;
+    bool updateNoticeShown_{};
     std::optional<std::uint64_t> discardedSoundFontRevision_;
 };
 
@@ -221,6 +258,7 @@ public:
 
     void initialise(const juce::String& commandLine) override
     {
+        if(update::pending()){setApplicationReturnValue(75);quit();return;}
 #if JUCE_LINUX
         // Destroy the APP_INITIALISE diagnostic scope before entering a test.
         // This also keeps uninstrumented hangs from inheriting a completed
@@ -394,6 +432,8 @@ public:
         }
         startup.phase("AUDIO_DEVICE_SERVICE_CREATE_BEGIN");
         devices_=std::make_unique<devices::JuceAudioService>(engine_);commands_.setDeviceController(devices_.get());
+        if (profileOverride.isNotEmpty() || !commandLine.contains("--"))
+            devices_->setDspPreferenceFile(runtimeDirectory.getChildFile("out/user-settings/dsp.json"));
         startup.phase("AUDIO_DEVICE_SERVICE_CREATE_OK");
         if(arguments.contains("--parameter-range-test"))
         {setApplicationReturnValue(runParameterRangeTests()?0:1);quit();return;}
@@ -421,9 +461,14 @@ public:
             {
                 plugins_->scanTimeout(std::chrono::milliseconds(xml->getIntAttribute("scan_ms",60000)));
                 plugins_->scanParallelism(xml->getIntAttribute("scan_workers",2));
-                std::vector<std::string> serial;
-                for(auto* child:xml->getChildIterator())if(child->hasTagName("SERIAL") && serial.size()<64)serial.push_back(child->getStringAttribute("module").toStdString());
+                std::vector<std::string> serial,isolated;
+                for(auto* child:xml->getChildIterator())
+                {
+                    if(child->hasTagName("SERIAL") && serial.size()<64)serial.push_back(child->getStringAttribute("module").toStdString());
+                    if(child->hasTagName("ISOLATED") && isolated.size()<64)isolated.push_back(child->getStringAttribute("module").toStdString());
+                }
                 plugins_->serialScanPlugins(std::move(serial));
+                plugins_->isolatedModules(std::move(isolated));
                 plugins_->preflightTimeout(std::chrono::milliseconds(xml->getIntAttribute("preflight_ms",60000)));
                 plugins_->instanceTimeout(std::chrono::milliseconds(xml->getIntAttribute("load_ms",60000)));
                 plugins_->inactivityTimeout(std::chrono::milliseconds(xml->getIntAttribute("inactivity_ms",20000)));
@@ -450,7 +495,50 @@ public:
         const auto bundledStyles=juce::File::getSpecialLocation(juce::File::currentExecutableFile).getParentDirectory().getChildFile("styles");
         if(bundledStyles.isDirectory())commands_.setArrangerStyleDirectory(std::filesystem::u8path(bundledStyles.getFullPathName().toStdString()));
         window_ = std::make_unique<MainWindow>(commands_,preference);
+        if(!testing)heartbeat_->updateCheck=[this]
+        {
+            if(!window_)return;
+            if(update::pending())window_->requestUpdateClose();
+            else window_->resetUpdateNotice();
+        };
         startup.phase("MAIN_WINDOW_CREATE_OK");
+        if(arguments[0]=="--update-shutdown-test")
+        {
+            const auto mode=arguments[1];
+            const auto profile=juce::File(profileOverride);
+            if(arguments.size()!=2 || profileOverride.isEmpty() || !profile.isDirectory()
+                || (mode!="saved" && mode!="song" && mode!="soundfont"))
+            {setApplicationReturnValue(2);quit();return;}
+            const auto path=[&](const char* name){return std::filesystem::u8path(profile.getChildFile(name).getFullPathName().toStdString());};
+            const auto seeded=mode=="soundfont"
+                ? commands_.soundFontEditor().edit(control::SfSetMetadata{"Update QA","",""}).ok()
+                : commands_.execute(control::AddTrack{model::TrackKind::midi,"Update QA"}).ok();
+            if(!seeded || (mode=="saved" && !commands_.execute(control::SaveProject{path("qa.opendaw")}).ok())
+                || !profile.getChildFile("ready").replaceWithText("ready"))
+            {setApplicationReturnValue(3);quit();return;}
+            heartbeat_->updateCheck=[this,profile,mode,saving=false]() mutable
+            {
+                if(mode!="saved" && !saving && profile.getChildFile("save").existsAsFile())
+                {
+                    saving=true;
+                    if(mode=="song")
+                    {
+                        const auto file=std::filesystem::u8path(profile.getChildFile("qa.opendaw").getFullPathName().toStdString());
+                        if(!commands_.execute(control::SaveProject{file}).ok()){setApplicationReturnValue(4);quit();return;}
+                    }
+                    else
+                    {
+                        const auto file=std::filesystem::u8path(profile.getChildFile("qa.odsfproj").getFullPathName().toStdString());
+                        auto& editor=commands_.soundFontEditor();
+                        const auto revision=editor.status().revision;
+                        if(!editor.saveProject(file,false,revision).ok()){setApplicationReturnValue(4);quit();return;}
+                    }
+                }
+                if(saving && mode=="soundfont")commands_.soundFontEditor().poll();
+                if(window_ && update::pending())window_->requestUpdateClose();
+            };
+            return;
+        }
         // Queue only: the scanner worker publishes the saved registry first,
         // then discovers changes and validates cache misses outside this thread.
         if(!testing)(void)plugins_->action(control::PluginAction{control::PluginActionKind::scan},0);
@@ -498,6 +586,7 @@ public:
     void shutdown() override
     {
         stopTimer();diagnostics::record("application","SHUTDOWN_BEGIN");
+        engine_.setPlaying(false);
         arrangerAudioTest_.reset();samplerWindowTest_.reset();cursorTest_.reset();probe_.reset();window_.reset();
         commands_.analyzer().shutdown();
         if(plugins_){plugins_->connect(nullptr);plugins_->closeEditors();}

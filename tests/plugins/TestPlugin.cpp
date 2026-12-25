@@ -109,6 +109,7 @@ public:
         trace.enabled=juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_MIDI_TRACE",{})=="1";
         trace.channel=juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_MIDI_CHANNEL",{}).getIntValue();
 #endif
+        arpeggiator=QA_SYNTH && juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_STOP_ARPEGGIATOR",{})=="1";
         addParameter(gain=new juce::AudioParameterFloat(juce::ParameterID("gain",1),"Gain",0.0f,1.0f,.5f));
         addParameter(offset=new juce::AudioParameterFloat(juce::ParameterID("offset",1),"Offset",0.0f,1.0f,0.0f));
         addParameter(latency=new juce::AudioParameterBool(juce::ParameterID("latency",1),"Latency (16 samples)",false));
@@ -126,10 +127,14 @@ public:
     {return (l.getMainOutputChannelSet()==juce::AudioChannelSet::mono() || l.getMainOutputChannelSet()==juce::AudioChannelSet::stereo()) && (QA_SYNTH || l.getMainInputChannelSet()==l.getMainOutputChannelSet());}
     void prepareToPlay(double r,int) override{lifecycleFault("prepare");rate=r;voices={};delay={};delayPos=0;setLatencySamples(juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_PRESET_INIT",{})=="incomplete"?70000:latency->get()?16:0);}
     void releaseResources() override{lifecycleFault("release");}
+    void reset() override{voices={};sustain={};delay={};delayPos=0;}
     void processBlock(juce::AudioBuffer<float>& audio,juce::MidiBuffer& midi) override
     {
         juce::ScopedNoDenormals noDenormals;const auto desiredLatency=latency->get()?16:0;if(desiredLatency!=getLatencySamples())setLatencySamples(desiredLatency);
         auto it=midi.begin();const auto end=midi.end();
+        juce::Optional<juce::AudioPlayHead::PositionInfo> position;
+        if(arpeggiator && getPlayHead())position=getPlayHead()->getPosition();
+        const bool arpeggiating=position && position->getIsPlaying();
         for(int n=0;n<audio.getNumSamples();++n)
         {
             while(it!=end && (*it).samplePosition<=n){const auto m=(*it).getMessage();const auto ch=m.getChannel()-1;
@@ -147,7 +152,20 @@ public:
                 if(m.isSysEx() && m.getSysExDataSize()==3 && m.getSysExData()[0]==0x7d && m.getSysExData()[1]==1)sysExGain=m.getSysExData()[2]/127.0f;
             }
             float sample=0;
-            if(QA_SYNTH)for(auto& v:voices)if(v.on || v.sustained || v.level>0){v.level=std::clamp(v.level+(v.on || v.sustained?1/(rate*.005):-1/(rate*.02)),0.0,1.0);sample+=static_cast<float>(std::sin(v.phase)*v.level*v.velocity*.1);v.phase+=2*std::numbers::pi*440*std::pow(2.0,(v.pitch-69)/12.0)*bend[v.channel]/rate;}
+            unsigned step=0;
+            if(arpeggiating)
+            {
+                const auto held=std::count_if(voices.begin(),voices.end(),[](const auto& voice){return voice.on || voice.sustained;});
+                const auto ppq=position->getPpqPosition().orFallback(0.0)+n*position->getBpm().orFallback(120.0)/(60*rate);
+                if(held)step=static_cast<unsigned>(std::floor(std::max(0.0,ppq)*4))%held;
+            }
+            if(QA_SYNTH)for(auto& v:voices)if(v.on || v.sustained || v.level>0)
+            {
+                const bool held=v.on || v.sustained;
+                v.level=std::clamp(v.level+(held?1/(rate*.005):-1/(rate*.02)),0.0,1.0);
+                if(!arpeggiating || (held && step--==0))sample+=static_cast<float>(std::sin(v.phase)*v.level*v.velocity*.1);
+                v.phase+=2*std::numbers::pi*440*std::pow(2.0,(v.pitch-69)/12.0)*bend[v.channel]/rate;
+            }
             for(int ch=0;ch<audio.getNumChannels();++ch){auto value=(QA_SYNTH?sample*(program?.5f:1.0f)*sysExGain:audio.getSample(ch,n))*(gain->get()*2)+offset->get()*.1f;if(desiredLatency){const auto old=delay[ch][delayPos];delay[ch][delayPos]=value;value=old;}audio.setSample(ch,n,value);}if(desiredLatency)delayPos=(delayPos+1)%16;
         }
 #if JUCE_WINDOWS
@@ -165,6 +183,7 @@ private:
 #if JUCE_WINDOWS
     arrangerqa::Trace trace;
 #endif
+    bool arpeggiator{};
     struct Voice{bool on{},sustained{};int pitch{},channel{};double phase{},level{},velocity{};};
     juce::AudioParameterFloat *gain{},*offset{};juce::AudioParameterBool* latency{};int program{};float sysExGain{1};double rate{48000};std::array<Voice,128> voices{};std::array<bool,16> sustain{};std::array<double,16> bend{1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1};std::array<std::array<float,16>,2> delay{};int delayPos{};
 };

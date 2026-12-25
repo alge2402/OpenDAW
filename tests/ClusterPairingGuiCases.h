@@ -40,7 +40,7 @@ void ClusterSettingsTestAccess::pairingCase(ClusterSettings& p,bridge::Bridge& b
     auto prepare=[&]
     {
         require(p.importPairing(encode(card)),"Import valid public card");
-        p.address_.setText("192.168.50.21",false);p.fingerprint_.setText(card["sha256"].toString(),false);
+        p.address_.setText("10.77.50.21",false);p.fingerprint_.setText(card["sha256"].toString(),false);
         p.invalidatePairing();p.independent_.setToggleState(true,juce::dontSendNotification);
     };
     if(mode.startsWith("p4_"))
@@ -83,7 +83,7 @@ void ClusterSettingsTestAccess::pairingCase(ClusterSettings& p,bridge::Bridge& b
                 {auto bad=extended.clone();bad.getDynamicObject()->setProperty("address",badIp);require(!p.importPairing(encode(bad))&&p.localError_.isNotEmpty()&&p.card_.getText()==before&&p.address_.getText()==address,"Invalid or unreachable address fails atomically with visible error");}
                 auto bad=extended.clone();bad.getDynamicObject()->removeProperty("certificate");require(!p.importPairing(encode(bad)),"Missing certificate rejected");
                 bad=extended.clone();bad.getDynamicObject()->setProperty("protocolVersion","99.0");require(!p.importPairing(encode(bad)),"Unknown protocol rejected");
-                p.subnets_.setText("192.168.50.0/99",false);require(!p.importPairing(encode(extended)),"Malformed existing CIDR must be corrected, never silently replaced");
+                p.subnets_.setText("10.77.50.0/99",false);require(!p.importPairing(encode(extended)),"Malformed existing CIDR must be corrected, never silently replaced");
                 juce::StringArray full;for(int n=1;n<=int(maxNodes);++n)full.add("10.0.0."+juce::String(n)+"/32");p.subnets_.setText(full.joinIntoString(", "),false);require(!p.importPairing(encode(extended)),"Full allowlist is preserved and reported");
             }
             else throw std::runtime_error("Unknown P4 pairing case");
@@ -113,7 +113,7 @@ void ClusterSettingsTestAccess::pairingCase(ClusterSettings& p,bridge::Bridge& b
     else if(mode=="paste_json")
     {
         const auto ip=peerAddress();auto extended=card.clone();extended.getDynamicObject()->setProperty("address",ip);extended.getDynamicObject()->setProperty("os","Fixture OS");
-        p.fingerprint_.setText("independent value",false);p.address_.setText("192.168.50.21",false);
+        p.fingerprint_.setText("independent value",false);p.address_.setText("10.77.50.21",false);
         putClipboard(encode(extended));p.pasteJson_.onClick();pump([&]{return p.card_.getText()==encode(extended);});
         require(p.card_.getText()==encode(extended)&&p.preview_.getText().contains(card["sha256"].toString())&&p.preview_.getText().contains("Fixture OS"),"Validated JSON displayed in preview");
         require(p.fingerprint_.getText().isEmpty()&&p.remoteFingerprint_.getText()==card["sha256"].toString()&&p.address_.getText()==ip&&!p.independent_.getToggleState(),"JSON prefills peer address and clears independent confirmation without granting trust");
@@ -215,7 +215,7 @@ void ClusterSettingsTestAccess::pairingCase(ClusterSettings& p,bridge::Bridge& b
         prepare();p.add_.onClick();pump([&]{return juce::Component::getCurrentlyModalComponent()!=nullptr;});
         auto* dialog=dynamic_cast<juce::AlertWindow*>(juce::Component::getCurrentlyModalComponent());require(dialog!=nullptr,"Explicit local trust dialog");
         const bool cancel=mode=="cancel";
-        if(mode=="stale"){p.address_.setText("192.168.50.27",false);p.invalidatePairing();}
+        if(mode=="stale"){p.address_.setText("10.77.50.27",false);p.invalidatePairing();}
         const auto button=l10n::Localization::instance().translate(cancel?"cluster.pairing.cancel":"cluster.pairing.trustAction");require(dialog->getButton(button)!=nullptr,"Localized trust or cancel button");dialog->getButton(button)->triggerClick();
         pump([&]{return juce::Component::getCurrentlyModalComponent()==nullptr;});
         if(!cancel&&mode!="stale")

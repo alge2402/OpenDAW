@@ -10,6 +10,7 @@ enum Mode { local = 1, lan, remote };
 enum Transport { automatic = 1, http, https };
 inline constexpr auto endpoint = "/qa/streamable-mcp";
 inline constexpr auto tokenVariable = "OPENDAW_MCP_HTTP_TOKEN";
+inline constexpr auto readinessCommand = "managed_mcp_readiness";
 
 inline bool privateAddress(std::string_view value, bool& loopback)
 {

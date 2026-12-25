@@ -4,7 +4,7 @@
 
 ## SoundFonts, built-in sounds, and presets
 
-![Instrument browser and SoundFont selection](../assets/soundfont.png)
+![SoundFont editor preset view](../assets/soundfont.png)
 
 1. Open **Plugins → Instruments / SoundFonts**. Select the destination under **MIDI-Spur / Group-Sound** (MIDI track or group sound).
 2. Choose **SF2/SF3 laden...** (load SF2/SF3) and open your file. Select the library and preset. **Instrument zuweisen** (assign instrument) applies the bank and program to the track. **Sinus-Fallback** selects the built-in sine.
@@ -21,14 +21,14 @@
 
 ## Scanning and using VST3 plugins
 
-![VST3 browser from the RC6 test](../assets/vst3-browser.png)
+![VST3 browser from OpenDAW 1.0.1 QA](../assets/vst3-browser.png)
 
 1. Install the native x64 plugin on the target host. Open **Plugins → VST3 Browser / Scan / Instruments** and start a scan or add a search path. Wait for the plugin status. Use the search, vendor, type, and category filters.
 2. For a sound generator, choose a plugin marked as an instrument with status **OK**, select a MIDI target and the instrument option, then load it. Play a short MIDI clip.
 3. For an insert, open the channel's effects area or **Plugins → Edit Master Insert Effects**. Add an effect or replace a particular slot. Slot order affects the signal. Bypass and removal have different effects on the chain.
 4. Select the loaded slot and open its editor. If no editor is available, use the parameters exposed in the browser. Parameter automation is available where the plugin reports a suitable parameter.
 
-![Opening a native VST3 instrument editor in the RC6 test](../assets/vst3-instrument.png)
+![VST3 integration test on Windows](../assets/vst3-instrument.png)
 
 If a scan times out, fails, or crashes, check the scanner and slot status. Rescan the plugin and check **Help → System Diagnostics**. For a project from another operating system, make sure the same plugin class is available natively. Check a worker's library and scan status on its target host or in that host's catalogue.
 
@@ -45,3 +45,13 @@ Choose the existing track and loaded VST3 slot on the correct host. Local graphi
 After the editor confirms the selection, use `plugin_capture_state` to store the sound in the project. To reuse it later, save a named OpenDAW state preset. The catalogue belongs to the target host. OpenDAW checks the plugin key, VST3 class ID, and checksum during restore. [Control FM8 and Kontakt 8](12-mcp-and-opencode.md#7-control-vst3-plugin-windows-through-mcp)
 
 [Previous](06-midi-and-piano-roll.md) · [Contents](README.md) · [Next](08-mixer-and-automation.md) · [Deutsch](../de/07-instrumente-und-plugins.md)
+
+## Sampler and sample libraries
+
+Open **Tools → Sample Browser**, add an existing sample library, and wait for the scan. Filter the list and preview a file if needed. Assign a suitable file to the sampler on a MIDI track. In the sampler, set zones, root key, key and velocity ranges, start, loop, and playback mode. Sampler presets reference their source files. Keep those files accessible and relink missing files to the replacement path. The RAM budget and streaming settings affect memory usage and preload.
+
+## Native and isolated VST3 processing
+
+Native plugins process in the OpenDAW process. Isolated plugins process in the bundled scanner's worker mode. To try isolation in a separate profile, add the module file to `out/user-settings/plugin-timeouts.xml`. Use the XML root `OPENDAW_PLUGIN_TIMEOUTS` and an entry such as `<ISOLATED module="Name.vst3"/>`. Use the exact module filename and restart OpenDAW. Back up any existing settings file before editing it.
+
+Test scanning, playback, automation, and state restoration with the actual plugin. Isolation can add block latency. Some remote editor controls are unavailable for local isolated instances. In transferred projects, compatible Class ID, version, native module, and state must be available on the target. Missing classes remain identifiable placeholders.

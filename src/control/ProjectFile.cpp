@@ -395,6 +395,7 @@ Result readProjectFile(const std::filesystem::path& path, model::ProjectState& d
                 || !reader.name(d.category) || !reader.number(d.uid) || !reader.number(type) || type>1 || !reader.number(d.inputs) || !reader.number(d.outputs))return {Error::invalidProject};
             s.instrument=instrument!=0;s.enabled=enabled!=0;d.instrument=type!=0;
             if(version>=22 && (!reader.word("PLUGIN_IDENTITY") || !reader.name(s.classId,false,true)))return {Error::invalidProject};
+            if(version>=35 && (!reader.word("PLUGIN_VERSION") || !reader.name(d.version,false,true)))return {Error::invalidProject};
             std::size_t stateBytes{};
             if(!reader.word("PLUGIN_STATE") || !reader.number(s.stateCrc) || !reader.number(stateBytes))return {Error::pluginStateInvalid};
             if(auto bound=countPluginStateBytes(candidate,s,stateBytes,bytes);!bound.ok())return bound;
@@ -448,6 +449,7 @@ Result readProjectFile(const std::filesystem::path& path, model::ProjectState& d
                     || !reader.number(z.loopStart) || !reader.number(z.loopEnd) || !reader.number(z.loadSerial) || !reader.number(z.keyLow) || !reader.number(z.keyHigh)
                     || !reader.number(z.velocityLow) || !reader.number(z.velocityHigh) || !reader.number(z.pan) || !reader.number(z.fineTune)
                     || !reader.number(z.roundRobinGroup) || !reader.number(z.variant) || !reader.number(z.priority) || !reader.number(enabled) || enabled>1)return {Error::invalidProject};
+                if(version>=34 && !reader.number(z.chokeGroup))return {Error::invalidProject};
                 z.mode=static_cast<model::SamplerMode>(mode);z.loop=loop!=0;z.enabled=enabled!=0;
             }
         }
@@ -660,7 +662,9 @@ Result writeProjectFile(const std::filesystem::path& path, const model::ProjectS
     const bool sharedMedia=std::any_of(project.tracks.begin(),project.tracks.end(),[](const auto& t){return std::any_of(t.audioClips.begin(),t.audioClips.end(),[](const auto& c){return !c.mediaHash.empty();});});
     const bool performance=std::any_of(project.tracks.begin(),project.tracks.end(),[](const auto& t){return t.clusterPlayback!=model::ClusterPlayback{};});
     const bool fontIdentity=std::any_of(project.soundFonts.begin(),project.soundFonts.end(),[](const auto& f){return !f.contentHash.empty();});
-    const unsigned version=fontIdentity?33:!project.clusterCheckpoints.empty()?32:project.identity!=model::ProjectIdentity{}?31:performance?30:(largeLedger || sharedMedia)?29:shared?28:coupled?27:cluster?26:submix?25:project.arranger.style.version==3?24:windows?24:shapedPoints?23:std::any_of(project.plugins.begin(),project.plugins.end(),[](const auto& s){return !s.classId.empty();})?22:project.arranger.style.version==2?21:(project.arranger!=model::ArrangerSettings{}||std::any_of(project.tracks.begin(),project.tracks.end(),[](const auto& t){return t.arrangerControlData;}))?20:project.keyboard!=model::KeyboardPerformance{}?19:!model::emptySongMetadata(project.songMetadata)?18:project.songRegion!=model::SongRegion{}?17:!project.midiImports.empty()?16:(!project.markers.empty() || project.timecodeFps!=25)?15:editedAudio?14:phaseC?13:mapped?12:sampled?11:(transposed?10:projectBaseFormatVersion);
+    const bool choke=std::any_of(project.tracks.begin(),project.tracks.end(),[](const auto& t){return model::samplerHasChokeGroups(t.instrument.sampler);});
+    const bool pluginVersions = std::any_of(project.plugins.begin(), project.plugins.end(), [](const auto& slot){ return !slot.description.version.empty(); });
+    const unsigned version=pluginVersions?35:choke?34:fontIdentity?33:!project.clusterCheckpoints.empty()?32:project.identity!=model::ProjectIdentity{}?31:performance?30:(largeLedger || sharedMedia)?29:shared?28:coupled?27:cluster?26:submix?25:project.arranger.style.version==3?24:windows?24:shapedPoints?23:std::any_of(project.plugins.begin(),project.plugins.end(),[](const auto& s){return !s.classId.empty();})?22:project.arranger.style.version==2?21:(project.arranger!=model::ArrangerSettings{}||std::any_of(project.tracks.begin(),project.tracks.end(),[](const auto& t){return t.arrangerControlData;}))?20:project.keyboard!=model::KeyboardPerformance{}?19:!model::emptySongMetadata(project.songMetadata)?18:project.songRegion!=model::SongRegion{}?17:!project.midiImports.empty()?16:(!project.markers.empty() || project.timecodeFps!=25)?15:editedAudio?14:phaseC?13:mapped?12:sampled?11:(transposed?10:projectBaseFormatVersion);
     file << "OPENDAW_PROJECT " << version << "\nPPQ " << model::ticksPerQuarter
          << "\nNAME " << std::quoted(project.name) << "\nTEMPO " << std::setprecision(17) << project.tempoBpm
          << "\nMETER " << project.timeSignature.numerator << ' ' << project.timeSignature.denominator
@@ -752,6 +756,7 @@ Result writeProjectFile(const std::filesystem::path& path, const model::ProjectS
         const auto& d=s.description;
         file<<"PLUGIN "<<s.id<<' '<<s.channel<<' '<<s.instrument<<' '<<s.enabled<<' '<<s.inputs<<' '<<s.outputs<<' '<<std::quoted(d.key)<<' '<<std::quoted(d.name)<<' '<<std::quoted(d.vendor)<<' '<<std::quoted(d.path)<<' '<<std::quoted(d.category.empty()?"VST3":d.category)<<' '<<d.uid<<' '<<d.instrument<<' '<<d.inputs<<' '<<d.outputs<<'\n';
         if(version>=22)file<<"PLUGIN_IDENTITY "<<std::quoted(s.classId)<<'\n';
+        if(version>=35)file<<"PLUGIN_VERSION "<<std::quoted(d.version)<<'\n';
         file<<"PLUGIN_STATE "<<s.stateCrc<<' '<<s.state.size()<<' ';for(const auto b:s.state){file.put(hex[b>>4]);file.put(hex[b&15]);}file<<"\nPLUGIN_PARAMETERS "<<s.parameters.size()<<'\n';
         for(const auto& a:s.parameters){file<<"PLUGIN_PARAMETER "<<std::quoted(a.id)<<' '<<std::quoted(a.name)<<' '<<a.value<<' '<<a.automation.enabled<<' '<<a.automation.visible<<' '<<a.automation.points.size()<<'\n';for(const auto& p:a.automation.points)file<<"POINT "<<p.id<<' '<<p.tick<<' '<<p.value<<'\n';}
         file<<"END_PLUGIN\n";
@@ -775,7 +780,12 @@ Result writeProjectFile(const std::filesystem::path& path, const model::ProjectS
         for(const auto& t:project.tracks)if(t.instrument.kind==model::InstrumentKind::sampler)
         {
             const auto& s=t.instrument.sampler;file<<"MAPPING "<<t.id<<' '<<s.drumkit<<' '<<static_cast<unsigned>(s.overlap)<<' '<<s.nextZoneId<<' '<<s.zones.size()<<'\n';
-            for(const auto& z:s.zones)file<<"ZONE "<<z.id<<' '<<std::quoted(z.path)<<' '<<z.frames<<' '<<z.sampleRate<<' '<<z.channels<<' '<<z.rootKey<<' '<<z.semitones<<' '<<z.gain<<' '<<static_cast<unsigned>(z.mode)<<' '<<z.loop<<' '<<z.loopStart<<' '<<z.loopEnd<<' '<<z.loadSerial<<' '<<z.keyLow<<' '<<z.keyHigh<<' '<<z.velocityLow<<' '<<z.velocityHigh<<' '<<z.pan<<' '<<z.fineTune<<' '<<z.roundRobinGroup<<' '<<z.variant<<' '<<z.priority<<' '<<z.enabled<<'\n';
+            for(const auto& z:s.zones)
+            {
+                file<<"ZONE "<<z.id<<' '<<std::quoted(z.path)<<' '<<z.frames<<' '<<z.sampleRate<<' '<<z.channels<<' '<<z.rootKey<<' '<<z.semitones<<' '<<z.gain<<' '<<static_cast<unsigned>(z.mode)<<' '<<z.loop<<' '<<z.loopStart<<' '<<z.loopEnd<<' '<<z.loadSerial<<' '<<z.keyLow<<' '<<z.keyHigh<<' '<<z.velocityLow<<' '<<z.velocityHigh<<' '<<z.pan<<' '<<z.fineTune<<' '<<z.roundRobinGroup<<' '<<z.variant<<' '<<z.priority<<' '<<z.enabled;
+                if(version>=34)file<<' '<<z.chokeGroup;
+                file<<'\n';
+            }
         }
     }
     if(version>=15)

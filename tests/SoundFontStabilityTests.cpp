@@ -19,6 +19,23 @@ void inspect(const std::filesystem::path& path)
     synth.sampleRate(48000);check(synth.noteOn(1,1,60,100),"Note start");float peak=0;
     for(int n=0;n<48000;++n){const auto sample=synth.render();check(std::isfinite(sample[0]) && std::isfinite(sample[1]),"Non-finite SF PCM");peak=std::max(peak,std::abs(sample[0]));}
     check(peak>0.00001f,"SoundFont produced silence");std::cout<<"peak="<<peak<<'\n';
+
+    instruments::SoundFontSynth sparse(loaded.bank,loaded.bank->presets[0].bank,loaded.bank->presets[0].program);
+    sparse.sampleRate(48000);
+    for (model::ObjectId id=1; id<=32; ++id)
+        check(sparse.noteOn(id,1,60,100),"Fill lower SoundFont voice slots");
+    check(sparse.noteOn(33,2,60,100),"Start a voice above the lower slots");
+    sparse.silence(1);
+    auto blockPeak=[&]
+    {
+        float result=0;
+        for(int n=0;n<512;++n)result=std::max(result,std::abs(sparse.render()[0]));
+        return result;
+    };
+    check(blockPeak()>0.00001f,"Higher SoundFont voice survives clearing lower slots");
+    sparse.silence(2);
+    check(blockPeak()==0,"No active SoundFont output survives clearing both channels");
+    check(sparse.noteOn(34,1,60,100) && blockPeak()>0.00001f,"A new note restores output after the voice extent reaches zero");
 }
 }
 int main(int argc,char** argv)

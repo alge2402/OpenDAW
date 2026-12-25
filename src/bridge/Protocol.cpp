@@ -333,6 +333,89 @@ const std::vector<Tool>& tools()
         add("get_vst3_current_preset",read,{ref("track_id"),ref("slot_id")},"Read the current named program when exposed and compare native state with the state stored in the project. Does not infer internal browser or file preset names.");
         add(getEditorFrameTool,read,{str("operation_id",true,64),ref("after_frame_id",false)},"Read a fresh JPEG as MCP image content from this session's approved local or cluster plugin editor. Optional after_frame_id waits for a newer frame by polling. Logical dimensions are input coordinates. Requires a writable authorized session and window approval.");
         add(mcpAccessPingTool, read, {}, "Explicitly ask the local OpenDAW user for MCP access. Opens the KI / MCP permissions dialog without granting access or editing the project. When the local bridge is disabled, enable it in the dialog and send the tool again to register the session. Use only on request, never as a periodic keep-alive.");
+        add("set_auto_stop_at_out",edit,{boolean("enabled")},"Persist automatic stop at OUT during linear arranger playback. OUT defaults to the end of the song content when no marker is saved. Read the setting with get_transport.");
+        add("close_project",edit|destructive,{},"Close the current song and return to an empty project. A clean local song needs normal edit permission. Unsaved changes require explicit discard approval.");
+        add("save_project_copy",edit|external,{str("path",true,4096)},"Save a copy of the song to a new approved .opendaw path without changing the open project's path or saved revision. Poll get_operation.");
+        add("get_project_path",read,{},"Read the current project's file path if it is in a directory approved for this client's file access.");
+        add("list_sample_libraries",read,{},"List user-approved local directories available to this file-authorized session.");
+        add("get_sample_library_info",read,{ref("library_id")},"Inspect one approved local sample library.");
+        add("get_sample_index_status",read,{},"Poll the state and progress of this client's latest sample scan or analysis.");
+        add("scan_sample_library",edit,{ref("library_id")},"Refresh the local sample index recursively. Existing analyzed rows keep their analysis while the underlying file is unchanged.");
+        add("cancel_sample_scan",edit,{},"Cancel this client's active sample scan or analysis.");
+        add("search_samples",read,{ref("library_id"),str("query",false,256),str("format",false,16),str("category",false,32),integer("offset",0,2000000,false),integer("limit",1,64,false)},"Search indexed file names and folders with optional format and estimated category filters. Results are paginated.");
+        add("get_sample_info",read,{ref("library_id"),ref("sample_id")},"Read one indexed sample including its approved source path and measured metadata when available.");
+        add("analyze_sample",edit,{ref("library_id"),ref("sample_id")},"Queue decoded format metadata, peak and RMS analysis for one sample. Poll get_sample_index_status and then read get_sample_info.");
+        add("get_sampler_info",read,{ref("track_id")},"Inspect the native sampler's mapping, voice limit, and most recent graph readiness for one MIDI track.");
+        page("list_sampler_zones",{ref("track_id")},"List native sampler zones, with absolute MIDI notes and source-frame loop boundaries.");
+        add("assign_sampler_instrument",edit,{ref("track_id")},"Insert an empty native sampler on a MIDI track with no SoundFont or VST3 instrument. An existing native sampler is retained.");
+        add("set_sampler_settings",edit,{ref("track_id"),integer("voices",1,64,false),boolean("drumkit",false),str("overlap",false,16)},"Patch native sampler polyphony and mapping. Overlap is layer, round_robin, or exclusive.");
+        add("load_sampler_sample",edit|external,{ref("track_id"),str("path",true,4096),ref("zone_id",false),integer("note",0,127,false),boolean("one_shot",false)},"Load a sample into a new zone, or replace a named zone. An optional MIDI note maps the new sample to that note. Poll get_operation.");
+        add("load_sampler_samples",edit|external,{ref("track_id"),Field{"paths","array",true},integer("first_note",0,127,false),boolean("one_shot",false)},"Load multiple approved samples as one undoable zone edit. Optional first_note maps successive paths to consecutive MIDI notes. Poll get_operation.");
+        out.back().schema["properties"].getDynamicObject()->setProperty("paths",object({{"type","array"},{"minItems",1},{"maxItems",32},
+            {"items",object({{"type","string"},{"minLength",1},{"maxLength",4096}})}}));
+        add("update_sampler_zone",edit,{ref("track_id"),ref("zone_id"),integer("root_note",0,127,false),
+            integer("key_low",0,127,false),integer("key_high",0,127,false),integer("velocity_low",1,127,false),
+            integer("velocity_high",1,127,false),integer("transpose",-48,48,false),num("fine_tune",-100,100,false),
+            num("gain",0,2,false),num("pan",-1,1,false),boolean("one_shot",false),boolean("loop",false),
+            ref("loop_start",false),ref("loop_end",false),integer("round_robin_group",0,32,false),
+            integer("variant",0,127,false),integer("priority",-128,127,false),integer("choke_group",0,127,false),boolean("enabled",false)},
+            "Patch a zone atomically. Gain is linear, pan is -1 to 1, fine tune is cents, loop frames are unsigned IDs with an exclusive end.");
+        add("duplicate_sampler_zone",edit,{ref("track_id"),ref("zone_id")},"Duplicate a zone with a fresh ID. The copy starts disabled for safe mapping.");
+        add("delete_sampler_zone",edit,{ref("track_id"),ref("zone_id")},"Delete an undoable native sampler zone while leaving its source file intact.");
+        page("list_sampler_presets",{},"Read the current app-managed sampler preset catalog.");
+        add("refresh_sampler_presets",edit,{},"Refresh the app-managed preset catalog in the background. Poll get_sampler_preset_status.");
+        add("save_sampler_preset",edit,{ref("track_id"),str("name")},"Save the assigned sampler as a new app-managed preset. Poll get_sampler_preset_status.");
+        add("get_sampler_preset_status",read,{},"Poll the caller's last app-managed sampler preset operation.");
+        add("soundfont_import_samples",edit|external,{ref("expected_editor_revision"),Field{"paths","array",true},
+            ref("instrument_id",false),integer("first_note",0,127,false)},
+            "Import approved audio files into the GUI SoundFont editor in one undo step. Optional first_note maps successive files to consecutive MIDI notes. Poll get_soundfont_editor.");
+        out.back().schema["properties"].getDynamicObject()->setProperty("paths",object({{"type","array"},{"minItems",1},{"maxItems",32},
+            {"items",object({{"type","string"},{"minLength",1},{"maxLength",4096}})}}));
+        add("soundfont_editor_preview",edit,{ref("expected_editor_revision"),str("action",true,16),ref("preset_id",false),
+            integer("note",0,127,false),integer("velocity",1,127,false),integer("channel",1,16,false)},
+            "Prepare a preset, send note_on or note_off, send all_notes_off or stop. Preview shares the GUI audio engine and does not edit the song.");
+        add("retry_plugin_slot",edit,{ref("slot_id")},
+            "Retry the last failed preparation for one assigned local VST3 slot. The project assignment remains the same. Read get_track for status and the native operation ID.");
+        add("stop_isolated_plugin",edit,{ref("slot_id")},
+            "Request a controlled stop of the isolated local process for this slot. The assignment and saved state are preserved. Read get_track for status and use retry_plugin_slot to restart.");
+        const auto constraint=[&](const char* name,std::initializer_list<const char*> values)
+        {
+            auto list=array();
+            for(const auto* value:values) list.append(value);
+            out.back().schema["properties"][name].getDynamicObject()->setProperty("enum",list);
+        };
+        add("get_cpu_topology",read,{},"Read CPU topology and process-visible limits from the local audio engine.");
+        add("get_dsp_engine_status",read,{},"Read requested and active DSP modes and worker counts, transport state and device timing.");
+        add("get_dsp_settings",read,{},"Read the shared profile DSP settings, effective worker counts and DSP settings revision.");
+        add("get_dsp_worker_status",read,{integer("worker_id",1,32,false)},"Read active-pool worker states, utilization and processing times. Worker IDs are generation-local, not CPU IDs.");
+        add("get_dsp_performance",read,{},"Read shared rolling callback quantiles, worker and driver counters. A new measurement needs callback samples.");
+        add("get_dsp_graph_info",read,{integer("offset",0,65536,false),integer("limit",1,32,false),ref("graph_version",false),
+            integer("node_id",0,65535,false),str("edge_type",false,16)},"Page through prepared DSP graph nodes or the full dependencies of one node. Pin graph_version when continuing.");
+        constraint("edge_type",{"audio","prerequisite"});
+        add("get_dsp_diagnostics",read,{integer("offset",0,64,false),integer("limit",1,32,false),ref("history_version",false)},
+            "Read DSP warnings and a bounded sampled history. Native VST3 state-lock conflicts are reported when observed.");
+        add("get_dsp_mode_transition_status",read,{ref("operation_id",false)},"Check current or recent DSP operation status. Poll until the result is terminal.");
+        const auto revision=ref("expected_dsp_revision");
+        const auto scope=str("scope",true,8);
+        const auto workers=integer("worker_count",1,32);
+        add("set_dsp_processing_mode",edit,{revision,scope,str("mode",true,6),boolean("allow_live_change",false)},
+            "Request a processing mode for realtime or offline. Requires exact approval in the DAW. Realtime activation can be deferred.");
+        constraint("scope",{"realtime","offline"});
+        constraint("mode",{"SERIAL","AUTO","MANUAL"});
+        add("set_dsp_worker_count",edit,{revision,scope,workers},
+            "Set the manual worker count for one scope, within the engine limit. Does not select MANUAL mode. Requires exact local approval.");
+        constraint("scope",{"realtime","offline"});
+        add("set_dsp_category_enabled",edit,{revision,str("category",true,12),boolean("enabled")},
+            "Change eligibility for one DSP category at a safe boundary. Requires exact approval in the DAW.");
+        constraint("category",{"audio_tracks","sampler","soundfont","vsti","vst_fx"});
+        add("set_dsp_settings",edit,{revision,str("realtime_mode",false,6),str("offline_mode",false,6),
+            integer("realtime_workers",1,32,false),integer("offline_workers",1,32,false),
+            boolean("audio_tracks",false),boolean("sampler",false),boolean("soundfont",false),boolean("vsti",false),
+            boolean("vst_fx",false),boolean("allow_live_change",false)},
+            "Validate and atomically persist one DSP settings patch. Requires exact local approval. Poll a pending activation by operation_id.");
+        constraint("realtime_mode",{"SERIAL","AUTO","MANUAL"});
+        constraint("offline_mode",{"SERIAL","AUTO","MANUAL"});
+        add("reset_dsp_performance_counters",edit,{},"Start a new DSP measurement generation and clear sampled warnings. Requires exact local approval.");
         return out;
     }();return result;
 }
@@ -398,6 +481,19 @@ juce::String validate(const Tool& t,const Json& args)
                 for(const auto& item:*v.getArray()){const auto error=validate(nested,item);if(error.isNotEmpty())return key+": "+error;}
                 continue;
             }
+            const auto items=rule["items"];
+            if(items["type"].toString()=="string" && !items.hasProperty("pattern"))
+            {
+                for(const auto& item:*v.getArray())
+                {
+                    if(!item.isString())return "invalid string item: "+key;
+                    const auto value=item.toString();
+                    if(value.containsChar(0) || value.length()<int(items["minLength"])
+                        || value.getNumBytesAsUTF8()>std::size_t(int(items["maxLength"])))
+                        return "invalid string item: "+key;
+                }
+                continue;
+            }
             std::vector<std::uint64_t> seen;for(const auto& item:*v.getArray()){std::uint64_t value;if(!unsignedId(item,value) || !value || std::find(seen.begin(),seen.end(),value)!=seen.end())return "invalid/duplicate ID: "+key;seen.push_back(value);}
         }
         else
@@ -408,9 +504,93 @@ juce::String validate(const Tool& t,const Json& args)
     }
     return {};
 }
+
+namespace
+{
+Json dspOutputSchema(const juce::String& name)
+{
+    auto properties=object({});
+    auto add=[&](const char* type,std::initializer_list<const char*> names,bool nullable=false)
+    {
+        auto types=array();
+        if(nullable){types.append(type);types.append("null");}
+        for(const auto* field:names)
+            properties.getDynamicObject()->setProperty(field,object({{"type",nullable?types:Json(type)}}));
+    };
+    if(name=="get_cpu_topology")
+    {
+        add("string",{"cpu_model"},true);
+        add("integer",{"physical_cores","logical_processors","processor_groups","available_cores",
+            "available_logical_processors","available_processor_groups"},true);
+        add("integer",{"realtime_worker_limit","offline_worker_limit"});
+    }
+    else if(name=="get_dsp_engine_status")
+    {
+        add("string",{"requested_mode","active_mode","change","offline_mode","last_stop_reason","active_graph_revision","settings_revision"});
+        add("integer",{"active_realtime_workers","offline_estimated_workers"});
+        add("integer",{"offline_effective_workers","buffer_frames"},true);
+        add("boolean",{"offline_export_running","playing","device_running"});
+        add("number",{"sample_rate_hz","callback_budget_us"},true);
+    }
+    else if(name=="get_dsp_settings")
+    {
+        add("string",{"settings_revision","preference_state"});
+        add("object",{"saved_configuration"},true);
+        add("object",{"realtime","offline","categories"});
+        add("boolean",{"allow_live_change"});
+    }
+    else if(name=="get_dsp_worker_status")
+    {
+        add("string",{"pool_generation","sampled_at_us"});
+        add("integer",{"effective_workers"});
+        add("array",{"workers"});
+    }
+    else if(name=="get_dsp_performance")
+    {
+        add("string",{"measurement_generation","pool_generation","sampled_at_us","callbacks_since_reset","callback_deadlines",
+            "worker_deadlines","discarded_node_frames","muted_frames","processed_nodes","parallel_starts","lost_samples"});
+        add("string",{"first_callback_us","last_callback_us","driver_dropouts"},true);
+        add("integer",{"window_ms","sample_count"});
+        add("number",{"callback_load_percent","mean_callback_us","callback_budget_us","p50_us","p95_us","p99_us","max_callback_us"},true);
+    }
+    else if(name=="get_dsp_graph_info")
+    {
+        add("string",{"graph_version","graph_revision","active_graph_revision","edge_type"});
+        add("boolean",{"same_project_revision_as_active"});
+        add("integer",{"node_count","dependency_groups","parallel_eligible_nodes","largest_worker_group","node_id"});
+        add("integer",{"next_offset"},true);
+        add("array",{"items"});
+    }
+    else if(name=="get_dsp_diagnostics")
+    {
+        add("string",{"measurement_generation","pool_generation","render_fault","change","last_stop_reason",
+            "late_dsp_nodes","callback_deadlines","worker_deadlines","history_version"});
+        add("string",{"native_vst3_state_lock_conflicts"},true);
+        add("integer",{"history_size"});
+        add("integer",{"next_offset"},true);
+        add("array",{"events"});
+    }
+    else if(name=="get_dsp_mode_transition_status")
+    {
+        add("string",{"operation_id","status","reason","requested_mode","active_mode","offline_mode","active_realtime_revision"});
+        add("boolean",{"terminal"});
+    }
+    else if(name=="reset_dsp_performance_counters")add("string",{"measurement_generation"});
+    else
+    {
+        add("string",{"operation_id","status"});
+        add("object",{"transition","settings"});
+    }
+    return object({{"type","object"},{"required",juce::Array<Json>{"ok"}},{"properties",object({
+        {"ok",object({{"type","boolean"}})},{"code",object({{"type","string"}})},
+        {"data",object({{"type","object"},{"properties",properties}})}})}});
+}
+}
 Json toolList(std::size_t offset,std::size_t* next){
     auto a=array();std::size_t bytes=2,index=offset;
-    for(;index<tools().size();++index){const auto& t=tools()[index];auto value=object({{"name",t.name},{"description",t.description},{"inputSchema",t.schema},{"annotations",object({{"readOnlyHint",t.access==read},{"destructiveHint",bool(t.access&destructive)},{"openWorldHint",bool(t.access&external)},{"idempotentHint",t.access==read && t.name!=mcpAccessPingTool && t.name!="start_audio_analysis" && t.name!="start_midi_analysis" && t.name!="start_combined_analysis" && t.name!="start_midi_audio_diagnosis"}})}});const auto size=encode(value).getNumBytesAsUTF8()+2;if(bytes+size>maxMessageBytes-2048)break;a.append(value);bytes+=size;}
+    for(;index<tools().size();++index){const auto& t=tools()[index];auto value=object({{"name",t.name},{"description",t.description},{"inputSchema",t.schema},{"annotations",object({{"readOnlyHint",t.access==read},{"destructiveHint",bool(t.access&destructive)},{"openWorldHint",bool(t.access&external)},{"idempotentHint",t.access==read && t.name!=mcpAccessPingTool && t.name!="start_audio_analysis" && t.name!="start_midi_analysis" && t.name!="start_combined_analysis" && t.name!="start_midi_audio_diagnosis"}})}});
+        if(dspTool(t.name))value.getDynamicObject()->setProperty("outputSchema",dspOutputSchema(t.name));
+        const auto size=encode(value).getNumBytesAsUTF8()+2;if(bytes+size>maxMessageBytes-2048)break;a.append(value);bytes+=size;}
     if(next)*next=index<tools().size()?index:0;return a;
 }
 bool parseRequest(const Json& j,Request& r,juce::String& error)

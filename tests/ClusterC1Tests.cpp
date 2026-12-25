@@ -92,12 +92,12 @@ void run(const std::string& mode,const std::filesystem::path& root)
 {
     if(mode=="addresses")
     {
-        for(const auto* ip:{"10.1.2.3","172.16.1.2","172.31.2.3","192.168.50.20"})check(privateIPv4(ip),"private canonical LAN IPv4 accepted");
+        for(const auto* ip:{"10.1.2.3","172.16.1.2","172.31.2.3","10.77.50.20"})check(privateIPv4(ip),"private canonical LAN IPv4 accepted");
         for(const auto* ip:{"0.0.0.0","8.8.8.8","100.64.0.1","172.32.0.1","169.254.1.2","192.168.1.255","192.168.01.2","example.com","::1"})check(!privateIPv4(ip),"public, wildcard, VPN CGNAT, link-local and nonliteral addresses rejected");
        #if !defined(OPENDAW_CLUSTER_LOOPBACK_TEST)
         check(!privateIPv4("127.0.0.1"),"Production never permits the loopback fixture");
        #endif
-        check(inSubnet("192.168.50.20","192.168.50.0/24")&&!inSubnet("192.168.51.20","192.168.50.0/24")&&!inSubnet("192.168.50.20","0.0.0.0/0"),"bounded CIDR checks");return;
+        check(inSubnet("10.77.50.20","10.77.50.0/24")&&!inSubnet("10.77.51.20","10.77.50.0/24")&&!inSubnet("10.77.50.20","0.0.0.0/0"),"bounded CIDR checks");return;
     }
     if(mode=="configuration"||mode=="interface_binding")
     {
@@ -108,8 +108,8 @@ void run(const std::string& mode,const std::filesystem::path& root)
     if(mode=="identity"||mode=="pairing"||mode=="invalid_certificate")
     {
         const auto id=juce::Uuid().toString();detail::Identity identity;identity.load(root/"identity",id);const auto hash=identity.fingerprint;detail::Identity again;again.load(root/"identity",id);check(hash==again.fingerprint,"stable persisted identity and certificate/key binding");
-        auto card=publicCard(id,"QA Worker",Role::worker,identity.pem);Peer peer;juce::String error;check(!confirmPeer(card,Role::worker,"not-compared","192.168.50.21",peer,error),"no TOFU or unknown-device trust");
-        check(confirmPeer(card,Role::worker,hash,"192.168.50.21",peer,error),"explicit out-of-band fingerprint confirmation");check(!parseCard(card,Role::controller,peer,error),"pairing role is explicit");
+        auto card=publicCard(id,"QA Worker",Role::worker,identity.pem);Peer peer;juce::String error;check(!confirmPeer(card,Role::worker,"not-compared","10.77.50.21",peer,error),"no TOFU or unknown-device trust");
+        check(confirmPeer(card,Role::worker,hash,"10.77.50.21",peer,error),"explicit out-of-band fingerprint confirmation");check(!parseCard(card,Role::controller,peer,error),"pairing role is explicit");
         card.getDynamicObject()->setProperty("nodeId",juce::Uuid().toString());check(!parseCard(card,Role::worker,peer,error),"certificate UUID mismatch rejected");card.getDynamicObject()->setProperty("certificate","garbage");check(!parseCard(card,Role::worker,peer,error),"invalid certificate rejected");
        #if JUCE_WINDOWS
         std::ifstream file(root/"identity"/"identity.key",std::ios::binary);std::string bytes((std::istreambuf_iterator<char>(file)),{});check(bytes.find("PRIVATE KEY")==std::string::npos,"Windows key is DPAPI encrypted at rest");

@@ -8,6 +8,7 @@
 #include "McpHttpIdentity.h"
 #include <opendaw/bridge/ManagedMcpSettings.h>
 #include <opendaw/bridge/LocalIpc.h>
+#include <opendaw/UpdateGate.h>
 #include <mbedtls/platform_util.h>
 extern "C" {
 #include <mbedtls/constant_time.h>
@@ -159,6 +160,17 @@ Options managedOptions()
 
 bool bridgeReady(const Options& options, bool checkEpoch)
 {
+    if (!checkEpoch)
+    {
+        // The listener's heartbeat must outlive a temporarily busy GUI. The
+        // local access endpoint reads only the bridge admission flag.
+        const auto status = localExchange(object({{"command", managedMcp::readinessCommand}}),
+                                          400, LocalChannel::accessPing);
+        if (bool(status["ok"])) return bool(status["data"]["enabled"]);
+    }
+
+    // At startup verify the owning bridge epoch. This is also the fallback
+    // for headless and older bridge owners without the readiness endpoint.
     Request probe;
     probe.clientId = "opendaw-managed-listener";
     probe.name = "get_application_info";
@@ -575,6 +587,7 @@ int serve(Options options, const McpHttpHandler& handler)
     while (!stopping)
     {
         std::this_thread::sleep_for(50ms);
+        if(update::pending()){stop(0);break;}
         if (options.managed && Clock::now() >= nextCheck)
         {
             missed = bridgeReady(options, false) ? 0 : missed + 1;

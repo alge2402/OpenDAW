@@ -1,7 +1,9 @@
 #pragma once
+#include <opendaw/engine/DspScheduler.h>
 #include <opendaw/model/ProjectState.h>
 #include <opendaw/engine/WaveFile.h>
 #include <opendaw/engine/GraphReadiness.h>
+#include <functional>
 #include <opendaw/engine/SampleStreaming.h>
 #include <opendaw/engine/PluginProcessor.h>
 #include <opendaw/instruments/SoundFont.h>
@@ -24,7 +26,7 @@ struct RenderNote
     model::Tick chaseEnd{},gateEnd{};
 };
 struct ScheduledEvent {model::Tick tick{};std::uint32_t noteIndex{};bool on{},control{};std::uint32_t order{};int priority{};};
-struct RenderTrack {float left{},right{};model::ObjectId id{};std::shared_ptr<instruments::InternalInstrument> instrument;model::InstrumentState baseInstrument;model::MixerState base;std::array<model::AutomationCurve,3> automation;model::AutomationMode mode{model::AutomationMode::read};bool soloMuted{};RenderPlugin pluginInstrument;std::vector<RenderPlugin> plugins;int pluginLatency{},midiTranspose{};bool midiInput{};model::ObjectId clusterOwner{};StereoDelay compensation;std::uint64_t midiFingerprint{1469598103934665603ull};bool submix{},clusterGain{},clusterProxy{},clusterLive{},clusterExternal{},workerReturn{};std::vector<std::size_t> soloPeers;std::size_t output{model::maxTracks};};
+struct RenderTrack {float left{},right{};model::ObjectId id{};std::shared_ptr<instruments::InternalInstrument> instrument;model::InstrumentState baseInstrument;model::MixerState base;std::array<model::AutomationCurve,3> automation;model::AutomationMode mode{model::AutomationMode::read};bool soloMuted{};RenderPlugin pluginInstrument;std::vector<RenderPlugin> plugins;int pluginLatency{},mixerLatency{},midiTranspose{};bool midiInput{};model::ObjectId clusterOwner{};StereoDelay compensation;std::uint64_t midiFingerprint{1469598103934665603ull};bool submix{},clusterGain{},clusterProxy{},clusterLive{},clusterExternal{},workerReturn{};std::vector<std::size_t> soloPeers;std::size_t output{model::maxTracks};};
 struct RenderMidiEvent
 {
     model::ObjectId id{};model::Tick tick{};model::MidiEventKind kind{};
@@ -62,8 +64,10 @@ struct SessionSource
 struct SessionCell {model::ObjectId id{},sceneId{},trackId{};std::uint32_t source{};std::uint16_t track{};};
 struct RenderGraph
 {
+    std::unique_ptr<DspExecution> dsp;
     std::uint64_t revision{};
     model::SongRegion songRegion;
+    bool hasOutMarker{};
     model::KeyboardPerformance keyboard;
     model::ArrangerSettings arranger;
     std::uint64_t arrangerFingerprint{},arrangerRoutingFingerprint{};
@@ -112,12 +116,22 @@ struct AssetCache
     struct SamplerRuntime {model::SamplerSettings state;std::vector<const WaveData*> sources;std::weak_ptr<instruments::InternalInstrument> runtime;};
     std::unordered_map<model::ObjectId,SamplerRuntime> samplers;
 };
-struct PreparedAsset {std::string path;std::shared_ptr<const WaveData> audio;bool reloadFonts{};model::ObjectId resetSamplerTrack{};bool resetProjectAssets{};};
+struct PreparedAsset {std::string path;std::shared_ptr<const WaveData> audio;bool reloadFonts{};model::ObjectId resetSamplerTrack{};bool resetProjectAssets{};bool newPluginSession{};std::vector<model::ObjectId> retryPlugins;};
 struct GraphResult {std::unique_ptr<RenderGraph> graph;std::string error;std::string category{"graphBuild"};};
 GraphResult buildRenderGraph(const model::ProjectState&,std::uint64_t,AssetCache&,std::stop_token={},PreparedAsset={});
 std::array<float,2> panGains(double volume,double pan) noexcept;
 double graphTickSeconds(const RenderGraph&,double tick) noexcept;
 double graphSecondsTick(const RenderGraph&,double seconds) noexcept;
+void applyPluginTempoAndMeter(const RenderGraph&,PluginContext&) noexcept;
+PluginContext compensatedPluginContext(const RenderGraph&,PluginContext,int inputLatency) noexcept;
 bool synthHandles(model::MidiEventKind,int number) noexcept;
-void compilePlugins(RenderGraph&,const model::ProjectState&,PluginFactory*,double,std::stop_token,model::ObjectId requiredPlugin=0,const std::string& classId={});
+struct PreparedPlugin
+{
+    std::shared_ptr<PluginProcessor> processor;
+    std::string error;
+    bool pending{};
+};
+using PluginLookup=std::function<PreparedPlugin(model::ObjectId)>;
+void compilePlugins(RenderGraph&,const model::ProjectState&,PluginFactory*,double,std::stop_token,
+    model::ObjectId requiredPlugin=0,const std::string& classId={},const PluginLookup& lookup={});
 }

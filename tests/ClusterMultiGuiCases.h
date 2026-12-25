@@ -13,7 +13,13 @@ inline void ClusterSettingsTestAccess::multiCase(ClusterSettings& p,bridge::Brid
     pump([&]{return bool(first.status()["initialized"])&&bool(second.status()["initialized"]);});
     const auto interfaces=lanInterfaces();require(!interfaces.empty(),"Native LAN interface available for route-checked local GUI fixture");
     const auto local=interfaces.front();std::vector<juce::String> ips;
-    for(const auto* ip:{"192.168.50.20","192.168.50.21","192.168.50.27"})if(local.address!=ip&&directLanRoute(local,ip))ips.push_back(ip);
+    // Disabled fixture peers use unassigned test candidates on the selected interface.
+    const auto hostPrefix=local.address.upToLastOccurrenceOf(".",true,false);
+    for(int octet=20;octet<255 && ips.size()<2;++octet)
+    {
+        const auto candidate=hostPrefix+juce::String(octet);
+        if(local.address!=candidate && directLanRoute(local,candidate))ips.push_back(candidate);
+    }
     require(ips.size()>=2,"Two directly reachable LAN addresses for scoped GUI confirmation");
     auto peer=[&](Service& other,const juce::String& ip){Peer result;juce::String error;const auto card=other.pairingCard();require(confirmPeer(card,Role::worker,card["sha256"].toString(),ip,result,error),"Public fixture card and independent pin");result.enabled=false;return result;};
     auto c=service.configuration();c.interfaceName=local.name;c.bindAddress=local.address;c.lanReviewed=true;c.peers={peer(first,ips[0]),peer(second,ips[1])};c.allowedSubnets={ips[0]+"/32"};

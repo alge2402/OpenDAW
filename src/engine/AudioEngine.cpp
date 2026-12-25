@@ -1,19 +1,26 @@
 #include <opendaw/engine/AudioEngine.h>
 #include <opendaw/engine/SignalDiagnosis.h>
 #include <opendaw/engine/DjEngine.h>
+#include <opendaw/engine/CpuTopology.h>
 #include "LiveMidi.h"
 #include "InstrumentPreviewRuntime.h"
 #include "ArrangerRuntime.h"
 #include <algorithm>
 #include <cmath>
 #include <numbers>
+#include <utility>
 #include "SessionRuntime.h"
 #include "MixerRuntime.h"
 #include "ControlRuntime.h"
+#include "DspAudioRuntime.h"
+#include "DspProfiler.h"
+#include "PluginRuntime.h"
 #include <opendaw/model/Diagnostics.h>
 
 namespace opendaw::engine
 {
+struct AudioEngine::CpuTopologyCache { CpuTopology topology = queryCpuTopology(); };
+
 AudioEngine::AudioEngine(StreamingConfig config):streaming_(std::make_shared<StreamingCache>(config))
 {
     monoOutputs_=std::make_unique<std::array<std::array<float,8192>,2>>();
@@ -23,6 +30,7 @@ AudioEngine::AudioEngine(StreamingConfig config):streaming_(std::make_shared<Str
     session_=std::make_unique<SessionRuntime>();mixer_=std::make_unique<MixerRuntime>();
     clusterStream_=std::make_unique<ClusterStream>();
     eventRecords_=std::make_unique<SpscRing<MidiEventRecord,2048>>();
+    callbackSamples_ = std::make_unique<SpscRing<DspCallbackSample,4096>>();
     channelStates_=std::make_unique<std::array<ChannelState,model::maxTracks*16>>();
     bendRatios_=std::make_unique<std::array<double,16384>>();
     for(std::size_t i=0;i<bendRatios_->size();++i)(*bendRatios_)[i]=std::pow(2.0,(static_cast<double>(i)-8192)*2/(8192*12));
@@ -30,9 +38,274 @@ AudioEngine::AudioEngine(StreamingConfig config):streaming_(std::make_shared<Str
     for(std::size_t i=0;i<frequencies_.size();++i)frequencies_[i]=440*std::pow(2.0,(static_cast<double>(i)-69)/12);
     buildStatus_.store(std::make_shared<BuildStatus>());
     failureStatus_=std::make_shared<BuildStatus>(BuildStatus{0,0,false,"Audio-Graph: nicht genug Speicher"});
+    pluginRuntime_=std::make_unique<PluginRuntime>();
     worker_=std::jthread([this](std::stop_token stop){worker(stop);});
 }
 AudioEngine::~AudioEngine(){shutdown();}
+bool AudioEngine::configureDspTestWorkers(unsigned count, DspTestSources sources)
+{
+    if (diagnostics::isRealtimeThread() || prepared_.load() || graph_ || pending_.load() ||
+        request_.load() || count > DspWorkerPool::maxWorkers)
+        return false;
+    const DspCategories enabled{
+        sources == DspTestSources::residentAudio || sources == DspTestSources::vst3Effects,
+        sources == DspTestSources::sampler || sources == DspTestSources::internal,
+        sources == DspTestSources::soundFont || sources == DspTestSources::internal,
+        sources == DspTestSources::vst3Instruments, sources == DspTestSources::vst3Effects};
+    dspQa_ = true;
+    dspRuntime_ = count ? std::make_unique<DspAudioRuntime>(count, DspMode::manual, enabled, false, false, true) : nullptr;
+    if (dspRuntime_)
+        dspRuntime_->monitorId = ++nextDspMonitorId_;
+    publishedDsp_.store(dspRuntime_.get(), std::memory_order_release);
+    return true;
+}
+std::array<std::uint64_t, 4> AudioEngine::dspTestWorkerStats(unsigned index) const noexcept
+{
+    const auto* active = publishedDsp_.load(std::memory_order_acquire);
+    const auto stats = active ? active->pool.stats(index) : DspWorkerStats{};
+    return {stats.tasks, stats.busyNanoseconds, stats.queueNanoseconds, stats.realtimePriority};
+}
+
+AudioEngine::DspTestStats AudioEngine::dspTestStats() const noexcept
+{
+    const auto* active = publishedDsp_.load(std::memory_order_acquire);
+    if (!active)
+        return {};
+    const auto& state = *active;
+    return {state.pool.size(), state.pool.peakParallelism(), state.quanta.load(), state.pool.deadlineMisses(),
+            state.droppedFrames.load(), state.blockedFrames.load(),state.dispatchNanoseconds.load()};
+}
+bool AudioEngine::cacheCpuTopology() noexcept
+{
+    if (!dspCpu_)
+        try { dspCpu_ = std::make_unique<CpuTopologyCache>(); }
+        catch (...) { return false; }
+    return true;
+}
+
+DspCapabilities AudioEngine::dspCapabilities()
+{
+    if (!cacheCpuTopology())
+        return {};
+    const auto& cpu = dspCpu_->topology;
+    return {cpu.systemPhysical, cpu.systemLogical, cpu.systemGroups,
+        cpu.physicalKnown ? static_cast<unsigned>(cpu.processCores.size()) : 0u,
+        cpu.processLogical, cpu.processGroups, dspWorkerLimit(cpu, false), dspWorkerLimit(cpu, true)};
+}
+
+DspConfiguration AudioEngine::validateDspConfiguration(DspConfiguration config)
+{
+    if (cacheCpuTopology())
+    {
+        config.realtime = validateDspMode(config.realtime, dspCpu_->topology, false);
+        config.offline = validateDspMode(config.offline, dspCpu_->topology, true);
+    }
+    return config;
+}
+
+unsigned AudioEngine::estimateOfflineDspWorkers(DspConfiguration config, double rate)
+{
+    if (!cacheCpuTopology())
+        return 0;
+    return selectDspWorkers(config.offline, config.categories, dspCpu_->topology, currentDspWorkload(),
+        rate, offlineDspBlockFrames, true);
+}
+
+void AudioEngine::configureDsp(DspConfiguration config, bool allowLiveChange)
+{
+    if (dspQa_)
+        return;
+    if (!cacheCpuTopology())
+    {
+        dspChange_.store(DspChangeState::poolUnavailable, std::memory_order_release);
+        return;
+    }
+    dspManualLimit_ = dspWorkerLimit(dspCpu_->topology, false);
+    config = validateDspConfiguration(config);
+    const bool realtimeChanged = config.realtime != dspConfiguration_.realtime ||
+        config.categories != dspConfiguration_.categories || allowLiveChange != dspLiveChange_;
+    if (realtimeChanged || config.offline != dspConfiguration_.offline)
+        ++dspSettingsRevision_;
+    if (realtimeChanged)
+        dspRealtimeRevision_ = dspSettingsRevision_;
+    dspForceUpdate_ |= realtimeChanged;
+    dspConfiguration_ = config;
+    dspLiveChange_ = allowLiveChange;
+    if (dspForceUpdate_)
+        if (auto* queued = pendingDsp_.load(std::memory_order_acquire))
+            queued->superseded.store(true, std::memory_order_release);
+    serviceDspConfiguration();
+}
+
+void AudioEngine::serviceDspConfiguration()
+{
+    delete retiredDsp_.exchange(nullptr, std::memory_order_acq_rel);
+    if (!dspCpu_ || dspChangeQueued_.load(std::memory_order_acquire))
+        return;
+    const auto& config = dspConfiguration_;
+    const bool explicitChange = std::exchange(dspForceUpdate_, false);
+    if (!explicitChange && (config.realtime.mode != DspMode::automatic || isPlaying()))
+        return;
+    const auto workers = selectDspWorkers(config.realtime, config.categories, dspCpu_->topology,
+        currentDspWorkload(), sampleRate_.load(), dspBufferFrames_.load(), false);
+    if (!explicitChange && submittedDspMode_ == config.realtime && submittedDspCategories_ == config.categories &&
+        workers == submittedDspWorkers_)
+        return;
+    submittedDspMode_ = config.realtime;
+    submittedDspCategories_ = config.categories;
+    submittedDspWorkers_ = workers;
+    try
+    {
+        auto next = std::make_unique<DspAudioRuntime>(workers, config.realtime.mode, config.categories,
+            explicitChange && dspLiveChange_, false);
+        next->monitorId = ++nextDspMonitorId_;
+        next->settingsRevision = dspRealtimeRevision_;
+        dspChange_.store(DspChangeState::pending, std::memory_order_relaxed);
+        dspChangeQueued_.store(true, std::memory_order_release);
+        pendingDsp_.store(next.release(), std::memory_order_release);
+    }
+    catch (...)
+    {
+        dspChange_.store(DspChangeState::poolUnavailable, std::memory_order_release);
+    }
+}
+
+DspStatus AudioEngine::dspStatus() const noexcept
+{
+    const auto* active = publishedDsp_.load(std::memory_order_acquire);
+    const auto change = dspChange_.load(std::memory_order_acquire);
+    const auto requested = offlineOutput_ && active ? active->mode : dspConfiguration_.realtime.mode;
+    const auto activeRevision = active ? active->settingsRevision : 0;
+    if (dspWorkerBusy_.load(std::memory_order_acquire))
+        return {requested, active ? active->mode : DspMode::serial, active ? active->pool.size() : 0,
+            dspManualLimit_, DspChangeState::awaitingWorker, dspSettingsRevision_, dspRealtimeRevision_, activeRevision};
+    const bool suspended = dspPoolSuspended_.load(std::memory_order_acquire);
+    const bool failed = dspDeadlineMiss_.load(std::memory_order_acquire);
+    return {requested, active ? active->mode : DspMode::serial,
+        active && !suspended ? active->pool.size() : 0, dspManualLimit_,
+        suspended ? DspChangeState::suspended :
+            (failed && change == DspChangeState::applied ? DspChangeState::deadlineMiss : change),
+        dspSettingsRevision_, dspRealtimeRevision_, activeRevision};
+}
+
+DspWorkload AudioEngine::currentDspWorkload() const noexcept
+{
+    const auto encoded = dspWorkload_.load(std::memory_order_acquire);
+    return {static_cast<unsigned>(encoded >> 50), static_cast<unsigned>(encoded & 1023),
+        static_cast<unsigned>((encoded >> 10) & 1023), static_cast<unsigned>((encoded >> 20) & 1023),
+        static_cast<unsigned>((encoded >> 30) & 1023), static_cast<unsigned>((encoded >> 40) & 1023)};
+}
+
+DspMonitorSnapshot AudioEngine::dspMonitorSnapshot() const noexcept
+{
+    DspMonitorSnapshot result;
+    result.status = dspStatus();
+    result.lostSamples = lostCallbackSamples_.load(std::memory_order_relaxed);
+    if (const auto* active = publishedDsp_.load(std::memory_order_acquire))
+    {
+        result.poolId = active->monitorId;
+        result.workers = active->pool.size();
+        result.deadlineMisses = active->pool.deadlineMisses();
+        result.lateNodes = active->pool.lateTasks();
+        result.lastWaitFailure = active->pool.lastWaitFailure();
+        result.droppedNodeFrames = active->droppedFrames.load(std::memory_order_relaxed);
+        result.mutedFrames = active->blockedFrames.load(std::memory_order_relaxed);
+        result.peakParallelism = active->pool.peakParallelism();
+        for (unsigned index = 0; index < result.workers; ++index)
+        {
+            const auto stats = active->pool.stats(index);
+            result.worker[index] = stats;
+            result.totalTasks += stats.tasks;
+            result.overlappingStarts += stats.overlappingStarts;
+        }
+    }
+    return result;
+}
+
+void AudioEngine::publishDspWorkload() noexcept
+{
+    // Five category counts fit with the graph size in one atomic snapshot.
+    static_assert(model::maxTracks < 1024);
+    const auto work = graph_ && graph_->dsp ? graph_->dsp->plan().workload : DspWorkload{};
+    dspWorkload_.store(std::uint64_t{std::min(work.nodes, 16383u)} << 50 |
+        std::uint64_t{work.vst3Effects} << 40 | std::uint64_t{work.vst3Instruments} << 30 |
+        std::uint64_t{work.soundFont} << 20 | std::uint64_t{work.sampler} << 10 | work.audioTracks,
+        std::memory_order_release);
+}
+
+bool AudioEngine::configureOfflineDsp(DspModeConfig mode, DspCategories enabled, unsigned frames, std::stop_token stop)
+{
+    return configureDetachedDsp(mode, enabled, frames, std::move(stop), false);
+}
+
+bool AudioEngine::configureClusterDsp(DspModeConfig mode, DspCategories enabled, unsigned frames, std::stop_token stop)
+{
+    return configureDetachedDsp(mode, enabled, frames, std::move(stop), true);
+}
+
+bool AudioEngine::configureDetachedDsp(DspModeConfig mode, DspCategories enabled, unsigned frames,
+                                       std::stop_token stop, bool realtime)
+{
+    if (!offlineOutput_ || !graph_ || isPlaying() || dspQa_ || !dspQuiescent())
+        return false;
+    try
+    {
+        if (!dspCpu_)
+            dspCpu_ = std::make_unique<CpuTopologyCache>();
+        dspManualLimit_ = dspWorkerLimit(dspCpu_->topology, !realtime);
+        mode = validateDspMode(mode, dspCpu_->topology, !realtime);
+        const auto workers = selectDspWorkers(mode, enabled, dspCpu_->topology,
+            graph_->dsp->plan().workload, rate_, frames, !realtime);
+        dspRuntime_ = std::make_unique<DspAudioRuntime>(workers, mode.mode, enabled, false, !realtime);
+        if(realtime)dspRuntime_->monitorId = ++nextDspMonitorId_;
+        offlineDspStop_ = std::move(stop);
+        clusterDspRealtime_ = realtime;
+        dspDeadlineMiss_.store(false, std::memory_order_release);
+        dspPoolSuspended_.store(false, std::memory_order_release);
+        publishedDsp_.store(dspRuntime_.get(), std::memory_order_release);
+        return true;
+    }
+    catch (...)
+    {
+        return false;
+    }
+}
+
+bool AudioEngine::dspQuiescent() const noexcept
+{
+    return (!dspRuntime_ || dspRuntime_->pool.idle()) && (!graph_ || !graph_->dsp || graph_->dsp->quiescent());
+}
+
+void AudioEngine::adoptDspConfiguration() noexcept
+{
+    auto* next = pendingDsp_.load(std::memory_order_acquire);
+    if (!next)
+        return;
+    if (retiredDsp_.load(std::memory_order_acquire))
+        return;
+    if (next->superseded.load(std::memory_order_acquire))
+    {
+        (void)pendingDsp_.exchange(nullptr, std::memory_order_acq_rel);
+        retiredDsp_.store(next, std::memory_order_release);
+        dspChangeQueued_.store(false, std::memory_order_release);
+        return;
+    }
+    if (!next->liveChange && (actualPlaying_ || isPlaying()))
+    {
+        dspChange_.store(DspChangeState::awaitingStop, std::memory_order_release);
+        return;
+    }
+    (void)pendingDsp_.exchange(nullptr, std::memory_order_acq_rel);
+    auto* old = dspRuntime_.release();
+    dspRuntime_.reset(next);
+    publishedDsp_.store(next, std::memory_order_release);
+    retiredDsp_.store(old, std::memory_order_release);
+    dspDeadlineMiss_.store(false, std::memory_order_release);
+    dspPoolSuspended_.store(false, std::memory_order_release);
+    dspChange_.store(DspChangeState::applied, std::memory_order_release);
+    dspChangeQueued_.store(false, std::memory_order_release);
+}
+
 DjEngine& AudioEngine::dj()
 {
     if(!dj_)
@@ -55,7 +328,20 @@ void AudioEngine::shutdown()
     cancelGraphBuild();
     if(dj_)dj_->shutdown();
     audioRecorder_.waitUntilFinished();
-    worker_.request_stop();if(worker_.joinable())worker_.join();streaming_->stop();
+    worker_.request_stop();if(worker_.joinable())worker_.join();
+    delete pendingDsp_.exchange(nullptr, std::memory_order_acq_rel);
+    delete retiredDsp_.exchange(nullptr, std::memory_order_acq_rel);
+    publishedDsp_.store(nullptr, std::memory_order_release);
+    if(dspRuntime_)dspRuntime_->pool.shutdown();
+    dspRuntime_.reset();
+    // The device is detached before shutdown. A claimed task can still
+    // return independently. Wait here, outside the audio and retire loops.
+    for(const auto* active:{graph_,transitionGraph_})if(active && active->dsp)
+    {
+        active->dsp->abandonBlock();
+        while(!active->dsp->quiescent())std::this_thread::sleep_for(std::chrono::milliseconds(1));
+    }
+    pluginRuntime_->shutdown();streaming_->stop();
     for(auto& cursor:regionCursors_)cursor.reset();
     stagedGraph_.reset();stagedProject_.reset();delete request_.exchange(nullptr);delete pending_.exchange(nullptr);delete graph_;delete transitionGraph_;graph_=transitionGraph_=nullptr;
     const RenderGraph* retired=nullptr;while(retired_.pop(retired))delete retired;
@@ -64,16 +350,29 @@ void AudioEngine::worker(std::stop_token stop)
 {
     AssetCache cache;cache.streaming=streaming_;
     std::unique_ptr<model::ProjectState> keyboardBase;std::uint64_t keyboardContinuity=0;
+    std::unique_ptr<Request> live;
+    std::uint64_t pluginVersion=0, compiledSession=0;
+    std::shared_ptr<const model::ProjectState> previous;
     while(!stop.stop_requested())
     {
         const RenderGraph* old=nullptr;while(retired_.pop(old))delete old;
-        std::unique_ptr<Request> job(request_.exchange(nullptr,std::memory_order_acq_rel));
+        std::unique_ptr<Request> incoming;
+        {std::lock_guard lock(requestMutex_);incoming.reset(request_.exchange(nullptr,std::memory_order_acq_rel));}
+        const bool changed=bool(incoming);
+        auto* job=incoming.get();
+        if(incoming && !incoming->staged && !modelOnly_.load(std::memory_order_relaxed))
+        {
+            live=std::move(incoming);
+            job=live.get();
+        }
+        else if(incoming)live.reset();
+        else if(live && pluginRuntime_->version()!=pluginVersion)job=live.get();
         if(!job){std::this_thread::sleep_for(std::chrono::milliseconds(3));continue;}
         try
         {
         const auto buildStop=job->cancellation->get_token();
         std::stop_callback propagateShutdown(stop,[&]{job->cancellation->request_stop();});
-        if(buildStop.stop_requested())continue;
+        if(buildStop.stop_requested()){if(job==live.get())live.reset();continue;}
         if(modelOnly_.load(std::memory_order_relaxed))
         {
             auto status=std::make_shared<BuildStatus>();status->revision=job->revision;status->serial=job->serial;
@@ -100,10 +399,35 @@ void AudioEngine::worker(std::stop_token stop)
             if(!buildStop.stop_requested())buildStatus_.store(status);
             continue;
         }
-        diagnostics::Operation graphOperation("engine");graphOperation.phase("GRAPH_BUILD_BEGIN","revision="+std::to_string(job->revision));
+        const auto factory=pluginFactory_.load();
+        const auto deviceRate=sampleRate_.load();
+        const double rate=deviceRate>0?deviceRate:48000;
+        const bool newSession=job->pluginSession!=compiledSession;
+        if(!job->staged && changed)
+            pluginRuntime_->update(job->project,factory,rate,job->pluginSession,job->asset.retryPlugins);
+        PluginRuntime::Snapshot plugins;
+        if(!job->staged)plugins=pluginRuntime_->snapshot(pluginVersion);
+        const bool pluginsPending=std::any_of(plugins.begin(),plugins.end(),[](const auto& entry){return entry.second.pending;});
+        const bool sameRouting=previous && !newSession && previous->master.effects==job->project->master.effects
+            && std::ranges::equal(previous->tracks,job->project->tracks,[](const auto& a,const auto& b)
+            {
+                return a.id==b.id && a.kind==b.kind && a.submixId==b.submixId
+                    && a.effects==b.effects && a.clusterHostId==b.clusterHostId;
+            });
+        diagnostics::Operation graphOperation("engine");
+        graphOperation.phase("GRAPH_BUILD_BEGIN","revision="+std::to_string(job->revision)+
+            (job->staged?" reason=staged_preset":!changed?" reason=plugin_ready":newSession?" reason=project_switch":
+                sameRouting?" reason=render_plan":" reason=routing_edit"));
         buildStatus_.store(std::make_shared<BuildStatus>(BuildStatus{job->revision,job->serial,true,{}}));
-        auto result=buildRenderGraph(*job->project,job->revision,cache,buildStop,std::move(job->asset));
-        if(result.graph && !buildStop.stop_requested()){const auto factory=pluginFactory_.load();compilePlugins(*result.graph,*job->project,factory.get(),sampleRate_.load()>0?sampleRate_.load():48000,buildStop,job->requiredPlugin,job->classId);}
+        auto assets=std::exchange(job->asset,{});
+        compiledSession=job->pluginSession;
+        auto result=buildRenderGraph(*job->project,job->revision,cache,buildStop,std::move(assets));
+        if(result.graph && !buildStop.stop_requested())
+        {
+            if(job->staged)compilePlugins(*result.graph,*job->project,factory.get(),rate,buildStop,job->requiredPlugin,job->classId);
+            else compilePlugins(*result.graph,*job->project,nullptr,rate,buildStop,0,{},[&](auto id){return plugins.at(id);});
+            if(!buildStop.stop_requested())result.graph->dsp=makeDspExecution(*result.graph);
+        }
         const auto unsupported=result.graph?result.graph->unsupportedBySynth:0;
         auto fonts=result.graph?result.graph->fonts:std::vector<instruments::FontCatalog>{};
         auto samplers=result.graph?result.graph->samplers:std::vector<SamplerInfo>{};
@@ -122,25 +446,42 @@ void AudioEngine::worker(std::stop_token stop)
             if(!keyboardBase || *normalized!=*keyboardBase)++keyboardContinuity;
             keyboardBase=std::move(normalized);result.graph->keyboardContinuity=keyboardContinuity;
         }
+        const auto dspDetails = result.graph && result.graph->dsp
+            ? std::make_shared<const DspGraphDetails>(result.graph->dsp->plan()) : nullptr;
         if(job->staged)
         {
             if(!result.graph)throw std::runtime_error(result.error);
             std::lock_guard lock(stagedMutex_);
             if(buildStop.stop_requested() || job->serial!=requestSerial_.load())continue;
+            const auto dspPlan=result.graph->dsp->summary();
             stagedGraph_=std::move(result.graph);stagedProject_=job->project;stagedSerial_=job->serial;
-            buildStatus_.store(std::make_shared<BuildStatus>(BuildStatus{job->revision,job->serial,false,{},unsupported,std::move(fonts),std::move(warnings),true,std::move(samplers),std::move(audioClips),std::move(readiness)}));
+            buildStatus_.store(std::make_shared<BuildStatus>(BuildStatus{job->revision,job->serial,false,{},unsupported,std::move(fonts),std::move(warnings),true,std::move(samplers),std::move(audioClips),std::move(readiness),false,dspPlan,dspDetails}));
             graphOperation.phase("PRESET_GRAPH_PREPARED");continue;
         }
-        if(!result.graph)
+        const bool failed=!result.graph;
+        if(failed)
         {
-            diagnostics::record("engine","GRAPH_BUILD_FAILED",{},std::to_string(job->revision));
-            cache.entries.clear();setPlaying(false);
-            auto silence=std::make_unique<RenderGraph>();silence->revision=job->revision;
-            delete pending_.exchange(silence.release(),std::memory_order_acq_rel);
+            cache.entries.clear();
+            result.graph=std::make_unique<RenderGraph>();
+            result.graph->revision=job->revision;
         }
-        else delete pending_.exchange(result.graph.release(),std::memory_order_acq_rel);
-        graphOperation.phase("GRAPH_PUBLISHED","revision="+std::to_string(job->revision));
-        buildStatus_.store(std::make_shared<BuildStatus>(BuildStatus{job->revision,job->serial,false,std::move(result.error),unsupported,std::move(fonts),std::move(warnings),false,std::move(samplers),std::move(audioClips),std::move(readiness)}));
+        const auto dspPlan=result.graph->dsp?result.graph->dsp->summary():DspPlanSummary{};
+        auto completed=std::make_shared<BuildStatus>(BuildStatus{job->revision,job->serial,false,std::move(result.error),
+            unsupported,std::move(fonts),std::move(warnings),false,std::move(samplers),std::move(audioClips),std::move(readiness),pluginsPending,dspPlan,dspDetails});
+        std::unique_ptr<const RenderGraph> retired;
+        {
+            std::lock_guard lock(requestMutex_);
+            if(buildStop.stop_requested() || job->serial!=requestSerial_.load())
+            {
+                graphOperation.phase("GRAPH_BUILD_CANCELLED","superseded before publication");
+                continue;
+            }
+            if(failed)setPlaying(false);
+            retired.reset(pending_.exchange(result.graph.release(),std::memory_order_acq_rel));
+            buildStatus_.store(std::move(completed));
+        }
+        previous=job->project;
+        graphOperation.phase(failed?"GRAPH_BUILD_FAILED":"GRAPH_PUBLISHED","revision="+std::to_string(job->revision));
         }
         catch(const std::exception& e){if(job->staged){buildStatus_.store(std::make_shared<BuildStatus>(BuildStatus{job->revision,job->serial,false,e.what()}));diagnostics::record("engine","PRESET_GRAPH_FAILED",e.what());}else{setPlaying(false);fault_.store(RenderFault::graphFailure);buildStatus_.store(failureStatus_);diagnostics::record("engine","GRAPH_EXCEPTION");}}
         catch(...){if(job->staged)buildStatus_.store(std::make_shared<BuildStatus>(BuildStatus{job->revision,job->serial,false,"Unbekannter Fehler bei der Presetvorbereitung"}));else{setPlaying(false);fault_.store(RenderFault::graphFailure);buildStatus_.store(failureStatus_);}diagnostics::record("engine","GRAPH_UNKNOWN_EXCEPTION");}
@@ -162,12 +503,28 @@ bool AudioEngine::submitProject(std::shared_ptr<const model::ProjectState> proje
     }
     try
     {
-        latestPluginProject_.store(project->plugins.empty()?std::shared_ptr<const model::ProjectState>{}:project);
         auto cancellation=std::make_shared<std::stop_source>();
-        auto* request=new Request{std::move(project),revision,requestSerial_.fetch_add(1)+1,std::move(asset),cancellation};
+        auto request=std::unique_ptr<Request>(new Request{std::move(project),revision,0,std::move(asset),cancellation});
+        std::lock_guard lock(requestMutex_);
+        if(revision<latestRequestedRevision_.load(std::memory_order_acquire))return true;
+        if(auto* queued=request_.load(std::memory_order_acquire);queued && !queued->staged && !request->asset.newPluginSession)
+        {
+            auto& current=request->asset;
+            const auto& earlier=queued->asset;
+            current.reloadFonts|=earlier.reloadFonts;
+            current.resetProjectAssets|=earlier.resetProjectAssets;
+            if(!current.resetSamplerTrack)current.resetSamplerTrack=earlier.resetSamplerTrack;
+            if(!current.audio){current.path=earlier.path;current.audio=earlier.audio;}
+            current.retryPlugins.insert(current.retryPlugins.end(),earlier.retryPlugins.begin(),earlier.retryPlugins.end());
+        }
+        if(request->asset.newPluginSession)++pluginSession_;
+        request->pluginSession=pluginSession_;
+        request->serial=requestSerial_.fetch_add(1)+1;
+        latestPluginProject_.store(request->project->plugins.empty()?std::shared_ptr<const model::ProjectState>{}:request->project);
         const auto obsolete=latestBuildCancellation_.exchange(std::move(cancellation));
         if(obsolete)obsolete->request_stop();
-        delete request_.exchange(request,std::memory_order_acq_rel);latestRequestedRevision_.store(revision,std::memory_order_release);return true;
+        delete request_.exchange(request.release(),std::memory_order_acq_rel);
+        latestRequestedRevision_.store(revision,std::memory_order_release);return true;
     }
     catch(...){setPlaying(false);fault_.store(RenderFault::graphFailure);buildStatus_.store(failureStatus_);return false;}
 }
@@ -181,7 +538,8 @@ bool AudioEngine::stagePresetGraph(std::shared_ptr<const model::ProjectState> pr
     {std::lock_guard lock(stagedMutex_);beforePresetBuild_=buildStatus_.load();}
     auto cancellation=std::make_shared<std::stop_source>();
     auto pending=std::make_shared<std::atomic<bool>>(true);
-    auto request=std::unique_ptr<Request>(new Request{std::move(project),revision,requestSerial_.fetch_add(1)+1,std::move(asset),cancellation,slot,classId,pending,true});
+    std::lock_guard requestLock(requestMutex_);
+    auto request=std::unique_ptr<Request>(new Request{std::move(project),revision,requestSerial_.fetch_add(1)+1,std::move(asset),cancellation,slot,classId,pending,true,pluginSession_});
     presetPending_.store(std::move(pending));
     const auto obsolete=latestBuildCancellation_.exchange(std::move(cancellation));if(obsolete)obsolete->request_stop();
     delete request_.exchange(request.release(),std::memory_order_acq_rel);return true;
@@ -204,7 +562,11 @@ bool AudioEngine::publishInstrumentPreset(std::uint64_t revision)
     buildStatus_.store(std::move(status));lock.unlock();diagnostics::record("engine","PRESET_GRAPH_PUBLISHED",{},std::to_string(revision));return true;
 }
 void AudioEngine::cancelGraphBuild() noexcept
-{const auto cancellation=latestBuildCancellation_.load();if(cancellation)cancellation->request_stop();}
+{
+    const auto cancellation=latestBuildCancellation_.load();
+    if(cancellation)cancellation->request_stop();
+    pluginRuntime_->cancel();
+}
 bool AudioEngine::waitForGraph(std::uint64_t revision,std::chrono::milliseconds timeout,std::stop_token stop) const
 {
     const auto until=std::chrono::steady_clock::now()+timeout;
@@ -212,14 +574,17 @@ bool AudioEngine::waitForGraph(std::uint64_t revision,std::chrono::milliseconds 
     {
         if(stop.stop_requested())return false;
         const auto state=buildStatus();
-        if(!state->building && state->revision==revision && state->serial==requestSerial_.load())return state->error.empty();
+        if(!state->building && !state->pluginsPending && state->revision==revision && state->serial==requestSerial_.load())return state->error.empty();
         std::this_thread::sleep_for(std::chrono::milliseconds(1));
     }while(std::chrono::steady_clock::now()<until);return false;
 }
-bool AudioEngine::prepare(double sampleRate) noexcept
+bool AudioEngine::prepare(double sampleRate, unsigned bufferFrames) noexcept
 {
+    if (!dspQuiescent() || (dspRuntime_ && dspRuntime_->qa && dspRuntime_->quarantineNative))
+        return false;
+    dspBufferFrames_.store(bufferFrames, std::memory_order_release);
     audioRecorder_.stop(RecordingError::inputLost);
-    panic();cancelSession();rate_=std::isfinite(sampleRate) && sampleRate>=1 && sampleRate<=384000?sampleRate:0;
+    panic();cancelSession();lastOutput_={};stopFadeRemaining_=0;rate_=std::isfinite(sampleRate) && sampleRate>=1 && sampleRate<=384000?sampleRate:0;
     prepareMixer();
     attackStep_=1.0/std::max(1LL,std::llround(rate_*0.005));
     releaseFrames_=static_cast<std::uint32_t>(std::max(1LL,std::llround(rate_*0.020)));
@@ -231,8 +596,22 @@ bool AudioEngine::prepare(double sampleRate) noexcept
     if(auto* dj=djIfCreated())dj->prepare(rate_);
     return rate_>0;
 }
-void AudioEngine::suspend() noexcept{setAudioOutputCount(0,false);if(auto* dj=djIfCreated()){dj->play(0,false);dj->play(1,false);}audioRecorder_.stop(RecordingError::inputLost);audioInputCount_.store(0);inputPeakL_.store(0);inputPeakR_.store(0);setPlaying(false);panic();cancelSession();actualPlaying_=false;prepared_.store(false);peakL_.store(0);peakR_.store(0);prepareMixer();if(graph_)beginMixerSample();publishMixer();}
-void AudioEngine::setPlaying(bool value) noexcept{if(value && projectBarrier())return;if(!value){panicSerial_.fetch_add(1,std::memory_order_release);panicLiveMidi();}else fault_.store(RenderFault::none);playing_.store(value,std::memory_order_release);}
+void AudioEngine::suspend() noexcept{setAudioOutputCount(0,false);if(auto* dj=djIfCreated()){dj->play(0,false);dj->play(1,false);}audioRecorder_.stop(RecordingError::inputLost);audioInputCount_.store(0);inputPeakL_.store(0);inputPeakR_.store(0);setPlaying(false);if(dspQuiescent() && (!dspRuntime_ || !dspRuntime_->qa || !dspRuntime_->quarantineNative))applyTransportStop(requestedStop());lastOutput_={};stopFadeRemaining_=0;prepared_.store(false);peakL_.store(0);peakR_.store(0);prepareMixer();if(graph_)beginMixerSample();publishMixer();}
+void AudioEngine::setPlaying(bool value,TransportStopReason reason) noexcept
+{
+    if(value && projectBarrier())return;
+    if(value)fault_.store(RenderFault::none);
+    else panicLiveMidi();
+    auto state=transportState_.load(std::memory_order_relaxed);
+    for(;;)
+    {
+        const auto stopReason=(state&1) || reason!=TransportStopReason::requested
+            ?std::uint64_t(reason)<<1:state&14;
+        const auto next=value?state|1:((state&~std::uint64_t{15})+16)|stopReason;
+        if(transportState_.compare_exchange_weak(state,next,std::memory_order_release,std::memory_order_relaxed))break;
+        if(value && projectBarrier())return;
+    }
+}
 void AudioEngine::setProjectBarrier(bool value) noexcept
 {
     if(value){projectBarrier_.store(true,std::memory_order_release);cancelScheduledTransport();setPlaying(false);panicLiveMidi();}
@@ -248,33 +627,72 @@ EngineTelemetry AudioEngine::telemetry() const noexcept
 {
     const auto seek=seekMailbox_.load(std::memory_order_acquire);
     const auto position=acknowledgedSeek_.load(std::memory_order_acquire)==seek?position_.load():static_cast<double>(static_cast<std::uint32_t>(seek));
-    return {prepared_.load(),playing_.load(),sampleRate_.load(),position,peakL_.load(),peakR_.load(),activeRevision_.load(),voiceSteals_.load(),droppedRecords_.load(),activeVoices_.load(),fault_.load(),unhandledMidi_.load(),droppedEventRecords_.load(),fontFallbackStarts_.load()};
+    return {prepared_.load(),isPlaying(),sampleRate_.load(),position,peakL_.load(),peakR_.load(),activeRevision_.load(),voiceSteals_.load(),droppedRecords_.load(),activeVoices_.load(),fault_.load(),unhandledMidi_.load(),droppedEventRecords_.load(),fontFallbackStarts_.load()};
 }
 std::size_t AudioEngine::drainMidi(std::span<MidiRecord> out) noexcept
 {
     std::size_t count=0;while(count<out.size() && midiRecords_.pop(out[count]))++count;return count;
 }
-void AudioEngine::recordDeviceCallback(std::uint64_t elapsedUs,unsigned frames) noexcept
+void AudioEngine::recordDeviceCallback(std::uint64_t elapsedUs,unsigned frames,std::uint64_t startedUs) noexcept
 {
+    const auto rate=sampleRate_.load(std::memory_order_relaxed);
+    const auto budget=rate>0 ? double(frames)*1000000.0/rate : 0.;
+    const auto budgetUs=static_cast<std::uint64_t>(budget+.5);
     callbackLastUs_.store(elapsedUs,std::memory_order_relaxed);callbackFrames_.store(frames,std::memory_order_relaxed);
+    callbackBudgetUs_.store(budgetUs,std::memory_order_relaxed);
     const auto prior=callbackMaxUs_.load(std::memory_order_relaxed);if(elapsedUs>prior)callbackMaxUs_.store(elapsedUs,std::memory_order_relaxed);
-    const auto rate=sampleRate_.load(std::memory_order_relaxed);if(rate>0 && elapsedUs>double(frames)*1000000.0/rate)callbackMisses_.fetch_add(1,std::memory_order_relaxed);
+    if(budget>0 && elapsedUs>budget)callbackMisses_.fetch_add(1,std::memory_order_relaxed);
+    if(budgetUs && captureCallbackSamples_.load(std::memory_order_acquire) &&
+        !callbackSamples_->push({startedUs ? startedUs : transportMicroseconds(),elapsedUs,budgetUs}))
+        lostCallbackSamples_.fetch_add(1,std::memory_order_relaxed);
     callbackCalls_.fetch_add(1,std::memory_order_release);
 }
 DeviceCallbackStats AudioEngine::deviceCallbackStats()const noexcept
-{return {callbackCalls_.load(std::memory_order_acquire),callbackLastUs_.load(),callbackMaxUs_.load(),callbackMisses_.load(),callbackFrames_.load()};}
+{return {callbackCalls_.load(std::memory_order_acquire),callbackLastUs_.load(),callbackMaxUs_.load(),
+    callbackMisses_.load(),callbackFrames_.load(),callbackBudgetUs_.load()};}
+void AudioEngine::monitorDeviceCallbacks(bool enabled) noexcept
+{
+    if (enabled)
+        callbackSamples_->discardPending();
+    captureCallbackSamples_.store(enabled,std::memory_order_release);
+}
+std::size_t AudioEngine::drainDeviceCallbacks(std::span<DspCallbackSample> out) noexcept
+{
+    std::size_t count = 0;
+    while (count < out.size() && callbackSamples_->pop(out[count]))
+        ++count;
+    return count;
+}
 void AudioEngine::record(const Voice& voice,bool on) noexcept
 {
     if(!midiRecords_.push({deviceFrame_,voice.id,voice.pitch,static_cast<std::uint8_t>(on?voice.velocity:0),voice.channel,on}))droppedRecords_.fetch_add(1,std::memory_order_relaxed);
 }
 void AudioEngine::panic(ResetReason reason) noexcept
 {
-    stopInstrumentPreview();
+    if(reason!=ResetReason::stop)stopInstrumentPreview();
     // Live-only tracks need explicit releases: graph_->channels is compiled
     // from clips/session sources and may contain no route for these notes.
     panicArranger();flushLiveMidi(reason);
     live_->notes={};
-    resetSink();
+    if(graph_ && reason==ResetReason::stop)
+    {
+        for(const auto& voice:voices_)
+            if(voice.active && !voice.releasing && !voice.sustained && !voice.live && !voice.arranger && voice.track<graph_->tracks.size() && graph_->tracks[voice.track].id==voice.trackId)
+            {
+                RenderNote note;note.id=voice.id;note.track=voice.track;note.channel=voice.channel;note.pitch=voice.pitch;
+                emitNote(note,false);
+            }
+    }
+    resetSink(reason!=ResetReason::stop);
+    if(reason==ResetReason::stop && graph_)stopGraphAudio(*graph_);
+    if(reason==ResetReason::stop && transitionGraph_)
+    {
+        // Old graph nodes may share a processor with the current plan. The
+        // live plan has already flushed all shared nodes and their delays.
+        for(const auto& track:transitionGraph_->tracks)
+            if(track.pluginInstrument.processor && (!graph_ || std::none_of(graph_->tracks.begin(),graph_->tracks.end(),[&](const auto& current){return current.pluginInstrument.processor==track.pluginInstrument.processor;})))
+                track.pluginInstrument.stopTransport({tick_,transitionGraph_->tempo,rate_,transitionGraph_->baseMeter,deviceFrame_,false,graphTickSeconds(*transitionGraph_,tick_),transitionGraph_->revision});
+    }
     if(graph_)for(const auto& t:graph_->tracks)if(t.instrument)t.instrument->silence();
     if(transitionGraph_)for(const auto& t:transitionGraph_->tracks)if(t.instrument)t.instrument->silence();transitionRemaining_=0;
     for(auto& voice:voices_)if(voice.active){if(!voice.releasing && !voice.sustained)record(voice,false);voice.active=false;}
@@ -390,11 +808,19 @@ void AudioEngine::resetEvents(bool resetAudio,bool preserveVoices,ResetReason re
     // A natural loop is continuous device time: its preceding return and local
     // delay still need to play before the new loop's samples. Explicit seeks,
     // stop/start, binding changes and failures continue to invalidate the epoch.
-    if(reason==ResetReason::transport && (!preserveVoices || resetAudio)){clusterStream_->reset();if(graph_)graph_->clusterCompensation.reset();}
+    if(reason!=ResetReason::loopWrap && (!preserveVoices || resetAudio)){clusterStream_->reset();if(graph_)graph_->clusterCompensation.reset();}
     if(!graph_)return;
-    originSeconds_=graphTickSeconds(*graph_,tick_);tempoIndex_=0;if(!sessionMode_)restoreControllers();
+    originSeconds_=graphTickSeconds(*graph_,tick_);tempoIndex_=0;
+    if(!sessionMode_ && reason!=ResetReason::stop)restoreControllers();
+    if(reason==ResetReason::stop)
+        for(std::size_t t=0;t<graph_->tracks.size();++t)for(int ch=1;ch<=16;++ch)
+            for(const auto cc:{64,66,69})
+            {
+                (*channelStates_)[t*16+ch-1].cc[cc]=0;
+                if(auto* host=graph_->tracks[t].instrument.get())host->midi(model::MidiEventKind::cc,ch,cc,0);
+            }
     nextEvent_=static_cast<std::size_t>(std::lower_bound(graph_->events.begin(),graph_->events.end(),tick_,[](const auto& e,double tick){return e.tick<tick;})-graph_->events.begin());
-    if(!sessionMode_ && actualPlaying_ && rate_>0 && !graph_->maxEnds.empty()){std::size_t count=0;chase(1,0,graph_->treeLeaves,count);}
+    if(!sessionMode_ && actualPlaying_ && rate_>0 && !outMarkerReached() && !graph_->maxEnds.empty()){std::size_t count=0;chase(1,0,graph_->treeLeaves,count);}
     for(std::size_t i=0;i<graph_->audio.size();++i)
     {
         auto& state=regions_[i];const auto& region=graph_->audio[i];
@@ -405,6 +831,54 @@ void AudioEngine::resetEvents(bool resetAudio,bool preserveVoices,ResetReason re
             state.active=tick_>=region.start && tick_<region.end;
         }
     }
+}
+bool AudioEngine::outMarkerReached() const noexcept
+{
+    return graph_ && graph_->hasOutMarker && !graph_->songRegion.loop && tick_>=graph_->songRegion.out-1e-7
+        && !offlineOutput_ && !sessionMode_ && !arranger_->running && !arranger_->recording
+        && !captureLoopSuspended_.load(std::memory_order_acquire) && effectiveAutoStopAtOut();
+}
+void AudioEngine::stopAtOutMarker() noexcept
+{
+    tick_=double(graph_->songRegion.out);
+    position_.store(tick_,std::memory_order_relaxed);
+    setPlaying(false,TransportStopReason::outMarker);
+    applyTransportStop(requestedStop());
+    publishInputClock();
+}
+void AudioEngine::stopGraphAudio(const RenderGraph& graph) noexcept
+{
+    PluginContext context{tick_,graph.tempo,rate_,graph.baseMeter,deviceFrame_,false,graphTickSeconds(graph,tick_),graph.revision};
+    for(const auto& track:graph.tracks)
+    {
+        track.compensation.reset();
+        track.pluginInstrument.stopTransport(context);
+        for(const auto& effect:track.plugins)effect.stopTransport(context);
+    }
+    for(const auto& effect:graph.masterPlugins)effect.stopTransport(context);
+}
+void AudioEngine::applyTransportStop(std::uint64_t serial) noexcept
+{
+    const auto held=std::count_if(voices_.begin(),voices_.end(),[](const auto& voice){return voice.active && !voice.releasing;});
+    if(serial!=seenStop_ && (actualPlaying_ || held || !stopFadeRemaining_))
+    {
+        stoppedNotes_.store(static_cast<unsigned>(held),std::memory_order_relaxed);
+        if(graph_ && graph_->hasPlugins && (lastOutput_[0]!=0 || lastOutput_[1]!=0))
+        {
+            stopFade_=lastOutput_;
+            stopFadeRemaining_=static_cast<unsigned>(std::max(1.0,std::round(rate_*.005)));
+            lastOutput_={};
+        }
+    }
+    seenStop_=serial;
+    actualPlaying_=false;
+    transportDiscontinuity_.fetch_add(1,std::memory_order_relaxed);
+    cancelMixerWrite(true);
+    clickTick_=-1;clickAge_=1;
+    cancelSession();
+    resetEvents(true,false,ResetReason::stop);
+    receiveInstrumentPreview();
+    completedStop_.store(serial,std::memory_order_release);
 }
 void AudioEngine::wrapLoop() noexcept
 {
@@ -420,6 +894,9 @@ void AudioEngine::wrapLoop() noexcept
 }
 void AudioEngine::adoptGraph() noexcept
 {
+    // Future dispatch holds a task lease before handing graph state to a worker.
+    // Never hand such a graph to the off-thread retire queue while it is in use.
+    if(graph_ && graph_->dsp && !graph_->dsp->quiescent())return;
     if(transitionGraph_){if(transitionRemaining_ || !retired_.canPush())return;(void)retired_.push(transitionGraph_);transitionGraph_=nullptr;}
     if(graph_ && !retired_.canPush())return;
     const auto* next=pending_.exchange(nullptr,std::memory_order_acq_rel);if(!next)return;
@@ -432,12 +909,12 @@ void AudioEngine::adoptGraph() noexcept
         if(a.id!=b.id || a.instrument!=b.instrument || a.pluginInstrument.processor!=b.pluginInstrument.processor || a.baseInstrument!=b.baseInstrument || a.clusterOwner!=b.clusterOwner || a.midiInput!=b.midiInput || a.midiTranspose!=b.midiTranspose)retainLive=false;
     }
     retainKeyboard=retainKeyboard&&retainLive;
-    if(!retainKeyboard){for(auto& cursor:regionCursors_)cursor.reset();if(!retainLive){flushLiveMidi();resetSink(false);}}graph_=next;live_->keyboardMode.store(next->keyboard.enabled);
+    if(!retainKeyboard){for(auto& cursor:regionCursors_)cursor.reset();if(!retainLive){flushLiveMidi();resetSink(false);}}graph_=next;publishDspWorkload();live_->keyboardMode.store(next->keyboard.enabled);
     publishedOutputLatency_.store(next->pluginLatency+(next->clusterLiveTracks.empty()?0:int(clusterStream_->latencyFrames())),std::memory_order_release);
     skipPluginChase_={};
     for(const auto& t:next->tracks){if(t.pluginInstrument.processor)t.pluginInstrument.processor->resetParameters();for(const auto& e:t.plugins)if(e.processor)e.processor->resetParameters();}
     for(const auto& e:next->masterPlugins)if(e.processor)e.processor->resetParameters();
-    auto inheritPlugin=[](const RenderPlugin& target,const RenderPlugin& source){if(target.processor && target.processor==source.processor){target.wet=source.wet;target.dry.inherit(source.dry);}};
+    auto inheritPlugin=[](const RenderPlugin& target,const RenderPlugin& source){if(target.processor && target.processor==source.processor){target.wet=source.wet;target.waitingForInput=source.waitingForInput;target.hasNoteInput=source.hasNoteInput;target.dry.inherit(source.dry);}};
     if(old)
     {
         next->clusterCompensation.inherit(old->clusterCompensation);
@@ -492,7 +969,15 @@ void AudioEngine::setAudioOutputCount(unsigned count,bool running) noexcept
 void AudioEngine::renderOutputs(float* const* outputs,int count,int samples,const float* const* inputs,int inputCount) noexcept
 {
     diagnostics::RealtimeScope realtimeScope;
-    if(samples<0 || samples>8192 || count<0 || count>128 || (count && !outputs)){fault_=RenderFault::invalidBuffer;setPlaying(false);panic();return;}
+    if(samples<0 || samples>8192 || count<0 || count>128 || (count && !outputs))
+    {
+        fault_=RenderFault::invalidBuffer;
+        setPlaying(false);
+        // Even a malformed driver callback must leave MIDI and plugin state to a late task.
+        if(dspQuiescent() && (!dspRuntime_ || !dspRuntime_->qa || !dspRuntime_->quarantineNative))
+            panic();
+        return;
+    }
     std::array<float*,32> active{};unsigned available=0;
     for(int c=0;c<count;++c)if(outputs[c]){std::fill_n(outputs[c],samples,0.f);if(available<active.size())active[available++]=outputs[c];}
     auto* dj=djIfCreated();if(dj && !dj->active())dj=nullptr;
@@ -512,10 +997,49 @@ void AudioEngine::renderOutputs(float* const* outputs,int count,int samples,cons
 }
 void AudioEngine::renderInternal(float* left,float* right,int samples,const float* const* inputs,int inputCount,DjEngine* dj,float* cueLeft,float* cueRight) noexcept
 {
+    DspProfiler::Render profile(*this, samples, deviceFrame_, graph_ ? graph_->revision : 0);
+    DspWorkerPool::Clock::time_point dspDeadline{};
+    if (!dspQuiescent() || (dspRuntime_ && dspRuntime_->qa && dspRuntime_->quarantineNative))
+    {
+        // Never start serial processing (including MIDI resets) against a
+        // graph whose previous task still owns its state. Keep Stop pending.
+        dspWorkerBusy_.store(true, std::memory_order_release);
+        if (dspRuntime_ && dspRuntime_->recoverAfterMiss)
+        {
+            dspRuntime_->recoverAfterMiss = false;
+            setPlaying(false, TransportStopReason::engineFault);
+        }
+        if (graph_ && graph_->dsp)
+            graph_->dsp->abandonBlock();
+        if (dspRuntime_ && samples > 0)
+            dspRuntime_->blockedFrames.fetch_add(samples, std::memory_order_relaxed);
+        if(samples>0)for(auto* channel:{left,right,cueLeft,cueRight})if(channel)std::fill_n(channel,samples,0.f);
+        peakL_.store(0,std::memory_order_relaxed);peakR_.store(0,std::memory_order_relaxed);
+        return;
+    }
+    dspWorkerBusy_.store(false, std::memory_order_release);
+    adoptDspConfiguration();
+    if (dspRuntime_)
+    {
+        dspRuntime_->statefulMiss = false;
+        if (dspRuntime_->recoverAfterMiss)
+        {
+            dspRuntime_->recoverAfterMiss = false;
+            dspRuntime_->quarantineNative = false;
+            dspRuntime_->disabled = false;
+            dspPoolSuspended_.store(false, std::memory_order_release);
+        }
+        if (dspRuntime_->pool.size() && samples > 0 && rate_ > 0)
+        {
+            const auto budget = static_cast<std::int64_t>(samples * 900000.0 / rate_);
+            dspDeadline = DspWorkerPool::Clock::now() +
+                std::chrono::microseconds(offlineOutput_ && !clusterDspRealtime_ ? 250000 : budget);
+        }
+    }
     // All packets have already been authenticated/decoded on the control owner.
     // A bounded SPSC queue and fixed stack pointers are the entire RT interface.
     if(samples<0 || !left || !right || inputCount<0 || inputCount>128 || !prepared_.load())
-    {renderSegment(left,right,samples,inputs,inputCount,dj,cueLeft,cueRight);return;}
+    {renderSegment(left,right,samples,inputs,inputCount,dj,cueLeft,cueRight,dspDeadline);return;}
     const auto start=transportMicroseconds();int rendered=0;unsigned budget=0;
     ScheduledTransport action;
     while(budget++<64 && scheduledTransport_.peek(action))
@@ -529,15 +1053,27 @@ void AudioEngine::renderInternal(float* left,float* right,int samples,const floa
         {
             std::array<const float*,128> offset{};if(inputs)for(int n=0;n<inputCount;++n)offset[n]=inputs[n]?inputs[n]+rendered:nullptr;
             renderSegmentUs_=start+std::uint64_t(rendered*1000000.0/rate_);
-            renderSegment(left+rendered,right+rendered,boundary-rendered,inputs?offset.data():nullptr,inputCount,dj,cueLeft?cueLeft+rendered:nullptr,cueRight?cueRight+rendered:nullptr);
+            renderSegment(left+rendered,right+rendered,boundary-rendered,inputs?offset.data():nullptr,inputCount,dj,cueLeft?cueLeft+rendered:nullptr,cueRight?cueRight+rendered:nullptr,dspDeadline);
             rendered=boundary;
+            if (dspRuntime_ && dspRuntime_->statefulMiss)
+            {
+                for (auto* channel : {left, right, cueLeft, cueRight})
+                    if (channel)
+                        std::fill_n(channel + rendered, samples - rendered, 0.f);
+                dspRuntime_->blockedFrames.fetch_add(samples - rendered, std::memory_order_relaxed);
+                return;
+            }
         }
         scheduledTransport_.pop(action);
         const auto late=std::max(0.0,double(start)+rendered*1000000.0/rate_-double(action.atMicroseconds));
         if(late>1000000.0/rate_){transportLate_.fetch_add(1);transportMaxLateUs_.store(std::max(transportMaxLateUs_.load(),late));}
-        transportDiscontinuity_.fetch_add(1,std::memory_order_relaxed);clickTick_=-1;clickAge_=1;tick_=action.tick;playing_.store(action.playing,std::memory_order_release);actualPlaying_=action.playing;captureLoopSuspended_.store(action.suspendLoop,std::memory_order_release);
-        seenSeek_=seekMailbox_.load(std::memory_order_acquire);seenPanic_=panicSerial_.load(std::memory_order_acquire);
-        cancelMixerWrite();cancelSession();resetEvents(true);position_.store(tick_);
+        transportDiscontinuity_.fetch_add(1,std::memory_order_relaxed);clickTick_=-1;clickAge_=1;tick_=action.tick;
+        setPlaying(action.playing,action.stopReason);
+        captureLoopSuspended_.store(action.suspendLoop,std::memory_order_release);
+        seenSeek_=seekMailbox_.load(std::memory_order_acquire);
+        if(action.playing){actualPlaying_=true;cancelMixerWrite();cancelSession();resetEvents(true);}
+        else applyTransportStop(requestedStop());
+        position_.store(tick_);
         acknowledgedSeek_.store(seenSeek_,std::memory_order_release);transportApplied_.store(action.sequence,std::memory_order_release);
     }
     // A zero-frame call is also a control boundary: adopt a prepared graph,
@@ -546,7 +1082,8 @@ void AudioEngine::renderInternal(float* left,float* right,int samples,const floa
     {
         std::array<const float*,128> offset{};if(inputs)for(int n=0;n<inputCount;++n)offset[n]=inputs[n]?inputs[n]+rendered:nullptr;
         renderSegmentUs_=start+std::uint64_t(rendered*1000000.0/rate_);
-        renderSegment(left+rendered,right+rendered,samples-rendered,inputs?offset.data():nullptr,inputCount,dj,cueLeft?cueLeft+rendered:nullptr,cueRight?cueRight+rendered:nullptr);
+        renderSegment(left+rendered,right+rendered,samples-rendered,inputs?offset.data():nullptr,inputCount,dj,
+            cueLeft?cueLeft+rendered:nullptr,cueRight?cueRight+rendered:nullptr,dspDeadline,rendered==0);
     }
     transportSnapshotSerial_.fetch_add(1,std::memory_order_acq_rel);
     transportPositionTick_.store(tick_,std::memory_order_relaxed);
@@ -588,34 +1125,58 @@ float AudioEngine::metronomeSample() noexcept
     const auto age=clickAge_;clickAge_+=1/rate_;
     return age<.035?float(.18*std::sin(6.283185307179586*clickFrequency_*age)*std::exp(-age*150)):0.f;
 }
-void AudioEngine::renderSegment(float* left,float* right,int samples,const float* const* inputs,int inputCount,DjEngine* dj,float* cueLeft,float* cueRight) noexcept
+void AudioEngine::renderSegment(float* left,float* right,int samples,const float* const* inputs,int inputCount,DjEngine* dj,float* cueLeft,float* cueRight,
+                                std::chrono::steady_clock::time_point dspDeadline, bool allowBlockRecovery) noexcept
 {
     diagnostics::RealtimeScope realtimeScope;
+    auto* profile = DspProfiler::current();
+    DspProfiler::Measure transport(profile, &DspProfiler::Callback::transportNs);
     if(samples<0){fault_.store(RenderFault::invalidBuffer);setPlaying(false);panic();return;}
     if(left)std::fill_n(left,samples,0.0f);if(right)std::fill_n(right,samples,0.0f);
     if(samples && (!left || !right)){fault_.store(RenderFault::invalidBuffer);setPlaying(false);panic();return;}
-    adoptGraph();receiveInstrumentPreview();
+    const auto pendingStop=requestedStop();
+    if(graph_ && pendingStop!=seenStop_ && pending_.load(std::memory_order_acquire))
+        applyTransportStop(pendingStop);
+    adoptGraph();
     if(projectBarrier())
     {
-        if(!projectBarrierSeen_){panic();resetEvents(true);prepareMixer();publishMixer();projectBarrierSeen_=true;}
-        flushLiveMidi();actualPlaying_=false;playing_.store(false);peakL_=0;peakR_=0;
+        const auto serial=requestedStop();
+        if(!projectBarrierSeen_ || serial!=seenStop_){applyTransportStop(serial);prepareMixer();publishMixer();projectBarrierSeen_=true;}
+        receiveInstrumentPreview();
+        flushLiveMidi();peakL_=0;peakR_=0;stopFadeRemaining_=0;lastOutput_={};
         if(cueLeft)std::fill_n(cueLeft,samples,0.f);if(cueRight)std::fill_n(cueRight,samples,0.f);
         deviceFrame_+=samples;return;
     }
     projectBarrierSeen_=false;
-    if(resetArranger_.exchange(false,std::memory_order_acq_rel)){sessionMode_=false;cancelSession(false);panic();}
-    const auto mailbox=seekMailbox_.load(std::memory_order_acquire);const auto panicStamp=panicSerial_.load(std::memory_order_acquire);
-    bool reset=false;
-    if(mailbox!=seenSeek_){transportDiscontinuity_.fetch_add(1,std::memory_order_relaxed);clickTick_=-1;clickAge_=1;seenSeek_=mailbox;tick_=static_cast<std::uint32_t>(mailbox);reset=true;}
-    const auto desired=playing_.load(std::memory_order_acquire);
-    if(panicStamp!=seenPanic_ || reset || actualPlaying_!=desired)
+    const auto mailbox=seekMailbox_.load(std::memory_order_acquire);
+    const auto state=transportState_.load(std::memory_order_acquire);
+    const auto serial=state>>4;
+    const bool desired=(state&1)!=0,stopping=serial!=seenStop_;
+    if(resetArranger_.exchange(false,std::memory_order_acq_rel)){sessionMode_=false;cancelSession(false);if(!stopping)panic();}
+    const bool reset=mailbox!=seenSeek_;
+    if(reset){transportDiscontinuity_.fetch_add(1,std::memory_order_relaxed);clickTick_=-1;clickAge_=1;seenSeek_=mailbox;tick_=static_cast<std::uint32_t>(mailbox);}
+    const bool starting = desired && !actualPlaying_;
+    if(stopping || reset || actualPlaying_!=desired)
     {
         if(clusterStream_->qaTraceEnabled())
             clusterStream_->traceCallback(QaAudioTraceEntry::Stage::transport,transportMicroseconds(),0,0,0,0,
-                unsigned(desired) | (unsigned(reset)<<1) | (unsigned(panicStamp!=seenPanic_)<<2));
-        clickTick_=-1;clickAge_=1;if(reset)cancelMixerWrite();else if(!desired)cancelMixerWrite(true);seenPanic_=panicStamp;
-        actualPlaying_=desired;if(reset || !desired)cancelSession();resetEvents(reset);
+                unsigned(desired) | (unsigned(reset)<<1) | (unsigned(stopping)<<2));
+        if(stopping)applyTransportStop(serial);
+        if(desired || !stopping)
+        {
+            if(reset)cancelMixerWrite();
+            actualPlaying_=desired;if(reset || !desired)cancelSession();resetEvents(reset);
+        }
+        if (desired && (stopping || starting) && !offlineOutput_ && dspRuntime_ && dspRuntime_->disabled)
+        {
+            // renderInternal already verified the old batch and every node lease have drained.
+            // Re-arm the same pool only after the transport reset on an explicit Play.
+            dspRuntime_->disabled = false;
+            dspRuntime_->quarantineNative = false;
+            dspPoolSuspended_.store(false, std::memory_order_release);
+        }
     }
+    receiveInstrumentPreview();
     if(dj)
     {
         if(!djRendering_){panic();flushLiveMidi();djRendering_=true;}
@@ -654,8 +1215,43 @@ void AudioEngine::renderSegment(float* left,float* right,int samples,const float
     if(graph_ && inputValid && (inputRoute&1024))for(std::size_t i=0;i<graph_->tracks.size();++i)if(graph_->tracks[i].id==inputTrack){inputTrackIndex=i;break;}
     auto monitorInput=[&](int n) noexcept {if(inputTrackIndex<model::maxTracks)routeMixerSample(inputTrack,inputTrackIndex,inputSample(0,n),inputSample(1,n),1,1);};
     receiveControlPreviews();receiveMixerGestures();receiveLaunches();if(!actualPlaying_)applyLaunches();arrangerBlock();if(graph_)clusterStream_->begin(*graph_,actualPlaying_);receiveLiveMidi();arrangerBlock();
-    if(!prepared_.load() || !rate_ || !graph_ || !actualPlaying_){position_.store(tick_);acknowledgedSeek_.store(seenSeek_,std::memory_order_release);peakL_.store(0);peakR_.store(0);if(graph_){for(int n=0;n<samples;++n){beginMixerSample();if(prepared_.load() && rate_){renderStoppedVoices();monitorInput(n);}const auto out=finishMixerSample();if(transitionRemaining_)--transitionRemaining_;left[n]=out[0];right[n]=out[1];++deviceFrame_;}}else deviceFrame_+=samples;activeVoices_.store(static_cast<std::size_t>(std::count_if(voices_.begin(),voices_.end(),[](const auto& v){return v.active && !v.releasing && !v.sustained;})));publishMixer();return;}
-    float peakLeft=0,peakRight=0;std::size_t events=0,midiBytes=0;
+    transport.finish();
+    const bool ready=prepared_.load() && rate_>0;
+    float peakLeft=0,peakRight=0;
+    const auto writeSample=[&](int n,std::array<float,2> out) noexcept
+    {
+        lastOutput_=out;
+        if(actualPlaying_)stopFadeRemaining_=0;
+        if(stopFadeRemaining_)
+        {
+            for(unsigned channel=0;channel<out.size();++channel)
+            {
+                out[channel]=std::clamp(out[channel]+stopFade_[channel],-1.f,1.f);
+                stopFade_[channel]-=stopFade_[channel]/stopFadeRemaining_;
+            }
+            --stopFadeRemaining_;
+        }
+        left[n]=out[0];right[n]=out[1];
+        peakLeft=std::max(peakLeft,std::abs(out[0]));peakRight=std::max(peakRight,std::abs(out[1]));
+        ++deviceFrame_;
+    };
+    const auto renderStoppedSample=[&](int n) noexcept
+    {
+        beginMixerSample();
+        if(ready){renderStoppedVoices();monitorInput(n);}
+        const auto out=finishMixerSample();
+        if(transitionRemaining_)--transitionRemaining_;
+        writeSample(n,out);
+    };
+    if(!ready || !graph_ || !actualPlaying_)
+    {
+        position_.store(tick_);acknowledgedSeek_.store(seenSeek_,std::memory_order_release);
+        if(graph_)for(int n=0;n<samples;++n)renderStoppedSample(n);else deviceFrame_+=samples;
+        peakL_.store(peakLeft);peakR_.store(peakRight);
+        activeVoices_.store(static_cast<std::size_t>(std::count_if(voices_.begin(),voices_.end(),[](const auto& v){return v.active && !v.releasing && !v.sustained;})));
+        publishMixer();return;
+    }
+    std::size_t events=0,midiBytes=0;
     const auto ticksPerSample=graph_->tempoSegments.empty()?graph_->tempo*960/(60*rate_):graph_->tempoSegments.front().ticksPerSecond/rate_;
     auto positionAt=[&](std::uint64_t frames)
     {
@@ -664,11 +1260,257 @@ void AudioEngine::renderSegment(float* left,float* right,int samples,const float
         while(tempoIndex_+1<graph_->tempoSegments.size() && graph_->tempoSegments[tempoIndex_+1].seconds<=seconds+1e-12)++tempoIndex_;
         const auto& segment=graph_->tempoSegments[tempoIndex_];return segment.tick+(seconds-segment.seconds)*segment.ticksPerSecond;
     };
+    auto* dsp = dspRuntime_.get();
+    const auto* execution = graph_->dsp.get();
+    const bool canDispatch = dsp && dsp->pool.size() && !dsp->disabled && execution &&
+        graph_->tempoSegments.size() <= 1 && !sessionMode_ && !graph_->arranger.enabled &&
+        !session_->modePending && std::none_of(session_->cursors.begin(), session_->cursors.end(),
+            [](const auto& cursor) { return cursor.pending; });
+    const auto work = canDispatch ? execution->plan().workload : DspWorkload{};
+    const auto clips = dsp && dsp->enabled.audioTracks ? work.audioTracks : 0u;
+    const auto internal = !dsp || transitionGraph_ ? 0u :
+        (dsp->enabled.sampler ? work.sampler : 0u) + (dsp->enabled.soundFont ? work.soundFont : 0u);
+    const auto vst = dsp && !transitionGraph_ && dsp->enabled.vst3Instruments ? work.vst3Instruments : 0u;
+    const bool effectsEligible = dsp && dsp->enabled.vst3Effects && work.vst3Effects >= 2 &&
+        !transitionGraph_ && inputTrackIndex == model::maxTracks;
+    const bool submixEligible = effectsEligible && !offlineMixer_ && !controls_->soloPreview && !mixer_->active;
+    const bool sourcePhaseReady = clips + internal + vst >= 2 || effectsEligible;
+    int clipQuantumStart = 0, clipQuantumEnd = 0;
+    bool clipQuantumMissed = false;
+    auto prepareSources = [&](int sample) noexcept
+    {
+        DspProfiler::Measure planning(profile, &DspProfiler::Callback::planNs);
+        auto& plan = *graph_->dsp;
+        if ((!offlineOutput_ || clusterDspRealtime_) && !dsp->qa)
+        {
+            // A worker wakeup this close to the deadline cannot reliably
+            // finish before the device needs the remaining samples.
+            const auto slack = std::chrono::microseconds(static_cast<std::int64_t>(
+                std::min(500.0, samples * 100000.0 / rate_)));
+            if (DspWorkerPool::Clock::now() + slack >= dspDeadline)
+            {
+                clipQuantumStart = clipQuantumEnd = samples;
+                return;
+            }
+        }
+        const bool effects = effectsEligible && !voiceExtent_ && !residualExtent_;
+        const bool useClips = clips && (clips + internal + vst >= 2 || effects);
+        const bool instruments = (internal || vst) && (clips + internal + vst >= 2 || effects);
+        const auto& layout = plan.plan();
+        std::size_t submixes = 0;
+        for (auto& source : std::span(dsp->sources).first(graph_->tracks.size()))
+        {
+            source.region = noDspNode;
+            source.samples = {};
+            source.instrument = {};
+            source.effects = {};
+            source.submixFeed = false;
+            source.renderSubmix = false;
+        }
+        if (effects && submixEligible)
+            for (const auto& bus : layout.residentSubmixes)
+            {
+                const auto& input = layout.nodes[bus.input];
+                const bool fixed = std::none_of(input.audioInputs.begin(), input.audioInputs.end(), [&](auto node)
+                {
+                    return (controls_->mixer[layout.nodes[node].track].flags & 7) != 0;
+                });
+                dsp->sources[input.track].renderSubmix = fixed;
+                submixes += fixed;
+            }
+        // Larger device buffers can amortize worker wakeups over more samples.
+        // Stay at the original quantum for small callbacks and other graphs.
+        const auto quantum = submixes >= 2 && samples >= 1024 ? dspSubmixQuantumFrames : dspQuantumFrames;
+        auto frames = std::min(samples - sample, static_cast<int>(quantum));
+        auto boundary = loop ? double(graph_->songRegion.out) : double(model::maxTimelineTicks);
+        if (instruments || effects)
+        {
+            // The coordinator owns MIDI and release events. A worker must not
+            // advance plugin or instrument state past the next event.
+            const auto future = nextEvent_ < graph_->events.size() && !offlineEnded_
+                ? double(graph_->events[nextEvent_].tick) : double(model::maxTimelineTicks);
+            boundary = std::min(boundary, future);
+            if (offlineEnd_ && !offlineEnded_)
+                boundary = std::min(boundary, double(offlineEnd_));
+            if (graph_->hasOutMarker && tick_ < graph_->songRegion.out - 1e-7)
+                boundary = std::min(boundary, double(graph_->songRegion.out));
+        }
+        // All leases for the outgoing span must finish before wrapLoop resets
+        // MIDI, instrument state and clip cursors for the incoming span.
+        while (frames > 1 && positionAt(segmentFrames_ + frames - 1) >= boundary - 1e-7)
+            --frames;
+        if (frames < 2 || (!useClips && !instruments && !effects))
+        {
+            clipQuantumEnd = sample + 1;
+            clipQuantumStart = clipQuantumEnd;
+            return;
+        }
+        clipQuantumStart = sample;
+        clipQuantumEnd = sample + frames;
+        dsp->graph = graph_;
+        dsp->rate = rate_;
+        dsp->end = static_cast<double>(offlineEnd_);
+        for (int n = 0; n < frames; ++n)
+        {
+            dsp->ticks[n] = positionAt(segmentFrames_ + n);
+            if (vst || effects)
+                dsp->pluginContexts[n] = mixerPluginContext(dsp->ticks[n], deviceFrame_ + n);
+        }
+        bool reserved = plan.beginBlock(static_cast<std::size_t>(frames));
+        bool queued = false;
+        if (submixes >= 2)
+            for (const auto& bus : layout.residentSubmixes)
+            {
+                const auto& input = layout.nodes[bus.input];
+                if (dsp->sources[input.track].renderSubmix)
+                    for (auto node : input.audioInputs)
+                        dsp->sources[layout.nodes[node].track].submixFeed = true;
+            }
+        auto reserve = [&](std::size_t node, std::span<const std::size_t> inserts = {}) noexcept
+        {
+            if (reserved && dsp->dispatch.reserve(plan, node, inserts))
+                queued = true;
+            else
+                reserved = false;
+        };
+        for (const auto& clip : layout.residentSources)
+        {
+            auto& source = dsp->sources[layout.nodes[clip.node].track];
+            const auto inserts = effects ? std::span<const std::size_t>(clip.inserts) : std::span<const std::size_t>{};
+            if (!reserved || (!useClips && inserts.empty() && !source.submixFeed))
+                continue;
+            const auto& region = regions_[clip.region];
+            source.start = {region.frame, region.active, false};
+            source.region = clip.region;
+            if (useClips && (!source.submixFeed || !inserts.empty()))
+                reserve(clip.node, inserts);
+            else
+            {
+                // Render dry bus feeders on the owner to keep their bus ready
+                // without a separate worker batch for the inexpensive clips.
+                auto task = plan.tryClaim(clip.node);
+                if (task)
+                {
+                    task.sumAudioInputs();
+                    DspAudioRuntime::renderSource(dsp, clip.node, task);
+                    task.complete();
+                    if (!inserts.empty())
+                        reserve(inserts.front(), inserts.subspan(1));
+                }
+                else
+                    reserved = false;
+            }
+        }
+        if (instruments)
+            for (const auto node : plan.plan().independentInstruments)
+            {
+                const auto& instrument = plan.plan().nodes[node];
+                if (!reserved || !dsp->select(instrument.kind))
+                    continue;
+                auto midi = plan.tryClaim(instrument.prerequisites.front());
+                if (midi)
+                    midi.complete();
+                reserve(node);
+            }
+        const auto dispatchStart = DspWorkerPool::Clock::now();
+        planning.finish();
+        const auto waitPolicy = offlineOutput_ && !clusterDspRealtime_
+            ? DspWorkerPool::WaitPolicy::offline : DspWorkerPool::WaitPolicy::realtime;
+        auto runReserved = [&]() noexcept
+        {
+            return dsp->dispatch.runReserved(plan, dsp->pool, DspAudioRuntime::renderSource, dsp,
+                dspDeadline, waitPolicy, offlineDspStop_);
+        };
+        bool finished = reserved && (!queued || runReserved());
+        if (finished && submixes >= 2)
+        {
+            // The coordinator owns mixer controls. Only fixed feeder faders
+            // qualify. The ordinary mixer still advances controls and meters.
+            for (const auto& bus : layout.residentSubmixes)
+            {
+                const auto& input = layout.nodes[bus.input];
+                if (!dsp->sources[input.track].renderSubmix)
+                    continue;
+                for (auto node : input.audioInputs)
+                {
+                    const auto trackIndex = layout.nodes[node].track;
+                    const auto& track = graph_->tracks[trackIndex];
+                    const auto wave = plan.completedOutput(layout.nodes[node].audioInputs.front());
+                    auto output = plan.tryClaim(node);
+                    if (wave.empty() || !output)
+                    {
+                        finished = false;
+                        break;
+                    }
+                    const auto gain = panGains(track.base.volume, track.base.pan);
+                    const auto gate = track.base.mute || controls_->soloMuted[trackIndex] ? 0.0 : 1.0;
+                    const auto samples = output.output();
+                    for (std::size_t n = 0; n < samples.size(); ++n)
+                        for (unsigned ch = 0; ch < 2; ++ch)
+                            samples[n][ch] = double(static_cast<float>(wave[n][ch])) * gain[ch] * gate;
+                    output.complete();
+                }
+                if (!finished)
+                    break;
+            }
+            if (finished)
+            {
+                for (const auto& bus : layout.residentSubmixes)
+                    if (dsp->sources[layout.nodes[bus.input].track].renderSubmix)
+                        reserve(bus.input, bus.inserts);
+                finished = reserved && runReserved();
+            }
+        }
+        const auto dispatchElapsed = std::chrono::duration_cast<std::chrono::nanoseconds>(
+            DspWorkerPool::Clock::now() - dispatchStart).count();
+        dsp->dispatchNanoseconds.fetch_add(dispatchElapsed, std::memory_order_relaxed);
+        if (profile)
+            profile->dispatchNs += dispatchElapsed;
+        if (finished)
+        {
+            for (const auto& clip : plan.plan().residentSources)
+                if (auto& source = dsp->sources[plan.plan().nodes[clip.node].track]; source.region == clip.region)
+                {
+                    source.samples = plan.completedOutput(clip.node);
+                    if (effects && !clip.inserts.empty())
+                        source.effects = plan.completedOutput(clip.inserts.back());
+                }
+            if (instruments)
+                for (const auto node : plan.plan().independentInstruments)
+                    dsp->sources[plan.plan().nodes[node].track].instrument = plan.completedOutput(node);
+            if (submixes >= 2)
+                for (const auto& bus : layout.residentSubmixes)
+                    if (auto& source = dsp->sources[layout.nodes[bus.input].track]; source.renderSubmix)
+                        source.effects = plan.completedOutput(bus.inserts.back());
+            dsp->quanta.fetch_add(1, std::memory_order_relaxed);
+        }
+        else
+        {
+            dsp->dispatch.discardReserved();
+            dsp->disabled = true;
+            dspDeadlineMiss_.store(true, std::memory_order_release);
+            dspPoolSuspended_.store(true, std::memory_order_release);
+            dspWorkerBusy_.store(!dspQuiescent(), std::memory_order_release);
+            clipQuantumMissed = true;
+            dsp->statefulMiss = instruments || effects;
+            dsp->quarantineNative = vst || effects;
+        }
+        plan.abandonBlock();
+    };
     for(int sample=0;sample<samples;++sample)
     {
+        const bool profileFrame = profile && deviceFrame_ % dspQuantumFrames == 0;
+        DspProfiler::Measure eventsTiming(profileFrame ? profile : nullptr, &DspProfiler::Callback::midiSampleNs);
         tick_=positionAt(segmentFrames_);
         if(loop && !sessionMode_ && tick_>=graph_->songRegion.out-1e-7)wrapLoop();
-        if(tick_>=model::maxTimelineTicks){tick_=model::maxTimelineTicks;setPlaying(false);actualPlaying_=false;panic();break;}
+        if(outMarkerReached())
+        {
+            stopAtOutMarker();
+            eventsTiming.finish();
+            for(int n=sample;n<samples;++n)renderStoppedSample(n);
+            break;
+        }
+        if(tick_>=model::maxTimelineTicks){tick_=model::maxTimelineTicks;setPlaying(false,TransportStopReason::timelineLimit);applyTransportStop(requestedStop());break;}
         if(offlineEnd_ && !offlineEnded_ && tick_>=offlineEnd_-1e-7)
         {
             offlineEnded_=true;resetSink();
@@ -679,9 +1521,35 @@ void AudioEngine::renderSegment(float* left,float* right,int samples,const float
         if(sessionMode_)renderSession(events,midiBytes);
         while(!offlineEnded_ && !sessionMode_ && nextEvent_<graph_->events.size() && graph_->events[nextEvent_].tick<=tick_+1.0e-7)
         {
-            if(!dispatchEvent(*graph_,graph_->events[nextEvent_++],events,midiBytes)){fault_.store(RenderFault::eventOverload);setPlaying(false);actualPlaying_=false;panic();break;}
+            if(!dispatchEvent(*graph_,graph_->events[nextEvent_++],events,midiBytes)){fault_.store(RenderFault::eventOverload);setPlaying(false,TransportStopReason::engineFault);applyTransportStop(requestedStop());break;}
         }
         if(!actualPlaying_)break;
+        eventsTiming.finish();
+        if (sourcePhaseReady && !clipQuantumMissed && sample >= clipQuantumEnd && !sessionMode_)
+            prepareSources(sample);
+        if (dsp && dsp->statefulMiss)
+        {
+            const auto skipped = static_cast<unsigned>(samples - sample);
+            dsp->blockedFrames.fetch_add(skipped, std::memory_order_relaxed);
+            fault_.store(RenderFault::dspDeadline, std::memory_order_relaxed);
+            if (allowBlockRecovery && !offlineOutput_ && !dsp->qa && deviceFrame_ >= dsp->nextRecoveryFrame)
+            {
+                // Discard the rest of this callback, including any late output.
+                // Keep the playhead moving. Never replay a sample that some
+                // of the stateful nodes may already have processed.
+                dsp->nextRecoveryFrame = deviceFrame_ + static_cast<std::uint64_t>(rate_ / 4);
+                dsp->recoverAfterMiss = true;
+                deviceFrame_ += skipped;
+                segmentFrames_ += skipped;
+                tick_ = positionAt(segmentFrames_);
+                for (std::size_t region = 0; region < graph_->audio.size(); ++region)
+                    regions_[region].active = false;
+                lastOutput_ = {};
+            }
+            else
+                setPlaying(false, TransportStopReason::engineFault);
+            break;
+        }
         beginMixerSample();
         for(std::size_t i=0;i<voiceExtent_;++i)
         {
@@ -704,6 +1572,17 @@ void AudioEngine::renderSegment(float* left,float* right,int samples,const float
         for(const auto& track:graph_->tracks)if(track.instrument)
         {
             auto gain=1.0;if(transitionGraph_ && std::none_of(transitionGraph_->tracks.begin(),transitionGraph_->tracks.end(),[&](const auto& old){return old.instrument.get()==track.instrument.get();}))gain=1.0-double(transitionRemaining_)/releaseFrames_;
+            const auto index = static_cast<std::size_t>(&track - graph_->tracks.data());
+            if (sourcePhaseReady && sample >= clipQuantumStart && sample < clipQuantumEnd)
+            {
+                const auto wave = dsp->sources[index].instrument;
+                if (!wave.empty())
+                {
+                    const auto& out = wave[static_cast<std::size_t>(sample - clipQuantumStart)];
+                    routeMixerSample(track.id,index,out[0]*gain,out[1]*gain,track.left,track.right);
+                    continue;
+                }
+            }
             const auto out=track.instrument->render();routeMixerSample(track.id,static_cast<std::size_t>(&track-graph_->tracks.data()),out[0]*gain,out[1]*gain,track.left,track.right);
         }
         if(transitionGraph_ && transitionRemaining_)
@@ -719,6 +1598,31 @@ void AudioEngine::renderSegment(float* left,float* right,int samples,const float
         for(std::size_t i=0;!sessionMode_ && i<graph_->audio.size();++i)
         {
             const auto& region=graph_->audio[i];auto& state=regions_[i];
+            if (sourcePhaseReady && sample >= clipQuantumStart && sample < clipQuantumEnd)
+            {
+                const auto& source = dsp->sources[region.track];
+                if (source.region == i)
+                {
+                    if (clipQuantumMissed)
+                    {
+                        // The worker still owns its state. Reconstruct the
+                        // cursor from timeline position in the next quantum.
+                        state.active = false;
+                        dsp->droppedFrames.fetch_add(1, std::memory_order_relaxed);
+                    }
+                    else
+                    {
+                        const auto index = static_cast<std::size_t>(sample - clipQuantumStart);
+                        const auto& at = source.states[index];
+                        state.active = at.active;
+                        state.frame = at.frame;
+                        if (at.contributes)
+                            routeMixerSample(graph_->tracks[region.track].id, region.track,
+                                source.samples[index][0], source.samples[index][1], 1, 1);
+                    }
+                    continue;
+                }
+            }
             if(offlineEnded_ || tick_<region.start || tick_>=region.end){state.active=false;regionCursors_[i].reset();continue;}
             if(!state.active){state.active=true;state.frame=region.offsetFrames+std::max(0.0,(graphTickSeconds(*graph_,tick_)-graphTickSeconds(*graph_,double(region.start)))*region.audio->sampleRate);}
             const auto& data=*region.audio;
@@ -736,14 +1640,17 @@ void AudioEngine::renderSegment(float* left,float* right,int samples,const float
             state.frame+=static_cast<double>(data.sampleRate)/rate_;
         }
         monitorInput(sample);
-        const auto output=finishMixerSample();const auto click=metronomeSample();const auto outL=offlineOutput_?output[0]:std::clamp(output[0]+click,-1.f,1.f),outR=offlineOutput_?output[1]:std::clamp(output[1]+click,-1.f,1.f);
-        left[sample]=outL;right[sample]=outR;peakLeft=std::max(peakLeft,std::abs(outL));peakRight=std::max(peakRight,std::abs(outR));
-        ++segmentFrames_;++deviceFrame_;
+        const auto output=finishMixerSample(sourcePhaseReady && sample >= clipQuantumStart && sample < clipQuantumEnd ? sample - clipQuantumStart : -1);
+        DspProfiler::Measure outputTiming(profileFrame ? profile : nullptr, &DspProfiler::Callback::outputSampleNs);
+        const auto click=metronomeSample();const auto outL=offlineOutput_?output[0]:std::clamp(output[0]+click,-1.f,1.f),outR=offlineOutput_?output[1]:std::clamp(output[1]+click,-1.f,1.f);
+        writeSample(sample,{outL,outR});
+        ++segmentFrames_;
     }
-    if(actualPlaying_)
+    if(actualPlaying_ && !(dsp && dsp->statefulMiss))
     {
         tick_=positionAt(segmentFrames_);
         if(loop && !sessionMode_ && tick_>=graph_->songRegion.out-1e-7)wrapLoop();
+        if(outMarkerReached())stopAtOutMarker();
     }
     position_.store(tick_,std::memory_order_relaxed);acknowledgedSeek_.store(seenSeek_,std::memory_order_release);peakL_.store(peakLeft);peakR_.store(peakRight);
     publishMixer();

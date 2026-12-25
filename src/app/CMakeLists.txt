@@ -102,3 +102,4 @@ endif()
 opendaw_configure_linux_event_loop(OpenDAW)
 
 target_sources(OpenDAW PRIVATE ${PROJECT_SOURCE_DIR}/tests/SignalVst3Tests.cpp)
+opendaw_optimize_debug_dsp("${PROJECT_SOURCE_DIR}/src/plugins/Vst3Host.cpp")

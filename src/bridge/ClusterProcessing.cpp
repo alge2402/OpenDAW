@@ -43,7 +43,8 @@ struct Processing::Budget {std::mutex mutex;std::uint64_t reserved{};};
 struct Processing::Session:private juce::Thread
 {
     std::filesystem::path root;std::shared_ptr<Budget> budget;std::mutex mutex;std::condition_variable wake;Configuration configuration;
-    std::deque<engine::ClusterAudioRequest> requests;juce::String renderRequest;std::deque<Output> output;
+    struct LiveRequest {engine::ClusterAudioRequest audio;std::uint64_t enqueuedUs{};};
+    std::deque<LiveRequest> requests;juce::String renderRequest;std::deque<Output> output;
     std::deque<engine::ClusterMidiMessage> midi;
     struct MixerUpdate {std::shared_ptr<const engine::AudioEngine::OfflineTrackMixer> mixer;std::uint64_t change;};
     std::optional<MixerUpdate> mixerUpdate;
@@ -51,6 +52,8 @@ struct Processing::Session:private juce::Thread
     std::uint64_t lastEpoch{},lastFrame{};bool haveRequest{};
     std::atomic<double> maxLiveMs{},steadyMaxMs{},totalLiveMs{},totalSinkMs{},maxGraphMs{},peak{},energy{},lastPeak{},lastRms{},lastRate{};
     std::atomic<std::uint64_t> liveBlocks{},sentBlocks{},failures{},suppressed{},sampleCount{},graphBuilds{};
+    // Published by the detached render owner, read by the control owner.
+    engine::DspMonitorSnapshot liveDsp;
     engine::SpscRing<engine::QaAudioTraceEntry,2048> trace;
     std::atomic<unsigned> traceDropped{};
     void traceEvent(const engine::QaAudioTraceEntry& event) noexcept
@@ -69,13 +72,16 @@ struct Processing::Session:private juce::Thread
         std::unique_ptr<engine::AudioEngine> audio;std::uint64_t currentRevision{},epoch{},nextFrame{},connection{};double rate{},lastTick{};bool sinkFailed=true;
         std::uint64_t failedRevision{};double failedRate{};unsigned consecutiveFailures{};
         auto retryAt=std::chrono::steady_clock::time_point{};
-        double meterSent{},priorGain{};
+        double meterSent{},priorGain{},lastDspReport{};
+        std::optional<engine::DspModeConfig> appliedMode;
+        engine::DspCategories appliedCategories;
+        bool dspNeedsRefresh=true;
         std::shared_ptr<const engine::AudioEngine::OfflineTrackMixer> appliedMixer;
         while(!stop.stop_requested())
         {
-            Configuration c;std::optional<engine::ClusterAudioRequest> request;std::vector<engine::ClusterMidiMessage> events;juce::String render;std::uint64_t serial{};std::stop_token cancelled;
+            Configuration c;std::optional<engine::ClusterAudioRequest> request;std::vector<engine::ClusterMidiMessage> events;juce::String render;std::uint64_t serial{},enqueuedUs{};std::stop_token cancelled;
             std::optional<MixerUpdate> mix;
-            {std::unique_lock lock(mutex);wake.wait_for(lock,std::chrono::milliseconds(20),[&]{return stop.stop_requested() || !requests.empty() || renderRequest.isNotEmpty();});if(stop.stop_requested())break;if(!configuration.project || requests.empty() && renderRequest.isEmpty())continue;c=configuration;serial=revision;cancelled=cancellation.get_token();if(!requests.empty()){request=requests.front();requests.pop_front();mix=mixerUpdate;for(auto it=midi.begin();it!=midi.end();)if(it->epoch<request->epoch)it=midi.erase(it);else if(it->epoch==request->epoch && it->frame<=request->frame){if(!request->loopFrame || it->frame>=request->loopFrame)events.push_back(*it);it=midi.erase(it);}else ++it;}else{render=renderRequest;renderRequest.clear();}}
+            {std::unique_lock lock(mutex);wake.wait_for(lock,std::chrono::milliseconds(20),[&]{return stop.stop_requested() || !requests.empty() || renderRequest.isNotEmpty();});if(stop.stop_requested())break;if(!configuration.project || requests.empty() && renderRequest.isEmpty())continue;c=configuration;serial=revision;cancelled=cancellation.get_token();if(!requests.empty()){request=requests.front().audio;enqueuedUs=requests.front().enqueuedUs;requests.pop_front();mix=mixerUpdate;for(auto it=midi.begin();it!=midi.end();)if(it->epoch<request->epoch)it=midi.erase(it);else if(it->epoch==request->epoch && it->frame<=request->frame){if(!request->loopFrame || it->frame>=request->loopFrame)events.push_back(*it);it=midi.erase(it);}else ++it;}else{render=renderRequest;renderRequest.clear();}}
             // Retain the first precise failure in status. Retry off-thread with a
             // bounded backoff; project edits/rate changes immediately invalidate it.
             if(request && serial==failedRevision && request->sampleRate==failedRate && std::chrono::steady_clock::now()<retryAt)
@@ -145,6 +151,7 @@ struct Processing::Session:private juce::Thread
                             const auto type=t.instrument.kind==model::InstrumentKind::soundFont?"soundFont":t.instrument.kind==model::InstrumentKind::sampler?"sampler":"sine";
                             diagnostics::record("cluster_dsp","GRAPH_TRACK_READY",{},"track="+std::to_string(t.id)+" name="+engine::graphAssetName(t.name)+" type="+type+" asset="+(font==project.soundFonts.end()?std::string{}:engine::graphAssetName(font->path))+" font="+std::to_string(t.instrument.soundFontId)+" bank="+std::to_string(t.instrument.bank)+" program="+std::to_string(t.instrument.program)+" revision="+std::to_string(serial)+" rate="+std::to_string(rate)+" phase=liveBuild fallback=none ready=true");
                         }
+                        dspNeedsRefresh=true;
                         reportPhase("workerGraphReady");
                         diagnostics::record("cluster_dsp","LIVE_GRAPH_READY",{},"revision="+std::to_string(serial)+" rate="+std::to_string(rate)+" phase=liveBuild ready=true");
                     }
@@ -163,7 +170,31 @@ struct Processing::Session:private juce::Thread
                         audio->setOfflineTrackMixer(appliedMixer);
                     }
                     failureCode="audioProcessing";auto block=engine::ClusterAudioBlock{r.track,r.epoch,r.frame};std::array<float,engine::clusterBlockFrames> left{},right{};
+                    const bool newEpoch=epoch && epoch!=r.epoch;
+                    if(newEpoch)
+                    {
+                        audio->setPlaying(false);
+                        audio->render(nullptr,nullptr,0);
+                    }
+                    if(!r.playing && audio->isPlaying())
+                    {
+                        audio->setPlaying(false);
+                        audio->render(nullptr,nullptr,0);
+                    }
+                    if(!audio->isPlaying() && (dspNeedsRefresh || appliedMode!=c.localDsp.realtime ||
+                                               appliedCategories!=c.localDsp.categories))
+                    {
+                        failureCode="dspConfiguration";
+                        if(!audio->configureClusterDsp(c.localDsp.realtime,c.localDsp.categories,
+                                                       engine::clusterBlockFrames,stop))
+                            throw std::runtime_error("Worker live DSP configuration");
+                        appliedMode=c.localDsp.realtime;
+                        appliedCategories=c.localDsp.categories;
+                        dspNeedsRefresh=false;
+                        lastDspReport=0;
+                    }
                     if(audio->isPlaying()!=r.playing){audio->setPlaying(r.playing);audio->render(nullptr,nullptr,0);}
+                    failureCode="audioProcessing";
                     // Natural master loops retain the aligned PCM epoch and
                     // monotonic sample frames. The private worker graph has no
                     // master loop region, so also follow its musical rewind.
@@ -192,7 +223,18 @@ struct Processing::Session:private juce::Thread
                     const auto renderStart=c.qaTrace?engine::AudioEngine::transportMicroseconds():0;
                     audio->render(left.data(),right.data(),engine::clusterBlockFrames);
                     const auto renderEnd=c.qaTrace?engine::AudioEngine::transportMicroseconds():0;
-                    if(cancelled.stop_requested() || !audio->offlinePluginsHealthy() || audio->telemetry().fault!=engine::RenderFault::none)throw std::runtime_error("processing");
+                    const auto fault=audio->telemetry().fault;
+                    const auto reportTime=juce::Time::getMillisecondCounterHiRes();
+                    if(fault!=engine::RenderFault::none || reportTime-lastDspReport>=100)
+                    {
+                        const auto snapshot=audio->dspMonitorSnapshot();
+                        std::lock_guard lock(mutex);
+                        liveDsp=snapshot;
+                        lastDspReport=reportTime;
+                    }
+                    if(fault==engine::RenderFault::dspDeadline)failureCode="dspDeadline";
+                    if(cancelled.stop_requested() || !audio->offlinePluginsHealthy() || fault!=engine::RenderFault::none)
+                        throw std::runtime_error("processing");
                     double blockPeak=0,blockEnergy=0;
                     for(unsigned n=0;n<engine::clusterBlockFrames;++n){if(!std::isfinite(left[n]) || !std::isfinite(right[n]))throw std::runtime_error("invalidAudio");block.pcm[n*2]=left[n];block.pcm[n*2+1]=right[n];blockPeak=std::max({blockPeak,std::abs(double(left[n])),std::abs(double(right[n]))});blockEnergy+=double(left[n])*left[n]+double(right[n])*right[n];}
                     lastPeak=blockPeak;lastRms=std::sqrt(blockEnergy/(engine::clusterBlockFrames*2));lastRate=rate;peak.store(std::max(peak.load(),blockPeak));energy.fetch_add(blockEnergy);sampleCount.fetch_add(engine::clusterBlockFrames*2);
@@ -206,12 +248,21 @@ struct Processing::Session:private juce::Thread
                         traceEvent(row);
                     }
                     connection=c.connection;epoch=r.epoch;nextFrame=r.frame+engine::clusterBlockFrames;lastTick=r.tick;const auto duration=juce::Time::getMillisecondCounterHiRes()-started;maxLiveMs.store(std::max(maxLiveMs.load(),duration));if(!rebuilding)steadyMaxMs.store(std::max(steadyMaxMs.load(),duration));totalLiveMs.fetch_add(duration);++liveBlocks;const auto sinkStart=juce::Time::getMillisecondCounterHiRes();
+                    // An epoch change can arrive while a plug-in is rendering.
+                    // Avoid sending the completed old job after the new barrier.
+                    {std::lock_guard lock(mutex);if(serial!=revision || r.epoch!=lastEpoch)continue;}
                     if(c.audioSink)
                     {
                         const bool ok=c.audioSink(block);
-                        if(c.qaTrace)traceEvent({engine::QaAudioTraceEntry::Stage::workerSend,
-                            engine::AudioEngine::transportMicroseconds(),r.epoch,r.frame,r.track,engine::clusterBlockFrames,
-                            unsigned(renderStart-blockStart),blockBudget,unsigned(ok),float(blockPeak)});
+                        if(c.qaTrace)
+                        {
+                            engine::QaAudioTraceEntry row{engine::QaAudioTraceEntry::Stage::workerSend,
+                                engine::AudioEngine::transportMicroseconds(),r.epoch,r.frame,r.track,engine::clusterBlockFrames,
+                                unsigned(renderStart-blockStart),blockBudget,unsigned(ok),float(blockPeak)};
+                            row.connection=c.connection;
+                            row.change=enqueuedUs;
+                            traceEvent(row);
+                        }
                         if(ok)++sentBlocks;
                         if(!ok || sinkFailed){Output status;status.fingerprint=c.fingerprint;if(!ok)status.error="liveOverflow";emit(std::move(status));}
                         sinkFailed=!ok;
@@ -232,6 +283,8 @@ struct Processing::Session:private juce::Thread
                 {
                     failureCode="renderFailed";detail::secureDirectory(root);const auto path=root/(juce::Uuid().toString().toStdString()+".wav");
                     engine::AudioExportOptions options;options.path=path;options.encoding=engine::WaveEncoding::float32;options.channels=2;options.sampleRate=48000;
+                    options.offlineDsp=c.localDsp.offline;
+                    options.dspCategories=c.localDsp.categories;
                     const auto project=engine::clusterProcessingProject(*c.project,c.channel,true);
                     const auto frames=model::tickToSeconds(project,double(model::songContentEnd(project)))*options.sampleRate;
                     if(!std::isfinite(frames) || frames<1 || frames>double((512ull<<20)/8-512))throw std::runtime_error("renderLimit");
@@ -271,7 +324,20 @@ bool Processing::configure(const std::string& token,Configuration value)
 {
     std::lock_guard sessionsLock(sessionsMutex_);
     auto at=sessions_.find(token);if(at==sessions_.end()){if(sessions_.size()>=4)return false;detail::secureDirectory(root_);at=sessions_.emplace(token,std::make_unique<Session>(root_,budget_)).first;}
-    auto& s=*at->second;std::lock_guard lock(s.mutex);s.cancellation.request_stop();s.cancellation=std::stop_source{};s.requests.clear();s.midi.clear();s.mixerUpdate.reset();if(s.configuration.connection!=value.connection)s.haveRequest=false;s.configuration=std::move(value);++s.revision;s.wake.notify_one();return true;
+    auto& s=*at->second;std::lock_guard lock(s.mutex);s.cancellation.request_stop();s.cancellation=std::stop_source{};s.requests.clear();s.midi.clear();s.mixerUpdate.reset();if(s.configuration.connection!=value.connection)s.haveRequest=false;
+    value.localDsp=localDsp_;
+    s.configuration=std::move(value);++s.revision;s.wake.notify_one();return true;
+}
+void Processing::setLocalDspConfiguration(const engine::DspConfiguration& settings)
+{
+    std::lock_guard lock(sessionsMutex_);
+    if(localDsp_==settings)return;
+    localDsp_=settings;
+    for(auto& [key,session]:sessions_)
+    {
+        std::lock_guard sessionLock(session->mutex);
+        session->configuration.localDsp=settings;
+    }
 }
 bool Processing::updateMixer(const std::string& token,std::shared_ptr<const engine::AudioEngine::OfflineTrackMixer> mixer,std::uint64_t change)
 {
@@ -294,7 +360,9 @@ bool Processing::live(const std::string& token,const engine::ClusterAudioRequest
     if(s.requests.size()>=64)return false;
     if(!s.haveRequest)for(auto& event:s.midi)if(!event.epoch)
     {event.epoch=request.epoch;event.frame=request.frame;}
-    s.lastEpoch=request.epoch;s.lastFrame=request.frame;s.haveRequest=true;s.requests.push_back(request);s.wake.notify_one();return true;
+    s.lastEpoch=request.epoch;s.lastFrame=request.frame;s.haveRequest=true;
+    const auto enqueued=s.configuration.qaTrace?engine::AudioEngine::transportMicroseconds():0;
+    s.requests.push_back({request,enqueued});s.wake.notify_one();return true;
 }
 bool Processing::midi(const std::string& token,const engine::ClusterMidiMessage& value,bool local)
 {
@@ -322,7 +390,14 @@ std::vector<Processing::Output> Processing::drain()
 {std::lock_guard sessionsLock(sessionsMutex_);std::vector<Output> result;for(auto& [token,session]:sessions_){std::lock_guard lock(session->mutex);while(!session->output.empty()){auto value=std::move(session->output.front());session->output.pop_front();value.token=token;result.push_back(std::move(value));}}return result;}
 void Processing::revoke(const std::string& token){std::unique_ptr<Session> retired;{std::lock_guard sessionsLock(sessionsMutex_);const auto at=sessions_.find(token);if(at!=sessions_.end()){retired=std::move(at->second);sessions_.erase(at);}}}
 Json Processing::diagnostics() const
-{std::lock_guard sessionsLock(sessionsMutex_);auto rows=array();for(const auto& [key,s]:sessions_){std::lock_guard lock(s->mutex);rows.append(object({{"channel",id(s->configuration.channel)},{"mode","live_worker_dsp"},{"sample_rate",s->lastRate.load()},{"block_frames",int(engine::clusterBlockFrames)},{"last_block_peak",s->lastPeak.load()},{"last_block_rms",s->lastRms.load()},{"blocks",id(s->liveBlocks.load())},{"maxLiveMs",s->maxLiveMs.load()},{"steadyMaxMs",s->steadyMaxMs.load()},{"totalLiveMs",s->totalLiveMs.load()},{"totalSinkMs",s->totalSinkMs.load()},{"sentBlocks",id(s->sentBlocks.load())},{"graphBuilds",id(s->graphBuilds.load())},{"maxGraphMs",s->maxGraphMs.load()},{"processingFailures",id(s->failures.load())},{"suppressedRequests",id(s->suppressed.load())},{"peak",s->peak.load()},{"rms",s->sampleCount.load()?std::sqrt(s->energy.load()/s->sampleCount.load()):0},{"queuedRequests",int(s->requests.size())},{"queuedOutput",int(s->output.size())}}));}return rows;}
+{std::lock_guard sessionsLock(sessionsMutex_);auto rows=array();for(const auto& [key,s]:sessions_){std::lock_guard lock(s->mutex);rows.append(object({{"channel",id(s->configuration.channel)},{"mode","live_worker_dsp"},{"sample_rate",s->lastRate.load()},{"block_frames",int(engine::clusterBlockFrames)},{"last_block_peak",s->lastPeak.load()},{"last_block_rms",s->lastRms.load()},{"blocks",id(s->liveBlocks.load())},{"maxLiveMs",s->maxLiveMs.load()},{"steadyMaxMs",s->steadyMaxMs.load()},{"totalLiveMs",s->totalLiveMs.load()},{"totalSinkMs",s->totalSinkMs.load()},{"sentBlocks",id(s->sentBlocks.load())},{"graphBuilds",id(s->graphBuilds.load())},{"maxGraphMs",s->maxGraphMs.load()},{"processingFailures",id(s->failures.load())},{"suppressedRequests",id(s->suppressed.load())},{"peak",s->peak.load()},{"rms",s->sampleCount.load()?std::sqrt(s->energy.load()/s->sampleCount.load()):0},{"queuedRequests",int(s->requests.size())},{"queuedOutput",int(s->output.size())},
+    {"requested_local_dsp_mode",int(s->configuration.localDsp.realtime.mode)},
+    {"active_local_dsp_mode",int(s->liveDsp.status.appliedMode)},
+    {"active_local_dsp_workers",int(s->liveDsp.status.effectiveWorkers)},
+    {"local_dsp_pool",id(s->liveDsp.poolId)},{"local_dsp_tasks",id(s->liveDsp.totalTasks)},
+    {"local_dsp_parallel_peak",int(s->liveDsp.peakParallelism)},{"local_dsp_overlapping_starts",id(s->liveDsp.overlappingStarts)},
+    {"local_dsp_worker_deadlines",id(s->liveDsp.deadlineMisses)},{"local_dsp_discarded_frames",id(s->liveDsp.droppedNodeFrames)},
+    {"local_dsp_muted_frames",id(s->liveDsp.mutedFrames)}}));}return rows;}
 void Processing::drainQaTrace(std::ostream& out)
 {
     std::vector<engine::QaAudioTraceEntry> batch;

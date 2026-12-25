@@ -1,0 +1,1174 @@
+{
+  "serverInfo": {
+    "name": "OpenDAW-MCP-Server",
+    "version": "1.0.1"
+  },
+  "tools": [
+    {
+      "name": "set_auto_stop_at_out",
+      "description": "Persist automatic stop at OUT during linear arranger playback. OUT defaults to the end of the song content when no marker is saved. Read the setting with get_transport.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "enabled": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "enabled"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "close_project",
+      "description": "Close the current song and return to an empty project. A clean local song needs normal edit permission. Unsaved changes require explicit discard approval.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "save_project_copy",
+      "description": "Save a copy of the song to a new approved .opendaw path without changing the open project's path or saved revision. Poll get_operation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": true,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "get_project_path",
+      "description": "Read the current project's file path if it is in a directory approved for this client's file access.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "list_sample_libraries",
+      "description": "List user-approved local directories available to this file-authorized session.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_sample_library_info",
+      "description": "Inspect one approved local sample library.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "library_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          }
+        },
+        "required": [
+          "library_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_sample_index_status",
+      "description": "Poll the state and progress of this client's latest sample scan or analysis.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "scan_sample_library",
+      "description": "Refresh the local sample index recursively. Existing analyzed rows keep their analysis while the underlying file is unchanged.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "library_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "library_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "cancel_sample_scan",
+      "description": "Cancel this client's active sample scan or analysis.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "search_samples",
+      "description": "Search indexed file names and folders with optional format and estimated category filters. Results are paginated.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "library_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "query": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256
+          },
+          "format": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 16
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 2000000.0
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1.0,
+            "maximum": 64.0
+          }
+        },
+        "required": [
+          "library_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "get_sample_info",
+      "description": "Read one indexed sample including its approved source path and measured metadata when available.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "library_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "sample_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          }
+        },
+        "required": [
+          "library_id",
+          "sample_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "analyze_sample",
+      "description": "Queue decoded format metadata, peak and RMS analysis for one sample. Poll get_sample_index_status and then read get_sample_info.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "library_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "sample_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "library_id",
+          "sample_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "get_sampler_info",
+      "description": "Inspect the native sampler's mapping, voice limit, and most recent graph readiness for one MIDI track.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          }
+        },
+        "required": [
+          "track_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "list_sampler_zones",
+      "description": "List native sampler zones, with absolute MIDI notes and source-frame loop boundaries.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 65536
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 64
+          },
+          "revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$"
+          }
+        },
+        "required": [
+          "track_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "assign_sampler_instrument",
+      "description": "Insert an empty native sampler on a MIDI track with no SoundFont or VST3 instrument. An existing native sampler is retained.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "track_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "set_sampler_settings",
+      "description": "Patch native sampler polyphony and mapping. Overlap is layer, round_robin, or exclusive.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "voices": {
+            "type": "integer",
+            "minimum": 1.0,
+            "maximum": 64.0
+          },
+          "drumkit": {
+            "type": "boolean"
+          },
+          "overlap": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 16
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "track_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "load_sampler_sample",
+      "description": "Load a sample into a new zone, or replace a named zone. An optional MIDI note maps the new sample to that note. Poll get_operation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "zone_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "note": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          },
+          "one_shot": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "track_id",
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": true,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "load_sampler_samples",
+      "description": "Load multiple approved samples as one undoable zone edit. Optional first_note maps successive paths to consecutive MIDI notes. Poll get_operation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "paths": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 32,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "first_note": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          },
+          "one_shot": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "track_id",
+          "paths"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": true,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "update_sampler_zone",
+      "description": "Patch a zone atomically. Gain is linear, pan is -1 to 1, fine tune is cents, loop frames are unsigned IDs with an exclusive end.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "zone_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "root_note": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          },
+          "key_low": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          },
+          "key_high": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          },
+          "velocity_low": {
+            "type": "integer",
+            "minimum": 1.0,
+            "maximum": 127.0
+          },
+          "velocity_high": {
+            "type": "integer",
+            "minimum": 1.0,
+            "maximum": 127.0
+          },
+          "transpose": {
+            "type": "integer",
+            "minimum": -48.0,
+            "maximum": 48.0
+          },
+          "fine_tune": {
+            "type": "number",
+            "minimum": -100.0,
+            "maximum": 100.0
+          },
+          "gain": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 2.0
+          },
+          "pan": {
+            "type": "number",
+            "minimum": -1.0,
+            "maximum": 1.0
+          },
+          "one_shot": {
+            "type": "boolean"
+          },
+          "loop": {
+            "type": "boolean"
+          },
+          "loop_start": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "loop_end": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "round_robin_group": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 32.0
+          },
+          "variant": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": -128.0,
+            "maximum": 127.0
+          },
+          "choke_group": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          },
+          "enabled": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "track_id",
+          "zone_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "duplicate_sampler_zone",
+      "description": "Duplicate a zone with a fresh ID. The copy starts disabled for safe mapping.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "zone_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "track_id",
+          "zone_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "delete_sampler_zone",
+      "description": "Delete an undoable native sampler zone while leaving its source file intact.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "zone_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "track_id",
+          "zone_id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "list_sampler_presets",
+      "description": "Read the current app-managed sampler preset catalog.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 65536
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 64
+          },
+          "revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "refresh_sampler_presets",
+      "description": "Refresh the app-managed preset catalog in the background. Poll get_sampler_preset_status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "save_sampler_preset",
+      "description": "Save the assigned sampler as a new app-managed preset. Poll get_sampler_preset_status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "track_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "track_id",
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "get_sampler_preset_status",
+      "description": "Poll the caller's last app-managed sampler preset operation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": true
+      }
+    },
+    {
+      "name": "soundfont_import_samples",
+      "description": "Import approved audio files into the GUI SoundFont editor in one undo step. Optional first_note maps successive files to consecutive MIDI notes. Poll get_soundfont_editor.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "expected_editor_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "paths": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 32,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            }
+          },
+          "instrument_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "first_note": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "expected_editor_revision",
+          "paths"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": true,
+        "idempotentHint": false
+      }
+    },
+    {
+      "name": "soundfont_editor_preview",
+      "description": "Prepare a preset, send note_on or note_off, send all_notes_off or stop. Preview shares the GUI audio engine and does not edit the song.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "bridge_epoch": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "expected_editor_revision": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 16
+          },
+          "preset_id": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,19})$",
+            "description": "Unsigned 64-bit ID/revision as decimal string."
+          },
+          "note": {
+            "type": "integer",
+            "minimum": 0.0,
+            "maximum": 127.0
+          },
+          "velocity": {
+            "type": "integer",
+            "minimum": 1.0,
+            "maximum": 127.0
+          },
+          "channel": {
+            "type": "integer",
+            "minimum": 1.0,
+            "maximum": 16.0
+          }
+        },
+        "required": [
+          "request_id",
+          "expected_revision",
+          "bridge_epoch",
+          "expected_editor_revision",
+          "action"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false,
+        "idempotentHint": false
+      }
+    }
+  ]
+}

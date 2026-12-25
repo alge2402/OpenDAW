@@ -41,7 +41,7 @@ struct ClusterSettingsTestAccess
     static void activate(ClusterSettings& p,const bridge::cluster::LanInterface& selected)
     {
         for(std::size_t i=0;i<p.interfaces_.size();++i)if(p.interfaces_[i].name==selected.name&&p.interfaces_[i].address==selected.address)p.interface_.setSelectedId(int(i+1),juce::dontSendNotification);
-        p.enabled_.setToggleState(true,juce::dontSendNotification);p.reviewed_.setToggleState(true,juce::dontSendNotification);p.port_.setText("47500");p.subnets_.setText("192.168.50.21/32, 192.168.50.27/32");p.apply_.onClick();
+        p.enabled_.setToggleState(true,juce::dontSendNotification);p.reviewed_.setToggleState(true,juce::dontSendNotification);p.port_.setText("47500");p.subnets_.setText("10.77.50.21/32, 10.77.50.27/32");p.apply_.onClick();
     }
     static void action(ClusterSettings& p,int peer,int action){p.timerCallback();p.nodes_.setSelectedId(peer+1,juce::dontSendNotification);p.peerAction(action);}
     static void selectId(ClusterSettings& p,const juce::String& id){p.timerCallback();const auto i=std::find(p.nodeIds_.begin(),p.nodeIds_.end(),id);if(i==p.nodeIds_.end())throw std::runtime_error("Expected GUI node identity");p.nodes_.setSelectedId(int(i-p.nodeIds_.begin())+1,juce::dontSendNotification);}
@@ -178,7 +178,7 @@ bool runClusterGuiTests(const juce::StringArray& args)
             auto pumpUntil=[&](auto done,const char* reason,int seconds=30){const auto deadline=std::chrono::steady_clock::now()+std::chrono::seconds(seconds);while(std::chrono::steady_clock::now()<deadline){juce::MessageManager::getInstance()->runDispatchLoopUntil(10);if(done())return;}write("failed-status.json",service.status());throw std::runtime_error(reason);};
             write("controller-card.json",service.pairingCard());
             juce::LookAndFeel::getDefaultLookAndFeel().setUsingNativeAlertWindows(false);
-            for(const auto& entry:{std::pair{"linux-card.json","192.168.50.21"},std::pair{"mac-card.json","192.168.50.27"}})
+            for(const auto& entry:{std::pair{"linux-card.json","10.77.50.21"},std::pair{"mac-card.json","10.77.50.27"}})
             {
                 juce::File file(juce::String::fromUTF8((root/entry.first).string().c_str()));Json card;if(!decode(file.loadFileAsString(),card))throw std::runtime_error("Missing public worker acceptance card");
                 const auto previous=service.configuration().peers.size();ui::ClusterSettingsTestAccess::pair(panel,card,entry.second);

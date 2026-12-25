@@ -1,4 +1,5 @@
 #include <opendaw/control/ClipEditing.h>
+#include <opendaw/control/DspTelemetry.h>
 #pragma once
 #include <opendaw/control/KeyboardCommands.h>
 #include <opendaw/control/ArrangerCommands.h>
@@ -37,6 +38,7 @@ struct SetLoopEnabled {bool enabled{};};
 struct SetSongMetadata {model::SongMetadata metadata;};
 struct SetMetronome {bool enabled{};};
 struct SetMetronomeOutput {bool local{};}; // Explicit owner hardware monitor; never network or export.
+struct SetAutoStopAtOut {bool enabled{};};
 struct Play {};
 struct Stop {};
 struct Record {};
@@ -159,7 +161,7 @@ using Command = std::variant<Play, Stop, ExportAudio, CancelAudioExport, SetSong
                              EditMasterAutomationPoint, DeleteMasterAutomationPoint, AddMasterEffect,
                              EditMasterEffect, MoveMasterEffect, DeleteMasterEffect,CreateNotes,UpdateNotes,DeleteNotes,TransformNotes,QuantizeNotes,
                              ImportPreparedMidi,AssignDefaultSoundFont,NewProject,AddMarker,UpdateMarker,DeleteMarker,NavigateMarker,SetTimecodeRate,Seek,StartAudioEngine,StopAudioEngine,RescanAudioDevices,ConfigureAudioDevice,ImportWav,AttachAudioClip,MoveAudioClip,DeleteAudioClip,CopyAudioClip,TrimAudioClip,SetAudioClip,RelinkAudioClip,
-                             CreateMidiEvents,UpdateMidiEvents,DeleteMidiEvents,SetTempoMap,SetMeterMap,ImportMidiFile,ExportMidiFile,PatternTransaction,SessionTransaction,LaunchScene,LaunchSlot,StopSlot,ReturnToArranger,StopSession,ReloadSoundFonts,MixerTransaction,BeginAutomationWrite,UpdateAutomationWrite,EndAutomationWrite,CancelAutomationWrite,ResetMeterClipping,PluginTransaction,PluginAction,Record,SetRecordArm,ListSavedInstrumentPresets,SaveInstrumentPreset,LoadInstrumentPreset,RenameInstrumentPreset,DeleteInstrumentPreset,CancelInstrumentPreset,ListSamplerPresets,SaveSamplerPreset,LoadSamplerPreset,RenameSamplerPreset,DeleteSamplerPreset,ControlGesture,KeyboardCommand,PerformancePreset,LoadArrangerStyle,ArrangerEdit,ArrangerPartsEdit,ArrangerAction,CommitArrangerToMidi,StyleLibrary,StylePattern,StylePreview,AutomationPointsEdit,ClipTransaction,ClipClipboard,SetMetronome,SetMetronomeOutput>;
+                             CreateMidiEvents,UpdateMidiEvents,DeleteMidiEvents,SetTempoMap,SetMeterMap,ImportMidiFile,ExportMidiFile,PatternTransaction,SessionTransaction,LaunchScene,LaunchSlot,StopSlot,ReturnToArranger,StopSession,ReloadSoundFonts,MixerTransaction,BeginAutomationWrite,UpdateAutomationWrite,EndAutomationWrite,CancelAutomationWrite,ResetMeterClipping,PluginTransaction,PluginAction,Record,SetRecordArm,ListSavedInstrumentPresets,SaveInstrumentPreset,LoadInstrumentPreset,RenameInstrumentPreset,DeleteInstrumentPreset,CancelInstrumentPreset,ListSamplerPresets,SaveSamplerPreset,LoadSamplerPreset,RenameSamplerPreset,DeleteSamplerPreset,ControlGesture,KeyboardCommand,PerformancePreset,LoadArrangerStyle,ArrangerEdit,ArrangerPartsEdit,ArrangerAction,CommitArrangerToMidi,StyleLibrary,StylePattern,StylePreview,AutomationPointsEdit,ClipTransaction,ClipClipboard,SetMetronome,SetMetronomeOutput,SetAutoStopAtOut>;
 enum class ImportPhase {queued,complete,failed,cancelled};
 struct ImportStatus {std::uint64_t jobId{};ImportPhase phase{ImportPhase::queued};Result result;std::string message;};
 class MediaImporter;
@@ -168,6 +170,7 @@ struct AudioExportStatus
 {
     std::uint64_t id{},completedFrames{},totalFrames{};bool running{},done{};
     engine::AudioExportResult result;engine::AudioExportOptions options;
+    int effectiveDspWorkers{-1};
 };
 
 struct MasterSummary
@@ -251,6 +254,7 @@ public:
     double exportTailSeconds() const noexcept{return exportTailSeconds_;}
     bool rememberExportTail(double seconds);
     AudioExportStatus audioExportStatus() const;
+    int effectiveOfflineDspWorkers() const noexcept;
     bool cancelAudioExport(std::uint64_t id=0);
     void shutdownAudioExport();
     engine::AudioEngine& clusterAudioEngine() noexcept{return engine_;} // Owner-thread bridge; callbacks use only fixed engine queues.
@@ -327,7 +331,8 @@ public:
     std::shared_ptr<const PluginLoadProgressSnapshot> pluginLoadProgress() const{return plugins_?plugins_->loadProgress():nullptr;}
     std::string pluginScanStatus() const{return plugins_?plugins_->scanStatus():"VST3-Host nicht verfügbar";}
     Page<PluginEntry> pluginCatalog(std::size_t offset=0,std::size_t limit=maxPageSize,std::optional<std::uint64_t> generation={}) const;
-    Page<model::PluginSlot> pluginSlots(std::size_t offset=0,std::size_t limit=maxPageSize,std::optional<std::uint64_t> revision={}) const; // State/point arrays omitted, use bounded queries.
+    Page<model::PluginSlot> pluginSlots() const; // Complete owner-thread metadata, without state or automation points.
+    Page<model::PluginSlot> pluginSlots(std::size_t offset,std::size_t limit=maxPageSize,std::optional<std::uint64_t> revision={}) const;
     Page<PluginParameterInfo> pluginParameters(model::ObjectId,std::size_t offset=0,std::size_t limit=maxPageSize,std::optional<std::uint64_t> revision={}) const;
     Page<model::AutomationPoint> pluginPoints(model::ObjectId,const std::string&,std::size_t offset=0,std::size_t limit=maxPageSize,std::optional<std::uint64_t> revision={}) const;
     Page<std::uint8_t> pluginState(model::ObjectId,std::size_t offset=0,std::size_t limit=4096,std::optional<std::uint64_t> revision={}) const;
@@ -366,6 +371,22 @@ public:
     engine::DjEngine* djIfCreated() const noexcept{return engine_.djIfCreated();}
     std::shared_ptr<const engine::BuildStatus> audioBuildStatus() const{return engine_.buildStatus();}
     std::shared_ptr<const engine::DeviceState> deviceState() const{return devices_?devices_->state():nullptr;}
+    int audioDeviceDropouts() const noexcept{return devices_?devices_->deviceDropouts():-1;}
+    engine::DspCapabilities dspCapabilities(){return engine_.dspCapabilities();}
+    engine::DspConfiguration dspConfiguration() const noexcept{return engine_.dspConfiguration();}
+    engine::DspPreferenceState dspPreferenceState() const noexcept
+    {return devices_?devices_->dspPreferenceState():engine::DspPreferenceState::unavailable;}
+    bool allowsLiveDspChange() const noexcept{return engine_.allowsLiveDspChange();}
+    bool saveDspConfiguration(engine::DspConfiguration config,bool live){return devices_ && devices_->saveDspConfiguration(config,live);}
+    unsigned estimateOfflineDspWorkers(engine::DspConfiguration config,double rate){return engine_.estimateOfflineDspWorkers(config,rate);}
+    engine::DspStatus dspStatus() const noexcept{return engine_.dspStatus();}
+    engine::DspMonitorSnapshot dspMonitorSnapshot() const noexcept{return engine_.dspMonitorSnapshot();}
+    engine::DeviceCallbackStats deviceCallbackStats() const noexcept{return engine_.deviceCallbackStats();}
+    void monitorDeviceCallbacks(bool enabled) noexcept;
+    const DspTelemetry& dspTelemetry(bool fromClient = false);
+    std::uint64_t resetDspTelemetry();
+    void pollDspTelemetry();
+    std::size_t drainDeviceCallbacks(std::span<engine::DspCallbackSample> out) noexcept{return engine_.drainDeviceCallbacks(out);}
     bool prepareSamplerAudio(std::function<void(std::stop_token)>);
     engine::StreamingStats samplerStreamingStats() const noexcept{return engine_.samplerStreamingStats();}
     bool pollImports();
@@ -416,6 +437,8 @@ public:
     std::uint64_t transportDiscontinuity() const noexcept{return engine_.transportDiscontinuity();}
     bool metronomeEnabled() const noexcept{return engine_.metronomeEnabled();}
     bool metronomeLocalOutput() const noexcept{return engine_.metronomeLocalOutput();}
+    bool autoStopAtOut() const noexcept{return engine_.autoStopAtOut();}
+    engine::TransportStopReason lastStopReason() const noexcept{return engine_.lastStopReason();}
     void configureMetronomePreference(std::filesystem::path);
     std::function<std::optional<Result>(const Command&)> transportCommand;
     SharedTimeline sharedTimeline() const;
@@ -541,8 +564,9 @@ private:
     std::uint64_t nextWriteToken_{1};
     Result executeImpl(const Command&);
     engine::AudioEngine& engine_;
+    DspTelemetryState dspTelemetry_;
     std::filesystem::path metronomePreference_;
-    bool saveMetronomePreference(bool,bool);
+    bool saveTransportPreference(bool metronome,bool localOutput,bool autoStop);
     int middleCOctave_{4}; // Application preference, outside project history/render graphs.
     DawViewPreferences dawViewPreferences_;
     std::uint64_t viewGeneration_{};

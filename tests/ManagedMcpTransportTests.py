@@ -136,7 +136,7 @@ def cases(args, workspace, env):
             assert client.request(headers={'Origin':'https://browser.invalid'})[0] == 403
             client.initialize()
             listing = collect(client)
-            assert indexed(listing[:len(baseline)]) == indexed(baseline) and len(listing) == 419
+            assert indexed(listing[:len(baseline)]) == indexed(baseline) and len(listing) >= 419
             assert tool(client, 'get_project_info')['ok']
             app = tool(client, 'get_application_info')
             assert app['ok'] and not app['data']['access']['edit']
@@ -205,7 +205,7 @@ def cases(args, workspace, env):
             assert NetworkClient(url(lan), None, unwanted, audit).request()[0] == 401
             client = NetworkClient(url(lan), None, token, audit)
             client.initialize()
-            assert len(collect(client)) == 419 and tool(client, 'get_project_info')['ok']
+            assert len(collect(client)) >= 419 and tool(client, 'get_project_info')['ok']
             info = tool(client, 'get_application_info')
             denied = tool(client, 'create_midi_track', dict(name='LAN must remain read-only',
                           request_id='lan-readonly', expected_revision=info['revision'], bridge_epoch=epoch))

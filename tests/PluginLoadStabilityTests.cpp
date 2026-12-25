@@ -25,14 +25,15 @@ struct Heartbeat:juce::Timer
     Heartbeat(){startTimer(5);}~Heartbeat() override{stopTimer();}
     int ticks{};void timerCallback() override{++ticks;}
 };
-void fault(const char* phase)
+void testEnvironment(const char* key,const char* value)
 {
 #if JUCE_WINDOWS
-    SetEnvironmentVariableA("OPENDAW_QA_LIFECYCLE_FAULT",phase && *phase?phase:nullptr);
+    SetEnvironmentVariableA(key,value && *value?value:nullptr);
 #else
-    if(phase && *phase)setenv("OPENDAW_QA_LIFECYCLE_FAULT",phase,1);else unsetenv("OPENDAW_QA_LIFECYCLE_FAULT");
+    if(value && *value)setenv(key,value,1);else unsetenv(key);
 #endif
 }
+void fault(const char* phase){testEnvironment("OPENDAW_QA_LIFECYCLE_FAULT",phase);}
 template<class F> bool until(F done,int ms=30000)
 {
     const auto end=std::chrono::steady_clock::now()+std::chrono::milliseconds(ms);
@@ -121,6 +122,57 @@ bool runPluginLoadStabilityTests(opendaw::plugins::Vst3Host& host,const juce::St
         }
         else format.findAllTypesForFile(found,args[2].unquoted());
         check(!found.isEmpty(),"No VST3 classes found");
+        if(mode=="isolated_prepare")
+        {
+            opendaw::plugins::Vst3Host trial(directory/"isolated",scanner);
+            trial.isolatedModules({juce::File(found[0]->fileOrIdentifier).getFileName().toStdString()});
+            trial.instanceTimeout(std::chrono::seconds(4));
+            opendaw::model::PluginSlot slot;slot.id=1;slot.description=opendaw::plugins::description(*found[0]);
+            slot.inputs=0;slot.outputs=2;slot.instrument=true;
+            fault("prepare");
+            const auto failed=create(trial,slot);fault("");
+            check(!failed.node && failed.heartbeat>=10,"Isolated startup fault blocked the UI or returned a node");
+            const auto progress=trial.loadProgress();
+            check(!progress->empty() && !progress->front().reportId.empty(),"Isolated startup report missing");
+            const auto report=juce::JSON::parse(juce::String::fromUTF8(opendaw::diagnostics::readReport(progress->front().reportId).c_str()));
+            check(report["timeout_kind"].toString()=="startup" && report["execution_mode"].toString()=="local_isolated" &&
+                report["cleanup_status"].toString()=="confirmed" && report["helper_phase"].toString().isNotEmpty(),
+                "Isolated startup phase or cleanup was not recorded");
+#if JUCE_WINDOWS
+            const auto pid=static_cast<DWORD>(static_cast<juce::int64>(report["helper_process_id"]));
+            check(pid!=0,"Missing isolated helper PID");
+            if(auto process=OpenProcess(SYNCHRONIZE,FALSE,pid))
+            {
+                const auto dead=WaitForSingleObject(process,0)==WAIT_OBJECT_0;
+                CloseHandle(process);
+                check(dead,"Isolated helper survived its timeout");
+            }
+#endif
+            testEnvironment("OPENDAW_QA_PARAMETER_COUNT","4200");
+            const auto retry=create(trial,slot);
+            testEnvironment("OPENDAW_QA_PARAMETER_COUNT","");
+            check(retry.node!=nullptr,"Isolated retry failed: "+retry.error);
+            check(trial.parameterCount(slot.id)>=4200 && trial.parameters(slot.id,4199,1).size()==1,
+                "Isolated worker rejected or hid parameters above 4096");
+            opendaw::engine::PluginContext context;context.sampleRate=48000;context.playing=true;
+            const std::array<std::uint8_t,2> note{60,100};
+            retry.node->midi(0x90,note);
+            float peak=0.f;
+            const auto start=std::chrono::steady_clock::now();
+            for(int frame=0;frame<4800;++frame)
+            {
+                float left=0.f,right=0.f;context.frame=frame;
+                retry.node->process(left,right,context);
+                check(std::isfinite(left) && std::isfinite(right),"Non-finite audio after retry");
+                peak=std::max(peak,std::abs(left));
+                if(frame%256==255)std::this_thread::sleep_until(start+std::chrono::microseconds((frame+1)*1000000LL/48000));
+            }
+            check(peak>0.0001f,"Isolated retry did not produce audio");
+            std::vector<std::uint8_t> state;
+            check(trial.capture(slot.id,state).ok() && !state.empty(),"Isolated state capture after retry failed");
+            std::cout<<"PASS isolated startup cleanup, retry, PCM peak="<<peak<<" state_bytes="<<state.size()<<std::endl;
+            return true;
+        }
         const bool malformed=mode=="invalid";
         const bool lifecycleFault=mode=="prepare" || mode=="state" || mode=="initialize" || mode=="release";
         const bool failing=lifecycleFault || moduleFault || malformed;
@@ -145,17 +197,21 @@ bool runPluginLoadStabilityTests(opendaw::plugins::Vst3Host& host,const juce::St
             auto result=create(trial,slot,cancelling);fault("");
             if(failing)
             {
-                const auto expected=mode=="state"?"state_restore":mode=="initialize"?"COMPONENT_CREATE_BEGIN":moduleFault || malformed?"DLL_LOAD_BEGIN":mode=="release"?"release":"prepare";
-                check(!result.node && result.error.find(expected)!=std::string::npos && (malformed || result.heartbeat>=10),"Unsafe lifecycle request not rejected while UI dispatches: "+result.error);
+                const auto expected=mode=="state"?"state_restore":mode=="initialize"?"COMPONENT_CREATE_BEGIN":moduleFault?"DLL_LOAD_BEGIN":malformed?"PLUGIN_CREATE_FAILED":mode=="release"?"release":"prepare";
+                // VST3 prepareToPlay can enter the QA processor from SetActive.
+                const bool expectedPhase=result.error.find(expected)!=std::string::npos ||
+                    (mode=="prepare" && result.error.find("SET_ACTIVE_BEGIN")!=std::string::npos);
+                check(!result.node && expectedPhase && (malformed || result.heartbeat>=10),"Unsafe lifecycle request not rejected while UI dispatches: "+result.error);
                 std::cout<<"PASS rejected "<<mode<<" heartbeat="<<result.heartbeat<<" elapsed_ms="<<result.elapsed.count()<<" "<<result.error<<std::endl;
                 check(trial.activeLoadProcessId()==0,"Failed helper still active");
-                const auto blocked=create(trial,slot);
-                check(!blocked.node && blocked.error.find("Rescan")!=std::string::npos && blocked.elapsed<std::chrono::milliseconds(500),"Failed configuration was retried automatically");
                 if(lifecycleFault)
                 {
-                    check(trial.action({opendaw::control::PluginActionKind::rescan,0,{slot.description.path}},0).ok(),"Explicit retry scan rejected");
-                    check(until([&]{return trial.scanStatus().find("Scan beendet")!=std::string::npos;}),"Explicit retry scan did not finish");
-                    result=create(trial,slot);check(result.node!=nullptr,"Healthy retry after rescan failed: "+result.error);
+                    const auto failedProgress=trial.loadProgress();
+                    const auto firstReport=failedProgress->front().reportId;
+                    check(!firstReport.empty(),"Missing preflight failure report");
+                    result=create(trial,slot);
+                    check(result.node!=nullptr,"Healthy retry with the same configuration failed: "+result.error);
+                    check(trial.activeLoadProcessId()==0,"Retry left a helper running");
                 }
             }
             else if(cancelling)
@@ -201,5 +257,5 @@ bool runPluginLoadStabilityTests(opendaw::plugins::Vst3Host& host,const juce::St
         }
         return allPassed;
     }
-    catch(const std::exception& e){fault("");std::cerr<<"FAIL plugin load: "<<e.what()<<std::endl;return false;}
+    catch(const std::exception& e){fault("");testEnvironment("OPENDAW_QA_PARAMETER_COUNT","");std::cerr<<"FAIL plugin load: "<<e.what()<<std::endl;return false;}
 }

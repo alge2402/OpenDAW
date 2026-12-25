@@ -104,8 +104,8 @@ struct Sink:engine::MidiSink
 void seek(const std::filesystem::path& dir)
 {
     Fixture f;Sink sink;f.audio->setMidiSink(&sink);check(f.audio->prepare(48000),"prepare");const auto t=f.send(AddTrack{TrackKind::midi,"Seek"});const auto c=f.send(AddMidiClip{t,{1,1,0},20000});f.send(CreateNotes{c,{{60,0,19000,100,1}}});
-    const auto wave=dir/"seek.wav";fixtures::wave(wave,48000,1,std::vector<float>(48000,.1f));const auto audio=f.send(AddTrack{TrackKind::audio,"Audio"});f.send(AttachAudioClip{audio,{0,"Wave",{1,1,0},0,48000,1,48000,fixtures::utf8(wave)}});f.send(AddMarker{24000,"After notes"});check(f.audio->waitForGraph(f.api.snapshot().revision),"graph");std::array<float,256> l{},r{};f.audio->render(l.data(),r.data(),0);f.send(Play{});f.audio->render(l.data(),r.data(),256);check(sink.on,"Initial MIDI note");
-    f.send(NavigateMarker{true});f.audio->render(l.data(),r.data(),256);check(sink.off && f.audio->telemetry().positionTicks>=24000 && f.audio->telemetry().playing,"Marker Seek releases notes and preserves Play");check(engine::samplerIoThreadViolations()==0,"No sample file IO in callback");f.send(Stop{});
+    const auto wave=dir/"seek.wav";fixtures::wave(wave,48000,1,std::vector<float>(48000,.1f));const auto audio=f.send(AddTrack{TrackKind::audio,"Audio"});f.send(AttachAudioClip{audio,{0,"Wave",{1,1,0},0,48000,1,48000,fixtures::utf8(wave)}});f.send(AddMarker{24000,"After notes"});f.send(SetLoopRegion{0,30000});check(f.audio->waitForGraph(f.api.snapshot().revision),"graph");std::array<float,256> l{},r{};f.audio->render(l.data(),r.data(),0);f.send(Play{});f.audio->render(l.data(),r.data(),256);check(sink.on,"Initial MIDI note");
+    sink.off=false;f.send(NavigateMarker{true});f.audio->render(l.data(),r.data(),256);check(sink.off && f.audio->telemetry().positionTicks>=24000 && f.audio->telemetry().playing,"Marker Seek releases notes and preserves Play");check(engine::samplerIoThreadViolations()==0,"No sample file IO in callback");f.send(Stop{});
 }
 }
 int main(int argc,char** argv)

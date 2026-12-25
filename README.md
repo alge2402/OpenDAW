@@ -1,22 +1,30 @@
-# OpenDAW 1.0.0
+# OpenDAW 1.0.1 Final
 
-[English](#english) · [Deutsch](#deutsch)
+<img src="assets/icons/OpenDAW.ico" width="56" alt="OpenDAW">
+
+[English](#english) · [Deutsch](#deutsch) · [Official website / Offizielle Webseite](https://alge2402.github.io/OpenDAW/) · [GitHub Release](https://github.com/alge2402/OpenDAW/releases/tag/v1.0.1)
+
+![The OpenDAW 1.0.1 arranger with MIDI clips](docs/manual/assets/arranger.png)
 
 ## English
 
-OpenDAW is a desktop digital audio workstation for Windows and Ubuntu. It supports audio and MIDI editing, VST3 hosting, audio export, and local or remote MCP connections.
+OpenDAW is an open-source digital audio workstation for Windows 11 x64 and Ubuntu 24.04 LTS x86_64. Arrange audio and MIDI, mix with automation, use the sampler, SoundFonts and VST3 plugins, and export audio. Local multicore DSP, cluster processing and MCP support extend the editing and rendering workflow.
 
-- [Installers and release notes](https://github.com/alge2402/OpenDAW/releases/tag/v1.0.0)
-- [English manual](docs/manual/en/README.md)
-- [German manual](docs/manual/de/README.md)
+- [Windows and Ubuntu downloads](https://alge2402.github.io/OpenDAW/downloads.html) · [Install and update](https://alge2402.github.io/OpenDAW/documentation.html#install) · [System requirements](https://alge2402.github.io/OpenDAW/system-requirements.html)
+- [English manual](docs/manual/en/README.md) · [HTML and PDF](https://alge2402.github.io/OpenDAW/manual.html) · [MCP tool reference](docs/manual/en/mcp-reference.md) · [Cluster setup](docs/manual/en/11-cluster.md)
+- [What’s new](docs/release/1.0.1/OpenDAW-1.0.0-to-1.0.1-Change-Report.md) · [Changelog](CHANGELOG.md) · [Known limitations](docs/manual/en/20-validation.md) · [Build provenance](docs/release/1.0.1/BUILD-PROVENANCE.md)
+
+Use Windows NSIS setup for a fresh installation and the separate NSIS update for an existing installation. The two Ubuntu DEBs are byte-identical. Both platforms also have portable downloads. The original OpenDAW 1.0.0 packages remain in the [release archive](https://github.com/alge2402/OpenDAW/releases/tag/v1.0.0).
 
 ### License
 
-The OpenDAW source code is licensed under [GNU AGPL-3.0-only](LICENSE). The bundled JUCE modules are distributed under AGPLv3. The individual license files and [third-party notices](docs/THIRD_PARTY.md) apply to their respective components.
+The OpenDAW source code is under [GNU AGPL-3.0-only](LICENSE). The bundled JUCE modules use AGPLv3. See the [third-party notices](THIRD_PARTY_NOTICES.md) and the license files supplied with the packages.
 
 ### Build
 
-Use the `v1.0.0` tag. The source archive includes the application, the MCP server, the VST3 scanner, Cluster Compute, Cluster Worker, the LAME encoder, the pinned JUCE source, and the other bundled dependencies. Run the following commands from the project root. A fresh copy of the source is sufficient for the build.
+The source download and checkout include the JUCE snapshot. If you extract the separate JUCE archive, pass its path to `OPENDAW_JUCE_SOURCE_DIR`. The repository checkout already includes the JUCE snapshot at `out/vendor/juce`. The release also provides the corresponding LAME source.
+
+Use this 1.0.1 checkout. The repository checkout includes the application, the MCP server, the VST3 scanner, Cluster Compute, Cluster Worker, the LAME encoder, the pinned JUCE source, and the other bundled dependencies. Run the following commands from the project root. A fresh copy of the source is sufficient for the build.
 
 #### Windows x64
 
@@ -34,48 +42,52 @@ Replace the example paths in the two variables with the local NSIS path and the 
 ```powershell
 $makensis = 'C:/Program Files (x86)/NSIS/makensis.exe'
 $vcRedist = 'C:/path/to/x64/Microsoft.VC145.CRT'
-python scripts/package-final.py --source . --app out/build/x64-release/src/app/OpenDAW_artefacts/Release --bridge out/build/x64-release/src/bridge --manual out/manual-html --notes RELEASE_NOTES.md --manifest SOURCE_MANIFEST-public.json --makensis $makensis --vc-redist $vcRedist --output out/dist
+python scripts/release-source.py --manifest out/source-manifest.json
+python scripts/package-final.py --source . --app out/build/x64-release/src/app/OpenDAW_artefacts/Release --bridge out/build/x64-release/src/bridge --manual out/manual-html --notes RELEASE_NOTES_1.0.1.md --manifest out/source-manifest.json --update-from 1.0.0 --makensis $makensis --vc-redist $vcRedist --output out/dist
 ```
 
-The script creates `out/dist/OpenDAW-1.0.0-Windows-x64-Setup.exe`. The NSIS source is in [scripts/OpenDAW.nsi](scripts/OpenDAW.nsi).
+The script creates `out/dist/OpenDAW-1.0.1-Windows-x64-Setup.exe`. The NSIS source is in [scripts/OpenDAW.nsi](scripts/OpenDAW.nsi).
 
 #### Ubuntu 24.04 x64
 
 You need GCC with C++20 support, CMake 3.24 or newer, Ninja, Python 3.11 or newer, `dpkg-deb`, and the native development libraries.
 
 ```sh
-sudo apt install build-essential cmake ninja-build pkg-config python3-venv dpkg-dev   libasound2-dev libx11-dev libxcomposite-dev libxext-dev libxrandr-dev   libxinerama-dev libxcursor-dev libxrender-dev libfreetype-dev   libfontconfig1-dev libgl1-mesa-dev
+sudo apt install build-essential cmake ninja-build pkg-config python3-venv dpkg-dev   libasound2-dev libx11-dev libxcomposite-dev libxext-dev libxrandr-dev   libxinerama-dev libxcursor-dev libxrender-dev libfreetype-dev   libfontconfig1-dev libgl1-mesa-dev libsqlite3-dev
 cmake --preset linux-x64-release -DBUILD_TESTING=OFF "-DOPENDAW_JUCE_SOURCE_DIR=$PWD/out/vendor/juce"
 cmake --build --preset linux-x64-release --parallel --target OpenDAW OpenDAWClusterWorker
 python3 -m venv .venv
 .venv/bin/python -m pip install -r scripts/requirements-rc6-help.txt
 .venv/bin/python scripts/render-rc6-help.py out/manual-html
-.venv/bin/python scripts/package-final.py --source . --app out/build/linux-x64-release/src/app/OpenDAW_artefacts/Release --bridge out/build/linux-x64-release/src/bridge --manual out/manual-html --notes RELEASE_NOTES.md --manifest SOURCE_MANIFEST-public.json --output out/dist
+.venv/bin/python scripts/release-source.py --manifest out/source-manifest.json
+.venv/bin/python scripts/package-final.py --source . --app out/build/linux-x64-release/src/app/OpenDAW_artefacts/Release --bridge out/build/linux-x64-release/src/bridge --manual out/manual-html --notes RELEASE_NOTES_1.0.1.md --manifest out/source-manifest.json --update-from 1.0.0 --output out/dist
 ```
 
-The script creates `out/dist/OpenDAW-1.0.0-Linux-x64.deb` with a desktop entry, launcher, and package metadata. Install it with `sudo apt install ./out/dist/OpenDAW-1.0.0-Linux-x64.deb`.
+The script creates `out/dist/OpenDAW-1.0.1-Linux-x86_64.deb` with a desktop entry, launcher, and package metadata. Install it with `sudo apt install ./out/dist/OpenDAW-1.0.1-Linux-x86_64.deb`.
 
-#### Source and published installers
+#### Source and packages
 
-Both published installers contain a copy of [SOURCE_MANIFEST-final.json](SOURCE_MANIFEST-final.json). Its SHA-256 digest is `726378d21a61ed69eab5985ddc87a9b77a7b82b4dd93339cf37a37cee4fdb45e`. The tag identifies the application source, build inputs, and installer recipes used for the release. The public source archive adapts machine-specific examples in test code and documentation. [SOURCE_MANIFEST-public.json](SOURCE_MANIFEST-public.json) records the files at tag `v1.0.0`, excluding the manifest itself.
-
-The published installers are the original release files. The packaging scripts accept local toolchain and system library paths. Toolchain and runtime versions, as well as packaging metadata, can affect the SHA-256 digests of packages built locally.
+Pass `--archive out/dist/OpenDAW-1.0.1-Source.tar.gz` to `release-source.py` to archive the current commit. Each package includes `SOURCE_MANIFEST.json` with the checkout checksums and `BUILD_INFO.json` with the source commit and binary checksums. Toolchains and runtime libraries can affect package checksums. The packaging command also builds a portable archive and a separate updater from 1.0.0.
 
 ## Deutsch
 
-OpenDAW ist eine Desktop-DAW für Windows und Ubuntu mit Audio- und MIDI-Bearbeitung, VST3-Hosting, Audioexport und einer lokalen oder entfernten MCP-Schnittstelle.
+OpenDAW ist eine quelloffene Audio-Workstation für Windows 11 x64 und Ubuntu 24.04 LTS x86_64. Audio und MIDI arrangieren, mit Automation mischen, Sampler, SoundFonts und VST3-Plug-ins einsetzen und Audio exportieren. Multicore-DSP, Cluster-Verarbeitung und MCP ergänzen Bearbeitung und Rendering.
 
-- [Installer und Release Notes](https://github.com/alge2402/OpenDAW/releases/tag/v1.0.0)
-- [Deutsches Handbuch](docs/manual/de/README.md)
-- [English manual](docs/manual/en/README.md)
+- [Downloads für Windows und Ubuntu](https://alge2402.github.io/OpenDAW/de/downloads.html) · [Installation und Update](https://alge2402.github.io/OpenDAW/de/documentation.html#install) · [Systemvoraussetzungen](https://alge2402.github.io/OpenDAW/de/system-requirements.html)
+- [Deutsches Handbuch](docs/manual/de/README.md) · [HTML und PDF](https://alge2402.github.io/OpenDAW/de/manual.html) · [MCP-Werkzeugreferenz](docs/manual/de/mcp-reference.md) · [Cluster einrichten](docs/manual/de/11-cluster.md)
+- [Neu in 1.0.1](docs/release/1.0.1/OpenDAW-1.0.0-zu-1.0.1-Aenderungsbericht.md) · [Versionshistorie](CHANGELOG.md) · [Bekannte Einschränkungen](docs/manual/de/20-validation.md) · [Build-Provenienz](docs/release/1.0.1/BUILD-PROVENANCE.md)
+
+Windows verwendet NSIS-Setup für die Erstinstallation und ein separates NSIS-Update für vorhandene Installationen. Die beiden Ubuntu-DEBs sind bytegleich. Für beide Plattformen gibt es Portable-Ausgaben. Die originalen Pakete zu 1.0.0 stehen im [Release-Archiv](https://github.com/alge2402/OpenDAW/releases/tag/v1.0.0).
 
 ### Lizenz
 
-Der eigene OpenDAW-Quellcode steht unter [GNU AGPL-3.0-only](LICENSE). Für die eingebundenen JUCE-Module gilt AGPLv3. Die [Drittanbieterhinweise](docs/THIRD_PARTY.md) und die Lizenzdateien der einzelnen Komponenten gelten für die jeweiligen Drittanbieterdateien.
+Der OpenDAW-Quellcode steht unter [GNU AGPL-3.0-only](LICENSE). Für die eingebundenen JUCE-Module gilt AGPLv3. Es gelten die [Drittanbieterhinweise](THIRD_PARTY_NOTICES.md) und die Lizenzdateien der einzelnen Komponenten.
 
 ### Build
 
-Verwende den Tag `v1.0.0`. Das Archiv enthält die Anwendung, den MCP-Server, den VST3-Scanner, Cluster Compute und Cluster Worker, den LAME-Encoder, die gepinnte JUCE-Quelle und weitere mitgelieferte Abhängigkeiten. Die folgenden Befehle führst du im Projektstamm aus. Für den eigentlichen Build sind weder Benutzerprofile noch ein früheres OpenDAW-Paket erforderlich.
+Für den separaten Quellcodedownload entpacke das begleitende JUCE-Archiv und verwende seinen Pfad für `OPENDAW_JUCE_SOURCE_DIR`. Im Repository liegt die JUCE-Version unter `out/vendor/juce`. Der zugehörige LAME-Quellcode liegt ebenfalls separat beim Release.
+
+Verwende diesen Quellstand für 1.0.1. Der Repository-Checkout enthält die Anwendung, den MCP-Server, den VST3-Scanner, Cluster Compute und Cluster Worker, den LAME-Encoder, die gepinnte JUCE-Quelle und weitere mitgelieferte Abhängigkeiten. Die folgenden Befehle führst du im Projektstamm aus. Für den eigentlichen Build sind weder Benutzerprofile noch ein früheres OpenDAW-Paket erforderlich.
 
 #### Windows x64
 
@@ -93,29 +105,29 @@ Ersetze in den beiden Variablen die Beispielpfade durch den lokalen NSIS-Pfad un
 ```powershell
 $makensis = 'C:/Program Files (x86)/NSIS/makensis.exe'
 $vcRedist = 'C:/path/to/x64/Microsoft.VC145.CRT'
-python scripts/package-final.py --source . --app out/build/x64-release/src/app/OpenDAW_artefacts/Release --bridge out/build/x64-release/src/bridge --manual out/manual-html --notes RELEASE_NOTES.md --manifest SOURCE_MANIFEST-public.json --makensis $makensis --vc-redist $vcRedist --output out/dist
+python scripts/release-source.py --manifest out/source-manifest.json
+python scripts/package-final.py --source . --app out/build/x64-release/src/app/OpenDAW_artefacts/Release --bridge out/build/x64-release/src/bridge --manual out/manual-html --notes RELEASE_NOTES_1.0.1.md --manifest out/source-manifest.json --update-from 1.0.0 --makensis $makensis --vc-redist $vcRedist --output out/dist
 ```
 
-Das Skript erzeugt `out/dist/OpenDAW-1.0.0-Windows-x64-Setup.exe`. Der NSIS-Quelltext steht in [scripts/OpenDAW.nsi](scripts/OpenDAW.nsi).
+Das Skript erzeugt `out/dist/OpenDAW-1.0.1-Windows-x64-Setup.exe`. Der NSIS-Quelltext steht in [scripts/OpenDAW.nsi](scripts/OpenDAW.nsi).
 
 #### Ubuntu 24.04 x64
 
 Benötigt werden GCC mit C++20, CMake ab 3.24, Ninja, Python ab 3.11, `dpkg-deb` und die nativen Entwicklungsbibliotheken.
 
 ```sh
-sudo apt install build-essential cmake ninja-build pkg-config python3-venv dpkg-dev   libasound2-dev libx11-dev libxcomposite-dev libxext-dev libxrandr-dev   libxinerama-dev libxcursor-dev libxrender-dev libfreetype-dev   libfontconfig1-dev libgl1-mesa-dev
+sudo apt install build-essential cmake ninja-build pkg-config python3-venv dpkg-dev   libasound2-dev libx11-dev libxcomposite-dev libxext-dev libxrandr-dev   libxinerama-dev libxcursor-dev libxrender-dev libfreetype-dev   libfontconfig1-dev libgl1-mesa-dev libsqlite3-dev
 cmake --preset linux-x64-release -DBUILD_TESTING=OFF "-DOPENDAW_JUCE_SOURCE_DIR=$PWD/out/vendor/juce"
 cmake --build --preset linux-x64-release --parallel --target OpenDAW OpenDAWClusterWorker
 python3 -m venv .venv
 .venv/bin/python -m pip install -r scripts/requirements-rc6-help.txt
 .venv/bin/python scripts/render-rc6-help.py out/manual-html
-.venv/bin/python scripts/package-final.py --source . --app out/build/linux-x64-release/src/app/OpenDAW_artefacts/Release --bridge out/build/linux-x64-release/src/bridge --manual out/manual-html --notes RELEASE_NOTES.md --manifest SOURCE_MANIFEST-public.json --output out/dist
+.venv/bin/python scripts/release-source.py --manifest out/source-manifest.json
+.venv/bin/python scripts/package-final.py --source . --app out/build/linux-x64-release/src/app/OpenDAW_artefacts/Release --bridge out/build/linux-x64-release/src/bridge --manual out/manual-html --notes RELEASE_NOTES_1.0.1.md --manifest out/source-manifest.json --update-from 1.0.0 --output out/dist
 ```
 
-Das Skript erzeugt `out/dist/OpenDAW-1.0.0-Linux-x64.deb` mit Desktop-Eintrag, Startskript und den Paketmetadaten. Installiere es mit `sudo apt install ./out/dist/OpenDAW-1.0.0-Linux-x64.deb`.
+Das Skript erzeugt `out/dist/OpenDAW-1.0.1-Linux-x86_64.deb` mit Desktop-Eintrag, Startskript und den Paketmetadaten. Installiere es mit `sudo apt install ./out/dist/OpenDAW-1.0.1-Linux-x86_64.deb`.
 
 #### Zuordnung zu den veröffentlichten Installern
 
-Beide freigegebenen Installer enthalten eine Kopie von [SOURCE_MANIFEST-final.json](SOURCE_MANIFEST-final.json). SHA-256 dieses Manifests ist `726378d21a61ed69eab5985ddc87a9b77a7b82b4dd93339cf37a37cee4fdb45e`. Der Tag enthält die zugehörigen Produktionsquellen, Build-Eingaben und Installer-Rezepte. Für die Veröffentlichung wurden interne QA-Berichte und Automatisierungen weggelassen und maschinenspezifische Beispiele in Testquellcode und Dokumentation angepasst. Die ursprünglichen Installer wurden unverändert übernommen. [SOURCE_MANIFEST-public.json](SOURCE_MANIFEST-public.json) erfasst die Dateien des Tags `v1.0.0` ohne das Manifest selbst.
-
-Die Installer-Buildskripte sind für lokale Toolchains und Systembibliotheken parametrisiert. Toolchain- und Laufzeitversionen sowie Verpackungsmetadaten können die Prüfsummen selbst gebauter Pakete beeinflussen.
+Übergib `--archive out/dist/OpenDAW-1.0.1-Source.tar.gz` an `release-source.py`, um den aktuellen Commit zu archivieren. Jedes Paket enthält in `SOURCE_MANIFEST.json` Prüfsummen des verwendeten Checkouts und in `BUILD_INFO.json` den Quellcommit und Prüfsummen der Binärdateien. Toolchains und Laufzeitbibliotheken können die Paketpr?fsummen beeinflussen. Die Paketierung erzeugt zusätzlich ein portables Archiv und ein separates Update von 1.0.0.

@@ -30,7 +30,14 @@ std::vector<Processing::Output> request(Processing& dsp,std::uint64_t frame,doub
 {
     check(dsp.live("qa",{2,1,frame,double(frame)/25,rate,true}),"Bounded request admitted");
     const auto until=std::chrono::steady_clock::now()+std::chrono::seconds(5);
-    do{auto out=dsp.drain();if(!out.empty())return out;std::this_thread::sleep_for(std::chrono::milliseconds(2));}while(std::chrono::steady_clock::now()<until);
+    do
+    {
+        auto out=dsp.drain();
+        // The worker can report graph progress before the sink submits PCM.
+        std::erase_if(out,[](const auto& event){return event.livePhase.isNotEmpty();});
+        if(!out.empty())return out;
+        std::this_thread::sleep_for(std::chrono::milliseconds(2));
+    }while(std::chrono::steady_clock::now()<until);
     throw std::runtime_error("DSP response timeout");
 }
 }

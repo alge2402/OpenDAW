@@ -21,7 +21,6 @@ Dieses Beispiel verwendet einen Windows-Master namens **windows-master** und ein
 
 ## 2. Gegenseitig authentifizieren und verbinden
 
-![RC6-Pairing-Dialog vor dem Verbindungsaufbau mit temporärer Identität und QA-LAN](../assets/cluster-pairing-de.png)
 
 1. Öffne auf beiden Seiten **Pairing**. Speichere unter **Eigener Host** mit **Pairing-Datei speichern …** jeweils die öffentliche JSON-Karte. Verwende **SHA-256 kopieren**, um den Fingerabdruck des eigenen Zertifikats über einen unabhängigen vertrauenswürdigen Weg an die Gegenseite zu geben. Lies ihn zum Beispiel direkt am anderen Rechner ab. Die Karte enthält das öffentliche Zertifikat.
 2. Öffne auf jedem Host mit **Pairing-Datei öffnen …** die Karte des jeweils anderen Rechners. Prüfe seine tatsächliche Host-LAN-IP und trage den unabhängig erhaltenen SHA-256-Wert ein. Klicke **Zertifikat prüfen**, bestätige den unabhängigen Vergleich und dann **Host vertrauen …** im lokalen Dialog. Wiederhole die Bestätigung auf dem anderen Rechner. Private Schlüssel bleiben auf dem jeweiligen Host.
@@ -86,3 +85,11 @@ Eine Spur mit absichtlich gewähltem **Sinus** spielt einen Sinuston. Prüfe bei
 Der Dialog **Hosts und Jobs** zeigt Verbindungs- und Jobstatus. Unter **Hilfe → Systemdiagnose...** kannst du lokale Gerätedaten und den OpenDAW-Status nachsehen. [Fehlerbehebung](14-fehlerbehebung.md)
 
 [Zurück](10-audioexport.md) · [Inhaltsverzeichnis](README.md) · [Weiter](12-mcp-und-opencode.md) · [English](../en/11-cluster.md)
+
+## Abgenommener WAV-Arbeitsablauf
+
+1. Stelle die Verbindung und die Spurkopplung wieder her. Öffne den gespeicherten Verbund und prüfe Instrumente, Busse und Clips auf den beteiligten Hosts.
+2. Schalte jede benötigte Cluster-Spur auf **Rendern**, starte den Auftrag und warte auf einen erfolgreichen Abschluss. Prüfe den Render nach Änderungen an Clips, Routing, Instrumenten oder Automation auf Aktualität.
+3. Exportiere am Master den **Mastermix** als **WAV** und prüfe die Datei. Der persönliche Abnahmelauf verwendete genau diese Reihenfolge. Live-PCM dient der Wiedergabe und ersetzt diesen Vorbereitungsschritt nicht.
+
+Beim Neustart darf ein bereits zugelassener Host über die gespeicherte Identität und Verbindung wieder erreichbar werden. Die vollständige Wiederherstellung setzt dieselben freigegebenen Partner und zugängliche Projektmedien voraus. Prüfe nach dem Öffnen den Status der Verbindung sowie Spuren, Instrumente, Clips und MIDI-Noten. Wenn nötig, verwende **Wiederverbinden** und warte auf die Synchronisierung.

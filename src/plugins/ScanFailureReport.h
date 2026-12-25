@@ -1,5 +1,6 @@
 #pragma once
 #include "ScanProcess.h"
+#include <juce_core/juce_core.h>
 #include <opendaw/model/Diagnostics.h>
 namespace opendaw::plugins
 {
@@ -13,6 +14,7 @@ struct ScanFailureReport
     {
         report.pluginName=diagnostics::assetName(module);report.vendor="unavailable";report.pluginVersion="unavailable";report.classId="unavailable";
         report.hostVersion=OPENDAW_VERSION;report.os=juce::SystemStats::getOperatingSystemName().toStdString();report.operation=std::move(operation);
+        report.executionMode="scan_helper";
     }
     void phaseFile(const std::filesystem::path& file,const juce::String& nonce)
     {
@@ -23,12 +25,12 @@ struct ScanFailureReport
     }
     void phaseData(const juce::XmlElement* xml,const juce::String& nonce)
     {
-        if(!xml || xml->getStringAttribute("nonce")!=nonce)return;
+        if(!xml || !xml->hasTagName("OPENDAW_PREFLIGHT_PHASE") || xml->getStringAttribute("nonce")!=nonce)return;
         report.phase=xml->getStringAttribute("phase","unavailable").substring(0,64).toStdString();
         report.lastSuccessfulPhase=xml->getStringAttribute("last_successful_phase","unavailable").substring(0,64).toStdString();
-#if JUCE_MAC
+#if JUCE_WINDOWS || JUCE_MAC
         const auto thread=xml->getStringAttribute("native_thread_id").getLargeIntValue();
-        if(thread>0 && static_cast<std::uint64_t>(thread)<=UINT32_MAX)
+        if(report.threadIds.empty() && thread>0 && static_cast<std::uint64_t>(thread)<=UINT32_MAX)
             report.threadIds={static_cast<std::uint32_t>(thread)};
 #endif
         for(const auto& field:{"plugin_name","vendor","plugin_version","class_id"})
@@ -42,11 +44,28 @@ struct ScanFailureReport
     }
     void sample(const ScanProcess& process)
     {report.processId=process.id();report.cpu100ns=process.cpuTime();report.peakMemoryBytes=process.peakMemory();if(std::chrono::steady_clock::now()>=nextThreadSample){const auto ids=process.threadIds();if(!ids.empty())report.threadIds=ids;nextThreadSample=std::chrono::steady_clock::now()+std::chrono::seconds(1);}}
+    void timeout(std::string kind,std::chrono::milliseconds limit)
+    {
+        report.timeoutKind=std::move(kind);
+        report.timeLimitMs=static_cast<std::uint64_t>(limit.count());
+    }
+    void cleanup(bool confirmed)
+    {
+        report.cleanupStatus=report.processId==0?"not_started":confirmed?"confirmed":"unconfirmed";
+    }
+    std::string phaseSummary() const
+    {
+        std::string text=" ["+report.phase+" / zuletzt "+report.lastSuccessfulPhase+
+            " / "+std::to_string(report.durationMs)+" ms";
+        if(report.timeLimitMs)text+=" / Limit "+std::to_string(report.timeLimitMs)+" ms";
+        if(report.processId)text+=" / PID "+std::to_string(report.processId);
+        return text+"]";
+    }
     std::string finish(diagnostics::FailureKind kind,std::uint32_t exit)
     {
         report.kind=kind;report.exitCode=exit;report.durationMs=std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now()-started).count();
         using K=diagnostics::FailureKind;
-        if(report.proven.empty())report.proven=kind==K::timeout?"Configured scan deadline exceeded; host requested helper termination":
+        if(report.proven.empty())report.proven=kind==K::timeout?"Configured time limit reached. Underlying cause is unknown":
             kind==K::cancelled?(report.processId?"Cancellation requested; host requested helper termination":"Cancellation requested before helper start"):kind==K::crash?"Helper terminated with Windows exception status":
             kind==K::unexpectedExit?"Helper exited with nonzero application status; process validation failed":kind==K::initialization?"Plugin instantiation returned failure":
             kind==K::invalidData?"Plugin metadata or helper response failed validation":"Host scanner operation failed";

@@ -1,4 +1,5 @@
 add_library(opendaw_model STATIC DirectoryAccess.cpp Arranger.cpp SongMetadata.cpp SongRegion.cpp Song.cpp Automation.cpp PatternPlayback.cpp MidiTimeline.cpp Timecode.cpp Plugins.cpp Diagnostics.cpp InputDiagnostics.cpp)
+opendaw_optimize_debug_dsp(Automation.cpp)
 
 if(WIN32)
     target_link_libraries(opendaw_model PRIVATE user32)

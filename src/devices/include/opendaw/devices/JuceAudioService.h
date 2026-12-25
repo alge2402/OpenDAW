@@ -3,6 +3,7 @@
 #include <opendaw/engine/AudioEngine.h>
 #include <opendaw/engine/DeviceController.h>
 #include <juce_audio_devices/juce_audio_devices.h>
+#include <filesystem>
 
 namespace opendaw::devices
 {
@@ -17,6 +18,10 @@ public:
     // Allows a custom device backend; ownership must be transferred on the message thread.
     JuceAudioService(engine::AudioEngine&,std::unique_ptr<juce::AudioDeviceManager>);
     ~JuceAudioService() override;
+    void setDspPreferenceFile(juce::File);
+    bool saveDspConfiguration(engine::DspConfiguration, bool allowLiveChange) override;
+    engine::DspPreferenceState dspPreferenceState() const noexcept override;
+    int deviceDropouts() const noexcept override {return deviceDropouts_;}
     bool request(engine::DeviceAction,const engine::DeviceConfig& = {}) override;
     std::shared_ptr<const engine::DeviceState> state() const override {return state_.load();}
 private:
@@ -28,6 +33,7 @@ private:
     void scan(engine::DeviceState&,bool rescan);
     juce::String open(const engine::DeviceConfig&);
     void close();
+    void refreshDspPreferences();
     void audioDeviceIOCallbackWithContext(const float* const*,int,float* const*,int,int,const juce::AudioIODeviceCallbackContext&) override;
     void audioDeviceAboutToStart(juce::AudioIODevice*) override;
     void audioDeviceStopped() override;
@@ -36,7 +42,16 @@ private:
     engine::SpscRing<Request*,8> requests_;
     opendaw::AtomicSharedPtr<const engine::DeviceState> state_;
     std::shared_ptr<const engine::DeviceState> failureState_;
-    std::atomic<bool> deviceError_{false};
+    std::atomic<bool> deviceError_{false}, dspPrepareDeferred_{false};
+    juce::File dspPreferenceFile_;
+    std::filesystem::file_time_type dspPreferenceModified_{};
+    juce::Time nextDspPreferenceCheck_;
+    bool dspPreferencePresent_{}, dspPreferenceValid_{};
+    juce::Time nextDropoutCheck_;
+    int deviceDropouts_{-1};
+    engine::DspChangeState lastDspChange_{engine::DspChangeState::applied};
+    engine::DspMode lastDspMode_{engine::DspMode::serial};
+    unsigned lastDspWorkers_{};
     std::uint64_t nextId_{}; // Message thread only.
     bool devicesChanged_{},processing_{};
     engine::RenderFault lastFault_{engine::RenderFault::none};

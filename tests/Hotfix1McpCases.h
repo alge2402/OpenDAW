@@ -5,7 +5,7 @@ inline void hotfix1WorkerStop(const std::filesystem::path& directory)
 {
     const auto root=directory/juce::Uuid().toString().toStdString();std::filesystem::create_directories(root);
     auto audio=std::make_unique<engine::AudioEngine>();control::CommandService commands(*audio);cluster::Configuration settings;
-    settings.enabled=true;settings.lanReviewed=true;settings.interfaceName="QA disabled configuration";settings.bindAddress="192.168.50.21";settings.allowedSubnets={"192.168.50.0/24"};
+    settings.enabled=true;settings.lanReviewed=true;settings.interfaceName="QA disabled configuration";settings.bindAddress="10.77.50.21";settings.allowedSubnets={"10.77.50.0/24"};
     const auto file=root/"cluster-c1/worker-configuration.json";const auto identity=root/"cluster-node-id";
     {
         Bridge worker(commands,identity);auto role=worker.clusterHostSettings();role.role=cluster::HostRole::worker;

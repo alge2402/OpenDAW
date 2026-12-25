@@ -78,7 +78,8 @@ void MainComponent::applyManagedMcp(McpAction action, ManagedMcp::Settings setti
 {
     if (!managedMcp_) return;
     if (action == McpAction::start && !settings.validate() &&
-        (!settings.authentication || bridge::managedMcp::validToken(token.isEmpty() ? managedMcp_->token() : token)) &&
+        (!settings.authentication || (token.isEmpty() ? managedMcp_->status().hasToken
+                                                      : bridge::managedMcp::validToken(token))) &&
         !aiBridge_.policy().enabled)
     {
         // Enable the existing local IPC on explicit use (or a saved autostart).
@@ -143,7 +144,11 @@ void MainComponent::layoutManagedMcp(juce::Rectangle<int> area, bool showFooter)
 {
     area.reduce(10,0);
     if (managedMcp_) mcpStatus_.setBounds(area.removeFromRight(88).reduced(0,3));
-    if (showFooter) footer_.setBounds(area);
+    if (showFooter)
+    {
+        dspIndicator_.setBounds(area.removeFromRight(std::min(345,area.getWidth()/2)).reduced(4,3));
+        footer_.setBounds(area);
+    }
 }
 
 }

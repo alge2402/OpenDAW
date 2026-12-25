@@ -9,7 +9,9 @@
 #include "ScanActivity.h"
 #include "ScanMetrics.h"
 #include "CrashDump.h"
+#include "LocalVst3Worker.h"
 #include <cstdlib>
+#include <cmath>
 #include <map>
 #include <array>
 #if JUCE_LINUX || JUCE_MAC
@@ -19,8 +21,10 @@
 #include <pthread.h>
 #endif
 #include <opendaw/model/Diagnostics.h>
+#include <opendaw/UpdateGate.h>
 #if JUCE_WINDOWS
 #include <windows.h>
+#include <objbase.h>
 #endif
 namespace {std::function<void(const char*)> nativePhase;
 std::function<void(const char*,const char*,const char*,const char*)> reportMetadata;}
@@ -46,6 +50,7 @@ public:
     bool moreThanOneInstanceAllowed() override{return true;}
     void initialise(const juce::String& commandLine) override
     {
+        if(opendaw::update::pending()){setApplicationReturnValue(75);quit();return;}
 #if JUCE_LINUX || JUCE_MAC
         // A helper crash is reported through wait4. Do not leave unbounded
         // native core files containing third-party plugin state in QA folders.
@@ -55,18 +60,43 @@ public:
         SetErrorMode(SEM_FAILCRITICALERRORS|SEM_NOGPFAULTERRORBOX|SEM_NOOPENFILEERRORBOX);
 #endif
         const auto args=getCommandLineParameterArray();
-        preflight_=(args.size()==4 || args.size()==5) && args[0]=="--preflight";
+        isolated_=args.size()==6 && args[0]=="--isolated-host";
+        preflight_=isolated_ || ((args.size()==4 || args.size()==5) && args[0]=="--preflight");
         if(!preflight_ && args.size()!=3 && args.size()!=4){finish(2);return;}
+        if(isolated_)
+        {
+#if JUCE_LINUX
+            if(prctl(PR_SET_PDEATHSIG,SIGKILL)!=0 || getppid()!=args[5].getIntValue()){finish(2);return;}
+#elif !JUCE_WINDOWS
+            finish(2);return;
+#endif
+            offline_=args[4]=="offline";
+        }
         path_=args[preflight_?1:0];output_=std::filesystem::u8path(args[preflight_?2:1].toStdString());nonce_=args[preflight_?3:2];
-        if(args.size()==(preflight_?5:4))opendaw::plugins::configureCrashDump(std::filesystem::u8path(args[preflight_?4:3].toStdString()),nonce_.toStdString());
+        if(isolated_)
+        {
+            isolatedMapping_=std::make_unique<opendaw::plugins::localVst3::Mapping>(nonce_.toStdString(),false);
+            if(!isolatedMapping_->get() || isolatedMapping_->get()->version!=opendaw::plugins::localVst3::protocol){finish(2);return;}
+        }
+        if(!isolated_ && args.size()==(preflight_?5:4))opendaw::plugins::configureCrashDump(std::filesystem::u8path(args[preflight_?4:3].toStdString()),nonce_.toStdString());
         // Arguments: --preflight request result nonce. Includes exactly four tokens.
         opendaw::diagnostics::Options logOptions;logOptions.childProcess=true;
         opendaw::diagnostics::configure(output_.parent_path()/"diagnostics",logOptions);
-        operation_=std::make_unique<opendaw::diagnostics::Operation>(preflight_?"preflight_child":"scanner_child",nonce_.toStdString());
-        activity_=std::make_unique<opendaw::plugins::ScanActivity>(nonce_.toStdString(),false);pulse_=std::make_unique<ActivityPulse>(*activity_);
-        opendaw::diagnostics::record("scanner_child","ACTIVITY_IPC",activity_->connected()?"connected=1":"connected=0; CPU and phase-file diagnostics remain available");
+        operation_=std::make_unique<opendaw::diagnostics::Operation>(isolated_?"local_vst3_child":preflight_?"preflight_child":"scanner_child",nonce_.toStdString());
+        if(!isolated_)
+        {
+            activity_=std::make_unique<opendaw::plugins::ScanActivity>(nonce_.toStdString(),false);
+            pulse_=std::make_unique<ActivityPulse>(*activity_);
+            opendaw::diagnostics::record("scanner_child","ACTIVITY_IPC",activity_->connected()?"connected=1":"connected=0; CPU and phase-file diagnostics remain available");
+        }
         reportMetadata=[this](const char* n,const char* v,const char* version,const char* cid){pluginName_=n;vendor_=v;version_=version;classId_=cid;classMetadata_[pluginName_]={vendor_,version_,classId_};preflightPhase("PLUGIN_METADATA_AVAILABLE");};
         nativePhase=[this](const char* phase){preflightPhase(phase);};
+#if JUCE_WINDOWS
+        APTTYPE apartment{};APTTYPEQUALIFIER qualifier{};
+        const auto apartmentResult=CoGetApartmentType(&apartment,&qualifier);
+        opendaw::diagnostics::record("scanner_child","COM_APARTMENT",
+            "hresult="+std::to_string(apartmentResult)+" type="+std::to_string(apartment)+" qualifier="+std::to_string(qualifier));
+#endif
         preflightPhase("HELPER_READY");
         juce::Logger::setCurrentLogger(this);
         result_.setAttribute("nonce",nonce_);format_.addFormat(std::make_unique<juce::VST3PluginFormat>());
@@ -78,7 +108,7 @@ public:
             if(!finished_)discover(queued);
         }))finish(8);
     }
-    void shutdown() override{const bool qaLateFailure=!preflight_ && !found_.isEmpty() && found_[0]->manufacturerName=="OpenDAW QA" && juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_SCANNER_LATE_EXIT",{})=="1";pulse_.reset();if(operation_ && !preflight_)preflightPhase("HELPER_SHUTDOWN_BEGIN");juce::Logger::setCurrentLogger(nullptr);found_.clear();if(operation_ && !preflight_)preflightPhase("HELPER_SHUTDOWN_COMPLETED");nativePhase={};reportMetadata={};operation_.reset();opendaw::diagnostics::shutdown();if(qaLateFailure)std::_Exit(77);}
+    void shutdown() override{const bool qaLateFailure=!preflight_ && !found_.isEmpty() && found_[0]->manufacturerName=="OpenDAW QA" && juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_SCANNER_LATE_EXIT",{})=="1";isolatedWorker_.reset();pulse_.reset();if(operation_ && !preflight_)preflightPhase("HELPER_SHUTDOWN_BEGIN");juce::Logger::setCurrentLogger(nullptr);found_.clear();if(operation_ && !preflight_)preflightPhase("HELPER_SHUTDOWN_COMPLETED");nativePhase={};reportMetadata={};operation_.reset();opendaw::diagnostics::shutdown();if(qaLateFailure)std::_Exit(77);}
     void systemRequestedQuit() override{finish(8);}
 private:
     void logMessage(const juce::String& message) override
@@ -98,7 +128,35 @@ private:
 #if JUCE_MAC
         preflightPhase("DLL_LOAD_BEGIN"); // CFBundle may execute initializers here.
 #endif
-        format_.getFormat(0)->findAllTypesForFile(found_,path_);
+        auto& vst3=static_cast<juce::VST3PluginFormat&>(*format_.getFormat(0));
+        vst3.findAllTypesForFile(found_,path_,[this](const auto& descriptions)
+        {
+            if(descriptions.isEmpty() || descriptions.size()>32)return;
+            juce::XmlElement discovered("OPENDAW_SCAN_DISCOVERY");
+            discovered.setAttribute("nonce",nonce_);
+            for(const auto* description:descriptions)
+            {
+                auto xml=description->createXml();
+                if(const auto metadata=classMetadata_.find(description->name);metadata!=classMetadata_.end())
+                    xml->setAttribute("class_id",metadata->second[2]);
+                discovered.addChildElement(xml.release());
+            }
+            const auto payload=discovered.toString().toStdString();
+            auto checkpoint=output_;checkpoint+=".discovery";
+            if(payload.size()<=1024*1024 && opendaw::plugins::writeRegistry(checkpoint,payload))
+            {
+                opendaw::diagnostics::record("scanner_child","DISCOVERY_CHECKPOINT_WRITTEN",std::to_string(descriptions.size()));
+                if(descriptions[0]->manufacturerName=="OpenDAW QA")
+                {
+                    const auto fault=juce::SystemStats::getEnvironmentVariable("OPENDAW_QA_SCANNER_INITIALIZATION",{});
+                    if(fault=="discovery_hang" || fault=="discovery_entry_hang")
+                    {
+                        preflightPhase(fault=="discovery_entry_hang"?"MODULE_ENTRY_BEGIN":"MODULE_EXIT_BEGIN");
+                        std::this_thread::sleep_for(std::chrono::seconds(30));
+                    }
+                }
+            }
+        });
         preflightPhase("PLUGIN_CLASSES_DETECTED");
         if(found_.isEmpty() || found_.size()>32){finish(3);return;}
         next();
@@ -117,7 +175,9 @@ private:
         operation_->phase(phase,"message_thread="+std::to_string(juce::MessageManager::getInstance()->isThisTheMessageThread())
             +" previous_phase_thread_cpu_ms="+std::to_string(cpu-lastPhaseCpu_),completedPhase_.toStdString());lastPhaseCpu_=cpu;
         juce::XmlElement xml("OPENDAW_PREFLIGHT_PHASE");xml.setAttribute("nonce",nonce_);xml.setAttribute("phase",phase);xml.setAttribute("last_successful_phase",completedPhase_);
-#if JUCE_MAC
+#if JUCE_WINDOWS
+        xml.setAttribute("native_thread_id",juce::String(static_cast<juce::int64>(GetCurrentThreadId())));
+#elif JUCE_MAC
         std::uint64_t nativeThread{};
         if(pthread_threadid_np(nullptr,&nativeThread)==0)xml.setAttribute("native_thread_id",juce::String(static_cast<juce::int64>(nativeThread)));
 #endif
@@ -154,15 +214,41 @@ private:
                 try
                 {
                     JUCE_ASSERT_MESSAGE_THREAD;
-                    if(!instance){finish(11);return;}
+                    if(!instance){preflightPhase("PLUGIN_CREATE_FAILED");finish(11);return;}
                     preflightPhase("PLUGIN_CREATE_OK");
                     if(!expectedPresetClassId_.empty())
                     {
                         preflightPhase("PRESET_CLASS_VALIDATION");
                         if(opendaw::plugins::nativeInstrumentIdentity(*instance).classId!=expectedPresetClassId_)throw std::runtime_error("VST3 preset class mismatch");
                     }
-                    (void)opendaw::plugins::preparePlugin(*instance,preflightSlot_,preflightRate_,nullptr,[this](const char* phase){preflightPhase(phase);});
+                    if(isolated_)
+                    {
+                        isolatedWorker_=std::make_unique<opendaw::plugins::localVst3::Worker>(nonce_.toStdString(),
+                            *isolatedMapping_,std::move(instance),preflightSlot_,preflightRate_,offline_,output_,
+                            [this](const char* phase){preflightPhase(phase);},[this]{finish(0);},[this]{return !assertion_;});
+                        return;
+                    }
+                    const auto prepared=opendaw::plugins::preparePlugin(*instance,preflightSlot_,preflightRate_,
+                        nullptr,[this](const char* phase){preflightPhase(phase);});
+                    preflightPhase("HOST_PREPARE_OK");
+                    juce::AudioBuffer<float> audio(std::max(preflightSlot_.inputs,preflightSlot_.outputs),prepared.pairProcessing?2:32);
+                    juce::MidiBuffer midi;
+                    preflightPhase("PROBE_PROCESS_BEGIN");
+                    // Let startup DSP work settle over several process calls
+                    // before exercising teardown. Silence is valid in this probe.
+                    constexpr int probeBlocks=32;
+                    for(int block=0;block<probeBlocks;++block)
+                    {
+                        audio.clear();
+                        midi.clear();
+                        instance->processBlock(audio,midi);
+                        for(int channel=0;channel<preflightSlot_.outputs;++channel)
+                            for(int sample=0;sample<audio.getNumSamples();++sample)
+                                if(!std::isfinite(audio.getSample(channel,sample)))throw std::runtime_error("Non-finite probe output");
+                    }
+                    preflightPhase("PROBE_PROCESS_OK");
                     preflightPhase("release_resources");instance->setPlayHead(nullptr);instance->releaseResources();
+                    preflightPhase("RELEASE_RESOURCES_OK");
                     preflightPhase("destroy");instance.reset();preflightPhase("complete");
                     juce::XmlElement result("OPENDAW_PREFLIGHT_RESULT");result.setAttribute("nonce",nonce_);result.setAttribute("ok",!assertion_);
                     finish(!assertion_ && opendaw::plugins::writeRegistry(output_,result.toString().toStdString())?0:12);
@@ -213,7 +299,9 @@ private:
     juce::OwnedArray<juce::PluginDescription> found_;juce::AudioPluginFormatManager format_;
     juce::XmlElement result_{"OPENDAW_SCAN"};int index_{};bool assertion_{};
     std::string expectedPresetClassId_;
-    bool preflight_{},finished_{};opendaw::model::PluginSlot preflightSlot_;double preflightRate_{};
+    std::unique_ptr<opendaw::plugins::localVst3::Mapping> isolatedMapping_;
+    std::unique_ptr<opendaw::plugins::localVst3::Worker> isolatedWorker_;
+    bool preflight_{},finished_{},isolated_{},offline_{};opendaw::model::PluginSlot preflightSlot_;double preflightRate_{};
 };
 }
 START_JUCE_APPLICATION(ScannerApplication)

@@ -1,0 +1,56 @@
+Cluster-Richtung;Bearbeitungsweg;Ursprung;Besitzer;Prüffall;Status;Besitzerrevision;Objekt-ID;Befund;Nachweis
+B;Master → Worker;Ubuntu worker;Windows QA;Schreibversuch im Lesemodus;PASS;;;permission_denied;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Submix anlegen;PASS;68;2719;;c3-10-k-b-smoke/linux/phase-k1-owner-edits-first.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;MIDI-Spur anlegen;PASS;69;2720;;c3-10-k-b-smoke/linux/phase-k1-owner-edits-first.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Spur umbenennen;PASS;71;2720;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Veraltete Besitzerrevision abweisen;PASS;;;stale_host_revision;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;MIDI-Clip anlegen;PASS;72;2721;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Piano Roll: Note anlegen;PASS;73;2722;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Piano Roll: Note ändern;PASS;74;2721;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;MIDI-Clip verschieben;PASS;75;2721;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;MIDI-Clip-Verschiebung rückgängig machen;PASS;76;;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;MIDI-Clip-Verschiebung wiederholen;PASS;77;;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Lautstärke-Automationspunkte setzen;PASS;78;2724;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Panorama stellen;PASS;79;2720;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Solo beim Besitzer setzen;PASS;80;2720;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Solo beim Besitzer zurücknehmen;PASS;81;2720;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Mute beim Besitzer setzen;PASS;82;2720;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Mute beim Besitzer zurücknehmen;PASS;83;2720;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;MIDI-Clip löschen;PASS;84;2721;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;MIDI-Spur löschen;PASS;85;2720;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Submix löschen;PASS;86;2719;;c3-10-k-b-smoke/linux/phase-k1-owner-edits.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Audio-Clip mit 4.800 Frames übertragen;PASS;;2726;;c3-10-k-b-smoke/linux/phase-k1-owner-audio.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Audio-Clip-Pegel ändern;PASS;88;2726;;c3-10-k-b-smoke/linux/phase-k1-owner-audio.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Audio-Clip verschieben;PASS;89;2726;;c3-10-k-b-smoke/linux/phase-k1-owner-audio.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Audio-Clip löschen;PASS;90;2726;;c3-10-k-b-smoke/linux/phase-k1-owner-audio.jsonl
+B;Master → Worker;Ubuntu worker;Windows QA;Audio-Spur löschen;PASS;91;2725;;c3-10-k-b-smoke/linux/phase-k1-owner-audio.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Schreibversuch im Lesemodus;PASS;;;permission_denied;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Submix anlegen;PASS;86;5302;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;MIDI-Spur anlegen;PASS;87;5303;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Spur umbenennen;PASS;88;5303;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Veraltete Besitzerrevision abweisen;PASS;;;stale_host_revision;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;MIDI-Clip anlegen;PASS;89;5304;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Piano Roll: Note anlegen;PASS;90;5305;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Piano Roll: Note ändern;PASS;91;5304;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;MIDI-Clip verschieben;PASS;92;5304;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;MIDI-Clip-Verschiebung rückgängig machen;PASS;93;;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;MIDI-Clip-Verschiebung wiederholen;PASS;94;;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Lautstärke-Automationspunkte setzen;PASS;95;5307;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Panorama stellen;PASS;96;5303;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Solo beim Besitzer setzen;PASS;97;5303;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Solo beim Besitzer zurücknehmen;PASS;98;5303;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Mute beim Besitzer setzen;PASS;99;5303;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Mute beim Besitzer zurücknehmen;PASS;100;5303;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;MIDI-Clip löschen;PASS;101;5304;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;MIDI-Spur löschen;PASS;102;5303;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Submix löschen;PASS;103;5302;;c3-10-k-b-smoke/windows/phase-k1-owner-edits.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Audio-Clip mit 4.800 Frames übertragen;PASS;;5309;;c3-10-k-b-smoke/windows/phase-k1-owner-audio.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Audio-Clip-Pegel ändern;PASS;105;5309;;c3-10-k-b-smoke/windows/phase-k1-owner-audio.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Audio-Clip verschieben;PASS;106;5309;;c3-10-k-b-smoke/windows/phase-k1-owner-audio.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Audio-Clip löschen;PASS;107;5309;;c3-10-k-b-smoke/windows/phase-k1-owner-audio.jsonl
+B;Worker → Master;Windows QA;Ubuntu worker;Audio-Spur löschen;PASS;108;5308;;c3-10-k-b-smoke/windows/phase-k1-owner-audio.jsonl
+B;Beide Rollen;Ubuntu worker und Windows QA;Ubuntu worker und Windows QA;Gleichzeitige Änderungen und Konfliktauflösung;OFFEN;;;Einzelbelege für die gemeinsame LAN-Sequenz stehen aus.;
+B;Beide Rollen;Ubuntu worker und Windows QA;Ubuntu worker und Windows QA;Erneute Projektöffnung nach beiden Besitzerbearbeitungen;OFFEN;;;QA-Widerruf löschte Bindungsfreigabe. TLS-Verbindung wiederhergestellt, Freigabe und Transport beim Öffnen unbestätigt.;out/qa/dsp-k1/b-smoke-recovery-observations.json
+B;Beide Rollen;Ubuntu worker und Windows QA;Ubuntu worker und Windows QA;Automation auf LAN verschieben und löschen;OFFEN;;;Einzelbelege für die gemeinsame LAN-Sequenz stehen aus.;
+B;Beide Rollen;Ubuntu worker und Windows QA;Ubuntu worker und Windows QA;Objektabgleich nach Prozessneustart;OFFEN;;;Einzelbelege für die gemeinsame LAN-Sequenz stehen aus.;
+A;Master → Worker und Worker → Master;Windows QA und Ubuntu worker;Windows QA und Ubuntu worker;LAN-Editierabnahme auf Windows-Master-Paar;BLOCKED;;;Erstversuch blieb auf TCP 48761 bei SYN-SENT. Windows-Freigabe danach sichtbar, Gegenversuch wegen ausgeschaltetem Ubuntu worker nicht gestartet.;c3-10-k-a-smoke/linux/tcp-preflight.txt

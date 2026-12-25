@@ -124,7 +124,7 @@ try:
         catalog.update({t['name']:t['inputSchema'] for t in page['tools']});cursor=page.get('nextCursor')
         if not cursor:break
     frozen=json.loads((Path(__file__).parent/'fixtures/mcp-pre-dj-phase4-schemas.json').read_text(encoding='utf8'))
-    assert len(catalog) == 419 and len(frozen)==203 and all(catalog[n]==s for n,s in frozen.items())
+    assert len(catalog) >= 419 and len(frozen)==203 and all(catalog[n]==s for n,s in frozen.items())
     before=call('get_project_info')['data']
     write('set_dj_mode',{'enabled':True})
     write('dj_add_library_folder',{'path':str(root)})

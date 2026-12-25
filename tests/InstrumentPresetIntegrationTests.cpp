@@ -70,7 +70,7 @@ struct Fixture
     ~Fixture(){browser.reset();host->closeEditors();api.setPluginController(nullptr);host->connect(nullptr);audio->setPluginFactory({});audio->shutdown();host->drainDisposals();}
     ObjectId command(const Command& c){const auto r=api.execute(c);check(r.ok(),errorMessage(r.error));return r.id;}
     void adopt(){std::array<float,128> l{},r{};audio->render(l.data(),r.data(),128);}
-    void ready(){until([&]{const auto b=audio->buildStatus();return !b->building && b->revision==api.snapshot().revision;},70000);check(audio->buildStatus()->error.empty(),audio->buildStatus()->error);until([&]{adopt();return audio->telemetry().activeRevision==api.snapshot().revision;});}
+    void ready(){until([&]{const auto b=audio->buildStatus();return !b->building && !b->pluginsPending && b->revision==api.snapshot().revision;},70000);check(audio->buildStatus()->error.empty(),audio->buildStatus()->error);until([&]{adopt();return audio->telemetry().activeRevision==api.snapshot().revision;});}
     void poll()
     {api.pollInstrumentPresets();adopt();const auto s=api.instrumentPresetStatus();if(phases.empty() || phases.back()!=s.phase)phases.push_back(s.phase);}
     InstrumentPresetStatus wait(){until([&]{poll();return !api.instrumentPresetBusy();},70000);return api.instrumentPresetStatus();}
@@ -495,9 +495,19 @@ bool runInstrumentPresetIntegrationTests(const juce::StringArray& args)
                 for(auto* parameter:native->getParameters())if(parameter->getName(100)=="Offset")offset=parameter;check(offset!=nullptr,"Untracked QA parameter missing");
                 const auto unchanged=f.api.snapshot().revision;offset->setValueNotifyingHost(.25f);f.adopt();pump(100);f.host->closeEditors();
                 check(f.api.snapshot().revision==unchanged,"Untracked native change created a model override");
-                const auto before=f.render(data,"untracked-before-save");f.saveViaBrowser("QA untracked native state");
-                f.command(SetTrackMixerParameter{f.track,MixerParameter::volume,.5});f.ready();const auto after=f.render(data,"untracked-after-mixer");
-                check(std::abs(rms(after)/rms(before)-.5)<.001,"Saving a preset promoted the reuse fingerprint and lost native state on an unrelated edit");
+                // Exercise the post-stop MIDI gate in both renders. Only the first-ever play can bypass it.
+                f.command(Seek{960});f.command(Play{});f.adopt();f.command(Stop{});
+                std::vector<std::uint8_t> beforeState,afterState;
+                check(f.host->capturePresetState(slot,beforeState).ok() && !beforeState.empty(),"Capture the live state before saving");
+                const auto before=f.render(data,"untracked-before-save");
+                const auto saved=f.saveViaBrowser("QA untracked native state");
+                InstrumentPreset stored;
+                check(InstrumentPresetStore(presets).read(saved,stored).ok() && stored.state==beforeState,"Preset contains the live state");
+                f.command(SetTrackMixerParameter{f.track,MixerParameter::volume,.5});f.ready();
+                check(f.host->capturePresetState(slot,afterState).ok() && afterState==beforeState,"An unrelated mixer edit preserves the live state");
+                const auto after=f.render(data,"untracked-after-mixer");
+                check(rms(before)>1e-4 && std::equal(before.begin(),before.end(),after.begin(),
+                    [](float original,float mixed){return std::abs(original*.5f-mixed)<1e-6f;}),"Mixer gain scales the restored PCM sample by sample");
                 f.command(SetTrackMixerParameter{f.track,MixerParameter::volume,1});f.ready();offset->setValueNotifyingHost(0);f.adopt();pump(50);
                 report->setProperty("untracked_native_state_preserved",true);report->setProperty("qa_editor_used_for_setup",true);report->setProperty("editor_closed_before_restore",true);
             }

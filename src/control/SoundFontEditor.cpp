@@ -35,7 +35,7 @@ struct SoundFontEditor::Impl
     std::shared_ptr<const Sf2Project> saved;
     std::size_t cursor{};
     model::ObjectId nextId{1};
-    std::uint64_t revision{},nextJob{1},savedHash{};
+    std::uint64_t revision{},nextJob{1},savedHash{},lastJob{},previewJob{};
     Sf2Status error;
     std::filesystem::path path,inspectedPath,scratch;
     std::optional<Sf2Inspection> inspection;
@@ -45,7 +45,8 @@ struct SoundFontEditor::Impl
         Kind kind{};std::uint64_t id{},revision{},hash{};model::ObjectId target{};std::filesystem::path path;
         std::shared_ptr<const Sf2Project> snapshot;
         std::shared_ptr<Sf2Project> loaded;
-        engine::SoundFontSampleImport imported;
+        std::vector<Sf2Sample> imported;
+        std::optional<int> firstNote;
         Sf2Inspection inspection;
         std::shared_ptr<SoundFontSynth> preview;
         Sf2Status result;
@@ -66,7 +67,7 @@ struct SoundFontEditor::Impl
     Result commit(std::shared_ptr<Sf2Project> next,model::ObjectId id=0)
     {
         const auto valid=validateSf2Project(*next);if(!valid.ok()){error=valid;return {valid.error==Sf2Error::limit?Error::limitExceeded:Error::invalidSoundFont};}
-        audio.stopInstrumentPreview();audio.setInstrumentPreview({},true);
+        audio.stopInstrumentPreview();audio.setInstrumentPreview({},true);previewJob=0;
         nextId=std::max(nextId,next->nextId);history.resize(cursor+1);history.push_back(std::move(next));cursor=history.size()-1;
         const auto budget=[&]{std::set<const Sf2Pcm*> seen;std::set<const Sf2Archive*> archives;std::uint64_t bytes=0;const auto add=[&](const auto& p){if(p->archive && archives.insert(p->archive.get()).second)bytes+=p->archive->bytes.size();for(const auto& s:p->samples)if(s.pcm && seen.insert(s.pcm.get()).second)bytes+=s.pcm->frames*s.pcm->channels*2;};for(const auto& p:history)add(p);add(saved);return bytes;};
         while(history.size()>1 && (history.size()>32 || budget()>256ull*1024*1024)){history.erase(history.begin());--cursor;}
@@ -84,7 +85,7 @@ const instruments::Sf2Project& SoundFontEditor::project() const noexcept{return 
 const std::optional<instruments::Sf2Inspection>& SoundFontEditor::inspection() const noexcept{return impl_->inspection;}
 SoundFontEditorStatus SoundFontEditor::status() const
 {
-    const auto& p=*impl_;return {p.revision,p.job?p.job->id:0,p.history[p.cursor]!=p.saved,bool(p.inspection),bool(p.job),!p.inspection && p.cursor>0,!p.inspection && p.cursor+1<p.history.size(),p.audio.instrumentPreviewReady(),p.audio.instrumentPreviewCapture(),p.job?p.job->progress.load():100,p.current().archive?p.current().archive->warnings:std::vector<std::string>{},p.operation,p.error,p.path,p.inspectedPath};
+    const auto& p=*impl_;return {p.revision,p.job?p.job->id:0,p.history[p.cursor]!=p.saved,bool(p.inspection),bool(p.job),!p.inspection && p.cursor>0,!p.inspection && p.cursor+1<p.history.size(),p.audio.instrumentPreviewReady(),p.audio.instrumentPreviewCapture(),p.job?p.job->progress.load():100,p.current().archive?p.current().archive->warnings:std::vector<std::string>{},p.operation,p.error,p.path,p.inspectedPath,p.lastJob,p.previewJob};
 }
 Result SoundFontEditor::edit(const SoundFontEdit& edit,std::optional<std::uint64_t> expected)
 {
@@ -132,9 +133,30 @@ Result SoundFontEditor::newProject(const std::string& name,bool discard,std::opt
     auto& s=*impl_;if(auto r=s.check(expected,true);!r.ok())return r;if(s.history[s.cursor]!=s.saved && !discard)return s.fail(Error::busy,"Save or explicitly discard the current SoundFont editing project first");auto p=std::make_shared<Sf2Project>();p->name=name;const auto valid=validateSf2Project(*p);if(!valid.ok()){s.error=valid;return {Error::invalidSoundFont};}closePreview();s.history={p};s.saved=p;s.cursor=0;s.nextId=1;s.path.clear();s.inspectedPath.clear();s.inspection.reset();s.savedHash=0;++s.revision;return {};
 }
 Result SoundFontEditor::importSample(const std::filesystem::path& path,model::ObjectId instrument,std::optional<std::uint64_t> expected)
+{return importSamples({path},instrument,expected);}
+Result SoundFontEditor::importSamples(std::vector<std::filesystem::path> paths,model::ObjectId instrument,
+    std::optional<std::uint64_t> expected,std::optional<int> firstNote)
 {
-    auto& s=*impl_;if(auto r=s.check(expected);!r.ok())return r;if(instrument && findId(s.current().instruments,instrument)==s.current().instruments.end())return s.fail(Error::invalidInstrument,"Import target instrument not found");if(s.current().samples.size()>=maxSf2EditorSamples)return {Error::limitExceeded};const auto remaining=maxSf2EditorPcmBytes-pcmBytes(s.current());
-    return s.launch(Impl::Kind::import,"import",[path,remaining](auto& job,std::stop_token stop){const auto sourcePin=model::DirectoryAccess::pinRead(path);job.imported=engine::importSoundFontSample(path,stop,remaining);job.result=job.imported.status;},path,instrument);
+    auto& s=*impl_;
+    if(auto r=s.check(expected);!r.ok())return r;
+    if(instrument && findId(s.current().instruments,instrument)==s.current().instruments.end())
+        return s.fail(Error::invalidInstrument,"Import target instrument not found");
+    if(paths.empty() || paths.size()>32 || paths.size()>maxSf2EditorSamples-s.current().samples.size())return {Error::limitExceeded};
+    if(firstNote && (*firstNote<0 || *firstNote>128-int(paths.size())))return {Error::invalidNote};
+    const auto remaining=maxSf2EditorPcmBytes-pcmBytes(s.current());
+    return s.launch(Impl::Kind::import,"import",
+        [paths=std::move(paths),budget=remaining,firstNote](auto& job,std::stop_token stop) mutable
+        {
+            job.firstNote=firstNote;
+            for(const auto& path:paths)
+            {
+                auto decoded=engine::importSoundFontSample(path,stop,budget);
+                if(!decoded.status.ok()){job.result=std::move(decoded.status);return;}
+                budget-=decoded.sample.pcm->frames*decoded.sample.pcm->channels*2;
+                job.imported.push_back(std::move(decoded.sample));
+                job.progress.store(unsigned(job.imported.size()*100/paths.size()));
+            }
+        },{},instrument);
 }
 Result SoundFontEditor::openProject(const std::filesystem::path& path,bool discard,std::optional<std::uint64_t> expected)
 {
@@ -164,11 +186,11 @@ Result SoundFontEditor::preparePreview(model::ObjectId preset,std::optional<std:
     if(s.inspection)
     {
         if(!preset || preset>s.inspection->presets.size())return {Error::presetNotFound};const auto bank=s.inspection->presets[preset-1].bank,program=s.inspection->presets[preset-1].program;const auto path=s.inspectedPath;
-        s.audio.stopInstrumentPreview();s.audio.setInstrumentPreview({},true);
-        return s.launch(Impl::Kind::preview,"preview",[path,bank,program](auto& job,std::stop_token stop){if(stop.stop_requested()){job.result={Sf2Error::cancelled,"Preview cancelled"};return;}const auto loaded=loadSoundFont(path,false);if(!loaded.bank){job.result={Sf2Error::invalidRiff,loaded.error};return;}job.preview=std::make_shared<SoundFontSynth>(loaded.bank,bank,program);if(!job.preview->valid())job.result={Sf2Error::metadata,"Preset is not playable"};});
+        s.audio.stopInstrumentPreview();s.audio.setInstrumentPreview({},true);s.previewJob=0;
+        return s.launch(Impl::Kind::preview,"preview",[path,bank,program](auto& job,std::stop_token stop){if(stop.stop_requested()){job.result={Sf2Error::cancelled,"Preview cancelled"};return;}const auto sourcePin=model::DirectoryAccess::pinRead(path);const auto loaded=loadSoundFont(path,false);if(!loaded.bank){job.result={Sf2Error::invalidRiff,loaded.error};return;}job.preview=std::make_shared<SoundFontSynth>(loaded.bank,bank,program);if(!job.preview->valid())job.result={Sf2Error::metadata,"Preset is not playable"};});
     }
     const auto found=findId(s.current().presets,preset);if(found==s.current().presets.end())return {Error::presetNotFound};const auto bank=found->bank,program=found->program;const auto root=s.scratch;
-    s.audio.stopInstrumentPreview();s.audio.setInstrumentPreview({},true);
+    s.audio.stopInstrumentPreview();s.audio.setInstrumentPreview({},true);s.previewJob=0;
     return s.launch(Impl::Kind::preview,"preview",[preset,bank,program,root](auto& job,std::stop_token stop)
     {
         auto p=*job.snapshot;if(!p.archive){std::erase_if(p.presets,[&](const auto& item){return item.id!=preset;});std::set<model::ObjectId> instruments(p.presets[0].instruments.begin(),p.presets[0].instruments.end()),samples;
@@ -182,11 +204,11 @@ bool SoundFontEditor::previewMidi(int status,int first,int second) noexcept
 {return status>=0x80 && status<0xf0 && first>=0 && first<=127 && second>=0 && second<=127 && impl_->audio.sendInstrumentPreviewMidi(static_cast<std::uint8_t>(status),static_cast<std::uint8_t>(first),static_cast<std::uint8_t>(second));}
 bool SoundFontEditor::captureMidi(bool enabled) noexcept{return impl_->audio.setInstrumentPreviewCapture(enabled);}
 void SoundFontEditor::stopPreview() noexcept{impl_->audio.stopInstrumentPreview();}
-void SoundFontEditor::closePreview(){impl_->audio.setInstrumentPreviewCapture(false);impl_->audio.stopInstrumentPreview();impl_->audio.setInstrumentPreview({});}
+void SoundFontEditor::closePreview(){impl_->previewJob=0;impl_->audio.setInstrumentPreviewCapture(false);impl_->audio.stopInstrumentPreview();impl_->audio.setInstrumentPreview({});}
 void SoundFontEditor::cancel(){if(impl_->job)impl_->job->cancelled.store(true);impl_->worker.request_stop();}
 bool SoundFontEditor::poll()
 {
-    auto& s=*impl_;s.audio.collectInstrumentPreviewGarbage();if(!s.job || !s.job->done.load(std::memory_order_acquire))return false;const auto job=std::move(s.job);s.job.reset();
+    auto& s=*impl_;s.audio.collectInstrumentPreviewGarbage();if(!s.job || !s.job->done.load(std::memory_order_acquire))return false;const auto job=std::move(s.job);s.job.reset();s.lastJob=job->id;
     if(job->cancelled.load() && job->kind!=Impl::Kind::save && job->kind!=Impl::Kind::exportSf2){s.error={Sf2Error::cancelled,"Prepared SoundFont operation discarded after cancellation"};return true;}
     if(!job->result.ok()){s.error=job->result;return true;}if(job->revision!=s.revision){s.error={Sf2Error::metadata,"Editor changed while an operation was prepared"};return true;}
     if(job->commitGuard)
@@ -195,16 +217,27 @@ bool SoundFontEditor::poll()
     {
         case Impl::Kind::import:
         {
-            auto p=std::make_shared<Sf2Project>(s.current());p->nextId=std::max(p->nextId,s.nextId);auto sample=std::move(job->imported.sample);sample.id=p->nextId++;const auto sampleId=sample.id;const auto frames=sample.pcm->frames;p->samples.push_back(std::move(sample));
+            auto p=std::make_shared<Sf2Project>(s.current());p->nextId=std::max(p->nextId,s.nextId);
+            if(p->nextId>std::numeric_limits<model::ObjectId>::max()-2-2*job->imported.size())
+            {s.error={Sf2Error::limit,"SoundFont object IDs exhausted"};break;}
             model::ObjectId instrument=job->target;if(!instrument && !p->instruments.empty())instrument=p->instruments.front().id;if(!instrument){instrument=p->nextId++;p->instruments.push_back({instrument,"Instrument 1",{}});}const auto target=findId(p->instruments,instrument);
-            Sf2Zone zone;zone.id=p->nextId++;zone.sampleId=sampleId;zone.name=p->samples.back().name;zone.end=frames;zone.loopStart=8;zone.loopEnd=frames-8;target->zones.push_back(zone);
-            if(p->presets.empty()){Sf2Preset preset;preset.id=p->nextId++;preset.name="Preset 1";preset.instruments={instrument};p->presets.push_back(std::move(preset));}s.commit(std::move(p),sampleId);break;
+            const auto firstSample=p->nextId;
+            for(std::size_t index=0;index<job->imported.size();++index)
+            {
+                auto sample=std::move(job->imported[index]);sample.id=p->nextId++;
+                Sf2Zone zone;zone.id=p->nextId++;zone.sampleId=sample.id;zone.name=sample.name;
+                zone.end=sample.pcm->frames;zone.loopStart=8;zone.loopEnd=zone.end-8;
+                if(job->firstNote)zone.rootKey=zone.keyLow=zone.keyHigh=*job->firstNote+int(index);
+                p->samples.push_back(std::move(sample));target->zones.push_back(std::move(zone));
+            }
+            if(p->presets.empty()){Sf2Preset preset;preset.id=p->nextId++;preset.name="Preset 1";preset.instruments={instrument};p->presets.push_back(std::move(preset));}
+            s.commit(std::move(p),firstSample);break;
         }
         case Impl::Kind::fontCopy:closePreview();s.inspection.reset();s.inspectedPath.clear();s.path.clear();s.savedHash=0;s.commit(job->loaded);break;
         case Impl::Kind::open:closePreview();s.history={job->loaded};s.cursor=0;s.saved=s.history[0];s.nextId=job->loaded->nextId;s.path=job->path;s.savedHash=job->hash;s.inspection.reset();s.inspectedPath.clear();++s.revision;break;
         case Impl::Kind::save:s.saved=job->snapshot;s.path=job->path;s.savedHash=job->hash;break;
         case Impl::Kind::inspect:closePreview();s.inspection=std::move(job->inspection);s.inspectedPath=job->path;++s.revision;break;
-        case Impl::Kind::preview:if(!s.audio.setInstrumentPreview(job->preview))s.error={Sf2Error::metadata,"Prepared preview could not be published"};break;
+        case Impl::Kind::preview:if(s.audio.setInstrumentPreview(job->preview))s.previewJob=job->id;else s.error={Sf2Error::metadata,"Prepared preview could not be published"};break;
         case Impl::Kind::exportSf2:break;
     }
     return true;

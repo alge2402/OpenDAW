@@ -1,0 +1,9 @@
+# Master-Effektketten · OpenDAW 1.0.1 · K.3.2
+
+Der Master beginnt nach der Summe der lokalen und gegebenenfalls zurückgelieferten Spuren und Busse. Eine Kette wie Equalizer → Kompressor → Multiband → Limiter verarbeitet dieses Signal in genau dieser Reihenfolge. Der Output des einen Plugins ist die Eingabe des folgenden. Eine längere Masterkette verlängert damit den längsten abhängigen Pfad. Mehr Worker können Arbeit vor dem Master verkürzen. Die Master-Inserts selbst laufen im Koordinator.
+
+Die Projektgrenze beträgt 32 Master-Inserts. Die verpflichtende Matrix enthält 16 und 32 Master-Inserts sowie einen explizit als `UNSUPPORTED_CAPACITY` dokumentierten 64er-Fall. Die geprüfte Kapazität von 1.024 Effektinstanzen bezieht sich auf das gesamte Projekt über mehrere Kanäle. Format 35 und die bestehenden Speicher- und Wiederherstellungspfade bleiben gültig.
+
+Im physischen SERIAL-Test mit 32 nativen Master-Inserts blieb bei 1.024 Frames ein Callback bei 22,000 ms über dem Budget von 21,333 ms. Bei 2.048 Frames liefen 1.523 Callbacks über 65 Sekunden ohne Fristverletzung. Dort betrug die Maximalzeit 33,499 ms bei 42,667 ms Budget. [1.024 Frames](../out/qa/dsp-k32/windows-controls/device/K3.1-06-master-native-1024-serial-exclusive/device-summary.csv) · [2.048 Frames](../out/qa/dsp-k32/windows-controls/device/K3.1-06-master-native-2048-serial-exclusive/device-summary.csv)
+
+Die vorhandenen Profiling-Daten erfassen Master-Verarbeitung, Track-Inserts und Bus-Routing getrennt. Damit lässt sich ermitteln, ob ein Puffer wegen der Masterkette oder bereits bei der Zuarbeit erschöpft ist. Die Software ändert keine Plug-in-Blockstrategie oder Schnittstelle. Für eine spätere Prüfung blockweiser Master-Verarbeitung wären reproduzierbare Vergleiche der Automation, Transportgrenzen, Plugin-Tails, Latenzkompensation und isolierten VST3-Verarbeitung erforderlich.

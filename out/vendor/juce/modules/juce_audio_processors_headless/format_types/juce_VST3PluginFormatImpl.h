@@ -1094,10 +1094,17 @@ struct DLLHandle
             using ExitModuleFn = bool (PLUGIN_API*)();
 
             if (auto* exitFn = (ExitModuleFn) getFunction (exitFnName))
-                exitFn();
+            {
+                // OPENDAW native lifecycle diagnostics v2
+                opendawVst3DiagnosticPhase ("MODULE_EXIT_BEGIN");
+                const auto exited = exitFn();
+                opendawVst3DiagnosticPhase (exited ? "MODULE_EXIT_OK" : "MODULE_EXIT_FAILED");
+            }
 
            #if JUCE_WINDOWS || JUCE_LINUX || JUCE_BSD
+            opendawVst3DiagnosticPhase ("MODULE_UNLOAD_BEGIN");
             library.close();
+            opendawVst3DiagnosticPhase ("MODULE_UNLOAD_OK");
            #endif
         }
     }
@@ -1693,7 +1700,9 @@ struct VST3ComponentHolder
     {
         if (isComponentInitialised)
         {
-            component->terminate();
+            opendawVst3DiagnosticPhase ("COMPONENT_TERMINATE_BEGIN");
+            const auto terminated = component->terminate();
+            opendawVst3DiagnosticPhase (terminated == kResultOk ? "COMPONENT_TERMINATE_OK" : "COMPONENT_TERMINATE_FAILED");
             isComponentInitialised = false;
         }
 
@@ -2189,14 +2198,22 @@ public:
 
         if (editControllerConnection != nullptr && componentConnection != nullptr)
         {
-            editControllerConnection->disconnect (componentConnection.get());
-            componentConnection->disconnect (editControllerConnection.get());
+            opendawVst3DiagnosticPhase ("CONTROLLER_DISCONNECT_BEGIN");
+            const auto controller = editControllerConnection->disconnect (componentConnection.get());
+            opendawVst3DiagnosticPhase (controller == kResultOk ? "CONTROLLER_DISCONNECT_OK" : "CONTROLLER_DISCONNECT_FAILED");
+            opendawVst3DiagnosticPhase ("COMPONENT_DISCONNECT_BEGIN");
+            const auto component = componentConnection->disconnect (editControllerConnection.get());
+            opendawVst3DiagnosticPhase (component == kResultOk ? "COMPONENT_DISCONNECT_OK" : "COMPONENT_DISCONNECT_FAILED");
         }
 
         editController->setComponentHandler (nullptr);
 
         if (isControllerInitialised && ! holder->isIComponentAlsoIEditController())
-            editController->terminate();
+        {
+            opendawVst3DiagnosticPhase ("CONTROLLER_TERMINATE_BEGIN");
+            const auto terminated = editController->terminate();
+            opendawVst3DiagnosticPhase (terminated == kResultOk ? "CONTROLLER_TERMINATE_OK" : "CONTROLLER_TERMINATE_FAILED");
+        }
 
         holder->terminate();
 
@@ -2361,7 +2378,9 @@ public:
         setup.sampleRate            = newSampleRate;
         setup.processMode           = isNonRealtime() ? kOffline : kRealtime;
 
-        warnOnFailure (processor->setupProcessing (setup));
+        opendawVst3DiagnosticPhase ("SETUP_PROCESSING_BEGIN");
+        const auto setupResult = warnOnFailure (processor->setupProcessing (setup));
+        opendawVst3DiagnosticPhase (setupResult == kResultOk ? "SETUP_PROCESSING_OK" : "SETUP_PROCESSING_FAILED");
 
         holder->initialise();
 
@@ -2387,6 +2406,7 @@ public:
         auto numInputBuses  = getBusCount (true);
         auto numOutputBuses = getBusCount (false);
 
+        opendawVst3DiagnosticPhase ("AUDIO_BUS_ACTIVATION_BEGIN");
         for (int i = 0; i < numInputBuses; ++i)
             warnOnFailure (holder->component->activateBus (Vst::kAudio, Vst::kInput,  i, getBus (true,  i)->isEnabled() ? 1 : 0));
 
@@ -2400,8 +2420,13 @@ public:
 
         setStateForAllMidiBuses (true);
 
-        warnOnFailure (holder->component->setActive (true));
-        warnOnFailureIfImplemented (processor->setProcessing (true));
+        opendawVst3DiagnosticPhase ("SET_ACTIVE_BEGIN");
+        const auto activated = warnOnFailure (holder->component->setActive (true));
+        opendawVst3DiagnosticPhase (activated == kResultOk ? "SET_ACTIVE_OK" : "SET_ACTIVE_FAILED");
+        opendawVst3DiagnosticPhase ("SET_PROCESSING_BEGIN");
+        const auto processing = warnOnFailureIfImplemented (processor->setProcessing (true));
+        opendawVst3DiagnosticPhase (processing == kResultOk ? "SET_PROCESSING_OK" :
+                                    processing == kNotImplemented ? "SET_PROCESSING_NOT_IMPLEMENTED" : "SET_PROCESSING_FAILED");
 
         isActive = true;
     }
@@ -2534,6 +2559,16 @@ public:
         });
 
         processor->process (data);
+
+        if (auto* block = opendaw::plugins::currentVst3Block; block != nullptr && block->stop)
+        {
+            // OPENDAW transport DSP flush: finish the stopped-context MIDI
+            // block first, then clear the processing state without setActive
+            // or reapplying a preset/component state.
+            processor->setProcessing (false);
+            processor->setProcessing (true);
+            block->processed = true;
+        }
 
         outputParameterChanges->forEach ([&] (Steinberg::int32 vstParamIndex, Vst::ParamID id, float value)
         {
@@ -3107,6 +3142,7 @@ private:
 
     VSTComSmartPtr<MidiEventList> midiInputs { new MidiEventList, IncrementRef::yes };
     VSTComSmartPtr<MidiEventList> midiOutputs { new MidiEventList, IncrementRef::yes };
+    OpenDawVst3Notes transportNotes;
     Vst::ProcessContext timingInfo; //< Only use this in processBlock()!
     bool isControllerInitialised = false, isActive = false, lastProcessBlockCallWasBypass = false;
     const bool hasMidiInput  = getNumSingleDirectionBusesFor (holder->component.get(), MediaKind::event, Direction::input) > 0,
@@ -3122,8 +3158,12 @@ private:
 
         if (componentConnection != nullptr && editControllerConnection != nullptr)
         {
-            warnOnFailure (componentConnection->connect (editControllerConnection.get()));
-            warnOnFailure (editControllerConnection->connect (componentConnection.get()));
+            opendawVst3DiagnosticPhase ("COMPONENT_CONNECT_BEGIN");
+            const auto component = warnOnFailure (componentConnection->connect (editControllerConnection.get()));
+            opendawVst3DiagnosticPhase (component == kResultOk ? "COMPONENT_CONNECT_OK" : "COMPONENT_CONNECT_FAILED");
+            opendawVst3DiagnosticPhase ("CONTROLLER_CONNECT_BEGIN");
+            const auto controller = warnOnFailure (editControllerConnection->connect (componentConnection.get()));
+            opendawVst3DiagnosticPhase (controller == kResultOk ? "CONTROLLER_CONNECT_OK" : "CONTROLLER_CONNECT_FAILED");
         }
     }
 
@@ -3380,7 +3420,7 @@ private:
             MidiEventList::hostToPluginEventList (*midiInputs,
                                                   midiBuffer,
                                                   storedMidiMapping,
-                                                  midiMessageCallback);
+                                                  midiMessageCallback, transportNotes);
         }
 
         destination.inputEvents = midiInputs.get();

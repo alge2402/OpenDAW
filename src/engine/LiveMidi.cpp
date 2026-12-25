@@ -63,6 +63,7 @@ void AudioEngine::endMidiCapture() noexcept
 std::size_t AudioEngine::drainMidiCapture(std::span<MidiInputRecord> out) noexcept
 {std::size_t n=0;while(n<out.size() && live_->capture.pop(out[n]))++n;return n;}
 bool AudioEngine::midiCaptureFailed() const noexcept {return live_->captureFailed.load();}
+std::size_t AudioEngine::pendingMidiInput() const noexcept{return live_->messages.size();}
 void AudioEngine::flushLiveMidi(ResetReason reason) noexcept
 {
     if(graph_ && !graph_->clusterLiveTracks.empty() && std::any_of(live_->touchedChannels.begin(),live_->touchedChannels.end(),[](bool v){return v;}))

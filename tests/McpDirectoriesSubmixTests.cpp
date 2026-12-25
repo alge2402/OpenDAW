@@ -22,7 +22,9 @@ int main(int argc,char** argv)
         {
             const auto rows=juce::JSON::parse(juce::File(OPENDAW_PRE_DIRECTORIES_SCHEMAS).loadFileAsString());check(rows.isArray() && rows.size()==238,"All 238 preceding input schemas frozen from shipped server");
             for(const auto& row:*rows.getArray()){const auto* t=tool(row["name"].toString());check(t && encode(canonical(t->schema))==encode(canonical(row["inputSchema"])),"Published schema unchanged");}
-            check(tools().size()==419,"Only four necessary new tools");return 0;
+            for(const auto* name:{"list_approved_directories","get_submix_group","create_submix_group","update_submix_group"})
+                check(tool(name)!=nullptr,"Required directory and submix tool is available");
+            return 0;
         }
         if(mode=="discovery" || mode=="remove" || mode=="clear" || mode=="external" || mode=="restart")
         {

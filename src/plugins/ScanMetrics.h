@@ -46,7 +46,12 @@ class ScanMetric
 {
 public:
     explicit ScanMetric(const char* phase,const char* component="scanner_metrics"):phase_(phase),component_(component){}
-    ~ScanMetric(){diagnostics::record(component_,phase_,"wall_ms="+std::to_string(std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now()-start_).count())+" thread_cpu_ms="+std::to_string(scanThreadCpu()-cpu_));}
+    ~ScanMetric()
+    {
+        const auto us=std::chrono::duration_cast<std::chrono::microseconds>(std::chrono::steady_clock::now()-start_).count();
+        diagnostics::record(component_,phase_,"wall_us="+std::to_string(us)+" wall_ms="+std::to_string(us/1000)
+            +" thread_cpu_ms="+std::to_string(scanThreadCpu()-cpu_));
+    }
 private:
     const char* phase_;const char* component_;std::chrono::steady_clock::time_point start_{std::chrono::steady_clock::now()};std::uint64_t cpu_{scanThreadCpu()};
 };

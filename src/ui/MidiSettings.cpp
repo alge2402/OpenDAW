@@ -12,6 +12,12 @@ namespace opendaw::ui
 MidiInputRouter::~MidiInputRouter(){stopTimer();open({});commands_.panicLiveMidi();}
 void MidiInputRouter::timerCallback()
 {
+    const auto stop=pendingTransportStop_.exchange(0,std::memory_order_acq_rel);
+    if(stop && stop-1==commands_.midiRouteGeneration() && !diagnosticOnly())
+    {
+        if(onTransportStop)onTransportStop();
+        else (void)commands_.execute(control::Stop{});
+    }
     controllers_.poll(juce::Time::getMillisecondCounterHiRes()*.001);
     if(++timerTicks_%15)return;
     diagnostics_.poll();
@@ -27,7 +33,7 @@ bool MidiInputRouter::open(const juce::String& identifier)
     juce::String name;
     if(identifier.isNotEmpty())for(const auto& device:opendaw::devices::availableMidiInputs())if(device.identifier==identifier){name=device.name;break;}
     if(!diagnosticOnly() && name.containsIgnoreCase("DAW"))return false;
-    if(input_){commands_.midiInputLost();input_->stop();input_.reset();}commands_.panicLiveMidi();
+    if(input_){commands_.midiInputLost();input_->stop();input_.reset();}pendingTransportStop_.store(0);commands_.panicLiveMidi();
     commands_.setMidiInputRoute(track(),false);
     diagnostics_.configure(name.toStdString(),identifier.toStdString(),false,diagnosticOnly());
     controllers_.configure(name.toStdString(),identifier.toStdString(),false,diagnosticOnly());
@@ -44,7 +50,7 @@ bool MidiInputRouter::setDiagnosticOnly(bool only)
     if(commands_.midiRecordingStatus().recording||commands_.arrangerStatus().recording)return false;
     // Stop/join callback delivery before changing the role. No hardware mode change.
     if(input_)input_->stop();
-    diagnosticOnly_.store(only);
+    diagnosticOnly_.store(only);pendingTransportStop_.store(0);
     if(!only && input_ && input_->getName().containsIgnoreCase("DAW"))return open({});
     commands_.panicLiveMidi();commands_.setMidiInputRoute(track(),input_ && !only);
     diagnostics_.configure(input_?input_->getName().toStdString():"",identifier().toStdString(),bool(input_),only);
@@ -68,6 +74,13 @@ void MidiInputRouter::handleIncomingMidiMessage(juce::MidiInput*,const juce::Mid
     const auto generation=diagnostics_.generation();
     const auto observe=[&](Route route){diagnostics_.observe({bytes,static_cast<std::size_t>(size)},message.getTimeStamp(),route,generation);};
     if(diagnosticOnly()){observe(Route::diagnosticOnly);return;}
+    if(message.isMidiStop() || (message.isMidiMachineControlMessage() && message.getMidiMachineControlCommand()==juce::MidiMessage::mmc_stop))
+    {
+        const auto route=routeGeneration_.load();
+        if(route!=commands_.midiRouteGeneration()){observe(Route::rejected);return;}
+        pendingTransportStop_.store(route+1,std::memory_order_release);
+        observe(Route::controllerConsumed);return;
+    }
     if(controllers_.receive({bytes,static_cast<std::size_t>(size)})){observe(Route::controllerConsumed);return;}
     if(size<2 || size>3 || bytes[0]<0x80 || bytes[0]>=0xf0){observe(Route::unsupported);return;}
     std::unique_lock lock(routing_,std::try_to_lock);

@@ -51,6 +51,44 @@ struct ScannerWorkers
 ScannerWorkers scannerWorkers;
 juce::String nativePath(const std::filesystem::path& p){const auto u=p.u8string();return juce::String::fromUTF8(reinterpret_cast<const char*>(u.data()),static_cast<int>(u.size()));}
 bool vst3(const std::filesystem::path& p){return nativePath(p.extension()).equalsIgnoreCase(".vst3");}
+bool matchesCandidate(const std::filesystem::path& candidate,const juce::String& reported)
+{
+    if(juce::File(reported)==juce::File(nativePath(candidate)))return true;
+#if JUCE_WINDOWS
+    // VST3 discovery can report the binary when a bundle has no moduleinfo.json.
+    // Accept only the layout that the Windows VST3 loader can open for this host.
+    const wchar_t* architectures[]={
+#if defined(_M_ARM64EC)
+        L"arm64ec-win",L"arm64x-win",L"x86_64-win"
+#elif defined(_M_ARM64) || defined(__aarch64__)
+        L"arm64-win",L"arm64x-win"
+#elif defined(_M_ARM) || defined(__arm__)
+        L"arm-win"
+#elif JUCE_64BIT
+        L"x86_64-win"
+#else
+        L"x86-win"
+#endif
+    };
+    const auto hasType=[](const std::filesystem::path& file,bool directory)
+    {
+        const auto attributes=GetFileAttributesW(file.c_str());
+        return attributes!=INVALID_FILE_ATTRIBUTES && !(attributes&FILE_ATTRIBUTE_REPARSE_POINT)
+            && ((attributes&FILE_ATTRIBUTE_DIRECTORY)!=0)==directory;
+    };
+    if(!vst3(candidate) || !hasType(candidate,true))return false;
+    const auto contents=candidate/L"Contents";
+    if(!hasType(contents,true))return false;
+    for(const auto* architecture:architectures)
+    {
+        const auto folder=contents/architecture;
+        const auto binary=folder/candidate.filename();
+        if(reported.replaceCharacter('/','\\').equalsIgnoreCase(nativePath(binary).replaceCharacter('/','\\')))
+            return hasType(folder,true) && hasType(binary,false);
+    }
+#endif
+    return false;
+}
 std::string moduleKey(const std::string& path)
 {
     auto normalized=nativePath(std::filesystem::absolute(std::filesystem::u8path(path)).lexically_normal());
@@ -152,6 +190,7 @@ struct Scanner::State
             {
                 control::PluginEntry entry{std::move(d),e->getStringAttribute("status").substring(0,512).toStdString(),e->getBoolAttribute("favourite"),e->getBoolAttribute("metadata_valid",e->getStringAttribute("status")=="OK"),e->getBoolAttribute("process_valid",e->getStringAttribute("status")=="OK")};
                 entry.version=e->getStringAttribute("plugin_version",p.version).substring(0,128).toStdString();
+                entry.description.version=entry.version;
                 entry.classId=e->getStringAttribute("class_id").toStdString();if(!validClassId(entry.classId))entry.classId.clear();entries.push_back(std::move(entry));
             }
         }
@@ -217,6 +256,8 @@ struct Scanner::State
         ScanActivity activity(candidateOperation.id(),true);ActivityWatch progressWatch(activity);
         std::string failure;std::uint32_t exit=0;bool timedOut=false,cancelled=false,startFailed=false,terminationConfirmed=true;
         ScanFailureReport report(candidate);
+        const auto totalBudget=std::chrono::milliseconds(timeoutMs.load());
+        const auto idleBudget=std::chrono::milliseconds(inactivityMs.load());
         auto recoverPhase=[&]
         {
 #if JUCE_MAC
@@ -233,10 +274,9 @@ struct Scanner::State
                 }
             }
 #endif
-            auto progress=resultFile;progress+=".phase";std::error_code ec;
-            const auto size=std::filesystem::file_size(progress,ec);
-            if(!ec && size<4096)if(auto xml=juce::XmlDocument::parse(juce::File(nativePath(progress)));xml && xml->getStringAttribute("nonce")==nonce)
-                candidateOperation.phase(xml->getStringAttribute("phase").substring(0,64).toStdString(),"last helper progress",xml->getStringAttribute("last_successful_phase").substring(0,64).toStdString());
+            auto progress=resultFile;progress+=".phase";
+            report.phaseFile(progress,nonce);
+            candidateOperation.phase(report.report.phase,"last helper progress",report.report.lastSuccessfulPhase);
         };
         {
             ScanProcess child;
@@ -244,7 +284,8 @@ struct Scanner::State
             candidateOperation.phase("HELPER_START_REQUESTED",name);
             if(!child.start(args,directory)){failure="Hostfehler: Hilfsprozess konnte nicht starten";startFailed=true;}
             report.sample(child);
-            pid.store(child.id());if(!startFailed)candidateOperation.phase("HELPER_STARTED","pid="+std::to_string(child.id())+" timeout_ms="+std::to_string(timeoutMs.load()));const auto deadline=std::chrono::steady_clock::now()+std::chrono::milliseconds(timeoutMs.load());
+            pid.store(child.id());if(!startFailed)candidateOperation.phase("HELPER_STARTED","pid="+std::to_string(child.id())+" timeout_ms="+std::to_string(totalBudget.count()));
+            const auto deadline=std::chrono::steady_clock::now()+totalBudget;
             auto nextSample=std::chrono::steady_clock::now();
             auto nextReport=nextSample+std::chrono::seconds(5);
             while(failure.empty() && child.running())
@@ -255,8 +296,8 @@ struct Scanner::State
                 const auto now=std::chrono::steady_clock::now();
                 if(now>=nextSample){report.sample(child);progressWatch.sample(child.cpuTime());nextSample=now+std::chrono::milliseconds(100);}
                 if(now>=nextReport){diagnostics::record("scanner","SCAN_ACTIVITY",progressWatch.detail());nextReport=now+std::chrono::seconds(5);}
-                if(now>=deadline){failure="Timeout / Gesamtzeitlimit";timedOut=true;diagnostics::event(diagnostics::Level::warn,"scanner",progressWatch.active()?"SCAN_DEADLINE_WITH_ACTIVITY":"SCAN_DEADLINE_WITHOUT_ACTIVITY",progressWatch.detail(),"TOTAL_TIMEOUT");break;}
-                if(inactivityMs.load()>0 && progressWatch.idleFor()>=std::chrono::milliseconds(inactivityMs.load())){failure="Timeout / keine beobachtbare Aktivität";timedOut=true;diagnostics::event(diagnostics::Level::warn,"scanner","SCAN_STALLED",progressWatch.detail(),"INACTIVITY_TIMEOUT");break;}
+                if(now>=deadline){failure="Timeout / Gesamtzeitlimit";timedOut=true;report.timeout("total",totalBudget);diagnostics::event(diagnostics::Level::warn,"scanner",progressWatch.active()?"SCAN_DEADLINE_WITH_ACTIVITY":"SCAN_DEADLINE_WITHOUT_ACTIVITY",progressWatch.detail(),"TOTAL_TIMEOUT");break;}
+                if(idleBudget.count()>0 && progressWatch.idleFor()>=idleBudget){failure="Timeout / keine beobachtbare Aktivität";timedOut=true;report.timeout("inactivity",idleBudget);diagnostics::event(diagnostics::Level::warn,"scanner","SCAN_STALLED",progressWatch.detail(),"INACTIVITY_TIMEOUT");break;}
                 std::this_thread::sleep_for(std::chrono::milliseconds(5));
             }
             if(!failure.empty())
@@ -265,8 +306,20 @@ struct Scanner::State
                 if(timedOut)diagnostics::captureHang("scanner helper deadline exceeded",child.id());
             }
             report.sample(child);
-            if(!failure.empty() && !child.kill()){terminationConfirmed=false;diagnostics::record("scanner","PROCESS_TERMINATION_FAILED",name);}
             exit=child.exitCode();
+#if JUCE_WINDOWS
+            terminationConfirmed=child.kill();
+#else
+            terminationConfirmed=failure.empty() || child.kill();
+#endif
+            if(!failure.empty())exit=child.exitCode();
+            report.cleanup(terminationConfirmed);
+            if(!terminationConfirmed)
+            {
+                if(failure.empty())failure="Prozessende nicht bestätigt";
+                else failure+=" / Prozessende nicht bestätigt";
+                diagnostics::record("scanner","PROCESS_TERMINATION_FAILED",name);
+            }
             // Resource sampling is an observation, not completion of the
             // currently blocked native call. Preserve the recovered child phase.
             diagnostics::record("scanner","HELPER_RESOURCES","cpu_ms="+std::to_string(child.cpuTime()/10000)+" peak_rss_bytes="+std::to_string(child.peakMemory()));
@@ -275,20 +328,42 @@ struct Scanner::State
         recoverPhase();
         if(exit!=0 && failure.empty())diagnostics::event(diagnostics::Level::error,"scanner","HELPER_EXIT_FAILURE",exit==7?"PARAMETER_RESOURCE_LIMIT":exit==9?"JUCE_ASSERTION":exit==6?"INSTANTIATION_FAILED":"helper exited abnormally",std::to_string(exit));
         diagnostics::record("scanner","HELPER_EXIT","exit_code="+std::to_string(exit));
-        std::vector<control::PluginEntry> found;bool invalidReply=false;
+        auto helperPhase=resultFile;helperPhase+=".phase";
+        auto checkpoint=resultFile;checkpoint+=".discovery";
+        struct Cleanup
         {
-            std::error_code ec;const auto size=std::filesystem::file_size(resultFile,ec);
+            std::filesystem::path result,phase,checkpoint;
+            ~Cleanup(){for(const auto* file:{&result,&phase,&checkpoint}){std::error_code ec;std::filesystem::remove(*file,ec);}}
+        } cleanup{resultFile,helperPhase,checkpoint};
+        std::vector<control::PluginEntry> found;bool invalidReply=false,discoveredOnly=false;
+        const auto readReply=[&](const std::filesystem::path& file,const char* tag)
+        {
+            std::error_code ec;const auto size=std::filesystem::file_size(file,ec);
             if(!ec && size<=1024*1024)
             {
-                if(auto xml=juce::XmlDocument::parse(juce::File(nativePath(resultFile)));xml && xml->hasTagName("OPENDAW_SCAN") && xml->getStringAttribute("nonce")==nonce && xml->getNumChildElements()<=32)
+                if(auto xml=juce::XmlDocument::parse(juce::File(nativePath(file)));xml && xml->hasTagName(tag) && xml->getStringAttribute("nonce")==nonce && xml->getNumChildElements()<=32)
                 for(auto* x:xml->getChildIterator())
                 {
                     juce::PluginDescription p;if(!p.loadFromXml(*x)){invalidReply=true;continue;}auto d=description(p);
-                    if(juce::File(juce::String::fromUTF8(d.path.c_str()))!=juce::File(path) || !model::validPluginDescription(d) || std::any_of(found.begin(),found.end(),[&](const auto& entry){return entry.description.key==d.key;})){invalidReply=true;continue;}
+                    if(!model::validPluginDescription(d) || !matchesCandidate(candidate,juce::String::fromUTF8(d.path.c_str())) || std::any_of(found.begin(),found.end(),[&](const auto& entry){return entry.description.key==d.key;})){invalidReply=true;continue;}
                     d.path=utf8;diagnostics::record("scanner","PLUGIN_METADATA_VALID",d.name,d.key);found.push_back({std::move(d),"",false,true,false});found.back().version=p.version.substring(0,128).toStdString();found.back().classId=x->getStringAttribute("class_id").toStdString();if(!validClassId(found.back().classId))found.back().classId.clear();
                 }
             }
-            if(failure.empty() && (exit!=0 || ec || size>1024*1024))failure=exit==7?"Plugin-Parametertabelle überschreitet das Ressourcenbudget (Code 7)":
+            return !ec && size<=1024*1024;
+        };
+        {
+            const bool finalReply=readReply(resultFile,"OPENDAW_SCAN");
+            const auto& phase=report.report.phase;
+            // A second module load can hang after discovery wrote a valid
+            // checkpoint. Only a clean end can validate a completed scan.
+            if(found.empty() && !invalidReply && timedOut && terminationConfirmed && signature)
+            {
+                readReply(checkpoint,"OPENDAW_SCAN_DISCOVERY");
+                if(invalidReply)found.clear();
+                discoveredOnly=!found.empty();
+                if(discoveredOnly)diagnostics::record("scanner","DISCOVERY_CHECKPOINT_RECOVERED",phase);
+            }
+            if(failure.empty() && (exit!=0 || !finalReply))failure=exit==7?"Plugin-Parametertabelle überschreitet das Ressourcenbudget (Code 7)":
                 "Scan fehlgeschlagen / keine gültige Antwort (Code "+std::to_string(exit)+")";
             if(failure.empty() && (found.empty() || invalidReply))failure="Keine unterstützte VST3-Klasse / ungültige Scanner-Antwort";
             for(auto& e:found)
@@ -298,8 +373,6 @@ struct Scanner::State
                 else diagnostics::event(diagnostics::Level::warn,"scanner","METADATA_ONLY_SCAN",e.description.name+" exit="+std::to_string(exit),"HELPER_NOT_VALIDATED");
             }
         }
-        struct Cleanup {std::filesystem::path result;~Cleanup(){std::error_code ec;std::filesystem::remove(result,ec);result+=".phase";std::filesystem::remove(result,ec);}} cleanup{resultFile};
-        auto helperPhase=resultFile;helperPhase+=".phase";report.phaseFile(helperPhase,nonce);
         if(!failure.empty())
         {
             const auto kind=diagnostics::classifyFailure(timedOut,cancelled,startFailed,exit,exit==0 && !timedOut && !cancelled && !startFailed);
@@ -307,6 +380,12 @@ struct Scanner::State
             else if(kind==diagnostics::FailureKind::unexpectedExit)failure="Unerwartetes Prozessende (Code "+std::to_string(exit)+"); Ursache nicht nachgewiesen";
             else if(kind==diagnostics::FailureKind::initialization)failure="Plugin-Initialisierung fehlgeschlagen";
             for(auto& e:found){e.status="Metadaten geprüft; "+failure;e.processValidated=false;}
+        }
+        auto reportId=failure.empty()?std::string{}:report.finish(diagnostics::classifyFailure(timedOut,cancelled,startFailed,exit,exit==0 && !timedOut && !cancelled && !startFailed),exit);
+        if(timedOut && !cancelled)
+        {
+            failure+=report.phaseSummary();
+            for(auto& e:found)e.status="Metadaten geprüft / "+failure;
         }
         if(!failure.empty() && !cancelled && found.empty())
         {
@@ -317,7 +396,6 @@ struct Scanner::State
             found.push_back({std::move(d),failure,false});
         }
         if(terminationConfirmed)scratch.retainLog(helperPid,!failure.empty());
-        auto reportId=failure.empty()?std::string{}:report.finish(diagnostics::classifyFailure(timedOut,cancelled,startFailed,exit,exit==0 && !timedOut && !cancelled && !startFailed),exit);
         if(cancelled)return {std::move(found),failure,false,true,exit,reportId,terminationConfirmed};
         // A reliable change token avoids a second full read. Without one the
         // original content check remains mandatory, including on other OSes.
@@ -326,7 +404,9 @@ struct Scanner::State
             signature?moduleSignature(candidate,stop):std::optional<std::string>{};
         const bool stable=signature && after==signature;
         if(signature && !stable)
-        {failure="Datei während Prüfung geändert; erneuter Scan erforderlich";for(auto& e:found){e.status=failure;e.processValidated=false;}diagnostics::record("scanner","PLUGIN_CHANGED_DURING_SCAN",name);if(reportId.empty()){report.report.proven="Module content changed during validation";reportId=report.finish(diagnostics::FailureKind::invalidData,exit);}}
+        {
+            if(discoveredOnly)found.clear();
+            failure="Datei während Prüfung geändert; erneuter Scan erforderlich";for(auto& e:found){e.status=failure;e.processValidated=false;}diagnostics::record("scanner","PLUGIN_CHANGED_DURING_SCAN",name);if(reportId.empty()){report.report.proven="Module content changed during validation";reportId=report.finish(diagnostics::FailureKind::invalidData,exit);}}
         return {std::move(found),std::move(failure),stable,false,exit,reportId,terminationConfirmed};
     }
     void scan(const Request& request)

@@ -28,9 +28,9 @@ struct McpProfile
     }
     // Narrow automatic file set: all paths still pass the hardened DirectoryAccess
     // capability and the actual exclusive/atomic writer. No arbitrary file actions.
-    static bool createsFile(const juce::String& name){return name=="export_audio" || name=="export_stems" || name=="save_project_as" || name=="save_project";}
+    static bool createsFile(const juce::String& name){return renderTool(name) || saveTool(name);}
     static bool renderTool(const juce::String& name){return name=="export_audio" || name=="export_stems";}
-    static bool saveTool(const juce::String& name){return name=="save_project" || name=="save_project_as";}
+    static bool saveTool(const juce::String& name){return name=="save_project" || name=="save_project_as" || name=="save_project_copy";}
     static bool effectTool(const juce::String& name){return !name.contains("midi") && (name.contains("plugin") || name.contains("effect") || name.contains("fx_") || name.contains("_fx"));}
     static Json denied(const juce::String& group)
     {auto out=failure("permission_denied","Missing permission group: "+group);out.getDynamicObject()->setProperty("missing_group",group);return out;}
@@ -49,7 +49,8 @@ struct McpProfile
         }
         // The preset token resolves to an already pinned read-only snapshot.
         // Dispatch checks its source against both grants again before applying.
-        if((access&external) && name!="load_vst3_preset")
+        if((access&external) && name!="load_vst3_preset" && name!="load_sampler_sample"
+            && name!="load_sampler_samples" && name!="soundfont_import_samples")
         {
             if(!createsFile(name))return denied("explicit_file_operation");
             if(!(features&createFiles))return denied("create_new_files_in_approved_folders");

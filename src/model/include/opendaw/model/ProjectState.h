@@ -66,7 +66,7 @@ struct AutomationCurve
     bool operator==(const AutomationCurve&) const = default;
 };
 AutomationPoint automationPointForInsert(const std::vector<AutomationPoint>&,ObjectId,Tick,double);
-inline constexpr std::size_t maxPluginSlots=64,maxPluginParameters=4096,maxStoredPluginParameters=256;
+inline constexpr std::size_t maxPluginSlots=1024,maxPluginParameters=4096,maxStoredPluginParameters=256;
 inline constexpr std::size_t maxPluginStateBytes=16*1024*1024,maxSongPluginStateBytes=32*1024*1024;
 struct PluginDescription
 {
@@ -74,6 +74,7 @@ struct PluginDescription
     std::int32_t uid{};
     bool instrument{};
     int inputs{},outputs{2};
+    std::string version;
     bool operator==(const PluginDescription&) const = default;
 };
 struct PluginParameter
@@ -279,7 +280,7 @@ struct SamplerZone
     int rootKey{60},semitones{},keyLow{},keyHigh{127},velocityLow{1},velocityHigh{127};
     double gain{1},pan{},fineTune{};
     SamplerMode mode{SamplerMode::gate};bool loop{},enabled{true};
-    int roundRobinGroup{},variant{},priority{};
+    int roundRobinGroup{},variant{},priority{},chokeGroup{};
     bool operator==(const SamplerZone&) const = default;
 };
 struct SamplerSettings
@@ -296,6 +297,7 @@ struct SamplerSettings
 };
 inline constexpr std::uint64_t maxSamplerDecodedBytes=1ull<<40;
 bool samplerNeedsPhaseCFormat(const SamplerSettings&) noexcept;
+bool samplerHasChokeGroups(const SamplerSettings&) noexcept;
 bool validSampler(const SamplerSettings&) noexcept;
 bool validSamplerZone(const SamplerZone&) noexcept;
 SamplerZone legacySamplerZone(const SamplerSettings&);

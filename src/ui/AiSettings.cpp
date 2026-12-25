@@ -203,6 +203,18 @@ AiSettings::AiSettings(bridge::Bridge& bridge):bridge_(bridge),node_(bridge::clu
         timerCallback();
     };
     status_.setMultiLine(true);status_.setReadOnly(true);status_.setScrollbarsShown(true);status_.setFont(juce::FontOptions(12));
+    // Keep the tool catalog out of the live TextEditor, which shapes every paragraph on update.
+    addAndMakeVisible(showTools_);
+    addChildComponent(toolList_);
+    toolList_.setTitle(showTools_.getButtonText());
+    toolList_.setRowHeight(20);
+    toolList_.updateContent();
+    showTools_.onClick = [this]
+    {
+        const auto showTools = showTools_.getToggleState();
+        status_.setVisible(!showTools);
+        toolList_.setVisible(showTools);
+    };
     cluster_.setText("Cluster Mode: Disabled | Foundation 1.0 | lokaler Node: "+node_.hostname+" / "+node_.architecture+" | keine Remote-Nodes, kein Remote-Audio",juce::dontSendNotification);
     savedStatus_.setJustificationType(juce::Justification::centredLeft);
     setSize(1120,1040);timerCallback();startTimerHz(2);
@@ -672,9 +684,32 @@ void AiSettings::timerCallback()
     value+=l10n::tr("hotfix.mcp.mode_label").render()+mode_.getText();if(destructive_.getToggleState())value+=" / Destructive";if(external_.getToggleState())value+=" / External";
     value+="\n\nZuletzt aktive Clients:\n"+juce::JSON::toString(state["clients"])+"\n\nLetzte Kommandos / Fehler:\n";
     for(const auto& line:*state["audit"].getArray())value+=line.toString()+"\n";
-    value+=juce::String::fromUTF8("\nVerfügbare Tools:\n");for(const auto& t:bridge::tools())value+=t.name+" ["+(t.access?juce::String("Edit")+(t.access&bridge::destructive?"+Destructive":"")+(t.access&bridge::external?"+External":""):juce::String(l10n::tr("automation.read")))+"]\n";
     if(status_.getText()!=value)status_.setText(value,false);
 }
+int AiSettings::ToolListModel::getNumRows()
+{
+    return static_cast<int>(bridge::tools().size());
+}
+
+juce::String AiSettings::ToolListModel::getNameForRow(int row)
+{
+    if (!juce::isPositiveAndBelow(row, getNumRows())) return {};
+    const auto& tool = bridge::tools()[static_cast<std::size_t>(row)];
+    const auto access = tool.access
+        ? juce::String("Edit") + (tool.access & bridge::destructive ? "+Destructive" : "")
+                               + (tool.access & bridge::external ? "+External" : "")
+        : l10n::tr("automation.read").render();
+    return tool.name + " [" + access + "]";
+}
+
+void AiSettings::ToolListModel::paintListBoxItem(int row, juce::Graphics& g, int width, int height, bool selected)
+{
+    if (selected) g.fillAll(juce::Colour(0xff375269));
+    g.setColour(juce::Colours::white);
+    g.setFont(14.0f);
+    g.drawText(getNameForRow(row), 8, 0, width - 16, height, juce::Justification::centredLeft);
+}
+
 juce::String AiSettings::getTooltipForRow(int row)
 {
     if(row<0 || row>=int(roots_.size()))return {};
@@ -737,6 +772,10 @@ void AiSettings::resized()
         button->setBounds(savedActions.removeFromLeft(savedActions.getWidth() / (button == &save_ ? 4 : button == &savePeer_ ? 3 : 2)).reduced(2,0));
     revokePeer_.setBounds(savedActions.reduced(2,0));
     savedStatus_.setBounds(r.removeFromTop(60));
-    revoke_.setBounds(r.removeFromTop(30).removeFromLeft(300));cluster_.setBounds(r.removeFromTop(30));r.removeFromTop(8);status_.setBounds(r);
+    auto statusActions = r.removeFromTop(30);
+    revoke_.setBounds(statusActions.removeFromLeft(300));
+    showTools_.setBounds(statusActions.removeFromRight(190));
+    cluster_.setBounds(r.removeFromTop(30));r.removeFromTop(8);status_.setBounds(r);
+    toolList_.setBounds(r);
 }
 }

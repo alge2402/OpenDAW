@@ -5,7 +5,7 @@
 
 namespace opendaw::control
 {
-inline constexpr unsigned projectFormatVersion = 33; // Host/hash SoundFont identity; reads 1..33.
+inline constexpr unsigned projectFormatVersion = 35; // Optional VST3 version identity; reads 1..35.
 inline constexpr unsigned projectBaseFormatVersion = 9;
 // Plugin states occupy two hex digits per byte. Preserve 16 MiB for the rest
 // of the project when the full plugin-state budget is used.

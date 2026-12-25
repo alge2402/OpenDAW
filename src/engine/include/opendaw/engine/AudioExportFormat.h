@@ -1,5 +1,6 @@
 #pragma once
 #include <opendaw/model/ProjectState.h>
+#include <opendaw/engine/DspConfiguration.h>
 #include <filesystem>
 #include <opendaw/model/DirectoryAccess.h>
 namespace opendaw::engine
@@ -18,6 +19,9 @@ struct AudioExportOptions
     bool stems{};StemProcessing stemProcessing{StemProcessing::track};
     std::vector<model::ObjectId> tracks; // Empty means all tracks; never changes common song range.
     bool respectMuteSolo{true};
+    std::shared_ptr<model::DirectoryAccess> sourceDirectoryAccess;
+    DspModeConfig offlineDsp;
+    DspCategories dspCategories;
 };
 struct AudioExportResult
 {

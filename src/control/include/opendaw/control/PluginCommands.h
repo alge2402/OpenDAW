@@ -23,12 +23,12 @@ struct SetPluginCurve {model::ObjectId slot{};std::string parameter;bool enabled
 struct SetPluginSegmentCurve {model::ObjectId slot{};std::string parameter;model::ObjectId first{},last{};model::AutomationCurveType type{};double amount{1};};
 using PluginEdit=std::variant<LoadPlugin,RemovePlugin,RelinkPlugin,EnablePlugin,SetPluginState,SetPluginParameter,SetPluginCurve,SetPluginSegmentCurve,SetPluginParameterValues>;
 struct PluginTransaction {std::vector<PluginEdit> edits;};
-enum class PluginActionKind {scan,cancel,rescan,editor,capture,favourite,beginWrite,updateWrite,endWrite,skipAutomatic};
+enum class PluginActionKind {scan,cancel,rescan,editor,capture,favourite,beginWrite,updateWrite,endWrite,skipAutomatic,stopIsolated};
 struct PluginAction {PluginActionKind kind{};model::ObjectId slot{};std::vector<std::string> paths;std::string parameter;double value{};};
 struct InstrumentPluginIdentity;
 struct PluginEntry {model::PluginDescription description;std::string status;bool favourite{};bool metadataValidated{},processValidated{};std::string fileSignature,lastScanUtc;std::string reportId,lastFailureUtc;std::uint32_t failureCount{};bool skipAutomatic{};std::string classId,version;bool operator==(const PluginEntry&) const=default;};
 struct PluginParameterInfo {std::string id,name;double value{};bool automatable{};bool discrete{};std::optional<double> defaultValue;int steps{};};
-struct PluginStatus {model::ObjectId slot{};std::string message;bool loaded{},missing{};int latency{};std::uint64_t skipped{},droppedMidi{};};
+struct PluginStatus {model::ObjectId slot{};std::string message;bool loaded{},missing{};int latency{};std::uint64_t skipped{},droppedMidi{};std::string mode{"native"};std::uint32_t processId{};std::string hostState;};
 struct Vst3Program {int index{};std::string name;};
 struct Vst3InstrumentView
 {
@@ -69,6 +69,7 @@ public:
     virtual std::shared_ptr<const PluginLoadProgressSnapshot> loadProgress() const{return {};}
     virtual void loadRequested(model::ObjectId,const std::string&,std::uint64_t) {}
     virtual void slotsChanged(const model::ProjectState&) {}
+    virtual void resetProjectSlots() {}
     virtual void closeProjectEditors() {} // Control/message thread, before releasing a project session.
     virtual void editorQueued(model::ObjectId,bool) {}
     virtual Result requestRemoteEditor(model::ObjectId,const std::string&,const std::string&){return {Error::pluginUnavailable};}
@@ -82,6 +83,7 @@ public:
 
     virtual Result action(const PluginAction&,std::uint64_t revision)=0;
     virtual std::vector<PluginStatus> statuses() const=0;
+    virtual std::optional<std::uint64_t> dspStateLockConflicts() const{return std::nullopt;}
     virtual std::size_t parameterCount(model::ObjectId) const=0;
     virtual std::vector<PluginParameterInfo> parameters(model::ObjectId,std::size_t offset=0,std::size_t limit=model::maxPluginParameters) const=0;
     virtual std::optional<PluginParameterInfo> parameterInfo(model::ObjectId,const std::string&) const=0;

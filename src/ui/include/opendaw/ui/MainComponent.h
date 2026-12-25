@@ -75,6 +75,7 @@ public:
     void menuItemSelected(int,int) override;
     std::function<void()> onProjectChanged;
     bool resolveStyleEditorClose(std::function<void()>);
+    juce::String updateShutdownBlocker() const;
 
 private:
     friend struct ClusterC38LanAccess;
@@ -128,8 +129,8 @@ private:
         openPianoAction,showArrangerAction,copyNotes,pasteNotes,deleteNotes,selectAllNotes,quantizeNotes,transposeNotesUp,transposeNotesDown,importMidi,exportMidi0,exportMidi1,markersAction,
         midiInformationAction=50,aiSettingsAction,followPlayheadAction,followMargin48,followMargin96,followMargin160,audioExportAction,songMetadataAction,workspaceClassic=100,workspacePattern,workspaceGroups,makeIndependentAction,workspaceSession,instrumentBrowserAction,returnArrangerPlayback,stopSessionPlayback,
         toggleMixer=300,compactMixer,expandedMixer,showTrackAutomation,pluginBrowserAction,midiSettingsAction,
-        keyboardPerformanceAction=350,keyboardDawAction,keyboardArrangerAction,styleEditorAction=354,analyzerAction=355,languageSettingsAction=356,djModeAction=357,arrangerViewAction,mixerViewAction,combinedViewAction,soundFontEditorAction,signalDiagnosisAction,
-        clusterSettingsAction=400,clusterCloseSongAction,futureNew=1000,futureImport,futureRecord,futurePlugin,futureDevices};
+        keyboardPerformanceAction=350,keyboardDawAction,keyboardArrangerAction,styleEditorAction=354,analyzerAction=355,languageSettingsAction=356,djModeAction=357,arrangerViewAction,mixerViewAction,combinedViewAction,soundFontEditorAction,signalDiagnosisAction,dspMonitorAction,
+        clusterSettingsAction=400,clusterCloseSongAction,autoStopAtOutAction,sampleBrowserAction,futureNew=1000,futureImport,futureRecord,futurePlugin,futureDevices};
     bool menuEnabled(int) const;
     void setKeyboardMode(bool);
     std::unique_ptr<KeyboardPerformanceView> keyboardView_;
@@ -138,6 +139,8 @@ private:
     void setKeyboardArrangerMode();
     void showStyleEditor();
     void showSoundFontEditor();
+    void showSampleBrowser();
+    juce::Component::SafePointer<juce::DialogWindow> sampleBrowserWindow_;
     juce::Component::SafePointer<juce::DialogWindow> soundFontWindow_;
     juce::Component::SafePointer<juce::DialogWindow> styleEditorWindow_;
     l10n::TextButton keyboardMode_{l10n::tr("keyboard.mode")};
@@ -185,6 +188,11 @@ private:
     std::uint64_t linkMenuRevision_{};
     juce::TooltipWindow tooltips_{this,600};
     l10n::Label footer_;
+    l10n::TextButton dspIndicator_;
+    juce::Component::SafePointer<juce::DialogWindow> dspMonitorWindow_;
+    std::uint64_t nextDspIndicatorUs_{}, dspIndicatorPool_{}, dspIndicatorMisses_{}, dspIndicatorDeviceMisses_{};
+    void refreshDspIndicator();
+    void showDspMonitor();
     juce::TextButton mcpStatus_{"MCP"};
     std::unique_ptr<ManagedMcp> managedMcp_;
     juce::Component::SafePointer<juce::DialogWindow> mcpServerWindow_;

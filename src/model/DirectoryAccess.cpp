@@ -134,7 +134,7 @@ bool DirectoryAccess::validate(const std::filesystem::path& path,bool directory)
                 else pins_->directories.emplace(key,handle);
             }
             const bool protect=last && directory || std::any_of(roots_.begin(),roots_.end(),[&](const auto& root){return within(key,root,true);});
-            if(protect && !pins_->markers.contains(key))
+            if(!readOnly_ && protect && !pins_->markers.contains(key))
             {
                 const auto handle=pins_->directories.at(key);const auto marker=lockDirectoryContents(handle);
                 if(marker==INVALID_HANDLE_VALUE)return false;
@@ -177,7 +177,8 @@ bool DirectoryAccess::validate(const std::filesystem::path& path,bool directory)
     }
     return true;
 }
-DirectoryAccess::DirectoryAccess(const std::vector<std::filesystem::path>& roots):pins_(std::make_unique<Pins>())
+DirectoryAccess::DirectoryAccess(const std::vector<std::filesystem::path>& roots,bool readOnly)
+    :pins_(std::make_unique<Pins>()),readOnly_(readOnly)
 {
     for(const auto& root:roots)
     {
@@ -228,11 +229,22 @@ std::shared_ptr<void> DirectoryAccess::pinRead(const std::filesystem::path& path
     const auto handle=CreateFileW(path.c_str(),GENERIC_READ,FILE_SHARE_READ,nullptr,OPEN_EXISTING,FILE_FLAG_OPEN_REPARSE_POINT,nullptr);
     if(handle==INVALID_HANDLE_VALUE)throw std::runtime_error("External source cannot be locked safely");
     std::shared_ptr<void> pin(handle,[](void* p){CloseHandle(p);});BY_HANDLE_FILE_INFORMATION info{};
-    if(!GetFileInformationByHandle(handle,&info) || info.dwFileAttributes&(FILE_ATTRIBUTE_REPARSE_POINT|FILE_ATTRIBUTE_DIRECTORY) || info.nNumberOfLinks!=1)
+    if(!GetFileInformationByHandle(handle,&info) || info.dwFileAttributes&(FILE_ATTRIBUTE_REPARSE_POINT|FILE_ATTRIBUTE_DIRECTORY)
+        || info.nNumberOfLinks!=1 || !expectedDirectory(handle,path))
         throw std::runtime_error("External source is a reparse point, directory or hard link");
     requireRead();return pin;
 #elif defined(__linux__) || defined(__APPLE__)
-    const int fd=::open(path.c_str(),O_RDONLY|O_NOFOLLOW|O_CLOEXEC|O_NONBLOCK);
+    const auto normalized=path.lexically_normal();
+    int parent=::open(normalized.root_path().c_str(),O_RDONLY|O_DIRECTORY|O_NOFOLLOW|O_CLOEXEC);
+    const auto relative=normalized.relative_path();
+    for(auto at=relative.begin();parent>=0 && at!=relative.end();)
+    {
+        const auto name=*at++;
+        const auto next=::openat(parent,name.c_str(),
+            O_RDONLY|O_NOFOLLOW|O_CLOEXEC|(at==relative.end()?O_NONBLOCK:O_DIRECTORY));
+        ::close(parent);parent=next;
+    }
+    const int fd=parent;
     if(fd<0)throw std::runtime_error("External source cannot be opened safely");
     std::shared_ptr<void> pin(new int(fd),[](void* value){auto* owned=static_cast<int*>(value);::close(*owned);delete owned;});
     struct stat info{};if(::fstat(fd,&info)!=0||!S_ISREG(info.st_mode)||info.st_nlink!=1)throw std::runtime_error("External source is not a single-link regular file");
@@ -244,6 +256,7 @@ std::shared_ptr<void> DirectoryAccess::pinRead(const std::filesystem::path& path
 std::unique_lock<std::mutex> DirectoryAccess::publication(const std::filesystem::path& path)
 {
     if(!scopedAccess)return {};
+    if(scopedAccess->readOnly_)throw std::runtime_error("External directory grant is read-only");
     require(path);std::unique_lock lock(scopedAccess->mutex_);
     if(!scopedAccess->active())throw std::runtime_error("External directory grant revoked before publication");
     return lock;

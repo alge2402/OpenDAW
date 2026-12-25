@@ -9,7 +9,8 @@ namespace {std::uint64_t streamTime()noexcept{return std::uint64_t(std::chrono::
 void writeQaAudioTraceEntry(std::ostream& out,const QaAudioTraceEntry& entry)
 {
     constexpr std::array stages{"reset","transport","midi","request","received","playout","mixer","device",
-                                "worker_callback","worker_block","worker_send","dropped","fader","route","first_playout","first_signal","midi_panic","worker_midi"};
+                                "worker_callback","worker_block","worker_send","dropped","fader","route","first_playout","first_signal","midi_panic","worker_midi",
+                                "request_queued","receive_rejected"};
     out<<stages[static_cast<unsigned>(entry.stage)]<<','<<entry.atUs<<','<<entry.epoch<<','<<entry.frame
        <<','<<entry.channel<<','<<entry.frames<<','<<entry.elapsedUs<<','<<entry.budgetUs<<','
        <<entry.peak<<','<<entry.flags<<','<<entry.connection<<','<<entry.change<<','<<entry.graphRevision
@@ -54,7 +55,7 @@ struct ClusterStream::Impl
     std::array<std::array<float,2>,19456> delay{};unsigned latency{},position{},valid{};
     double rate{};std::uint64_t epochCounter{1},epoch{1},frame{},loopFrame{};unsigned count{};bool wasPlaying{},enabled{};
     std::array<model::ObjectId,clusterStreamSlots> binding{};
-    std::atomic<std::uint64_t> publishedEpoch{1},publishedFrame{},underruns{},late{},overflows{},received{};std::atomic<unsigned> publishedLatency{};
+    std::atomic<std::uint64_t> publishedEpoch{1},publishedFrame{},playoutThrough{},underruns{},late{},overflows{},received{};std::atomic<unsigned> publishedLatency{};
     std::atomic<std::uint64_t> discarded{},resets{};
     std::atomic<std::uint64_t> missing{},offlineBlocks{},bufferingBlocks{},disconnects{},reconnects{},recoveries{};
     std::atomic<unsigned> streams{};std::atomic<bool> playing{};
@@ -107,7 +108,7 @@ void ClusterStream::reset() noexcept
         slot.state=ClusterAudioState::buffering;
         slot.publishedState=slot.state;
     }
-    s.epoch=s.nextEpoch();s.publishedEpoch=s.epoch;s.frame=0;s.publishedFrame=0;s.position=s.valid=0;s.loopFrame=0;
+    s.epoch=s.nextEpoch();s.publishedEpoch=s.epoch;s.frame=0;s.publishedFrame=0;s.playoutThrough=0;s.position=s.valid=0;s.loopFrame=0;
     if(auto* trace=s.trace.get())
     {
         trace->mixerPeak=0;
@@ -179,13 +180,26 @@ bool ClusterStream::forwardMidi(model::ObjectId owner,model::ObjectId track,std:
 bool ClusterStream::receive(const ClusterAudioBlock& value) noexcept
 {
     auto& s=*impl_;if(value.frame%clusterBlockFrames)return false;
-    const auto frame=s.publishedFrame.load();const auto latency=s.publishedLatency.load();
-    if(frame>latency && value.frame+clusterBlockFrames<=frame-latency){++s.late;return false;}
-    if(value.frame>frame+64*clusterBlockFrames){++s.overflows;return false;}
     for(auto& slot:s.slots)if(slot.track.load()==value.track && value.track)
     {
-        if(slot.connection.load()!=value.connection || slot.publishedEpoch.load()!=value.epoch)return false;
-        if(slot.admitted && slot.admittedConnection==value.connection && slot.admittedEpoch==value.epoch && value.frame<=slot.admittedFrame){++s.late;return false;}
+        const auto rejected=[&](unsigned reason) noexcept
+        {
+            if(auto* trace=s.trace.get())
+            {
+                QaAudioTraceEntry row{QaAudioTraceEntry::Stage::receiveRejected,streamTime(),value.epoch,
+                    value.frame,value.track,clusterBlockFrames,0,0,reason};
+                row.connection=value.connection;
+                row.change=s.playoutThrough.load(std::memory_order_relaxed);
+                row.bufferedFrames=unsigned(slot.incoming.size())*clusterBlockFrames;
+                trace->push(trace->wire,row);
+            }
+            return false;
+        };
+        if(slot.connection.load()!=value.connection || slot.publishedEpoch.load()!=value.epoch)return rejected(1);
+        if(value.frame<s.playoutThrough.load(std::memory_order_acquire)){++s.late;return rejected(2);}
+        const auto frame=s.publishedFrame.load();
+        if(value.frame>frame && value.frame-frame>64*clusterBlockFrames){++s.overflows;return rejected(3);}
+        if(slot.admitted && slot.admittedConnection==value.connection && slot.admittedEpoch==value.epoch && value.frame<=slot.admittedFrame){++s.late;return rejected(4);}
         if(slot.incoming.push(value))
         {
             const auto now=streamTime();const auto rate=s.sampleRate.load();
@@ -207,7 +221,7 @@ bool ClusterStream::receive(const ClusterAudioBlock& value) noexcept
             }
             slot.admitted=true;slot.admittedEpoch=value.epoch;slot.admittedFrame=value.frame;slot.admittedConnection=value.connection;++s.received;return true;
         }
-        ++s.overflows;return false;
+        ++s.overflows;return rejected(5);
     }return false;
 }
 ClusterStreamStats ClusterStream::stats() const noexcept
@@ -335,7 +349,17 @@ std::array<float,2> ClusterStream::mix(const RenderGraph& graph,double tick,bool
         for(unsigned i=0;i<count;++i)
         {
             const auto connection=s.slots[i].route.connection;
-            if((!s.seenRoutes || connection) && !s.requests.push({binding[i],s.slots[i].epoch,s.frame,tick,s.rate,playing,connection,s.loopFrame}))++s.overflows;
+            if(s.seenRoutes && !connection)continue;
+            const auto epoch=s.slots[i].epoch;
+            const bool queued=s.requests.push({binding[i],epoch,s.frame,tick,s.rate,playing,connection,s.loopFrame});
+            if(!queued)++s.overflows;
+            if(auto* trace=s.trace.get())
+            {
+                QaAudioTraceEntry row{QaAudioTraceEntry::Stage::requestQueued,streamTime(),epoch,s.frame,binding[i],
+                    clusterBlockFrames,0,0,unsigned(queued)};
+                row.connection=connection;row.tick=tick;row.change=s.loopFrame;
+                trace->push(trace->audio,row);
+            }
         }
         s.loopFrame=0;
     }
@@ -344,14 +368,22 @@ std::array<float,2> ClusterStream::mix(const RenderGraph& graph,double tick,bool
     if(s.frame>=s.latency)
     {
         const auto target=s.frame-s.latency,blockFrame=target/clusterBlockFrames*clusterBlockFrames;const auto sample=unsigned(target%clusterBlockFrames);
+        if(!sample)s.playoutThrough.store(blockFrame+clusterBlockFrames,std::memory_order_release);
         for(unsigned i=0;i<count;++i)
         {
-            auto& slot=s.slots[i];if(slot.hasCurrent && (slot.current.epoch!=slot.epoch || slot.current.frame<blockFrame))slot.hasCurrent=false;
-            // A bounded drain discards duplicates/late frames without replaying them.
-            for(unsigned budget=0;budget<8 && !slot.hasCurrent;++budget)
+            auto& slot=s.slots[i];
+            if(!sample)
             {
-                if(!slot.incoming.pop(slot.current))break;
-                if(slot.current.epoch!=slot.epoch || slot.current.frame<blockFrame || slot.current.connection!=slot.route.connection){++s.late;continue;}slot.hasCurrent=true;
+                if(slot.hasCurrent && slot.current.frame<blockFrame)slot.hasCurrent=false;
+                // Decide once per block. A PCM arrival in the middle cannot splice
+                // a partially played block into the current playback interval.
+                for(unsigned budget=0;budget<8 && !slot.hasCurrent;++budget)
+                {
+                    if(!slot.incoming.pop(slot.current))break;
+                    if(slot.current.epoch!=slot.epoch || slot.current.connection!=slot.route.connection)continue;
+                    if(slot.current.frame<blockFrame){++s.late;continue;}
+                    slot.hasCurrent=true;
+                }
             }
             const bool current=slot.hasCurrent && slot.current.frame==blockFrame;
             if(!sample && current && slot.state==ClusterAudioState::buffering)

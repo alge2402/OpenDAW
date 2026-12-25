@@ -44,7 +44,7 @@ inline bool runC39Tests(const juce::String& mode,const std::filesystem::path& ro
     if(mode=="c39_worker_configuration")
     {
         using namespace bridge::cluster;auto audio=std::make_unique<engine::AudioEngine>();control::CommandService commands(*audio);const auto folder=root/"cluster";detail::secureDirectory(folder);
-        const auto peer=juce::Uuid().toString();Configuration configuration;configuration.enabled=true;configuration.peers.push_back({peer,"master-profile","192.168.50.20","QA parser fixture, no TLS connection",juce::String::repeatedString("a",64),true});
+        const auto peer=juce::Uuid().toString();Configuration configuration;configuration.enabled=true;configuration.peers.push_back({peer,"master-profile","10.77.50.20","QA parser fixture, no TLS connection",juce::String::repeatedString("a",64),true});
         detail::writePrivate(folder/"configuration.json",encode(configurationJson(configuration)).toStdString());configuration.peers[0].name="worker-profile";detail::writePrivate(folder/"worker-configuration.json",encode(configurationJson(configuration)).toStdString());
         HostSettings settings;settings.role=HostRole::worker;detail::writePrivate(folder/"host-settings.json",encode(hostSettingsJson(settings)).toStdString());
         HostResources resources(commands,juce::Uuid().toString(),folder/"resources",[](const auto&,const auto&){return false;},[](const auto&){return std::uint64_t{};});

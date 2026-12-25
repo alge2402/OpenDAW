@@ -30,6 +30,7 @@ public:
     static unsigned group(juce::String name)
     {
         if(name.startsWith("host_"))name=name.substring(5);
+        if(name=="scan_sample_library" || name=="cancel_sample_scan" || name=="analyze_sample")return files;
         if(name.contains("project") || name.startsWith("song_") || name.contains("export") || name.contains("import") || name.contains("style") || name.startsWith("dj_"))return files;
         if(name.contains("plugin") || name.contains("soundfont") || name.contains("instrument") || name.contains("sampler") || name.contains("preset"))return instruments;
         if(name.contains("cluster"))return cluster;
@@ -41,11 +42,18 @@ public:
     static unsigned requiredGroups(const Request& request)
     {
         auto name=request.name;if(name.startsWith("host_"))name=name.substring(5);
+        if(request.cleanProjectSwitch && (name=="new_project" || name=="song_new" || name=="close_project"))return tracks;
         if(name.startsWith("kontakt8_"))
             return name=="kontakt8_attach" ? instruments : instruments|instrumentEditing;
         if(name=="attach_vst3_instrument")return instruments;
+        if(name=="retry_plugin_slot" || name=="stop_isolated_plugin")return instruments|instrumentEditing;
         if(name=="load_vst3_program")return instruments|instrumentEditing;
         if(name=="load_vst3_preset")return instruments|instrumentEditing|files;
+        if(name=="load_sampler_sample" || name=="load_sampler_samples")return instruments|instrumentEditing|files;
+        if(name=="soundfont_import_samples")return instruments|instrumentEditing|files;
+        if(name=="soundfont_editor_preview")return instruments|instrumentEditing;
+        if(name=="assign_sampler_instrument" || name.startsWith("set_sampler_") || name.endsWith("_sampler_zone")
+            || name.endsWith("_sampler_preset"))return instruments|instrumentEditing;
         if(name=="gateway_call")
         {
             Request child;child.name=request.arguments["tool_name"].toString();child.arguments=request.arguments["arguments"];
@@ -93,6 +101,34 @@ public:
     void policyChanged(){revoke();for(auto& [key,s]:sessions_)s.manualOverride=false;}
     void generation(std::uint64_t value)
     {if(generation_!=value){generation_=value;revoke();for(auto& [key,s]:sessions_)s.manualOverride=false;}}
+    // A DSP status read does not need executable ancestry or durable grant
+    // resolution. Keep an existing session alive without creating any authority.
+    void touchDspReader(const Request& request)
+    {
+        const auto token=request.session["token"].toString();
+        if(!request.peerPid || token.length()!=64 || !request.session["readOnly"].isBool())
+            return;
+        for(auto& [key,row]:sessions_)
+        {
+            if(row.pid!=request.peerPid || row.token!=token || row.remote!=remoteMcp(request) ||
+                row.httpTransport!=request.session["httpTransport"].toString())
+                continue;
+            const auto credential=request.session[row.remote?"verifiedHttp":"verifiedStdio"];
+            if(row.credentialIdentity.isObject()!=credential.isObject() ||
+                (credential.isObject() && row.credentialIdentity["id"].toString()!=credential["id"].toString()))
+                return;
+            if(!row.transportReadOnly && bool(request.session["readOnly"]))
+            {
+                row.transportReadOnly=true;
+                revokeSession(row.id);
+            }
+            const auto now=std::chrono::steady_clock::now();
+            if(now-row.seen<std::chrono::minutes(idleTimeoutMinutes()))
+                row.seen=now;
+            return;
+        }
+    }
+
     juce::String observe(const Request& request)
     {
         expire();const auto& meta=request.session;
@@ -257,7 +293,7 @@ public:
         if (bool(row->credentialIdentity["external"]) && configured.isArray())
             for (const auto& entry : *configured.getArray())
                 roots.push_back(std::filesystem::u8path(entry.toString().toStdString()));
-        return std::make_shared<model::DirectoryAccess>(roots);
+        return std::make_shared<model::DirectoryAccess>(roots,true);
     }
     bool canReadKontaktContent(const Request& request, const std::filesystem::path& path)
     {
@@ -301,7 +337,12 @@ public:
         if(mode==0)return failure("permission_denied","DAW MCP mode is read-only");
         // A loopback session secret identifies one conversation without proving
         // which app owns it. Such a session can use only an exact local approval.
-        if (onlyExactApproval(r))
+        const bool dspWrite=dspWriteTool(r.name);
+        if (dspWrite && row->profile.isObject() && int(row->profile["kind"])==McpProfile::readOnly)
+            return failure("permission_denied","The selected MCP profile is read-only");
+        // Host-wide audio settings use an exact consent, even for an active
+        // client that already has permission to edit the current project.
+        if (onlyExactApproval(r) || dspWrite)
             mode = 1;
         // Destructive actions always require their own exact local approval,
         // in addition to the existing global destructive/external controls.
@@ -317,7 +358,7 @@ public:
             return McpProfile::denied(flags&external && !bool(row->credentialIdentity["external"])
                 ? (row->remote ? "http_client_external_file_access" : "stdio_client_external_file_access")
                 : (row->remote ? "http_client_destructive_permission" : "stdio_client_destructive_permission"));
-        if((mode==2 || durableCredential) && row->profile.isObject())
+        if(!dspWrite && (mode==2 || durableCredential) && row->profile.isObject())
         {
             if((row->groups&required)!=required){auto denied=failure("permission_denied","Missing permission groups for this verified session");const auto missing=required&~row->groups;denied.getDynamicObject()->setProperty("missing_group_mask",int(missing));auto names=array();for(const auto& [bit,label]:std::initializer_list<std::pair<unsigned,const char*>>{{1,"tracks_and_transport"},{2,"midi_and_clips"},{4,"mixer_and_automation"},{8,"instruments"},{16,"cluster"},{32,"files"},{128,"instrument_editing"}})if(missing&bit)names.append(label);denied.getDynamicObject()->setProperty("missing_groups",names);return denied;}
             auto profile = row->profile;

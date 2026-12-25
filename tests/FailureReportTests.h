@@ -49,6 +49,11 @@ inline void failureReportTest(const juce::StringArray& args,const std::filesyste
     else if(mode=="reports_timeout" || mode=="reports_cancel"){path=args[3].unquoted().toStdString();expected=mode=="reports_timeout"?K::timeout:K::cancelled;}
     else if(mode=="reports_unexpected"){path=args[2].unquoted().toStdString();expected=K::unexpectedExit;}
     else if(mode=="reports_metadata"){setEnvironment("OPENDAW_QA_SCANNER_LATE_EXIT","1");scanner->setTimeout(std::chrono::seconds(15));path=args[1].unquoted().toStdString();expected=K::unexpectedExit;}
+    else if(mode=="reports_discovery" || mode=="reports_discovery_entry")
+    {
+        setEnvironment("OPENDAW_QA_SCANNER_INITIALIZATION",mode=="reports_discovery_entry"?"discovery_entry_hang":"discovery_hang");
+        path=args[1].unquoted().toStdString();scanner->setTimeout(std::chrono::seconds(4));expected=K::timeout;
+    }
     else if(mode=="reports_protocol"){setEnvironment("OPENDAW_QA_SCANNER_RESPONSE","invalid");path=args[1].unquoted().toStdString();scanner->setTimeout(std::chrono::seconds(15));expected=K::invalidData;}
     else if(mode=="reports_initialization"){setEnvironment("OPENDAW_QA_SCANNER_INITIALIZATION","fail");path=args[1].unquoted().toStdString();scanner->setTimeout(std::chrono::seconds(15));expected=K::initialization;}
     else if(mode=="reports_host"){path=args[1].unquoted().toStdString();expected=K::hostError;}
@@ -92,6 +97,17 @@ inline void failureReportTest(const juce::StringArray& args,const std::filesyste
     if(mode=="reports_host")require(report["thread_ids"].size()==0,"Failed launch sampled unrelated system threads");
     if(mode!="reports_host")require(static_cast<juce::int64>(report["helper_process_id"])!=0,"Helper PID missing");
     if(mode=="reports_timeout")require(report["dump_status"].toString()=="disabled" && static_cast<juce::int64>(report["exit_code"])==92,"Timeout mislabeled or dumped");
+    if(mode=="reports_discovery" || mode=="reports_discovery_entry")
+    {
+        const auto phase=mode=="reports_discovery_entry"?"MODULE_ENTRY_BEGIN":"MODULE_EXIT_BEGIN";
+        require(entries.front().metadataValidated && entries.front().classId.size()==32,"Discovery checkpoint lost its stable class identity");
+        require(report["helper_phase"].toString()==phase,"Discovery timeout phase was lost");
+        require(report["timeout_kind"].toString()=="total" && static_cast<juce::int64>(report["time_limit_ms"])==4000 &&
+            report["cleanup_status"].toString()=="confirmed","Timeout report lost its limit or cleanup status");
+        scanner.reset();scanner=std::make_unique<plugins::Scanner>(data/"registry",executable);
+        wait([&]{return !scanner->entries().empty();});
+        require(scanner->entries().front().metadataValidated && !scanner->entries().front().processValidated,"Checkpoint was promoted to full validation on registry reload");
+    }
     if(mode=="reports_metadata"){require(report["vst3_class_id"].toString().length()==32,"Full VST3 class ID unavailable after discovery");require(report["plugin_version"].toString()!="unavailable" && report["vendor"].toString()=="OpenDAW QA","Known plugin metadata not recovered");}
     if(mode=="reports_crash")require(report["dump_status"].toString()!="captured_local_only","Dump generated without permission gate");
     if(mode=="reports_dump"){require(report["dump_status"].toString()=="captured_local_only","Enabled crash dump not generated");const auto dump=diagnostics::logPath().parent_path()/"reports"/(entries.front().reportId+".dmp");require(std::filesystem::file_size(dump)>32,"Crash dump missing");}

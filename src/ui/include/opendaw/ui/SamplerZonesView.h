@@ -27,8 +27,8 @@ private:
     juce::ListBox list_{"Sample-Zonen",this};
     l10n::TextButton add_{juce::String::fromUTF8("Samples hinzufügen...")},remove_{l10n::tr("keyboard.remove_zone")},duplicate_{l10n::tr("common.duplicate")},apply_{"Zone anwenden"};
     l10n::ToggleButton drum_{"Drumkit (ein Key je Zone)"},enabled_{"Zone aktiviert"};l10n::ComboBox overlap_;
-    std::array<l10n::Slider,9> fields_;
-    std::array<l10n::Label,9> labels_;l10n::Label hint_,error_;
+    std::array<l10n::Slider,10> fields_;
+    std::array<l10n::Label,10> labels_;l10n::Label hint_,error_;
     struct Overview:juce::Component {model::SamplerSettings settings;model::ObjectId selected{};void paint(juce::Graphics&) override;} overview_;
 };
 }

@@ -26,7 +26,7 @@ The MCP server connects OpenCode and other clients to the running OpenDAW applic
 | **PEM certificate / private PEM key** | Supply your certificate with any required intermediates and the matching key file. You can reuse existing gateway files when they match the client endpoint. OpenDAW checks the format, key pair, name, and dates. Trust the issuing CA in the client and protect the private key file from other users. Cluster pairing and gateway TLS are separate configurations. |
 | **Allow write requests** | Available for local HTTP and for HTTPS with a token. The default is read-only. Authorize writes under **Options → AI / MCP and Cluster Preparation**. |
 
-For a local test without a certificate, use `http://127.0.0.1:48160/qa/streamable-mcp`. Turn off the token only when intended. For LAN HTTP choose **LAN**, **HTTP**, your private address, and a token. Replace the address in `http://192.168.10.20:48160/qa/streamable-mcp` with the address of your OpenDAW computer. For LAN HTTPS or Remote, use **Automatic** or **HTTPS + certificate**. The certificate must cover the IP address or DNS name used by the client.
+For a local test without a certificate, use `http://127.0.0.1:48160/qa/streamable-mcp`. Turn off the token only when intended. For LAN HTTP choose **LAN**, **HTTP**, your private address, and a token. Replace the address in `http://LAN-ADDRESS:48160/qa/streamable-mcp` with the address of your OpenDAW computer. For LAN HTTPS or Remote, use **Automatic** or **HTTPS + certificate**. The certificate must cover the IP address or DNS name used by the client.
 
 ## Tokens and OpenCode
 
@@ -244,13 +244,13 @@ Keep the value out of configuration files, scripts, command arguments, chat hist
 
 ```toml
 [mcp_servers.opendaw]
-command = 'C:\OpenDAW\OpenDAW-MCP-Server.exe'
+command = 'X:/OpenDAW-QA\OpenDAW-MCP-Server.exe'
 env_vars = ["OPENDAW_MCP_STDIO_CLIENT_KEY"]
 ```
 
 Adjust the path and start the local Codex host with the key in its environment. Existing STDIO configuration still works without a key. If the launcher cannot securely pass the key, use a temporary grant or the HTTP procedure above with OpenCode. [Official local MCP server documentation](https://learn.chatgpt.com/docs/extend/mcp?surface=cli)
 
-After changing the configuration, start a new local chat session so the client launches the worker and loads its tools. The full OpenDAW catalogue contains 419 tools. Direct MCP clients follow every `nextCursor` in `tools/list`. The Kontakt and VST3 tools are near the end of the catalogue. `get_application_info` reports the running DAW's tool count. Verify the function registered in the chat by calling `kontakt8_search_instruments`. If you configured an explicit tool selection in your client, check that it includes the call. A Kontakt load request needs both instrument action groups and an approved library folder. An expired STDIO key blocks writes. Remove it to use a temporary session grant or renew the persistent grant with a newly issued key. [Kontakt 8 workflow and Lua step](12-mcp-and-opencode.md#5-prepare-and-load-kontakt-8-through-mcp) · [OpenAI documentation on tool selection](https://learn.chatgpt.com/docs/extend/mcp)
+After changing the configuration, start a new local chat session so the client launches the worker and loads its tools. The full OpenDAW catalogue contains 461 tools. Direct MCP clients follow every `nextCursor` in `tools/list`. The [multicore DSP tools](../reference/mcp-dsp.md) follow the Kontakt and VST3 entries. `get_application_info` reports the running DAW's tool count. Verify the function registered in the chat by calling `kontakt8_search_instruments`. If you configured an explicit tool selection in your client, check that it includes the call. A Kontakt load request needs both instrument action groups and an approved library folder. An expired STDIO key blocks writes. Remove it to use a temporary session grant or renew the persistent grant with a newly issued key. [Kontakt 8 workflow and Lua step](12-mcp-and-opencode.md#5-prepare-and-load-kontakt-8-through-mcp) · [OpenAI documentation on tool selection](https://learn.chatgpt.com/docs/extend/mcp)
 
 **Dot through Desktop Commander.** The tested terminal route can start the local worker and make MCP calls. The terminal interface supplies no verifiable Dot or conversation identity. For the shared service, use **Grant for session** or confirm the exact operation. Persistent authorization tied to Dot through this access path remains unverified. It requires a trusted launcher that forwards a separate credential exclusively to the authorized caller's worker. [Desktop Commander terminal features](https://desktopcommander.app/help/getting-started/what-is-desktop-commander#what-it-can-do)
 

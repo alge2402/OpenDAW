@@ -143,8 +143,11 @@ StreamCursor& StreamCursor::operator=(StreamCursor&& other) noexcept{if(this!=&o
 void StreamCursor::reset() noexcept{StreamingCache::Impl::unpin(first_);StreamingCache::Impl::unpin(second_);missing_=false;retry_=0;loopHint_=~0u;}
 bool StreamCursor::read(const SampleStream& source,std::uint64_t a,std::uint64_t b,std::uint32_t consumer,std::array<float,2>& x,std::array<float,2>& y,std::uint64_t loopStart,std::uint64_t loopEnd) noexcept
 {
- auto& cache=*source.cache_->impl_;const auto blockA=static_cast<std::uint32_t>(a/streamBlockFrames),blockB=static_cast<std::uint32_t>(b/streamBlockFrames);auto& demand=cache.demands[consumer%streamConsumerSlots];
+ const auto blockA=static_cast<std::uint32_t>(a/streamBlockFrames),blockB=static_cast<std::uint32_t>(b/streamBlockFrames);
  auto matches=[&](StreamPage* p,std::uint32_t block){return p && p->source==source.id_ && p->block==block;};
+ if(blockA!=blockB || !matches(first_,blockA) || loopEnd)
+ {
+ auto& cache=*source.cache_->impl_;auto& demand=cache.demands[consumer%streamConsumerSlots];
  if(!matches(first_,blockA))
  {if(matches(second_,blockA))std::swap(first_,second_);else {StreamingCache::Impl::unpin(first_);first_=cache.pin(source.id_,blockA);}
   // Interpolation pins the next page before crossing its boundary. A page swap
@@ -154,7 +157,16 @@ bool StreamCursor::read(const SampleStream& source,std::uint64_t a,std::uint64_t
  if(!first_ || (blockA!=blockB && !second_))
  {if(!retry_){if(!first_)cache.request(demand.first,source.id_,blockA);if(blockA!=blockB && !second_)cache.request(demand.second,source.id_,blockB);retry_=64;}--retry_;if(!missing_){++cache.underruns;++source.underruns_;missing_=true;}return false;}
  if(loopEnd && a+2*streamBlockFrames>=loopEnd){if(loopHint_!=blockA){cache.requestAhead(demand,source.id_,static_cast<std::uint32_t>(loopStart/streamBlockFrames));loopHint_=blockA;}}else loopHint_=~0u;
- missing_=false;retry_=0;const auto* next=blockA==blockB?first_:second_;for(unsigned ch=0;ch<2;++ch){const auto c=std::min(ch,source.channels_-1);x[ch]=first_->data[(a%streamBlockFrames)*source.channels_+c];y[ch]=next->data[(b%streamBlockFrames)*source.channels_+c];}return true;
+ }
+ else loopHint_=~0u;
+ missing_=false;retry_=0;
+ const auto* next=blockA==blockB?first_:second_;
+ const auto channels=source.channels_;
+ const auto right=channels>1?1u:0u;
+ const auto* first=first_->data.data()+(a%streamBlockFrames)*channels;
+ const auto* second=next->data.data()+(b%streamBlockFrames)*channels;
+ x={first[0],first[right]};y={second[0],second[right]};
+ return true;
 }
 namespace
 {

@@ -10,6 +10,7 @@
 #include <opendaw/ui/PluginBrowser.h>
 #include <opendaw/ui/PluginUtilityWindow.h>
 #include <opendaw/ui/AudioSettings.h>
+#include <opendaw/ui/DspMonitor.h>
 #include <opendaw/ui/LanguageSettings.h>
 #include <opendaw/ui/AboutDialog.h>
 #include <opendaw/ui/SystemDiagnostics.h>
@@ -41,14 +42,14 @@ bool MainComponent::menuEnabled(int action) const
     {
         case djModeAction:case languageSettingsAction:case analyzerAction:case signalDiagnosisAction:case styleEditorAction:case soundFontEditorAction:case keyboardArrangerAction:case keyboardPerformanceAction:case keyboardDawAction:return true;
         case pluginBrowserAction:return true; // A controller may use a worker's catalogue without a local plugin backend.
-        case toggleMixer:case compactMixer:case expandedMixer:case showTrackAutomation:case arrangerViewAction:case mixerViewAction:case combinedViewAction:return true;
+        case dspMonitorAction:case toggleMixer:case compactMixer:case expandedMixer:case showTrackAutomation:case arrangerViewAction:case mixerViewAction:case combinedViewAction:return true;
         case returnArrangerPlayback:return true;
         case stopSessionPlayback:return commands_.engineTelemetry().prepared;
         case instrumentBrowserAction:case workspaceClassic:case workspacePattern:case workspaceGroups:case workspaceSession:return true;
         case makeIndependentAction:return !masterSelected_ && arranger_.selectedPatternInstance().has_value();
         case importMidi:case exportMidi0:case exportMidi1:return true;
         case futureImport:return !masterSelected_ && arranger_.selectedTrackId()!=0 && !arranger_.selectedTrackIsMidi();
-        case futureDevices:case midiSettingsAction:return true;
+        case futureDevices:case midiSettingsAction:case autoStopAtOutAction:case sampleBrowserAction:return true;
         case undoEdit:return state.canUndo;
         case redoEdit:return state.canRedo;
         case renameTrack:case deleteTrack:return !masterSelected_ && arranger_.selectedTrackId()!=0;
@@ -95,6 +96,7 @@ juce::PopupMenu MainComponent::getMenuForIndex(int index,const juce::String&)
         {
             juce::PopupMenu workspaces;workspaces.addItem(workspaceClassic,l10n::tr("view.classic"),true,workspace_==control::Workspace::classic);workspaces.addItem(workspacePattern,"Pattern",true,workspace_==control::Workspace::pattern);workspaces.addItem(workspaceGroups,l10n::tr("view.groups"),true,workspace_==control::Workspace::groups);workspaces.addItem(workspaceSession,l10n::tr("view.session"),true,workspace_==control::Workspace::session);menu.addSubMenu(l10n::tr("view.workspace"),workspaces);menu.addSeparator();add(returnArrangerPlayback,l10n::tr("view.arranger_play"));add(stopSessionPlayback,l10n::tr("view.session_stop"));menu.addSeparator();
             menu.addItem(toggleMaster,l10n::tr("hotfix.automation.master"),true,showAutomation_);
+            add(dspMonitorAction,l10n::tr("dsp.monitor"));menu.addSeparator();
             menu.addItem(1100,l10n::tr("view.mixer_visible"),false,true);add(openPianoAction,l10n::tr("view.piano"));add(showArrangerAction,l10n::tr("view.back"));break;
         }
         case 3:
@@ -122,6 +124,7 @@ juce::PopupMenu MainComponent::getMenuForIndex(int index,const juce::String&)
             languages.addSeparator();languages.addItem(languageSettingsAction,l10n::tr("menu.language_more"));
             menu.addSubMenu(l10n::tr("menu.language"),languages);menu.addSeparator();
             add(futureDevices,l10n::tr("options.audio"));add(midiSettingsAction,"MIDI...");menu.addSeparator();add(aiSettingsAction,l10n::tr("options.ai"));add(clusterSettingsAction,"Cluster...");
+            menu.addItem(autoStopAtOutAction,l10n::tr("transport.auto_stop_at_out"),menuEnabled(autoStopAtOutAction),commands_.autoStopAtOut());
             if(managedMcp_)
             {
                 menu.addSeparator();
@@ -135,7 +138,7 @@ juce::PopupMenu MainComponent::getMenuForIndex(int index,const juce::String&)
 keyboard.addItem(styleEditorAction,l10n::tr("style.editor"));
 #endif
 menu.addSubMenu("Keyboard",keyboard);menu.addItem(djModeAction,l10n::tr("dj.mode"),true,commands_.djIfCreated() && commands_.djIfCreated()->active());break;}
-        case 11:add(signalDiagnosisAction,l10n::tr("signal.menu"));add(analyzerAction,l10n::tr("analyzer.menu"));menu.addSeparator();add(soundFontEditorAction,l10n::tr("sf.editor_menu"));break;
+        case 11:add(signalDiagnosisAction,l10n::tr("signal.menu"));add(analyzerAction,l10n::tr("analyzer.menu"));menu.addSeparator();add(soundFontEditorAction,l10n::tr("sf.editor_menu"));add(sampleBrowserAction,"Sample Browser");break;
         case 9:menu.addItem(l10n::tr("help.manual"),[]{manual::show();});add(systemDiagnosticsAction,l10n::tr("help.diagnostics"));menu.addSeparator();add(aboutApp,l10n::tr("help.about"));break;
         default:break;
     }
@@ -169,6 +172,7 @@ void MainComponent::menuItemSelected(int action,int)
         case signalDiagnosisAction:{if(signalWindow_){signalWindow_->toFront(true);break;}signalWindow_=new PluginUtilityWindow(l10n::tr("signal.menu"),std::make_unique<SignalDiagnosisPanel>(commands_),*this,true);signalWindow_->setResizeLimits(800,500,2400,1800);break;}
         case analyzerAction:showAnalyzer();break;
         case soundFontEditorAction:showSoundFontEditor();break;
+        case sampleBrowserAction:showSampleBrowser();break;
         case styleEditorAction:showStyleEditor();break;
         case keyboardArrangerAction:setKeyboardArrangerMode();break;
         case keyboardDawAction:setKeyboardMode(false);break;
@@ -177,6 +181,7 @@ void MainComponent::menuItemSelected(int action,int)
         case songMetadataAction:{if(songMetadataWindow_){songMetadataWindow_->toFront(true);break;}auto panel=std::make_unique<SongMetadataPanel>(commands_);songMetadataWindow_=new PluginUtilityWindow(l10n::tr("window.metadata"),std::move(panel),*this,false);break;}
         case audioExportAction:{if(exportWindow_){exportWindow_->toFront(true);break;}auto panel=std::make_unique<AudioExportPanel>(commands_);panel->onMetadataRequested=[this]{menuItemSelected(songMetadataAction,0);};panel->onCoverRequested=[this]{menuItemSelected(songMetadataAction,0);if(songMetadataWindow_)if(auto* metadata=dynamic_cast<SongMetadataPanel*>(songMetadataWindow_->getContentComponent()))metadata->requestCover();};exportWindow_=new PluginUtilityWindow(l10n::tr("window.export"),std::move(panel),*this,false);break;}
         case followPlayheadAction:follow_.click();menuItemsChanged();break;
+        case autoStopAtOutAction:dispatch(control::SetAutoStopAtOut{!commands_.autoStopAtOut()});break;
         case followMargin48:case followMargin96:case followMargin160:follow_.rightMarginPixels=action==followMargin48?48:action==followMargin96?96:160;menuItemsChanged();break;
         case aiSettingsAction:showAiSettings();break;
         case clusterSettingsAction:{if(clusterWindow_){clusterWindow_->toFront(true);break;}auto view=std::make_unique<ClusterSettings>(aiBridge_);clusterWindow_=new PluginUtilityWindow(l10n::tr("hotfix.mcp.cluster"),std::move(view),*this,true);break;}
@@ -210,6 +215,7 @@ void MainComponent::menuItemSelected(int action,int)
         }
         case returnArrangerPlayback:dispatch(control::ReturnToArranger{});break;
         case stopSessionPlayback:dispatch(control::StopSession{});break;
+        case dspMonitorAction:showDspMonitor();break;
         case arrangerViewAction:setDawView(control::DawView::arranger);break;
         case mixerViewAction:setDawView(control::DawView::mixer);break;
         case combinedViewAction:setDawView(control::DawView::combined);break;
@@ -260,8 +266,9 @@ void MainComponent::menuItemSelected(int action,int)
         case futureDevices:
         {
             if(settingsWindow_){settingsWindow_->toFront(true);break;}
-            juce::DialogWindow::LaunchOptions options;options.dialogTitle=l10n::tr("window.audio");options.useNativeTitleBar=true;options.resizable=false;
-            options.content.setOwned(new AudioSettings(commands_));settingsWindow_=options.launchAsync();break;
+            juce::DialogWindow::LaunchOptions options;options.dialogTitle=l10n::tr("window.audio");options.useNativeTitleBar=true;options.resizable=true;
+            options.content.setOwned(new AudioSettings(commands_));settingsWindow_=options.launchAsync();
+            if(settingsWindow_)settingsWindow_->setResizeLimits(556,430,2000,1600);break;
         }
         case systemDiagnosticsAction:
         {
@@ -350,6 +357,17 @@ bool MainComponent::runWorkspaceSmokeTest()
     if(commands_.notes(clip.id).items.front().pitch!=74)return false;
     showArranger();return hasValidLayout();
 }
+void MainComponent::showDspMonitor()
+{
+    if (dspMonitorWindow_)
+    {
+        dspMonitorWindow_->toFront(true);
+        return;
+    }
+    dspMonitorWindow_=new PluginUtilityWindow(l10n::tr("dsp.monitor"),std::make_unique<DspMonitor>(commands_),*this,true);
+    dspMonitorWindow_->setResizeLimits(560,460,2200,1600);
+}
+
 bool MainComponent::runViewPreferencesSmokeTest()
 {
     const auto before=commands_.snapshot();const auto legacy=commands_.mixerLayout();const auto original=commands_.dawViewPreferences();

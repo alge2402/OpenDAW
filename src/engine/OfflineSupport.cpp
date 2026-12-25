@@ -1,6 +1,7 @@
 #include <opendaw/engine/AudioEngine.h>
 #include <opendaw/engine/SignalDiagnosis.h>
 #include <opendaw/model/Diagnostics.h>
+#include "DspAudioRuntime.h"
 #include <algorithm>
 #include <cmath>
 namespace opendaw::engine
@@ -9,12 +10,14 @@ bool AudioEngine::attachOfflineSignalProbe(SignalProbe* probe) noexcept
 {if(!offlineOutput_ || !graph_ || probe && probe->tracks.size()!=graph_->tracks.size())return false;signalProbe_=probe;return true;}
 bool AudioEngine::installOfflineGraph(std::unique_ptr<RenderGraph> graph)
 {
-    if(!graph || request_.load() || graph_ || playing_.load() || pending_.load())return false;
+    if(!graph || diagnostics::isRealtimeThread() || request_.load() || graph_ || isPlaying() || pending_.load())return false;
+    if(!graph->dsp)graph->dsp=makeDspExecution(*graph);
     offlineOutput_=true;pending_.store(graph.release());render(nullptr,nullptr,0);return graph_!=nullptr;
 }
 bool AudioEngine::seekOffline(double tick) noexcept
 {
     if(!offlineOutput_ || !std::isfinite(tick) || tick<0 || tick>model::maxTimelineTicks)return false;
+    if((dspRuntime_ && dspRuntime_->quarantineNative) || (graph_ && graph_->dsp && !graph_->dsp->quiescent()))return false;
     tick_=tick;resetEvents(true);position_.store(tick);return true;
 }
 bool AudioEngine::offlinePluginsHealthy() const noexcept
@@ -27,6 +30,7 @@ bool AudioEngine::offlinePluginsHealthy() const noexcept
 bool AudioEngine::warmOfflineBlock(int samples,std::stop_token stop)
 {
     if(diagnostics::isRealtimeThread() || !graph_ || !rate_)return false;
+    if((dspRuntime_ && dspRuntime_->quarantineNative) || (graph_->dsp && !graph_->dsp->quiescent()))return false;
     const auto seconds=graphTickSeconds(*graph_,tick_);
     for(const auto& r:graph_->audio)if(r.audio->stream)
     {

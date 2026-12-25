@@ -26,6 +26,7 @@ CommandService::CommandService(engine::AudioEngine& engine,std::filesystem::path
 {initSamplerPresets(std::move(samplerDirectory));(void)engine_.submitProject(history_.current(),revision_);}
 CommandService::~CommandService()
 {
+    if(dspTelemetry_.capturing) engine_.monitorDeviceCallbacks(false);
     soundFontEditor_.reset();
     if(djWorkspace_)djWorkspace_->shutdown();
     analyzer_.shutdown();

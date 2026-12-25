@@ -1,4 +1,5 @@
 add_library(opendaw_instruments STATIC SoundFont.cpp SoundFontIdentity.cpp GmCatalog.cpp)
+opendaw_optimize_debug_dsp(SoundFont.cpp)
 target_link_libraries(opendaw_instruments PRIVATE juce::juce_cryptography)
 target_compile_definitions(opendaw_instruments PRIVATE JUCE_USE_CURL=0 JUCE_WEB_BROWSER=0)
 target_sources(opendaw_instruments PRIVATE Sf2Writer.cpp Sf2Inspector.cpp Sf2Import.cpp)

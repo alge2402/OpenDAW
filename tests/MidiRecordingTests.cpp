@@ -12,19 +12,20 @@
 #include <stdexcept>
 #include <chrono>
 #include <thread>
+#include <utility>
 #if defined(_MSC_VER)
 #include <malloc.h>
 #endif
 
 thread_local bool realtime=false,failAllocation=false;
 std::atomic<unsigned> allocations{},frees{};
-void* operator new(std::size_t size){if(failAllocation)throw std::bad_alloc();if(realtime)++allocations;if(auto* p=std::malloc(size?size:1))return p;throw std::bad_alloc();}
+void* operator new(std::size_t size){if(std::exchange(failAllocation,false))throw std::bad_alloc();if(realtime)++allocations;if(auto* p=std::malloc(size?size:1))return p;throw std::bad_alloc();}
 void operator delete(void* p) noexcept {if(realtime && p)++frees;std::free(p);}
 void* operator new[](std::size_t n){return ::operator new(n);}void operator delete[](void* p) noexcept{::operator delete(p);}
 void operator delete(void* p,std::size_t) noexcept{::operator delete(p);}void operator delete[](void* p,std::size_t) noexcept{::operator delete(p);}
 void* operator new(std::size_t size,std::align_val_t alignment)
 {
-    if(failAllocation)throw std::bad_alloc();if(realtime)++allocations;
+    if(std::exchange(failAllocation,false))throw std::bad_alloc();if(realtime)++allocations;
     const auto a=static_cast<std::size_t>(alignment);
 #if defined(_MSC_VER)
     auto* p=_aligned_malloc(size?size:1,a);
@@ -145,8 +146,11 @@ void history()
     check(f.commands.snapshot().clipCount==1,"take exists");f.command(Undo{});check(f.commands.snapshot().clipCount==0,"one undo removes complete take");
     f.command(Redo{});check(f.commands.clip(id).result.ok() && f.notes()[0].zeroVelocityOff,"redo restores exact clip");
     Fixture retry;retry.start();retry.input(0x90,60,100);retry.render(2400);retry.commands.pollMidiRecording();
-    failAllocation=true;const auto failed=retry.commands.execute(Stop{});failAllocation=false;
-    check(failed.error==Error::allocationFailure && retry.commands.midiRecordingStatus().recording && !retry.audio->isPlaying(),"failed commit preserves take while transport stops");
+    // Fail the take commit once. Error reporting and the retry have their
+    // normal allocator, including MSVC Debug's string iterator proxies.
+    failAllocation=true;const auto failed=retry.commands.execute(Stop{});
+    const bool failureInjected=!std::exchange(failAllocation,false);
+    check(failureInjected && failed.error==Error::allocationFailure && retry.commands.midiRecordingStatus().recording && !retry.audio->isPlaying(),"failed commit preserves take while transport stops");
     retry.stop();check(retry.notes().size()==1 && retry.commands.midiEvents(retry.clip).items.empty(),"Stop retry preserves the captured note");
 }
 void storage(const std::filesystem::path& dir)

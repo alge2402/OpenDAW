@@ -55,7 +55,7 @@ def exercise(server, host, root, env):
     with fixture(host, root, env, reference, audit, issue_action='issue_stdio') as (_, issue):
         key, other_key = issue(), issue()
         with worker(server, env, audit, key) as first:
-            assert len(collect(first)) == 419
+            assert len(collect(first)) >= 419
             initial = first.info()
             assert initial['stdio_credential_state'] == 'pending' and not initial['write_authorized'], initial
             assert first.write('create_midi_track', 'initial', name='Denied')['code'] == 'permission_denied'

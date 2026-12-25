@@ -101,7 +101,7 @@ void KeyboardPerformanceView::timerCallback()
     for(int n=0;n<128;++n){bool down=commands_.keyboardKeyDown(n);if(down!=shown_[n]){shown_[n]=down;if(down)keys_.noteOn(16,n,.75f);else keys_.noteOff(16,n,0);}}
     juce::String text="Zonen "+juce::String(int(model_.zones.size()))+(model_.zones.size()==model::maxKeyboardZones?"/4 (Limit erreicht) | ":"/4 | ");for(std::size_t i=0;i<model_.zones.size();++i)text+=juce::String::fromUTF8(model_.zones[i].name.c_str())+": "+juce::String(commands_.keyboardZoneActivity(i))+"  ";summary_.setText(text,juce::dontSendNotification);
     inputStatus_.setText((router_.identifier().isEmpty()?"Hardware-MIDI getrennt | Virtuelle Tastatur bereit":"MIDI verbunden: "+router_.identifier())+" | Letzte MIDI-Note "+juce::String(commands_.keyboardInputNote()),juce::dontSendNotification);
-    const auto build=commands_.audioBuildStatus();juce::String state=build->building?"Instrumente werden vorbereitet...":build->error.empty()?"Audio-Graph bereit":"Audio-Fehler: "+juce::String::fromUTF8(build->error.c_str());
+    const auto build=commands_.audioBuildStatus();juce::String state=(build->building || build->pluginsPending)?"Instrumente werden vorbereitet...":build->error.empty()?"Audio-Graph bereit":"Audio-Fehler: "+juce::String::fromUTF8(build->error.c_str());
     if(!build->warnings.empty())state="Instrumentwarnung: "+juce::String::fromUTF8(build->warnings.front().c_str());
     for(const auto& s:commands_.pluginStatuses())if(!s.loaded)state="VST3 nicht bereit: "+juce::String::fromUTF8(s.message.c_str());
     instrumentStatus_.setText(state,juce::dontSendNotification);map_.repaint();

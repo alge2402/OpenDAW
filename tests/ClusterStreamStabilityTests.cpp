@@ -118,6 +118,24 @@ void routeRecovery(const std::filesystem::path& evidence)
         primed.disconnects==loss.disconnects && primed.reconnects==loss.reconnects && primed.recoveries==loss.recoveries,
         "Epoch prefill must restore both returns within the same connections");
 
+    // A block that arrives just after its first playout sample must not
+    // splice stale PCM into the rest of that same block.
+    ClusterStream boundary;
+    boundary.prepare(48000);
+    auto single=std::make_unique<RenderGraph>();single->clusterLiveTracks={1};
+    boundary.begin(*single,true);
+    const auto at=boundary.latencyFrames();
+    for(unsigned frame=0;frame<=at;++frame)boundary.mix(*single,0,true,{});
+    ClusterAudioBlock delayed{1,boundary.stats().epoch,0};
+    delayed.pcm.fill(.9f);
+    require(!boundary.receive(delayed),"A block past its first playout sample was admitted");
+    for(unsigned frame=1;frame<clusterBlockFrames;++frame)
+        require(boundary.mix(*single,0,true,{})[0]==0,"Late samples spliced into an already started block");
+    require(boundary.stats().late==1 && boundary.stats().underruns==1,"Missed playout is still reported exactly once");
+    delayed.frame=clusterBlockFrames;
+    require(boundary.receive(delayed) && boundary.mix(*single,0,true,{})[0]>0,
+        "An on-time following block must start at its boundary");
+
     std::ofstream out(evidence);
     out<<"{\"offline_blocks\":"<<loss.offlineBlocks<<",\"buffering_blocks\":"<<loss.bufferingBlocks
        <<",\"underruns\":"<<loss.underruns<<",\"disconnects\":"<<loss.disconnects

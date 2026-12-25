@@ -29,6 +29,7 @@ if(WIN32)
 endif()
 
 add_executable(OpenDAWClusterWorker ${PROJECT_SOURCE_DIR}/src/bridge/ClusterWorker.cpp)
+opendaw_windows_version_resource(OpenDAWClusterWorker "OpenDAW Cluster Worker")
 set_target_properties(OpenDAWClusterWorker PROPERTIES OUTPUT_NAME "OpenDAW-Cluster-Worker")
 target_link_libraries(OpenDAWClusterWorker PRIVATE opendaw_cluster opendaw_protocol)
 target_compile_definitions(OpenDAWClusterWorker PRIVATE JUCE_STANDALONE_APPLICATION=1)

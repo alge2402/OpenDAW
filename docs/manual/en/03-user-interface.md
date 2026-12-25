@@ -33,3 +33,7 @@
 Shortcuts depend on focus. Use the visible controls when working in text fields, dialogs, or the remote view.
 
 [Previous](02-getting-started.md) · [Contents](README.md) · [Next](04-projects.md) · [Deutsch](../de/03-benutzeroberflaeche.md)
+
+## Automatic OUT stop
+
+Enable automatic stop at the OUT marker in **Options**. Place IN and OUT in the Arranger and start before OUT. Transport stops at the marker. Check Loop and the active transport range if the playhead wraps earlier. The OUT-stop preference is independent of the WAV export range.

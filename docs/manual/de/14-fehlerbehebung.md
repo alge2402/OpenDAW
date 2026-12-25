@@ -11,7 +11,7 @@
 | Andere Oktavnummer im Plugin | Vergleiche die MIDI-Notennummer. Prüfe für klingende Abweichungen die Transposition an Spur und Instrument. Bei Keyswitches kontrolliere Kanal, Timing und Instrument-Mapping. |
 | Aufnahme bleibt leer | Prüfe Arm, Eingangsquelle, Kanal, Pegel und Transport. **Stop** schreibt den Take fertig. Bei Audioaufnahme prüfe freien Speicher und den Medienpfad. |
 | Knackser oder stockender Ton | Prüfe Sample-Rate, Puffer, Gerätewechsel und Aussetzer in **Systemdiagnose...**. Teste eine größere Puffergröße. Bei Bluetooth kann das Freisprechprofil Gerät und Qualität ändern. |
-| Projekt oder Plugin klingt anders nach dem Öffnen | Prüfe Dateiverweise, verfügbare VST3-Version und SoundFont-Bank/Programm. Öffne eine Kopie in OpenDAW 1.0.0. Frühere Builds können neue Projektformate ablehnen. |
+| Projekt oder Plugin klingt anders nach dem Öffnen | Prüfe Dateiverweise, verfügbare VST3-Version und SoundFont-Bank/Programm. Öffne eine Kopie in OpenDAW 1.0.1. Frühere Builds können neue Projektformate ablehnen. |
 | Export unvollständig oder stumm | Prüfe IN/OUT gegen **Gesamter Song**, Nachlauf, Kanalzahl, Mute/Solo, ausgewählte Stems, Exportziel und freien Speicher. Bei Cluster-Spuren prüfe einen aktuellen Render. Bei fehlendem MP3-Encoder verwende WAV oder FLAC. |
 
 [Audioaufnahme](09-audioaufnahme.md) · [MIDI und Piano Roll](06-midi-und-pianoroll.md) · [Instrumente und Plugins](07-instrumente-und-plugins.md) · [Audioexport](10-audioexport.md)

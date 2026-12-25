@@ -704,6 +704,10 @@
       "text": "Marker setzen"
     },
     {
+      "key": "transport.auto_stop_at_out",
+      "text": "Wiedergabe am OUT-Marker automatisch stoppen"
+    },
+    {
       "key": "transport.invalid_region",
       "text": "Ungültiges IN/OUT: Takt:Beat:Tick"
     },
@@ -4761,11 +4765,23 @@
     },
     {
       "key": "managed.problem.SAVE",
-      "text": "MCP-Einstellungen oder das geschützte Token konnten nicht gespeichert werden."
+      "text": "MCP-Einstellungen konnten nicht gespeichert werden."
     },
     {
       "key": "managed.problem.LOAD",
-      "text": "MCP-Einstellungen oder Token konnten nicht sicher geladen werden."
+      "text": "MCP-Einstellungen konnten nicht sicher geladen werden."
+    },
+    {
+      "key": "managed.problem.PROFILE",
+      "text": "Der MCP-Profilordner fehlt, ist unsicher oder für dieses Windows- bzw. Benutzerkonto nicht zugänglich."
+    },
+    {
+      "key": "managed.problem.TOKEN_READ",
+      "text": "Das gespeicherte MCP-Token konnte nicht sicher geladen werden. Erzeugen oder hinterlegen Sie ein neues Token."
+    },
+    {
+      "key": "managed.problem.TOKEN_WRITE",
+      "text": "Das MCP-Token konnte nicht geschützt gespeichert werden."
     },
     {
       "key": "managed.problem.SPAWN",
@@ -5106,6 +5122,206 @@
     {
       "key": "mcp.permissions.idle_minutes",
       "text": "MCP-Sitzung bei Inaktivität beenden (Min.)"
+    },
+    {
+      "key": "dsp.title",
+      "text": "Multicore-DSP"
+    },
+    {
+      "key": "dsp.monitor",
+      "text": "DSP-Leistungsmonitor"
+    },
+    {
+      "key": "dsp.device_tab",
+      "text": "Audiogerät"
+    },
+    {
+      "key": "dsp.mode",
+      "text": "Verarbeitungsmodus"
+    },
+    {
+      "key": "dsp.workers",
+      "text": "Manuelle Worker"
+    },
+    {
+      "key": "dsp.realtime",
+      "text": "Echtzeit-Verarbeitung"
+    },
+    {
+      "key": "dsp.offline",
+      "text": "Offline-Audioexport"
+    },
+    {
+      "key": "dsp.system",
+      "text": "CPU und Audiogerät"
+    },
+    {
+      "key": "dsp.categories",
+      "text": "Parallele Verarbeitung nach Kategorie"
+    },
+    {
+      "key": "dsp.audio_tracks",
+      "text": "Audio-Spuren"
+    },
+    {
+      "key": "dsp.sampler",
+      "text": "Native Sampler"
+    },
+    {
+      "key": "dsp.soundfont",
+      "text": "SoundFonts"
+    },
+    {
+      "key": "dsp.vsti",
+      "text": "VSTi-Instrumente"
+    },
+    {
+      "key": "dsp.vst_fx",
+      "text": "VST-FX-Effekte"
+    },
+    {
+      "key": "dsp.allow_live",
+      "text": "Wechsel bei Wiedergabe zulassen"
+    },
+    {
+      "key": "dsp.defaults",
+      "text": "Standard wiederherstellen"
+    },
+    {
+      "key": "dsp.cpu",
+      "text": "{cpu}\nSystem: {physical} physische Kerne, {logical} logische CPUs, {groups} Gruppen\nFür OpenDAW verfügbar: {coresFree} Kerne, {logicalFree} CPUs, {groupsFree} Gruppen"
+    },
+    {
+      "key": "dsp.geometry",
+      "text": "{rate} Hz · {frames} Frames · {budget} ms Callback-Budget"
+    },
+    {
+      "key": "dsp.device_closed",
+      "text": "Audiogerät geschlossen"
+    },
+    {
+      "key": "dsp.current",
+      "text": "Angefordert {requested} · Aktiv {active} · {workers} effektive Worker"
+    },
+    {
+      "key": "dsp.offline_estimate",
+      "text": "Schätzung für diesen Graphen bei {rate} Hz: {workers} Worker"
+    },
+    {
+      "key": "dsp.offline_measured",
+      "text": "Vom Export gemeldete Worker: {workers}"
+    },
+    {
+      "key": "dsp.save_failed",
+      "text": "Einstellungen konnten nicht gespeichert werden"
+    },
+    {
+      "key": "dsp.apply",
+      "text": "Übernehmen"
+    },
+    {
+      "key": "dsp.applied",
+      "text": "Konfiguration aktiv"
+    },
+    {
+      "key": "dsp.pending",
+      "text": "Wechsel an Callback-Grenze ausstehend"
+    },
+    {
+      "key": "dsp.await_stop",
+      "text": "Wechsel bis zum Transportstopp ausstehend"
+    },
+    {
+      "key": "dsp.await_worker",
+      "text": "Warte auf Ressourcenfreigabe eines verspäteten DSP-Tasks"
+    },
+    {
+      "key": "dsp.pool_failed",
+      "text": "Wechsel fehlgeschlagen: DSP-Worker-Pool nicht verfügbar"
+    },
+    {
+      "key": "dsp.deadline",
+      "text": "DSP-Worker-Frist verpasst"
+    },
+    {
+      "key": "dsp.pool_suspended",
+      "text": "DSP-Worker pausiert. Wiedergabe erneut starten."
+    },
+    {
+      "key": "dsp.health.critical",
+      "text": "DSP-Fehler"
+    },
+    {
+      "key": "dsp.health.deadline",
+      "text": "Frist verpasst"
+    },
+    {
+      "key": "dsp.health.high",
+      "text": "Hohe Last"
+    },
+    {
+      "key": "dsp.health.normal",
+      "text": "Normal"
+    },
+    {
+      "key": "dsp.indicator",
+      "text": "DSP {mode} · {workers} Worker · {load} · {state}"
+    },
+    {
+      "key": "dsp.monitor_state",
+      "text": "{mode} · {workers} aktive Worker · {health} · {change}"
+    },
+    {
+      "key": "dsp.timing",
+      "text": "Callback {load} · Mittel {avg} · P95 {p95} · P99 {p99} · Max {max} · Budget {budget} ms"
+    },
+    {
+      "key": "dsp.losses",
+      "text": "Callback-Überschreitungen {device} · Treiber-Dropouts {xruns}\nPool-Fristen {worker} · Verspätete Knoten {late} · Verworfene Knoten-Frames {discard} · Stumme Frames {muted}"
+    },
+    {
+      "key": "dsp.no_xruns",
+      "text": "nicht gemeldet"
+    },
+    {
+      "key": "dsp.counts",
+      "text": "DSP-Pool: Knoten verarbeitet {tasks} · parallel begonnen {overlap} · gleichzeitig max. {peak} · fehlende Messwerte {lost}"
+    },
+    {
+      "key": "dsp.worker_columns",
+      "text": "Worker|Zustand|Auslastung|Knoten|Mittel ms|Max ms|Verspätet"
+    },
+    {
+      "key": "dsp.history",
+      "text": "Verlauf"
+    },
+    {
+      "key": "dsp.seconds",
+      "text": "{n} s"
+    },
+    {
+      "key": "dsp.worker_busy",
+      "text": "Aktiv"
+    },
+    {
+      "key": "dsp.worker_idle",
+      "text": "Wartet"
+    },
+    {
+      "key": "dsp.graph_load",
+      "text": "Callback-Auslastung (%) · gestrichelt: 100 %"
+    },
+    {
+      "key": "dsp.graph_duration",
+      "text": "Callback-Dauer (ms) · gestrichelt: Budget"
+    },
+    {
+      "key": "dsp.graph_workers",
+      "text": "Mittlere Worker-Auslastung (%)"
+    },
+    {
+      "key": "dsp.graph_deadlines",
+      "text": "Callback-Überschreitungen (grün) · DSP-Fristen (orange)"
     }
   ]
 }

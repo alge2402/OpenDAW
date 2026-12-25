@@ -4,7 +4,7 @@ void phase4(Fixture& f,const std::string& mode)
     if(mode=="phase4_schemas")
     {
         const auto frozen=juce::JSON::parse(juce::File(OPENDAW_PRE_DJ_PHASE4_SCHEMAS).loadFileAsString());check(frozen.isObject() && frozen.getDynamicObject()->getProperties().size()==203,"all 203 phase-3 schemas captured from published binary");
-        for(const auto& property:frozen.getDynamicObject()->getProperties()){const auto* current=tool(property.name.toString());check(current && encode(canonical(current->schema))==encode(canonical(property.value)),"every preceding published input schema retained exactly");}check(tools().size()==419,"All preceding names and eight C2 additions");return;
+        for(const auto& property:frozen.getDynamicObject()->getProperties()){const auto* current=tool(property.name.toString());check(current && encode(canonical(current->schema))==encode(canonical(property.value)),"every preceding published input schema retained exactly");}check(tools().size()==461,"OpenDAW 1.0.1 publishes 461 tools");return;
     }
     if(mode=="phase4_permissions")
     {

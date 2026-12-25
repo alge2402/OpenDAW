@@ -1,5 +1,7 @@
 #include <opendaw/BuildInfo.h>
+#include <opendaw/UpdateGate.h>
 #include <opendaw/bridge/Bridge.h>
+#include <opendaw/bridge/ManagedMcpSettings.h>
 #include "BindingPermissions.h"
 #include "McpPermissions.h"
 #include "Kontakt8State.h"
@@ -15,6 +17,8 @@ extern "C" {
 #include <opendaw/bridge/HostResources.h>
 #include <opendaw/engine/DjWorkspace.h>
 #include <opendaw/engine/DjAutomix.h>
+#include <opendaw/engine/SampleCatalog.h>
+#include <opendaw/engine/SampleStreaming.h>
 #include <opendaw/control/ProjectFile.h>
 #include <opendaw/control/SoundFontEditor.h>
 #include "ClusterSecurity.h"
@@ -47,15 +51,22 @@ bool contained(const std::filesystem::path& path,const std::filesystem::path& ro
     const auto relative=canonicalPath.lexically_relative(canonicalRoot);
     if(relative.empty()||*relative.begin()=="..")return false;if(relative==".")return allowRoot;return true;
 }
-control::Result writeSnapshot(const std::filesystem::path& path,const control::ProjectSaveSnapshot& snapshot,bool overwrite,const juce::String& job,std::atomic<bool>& cancelled,const std::shared_ptr<model::DirectoryAccess>& access)
+enum class Publication {preparing,committing,aborted};
+control::Result writeSnapshot(const std::filesystem::path& path,const control::ProjectSaveSnapshot& snapshot,
+    bool overwrite,const juce::String& job,std::atomic<Publication>& phase,
+    std::chrono::steady_clock::time_point deadline,const std::shared_ptr<model::DirectoryAccess>& access)
 {
     const auto staged=path.parent_path()/std::filesystem::u8path(".opendaw-ai-"+job.toStdString()+".opendaw");
-    struct Cleanup{std::filesystem::path path;~Cleanup(){std::error_code ec;std::filesystem::remove(path,ec);}} cleanup{staged};
     if(std::filesystem::exists(staged))return {control::Error::ioFailure};
-    if(cancelled || !access->allows(staged))return {control::Error::operationCancelled};
+    struct Cleanup{std::filesystem::path path;~Cleanup(){std::error_code ec;std::filesystem::remove(path,ec);}} cleanup{staged};
+    if(phase.load()==Publication::aborted || !access->allows(staged))return {control::Error::operationCancelled};
     auto written=control::writeProjectFile(staged,*snapshot.project,snapshot.nextId);if(!written.ok())return written;
-    if(cancelled || !access->allows(path))return {control::Error::operationCancelled};
+    if(!access->allows(path))return {control::Error::operationCancelled};
     auto publication=model::DirectoryAccess::publication(path);
+    auto expected=Publication::preparing;
+    if(std::chrono::steady_clock::now()>=deadline ||
+        !phase.compare_exchange_strong(expected,Publication::committing))
+        return {control::Error::operationCancelled};
    #if JUCE_WINDOWS
     if(!MoveFileExW(staged.c_str(),path.c_str(),MOVEFILE_WRITE_THROUGH|(overwrite?MOVEFILE_REPLACE_EXISTING:0)))return {control::Error::ioFailure};
    #else
@@ -71,13 +82,29 @@ Json Pending::wait(std::chrono::milliseconds timeout){std::unique_lock lock(mute
 struct Bridge::Job
 {
     juce::String id,client,epoch,kind;std::uint64_t revision{};std::filesystem::path path;std::shared_ptr<model::DirectoryAccess> access;
-    bool overwrite{},saving{},committed{};std::atomic<bool> done{},cancelled{},writing{};
+    bool overwrite{},saving{},committed{};
+    std::atomic<bool> done{};
+    std::atomic<Publication> phase{Publication::preparing};
+    std::atomic<std::size_t> preparedSamples{};
     control::Result result;juce::String code,message;Json outcome;
     control::ProjectSaveSnapshot save;std::shared_ptr<model::ProjectState> loaded;std::shared_ptr<midi::ImportResult> midi;
-    control::ImportMidiFile import;std::chrono::steady_clock::time_point deadline;std::uint64_t createdPump{};
+    model::ObjectId samplerTrack{};
+    std::vector<std::pair<std::filesystem::path,model::SamplerZone>> samplerSamples;
+    std::stop_source stop;
+    control::ImportMidiFile import;std::chrono::steady_clock::time_point started,deadline,finished;std::uint64_t createdPump{};
+    bool cancel()
+    {
+        auto expected=Publication::preparing;
+        if(!phase.compare_exchange_strong(expected,Publication::aborted) && expected==Publication::committing)return false;
+        stop.request_stop();
+        return true;
+    }
 };
 Bridge::Bridge(control::CommandService& commands,std::filesystem::path identity):commands_(commands),epoch_(juce::Uuid().toString()),nodeId_(juce::Uuid().toString())
 {
+    sampleCatalogPath_=identity.empty()
+        ? std::filesystem::temp_directory_path()/("OpenDAW-samples-"+nodeId_.toStdString()+".sqlite3")
+        : identity.parent_path()/"sample-index.sqlite3";
     kontakt8_=std::make_unique<Kontakt8State>();
     bindingPermissions_=std::make_unique<BindingPermissions>();mcpPermissions_=std::make_unique<McpPermissions>();persistentMcp_=std::make_unique<PersistentMcp>();remotePermissions_=std::make_unique<RemotePermissions>();
     persistentHttpMcp_=std::make_unique<PersistentMcpCredentials>();
@@ -321,9 +348,24 @@ juce::String Bridge::revokeAutoBindingPermissions(bool locallyConfirmed)
     if(!locallyConfirmed)return "Local user confirmation required";
     return bindingPermissions_->revoke()?juce::String{}:juce::String("Cannot save binding revocation");
 }
+bool Bridge::updateWorkActive() const
+{
+    if(clusterJobs_ && clusterJobs_->hasActiveJobs())return true;
+    if(std::any_of(jobs_.begin(),jobs_.end(),[](const auto& job){return !job.second->committed;}))return true;
+    if(!clusterSync_)return false;
+    const auto status=clusterSync_->status();
+    const auto channels=status["channels"];
+    if(const auto* rows=channels.getArray())
+        for(const auto& row:*rows)if(bool(row["rendering"]))return true;
+    return false;
+}
 bool Bridge::djPathAllowed(const std::filesystem::path& path,bool directory) const{return policy_.allowExternal && directoryAccess_ && directoryAccess_->allows(path,directory);}
 void Bridge::setPolicy(Policy next)
 {
+    releaseSoundFontPreview();
+    if(sampleCatalog_)sampleCatalog_->cancel();
+    sampleOperationOwner_.clear();sampleOperationClient_.clear();
+    if(sampleLibraryAccess_)sampleLibraryAccess_->revoke();
     if(clusterSync_)clusterSync_->hostResources().cancelLocalSoundFontAssignment();
     if(next.sessionGate){if(next.writeMode<0 || next.writeMode>2)next.writeMode=0;next.allowEdit=next.allowEdit && next.writeMode>0;}
     for(auto& [key,op]:hostOperations_)if(op.window)closeEditorOperation(op);
@@ -334,7 +376,8 @@ void Bridge::setPolicy(Policy next)
     // callers. The GUI always supplies the list and leaves that member empty.
     auto roots=next.directory.empty()?next.directories:std::vector<std::filesystem::path>{next.directory};
     directoryAccess_=std::make_shared<model::DirectoryAccess>(roots);
-    next.directories=directoryAccess_->roots();
+    sampleLibraryAccess_=std::make_shared<model::DirectoryAccess>(roots,true);
+    next.directories=sampleLibraryAccess_->roots();
     if(sfJobPermit_)sfJobPermit_->store(false);
     if(sfJob_)if(auto* editor=commands_.soundFontEditorIfCreated();editor && editor->status().job==sfJob_)editor->cancel();sfJob_=0;sfJobClient_.clear();sfJobEpoch_.clear();sfJobPermit_.reset();
     if(djAutomixOwned_)if(auto* workspace=commands_.djWorkspaceIfCreated();workspace && workspace->automix().status().runToken==djAutomixOwned_)workspace->automix().stop();djAutomixOwned_=0;
@@ -342,9 +385,9 @@ void Bridge::setPolicy(Policy next)
     if(djLibraryRevision_)if(auto* workspace=commands_.djWorkspaceIfCreated();workspace && workspace->library().snapshot()->revision==djLibraryRevision_)workspace->library().cancel();djLibraryRevision_=0;
     if(djJob_)if(auto* workspace=commands_.djWorkspaceIfCreated();workspace && workspace->status().job==djJob_)workspace->cancel();djJob_=0;djJobClient_.clear();djJobEpoch_.clear();
     accepting_=false;{std::lock_guard lock(queueMutex_);for(auto& p:queue_)p->finish(failure("permissions_changed","Local user changed Bridge permissions"));queue_.clear();}
-    for(auto& [key,j]:jobs_)if(!j->committed)j->cancelled=true;
+    for(auto& [key,j]:jobs_)if(!j->committed)j->cancel();
     if(exportId_)commands_.cancelAudioExport(exportId_);exportClient_.clear();exportEpoch_.clear();exportId_=0;
-    mcpPermissions_->policyChanged();policy_=std::move(next);epoch_=juce::Uuid().toString();writer_.clear();writerCredentialId_.clear();completed_.clear();completionOrder_.clear();consumed_.clear();clients_.clear();connectedMcpClients_.clear();
+    mcpPermissions_->policyChanged();policy_=std::move(next);epoch_=juce::Uuid().toString();writer_.clear();writerCredentialId_.clear();completed_.clear();completionOrder_.clear();consumed_.clear();inFlight_.clear();clients_.clear();connectedMcpClients_.clear();
     for(const auto& [id,owner]:analysisOwners_)commands_.analyzer().cancel(id);analysisOwners_.clear();
     if(clusterJobs_)for(const auto& [id,owner]:clusterJobOwners_)clusterJobs_->cancel(id);clusterJobOwners_.clear();
     if(!policy_.enabled)ipc_.stop();else if(!ipc_.running())policy_.enabled=ipc_.start([this](const Json& v,std::uint64_t pid){return post(v,std::chrono::seconds(3),pid)->wait();});
@@ -398,12 +441,14 @@ bool Bridge::startMcpAccessPingListener()
     return accessPingIpc_.start([this](const Json& request, std::uint64_t)
     {
         if (!request.isObject() || request.getDynamicObject()->getProperties().size() != 1)
-            return failure("invalid_request", "This local endpoint accepts only access pings and the idle policy query");
+            return failure("invalid_request", "Invalid local access endpoint request");
         const auto command = request["command"].toString();
         if (command == mcpIdlePolicyCommand)
             return success(object({{"minutes", mcpSessionTimeoutMinutes()}}));
+        if (command == managedMcp::readinessCommand)
+            return success(object({{"enabled", accepting_.load(std::memory_order_acquire)}}));
         if (command != mcpAccessPingTool)
-            return failure("invalid_request", "This local endpoint accepts only access pings and the idle policy query");
+            return failure("invalid_request", "Invalid local access endpoint request");
         localMcpAccessPing_ = true;
         return success(object({{"dialog_requested", true}, {"session_registered", false},
             {"message", "If AI Bridge is disabled, enable it in the dialog. Send the access ping again to register your session."}}));
@@ -742,11 +787,19 @@ void Bridge::closeEditorOperation(HostOperation& op,bool dismiss)
 
 void Bridge::releaseMcpClient(const juce::String& client)
 {
+    if(sfPreviewClient_==client)releaseSoundFontPreview();
+    if(sfJobClient_==client)
+    {
+        if(sfJobPermit_)sfJobPermit_->store(false);
+        if(auto* editor=commands_.soundFontEditorIfCreated();editor && editor->status().job==sfJob_)editor->cancel();
+    }
+    if(sampleCatalog_ && sampleOperationClient_==client)
+    {sampleCatalog_->cancel();sampleOperationOwner_.clear();sampleOperationClient_.clear();}
     ++mcpAuthorityRevision_;
     if(writer_==client){writer_.clear();writerCredentialId_.clear();}
     for(auto& [key,op]:hostOperations_)if(op.window && op.client==client)closeEditorOperation(op);
     if(exportClient_==client){if(exportDirectoryAccess_)exportDirectoryAccess_->revoke();commands_.cancelAudioExport(exportId_);}
-    for(auto& [id,job]:jobs_)if(job->client==client && !job->committed)job->cancelled=true;
+    for(auto& [id,job]:jobs_)if(job->client==client && !job->committed)job->cancel();
 }
 bool Bridge::saveMcpPeer(const juce::String& peer,unsigned groups,bool automatic,bool bindings)
 {
@@ -848,6 +901,8 @@ void Bridge::remember(const juce::String& key,const Json& response){completed_[k
 void Bridge::pump(std::size_t maximum)
 {
     syncHttpMcpContext();
+    commands_.pollDspTelemetry();
+    if(policy_.enabled)observeDspTransition();
     commands_.clusterAudioEngine().setWorkerAudioOutput(clusterHostSettings_.role==cluster::HostRole::worker?clusterHostSettings_.workerAudioOutput:1);
     if(clusterSync_)clusterSync_->pump();
     if(clusterSync_)
@@ -895,7 +950,8 @@ void Bridge::pump(std::size_t maximum)
         const auto stdioCredential = r.session["stdioCredential"].toString();
         if (r.session.hasProperty("stdioCredential"))
             r.session.getDynamicObject()->removeProperty("stdioCredential");
-        const auto identity=remote || stdioCredential.isNotEmpty()?Json{}:verifiedLocalClient(r.peerPid);
+        const bool dspRead=dspTool(r.name) && !dspWriteTool(r.name);
+        const auto identity=remote || dspRead || stdioCredential.isNotEmpty()?Json{}:verifiedLocalClient(r.peerPid);
         if(persistentMcp_->clientGroups(identity))
         {
             const auto stable=verifiedClientId(identity);if(stable.isNotEmpty()){r.clientId=stable;r.durableIdentity=true;}
@@ -911,6 +967,7 @@ void Bridge::pump(std::size_t maximum)
             p->finish(success(object({})));
             continue;
         }
+        if(update::pending()){p->finish(failure("update_pending","The OpenDAW installation is being updated"));continue;}
         juce::String credentialWriter;
         bool invalidStdioCredential{}, invalidHttpCredential{};
         if (!remote && stdioCredential.isNotEmpty())
@@ -948,8 +1005,14 @@ void Bridge::pump(std::size_t maximum)
             if (state == "active") credentialWriter = verified["id"].toString();
             if (!invalidHttpCredential) persistentHttpMcp_->touch(verified["id"].toString());
         }
-        r.instrumentEditing=policy_.sessionGate && policy_.writeMode==2 && mcpPermissions_->canEditInstruments(r);
+        r.instrumentEditing=!dspRead && policy_.sessionGate && policy_.writeMode==2 && mcpPermissions_->canEditInstruments(r);
         Json response;auto effective=*tool(r.name);effective.access=effectiveToolAccess(effective,r.arguments,r.instrumentEditing);
+        // Keep the published definition and the worker gateway conservative.
+        // Only this message-thread owner can authorize a clean local switch.
+        const bool clearsProject=r.name=="new_project" || r.name=="song_new" || r.name=="close_project";
+        r.cleanProjectSwitch=clearsProject
+            && !coordinatedProject() && !commands_.snapshot().dirty;
+        if(r.cleanProjectSwitch)effective.access&=~destructive;
         const auto* t=&effective;
         const auto key=r.clientId+":"+(!r.durableIdentity && policy_.sessionGate?juce::String(r.peerPid)+":"+r.session["token"].toString()+":":juce::String{})+r.requestId;
         const auto fingerprint=r.durableIdentity?encode(object({{"command",r.name},{"arguments",r.arguments}})):encode(requestJson(r));
@@ -959,14 +1022,18 @@ void Bridge::pump(std::size_t maximum)
         {
             clients_[r.clientId]=std::chrono::steady_clock::now();
             if(remote || (r.peerPid && r.session.isObject()))connectedMcpClients_[r.clientId]=clients_[r.clientId];
-            const auto session = mcpPermissions_->observe(r);
+            if(dspRead && !invalidStdioCredential && !invalidHttpCredential)
+                mcpPermissions_->touchDspReader(r);
+            const auto session = dspRead ? juce::String{} : mcpPermissions_->observe(r);
             if(retiredLightGuideTool(r.name))response=dispatchStyle(r);
+            else if(dspWriteTool(r.name) && !policy_.sessionGate)
+                response=failure("permission_denied","Global DSP changes require verified local approval");
             else if(t->access&&remote&&!policy_.sessionGate)response=failure("permission_denied","HTTP(S) writes require session-gated DAW permissions");
             else if(t->access && !remote && stdioCredential.isNotEmpty() && !policy_.sessionGate)
                 response=failure("permission_denied","Credential-based STDIO writes require session-gated DAW permissions");
-            else if((t->access || r.name == mcpAccessPingTool)&&invalidStdioCredential)response=failure("stdio_client_credential_invalid",
+            else if((t->access || dspTool(r.name) || r.name == mcpAccessPingTool)&&invalidStdioCredential)response=failure("stdio_client_credential_invalid",
                 "STDIO client key is unknown, revoked or expired; enroll a new key in OpenDAW");
-            else if((t->access || r.name == mcpAccessPingTool)&&invalidHttpCredential)response=failure("http_client_credential_invalid",
+            else if((t->access || dspTool(r.name) || r.name == mcpAccessPingTool)&&invalidHttpCredential)response=failure("http_client_credential_invalid",
                 "HTTP client key is unknown, revoked, expired or belongs to an old listener token; enroll a new key in OpenDAW");
             else if(r.name == mcpAccessPingTool)
             {
@@ -981,6 +1048,9 @@ void Bridge::pump(std::size_t maximum)
             }
             else if(t->access&&r.epoch!=epoch_)response=failure("stale_epoch","Permissions changed; read application info again");
             else if(t->access&&completed_.contains(key)){const auto cached=completed_.at(key);response=cached["fingerprint"].toString()==fingerprint?cached["response"]:failure("request_id_conflict","Request ID already belongs to a different command");}
+            else if(t->access&&inFlight_.contains(key))response=inFlight_.at(key)==fingerprint?
+                failure("request_running","Request is already running; query with the same request ID"):
+                failure("request_id_conflict","Request ID already belongs to a different command");
             else if(t->access&&consumed_.contains(key))response=failure("request_expired","Consumed request ID is outside result retention; it will not be executed again");
             else if(t->access&&(!policy_.allowEdit||((t->access&destructive)&&!policy_.allowDestructive && !(policy_.sessionGate && policy_.writeMode==2 && mcpPermissions_->profileAutomatic(r,*t)))||((t->access&external)&&!policy_.allowExternal)))response=McpProfile::denied(!policy_.allowEdit?"DAW_write_mode":(t->access&external)&&!policy_.allowExternal?"file_access_in_approved_folders":"destructive_permission");
             else if(t->access && djTool(r.name) && [&]{std::uint64_t expected{};return !unsignedId(r.arguments["expected_dj_revision"],expected) || expected!=(commands_.djIfCreated()?commands_.djIfCreated()->status().revision:0);}())response=failure("stale_dj_revision","DJ settings changed; refresh get_dj_status before editing");
@@ -992,6 +1062,8 @@ void Bridge::pump(std::size_t maximum)
                 const auto authorization=t->access && policy_.sessionGate?mcpPermissions_->authorize(r,*t,policy_.writeMode,commands_.snapshot().revision,commands_.projectGeneration()):Json{};
                 if(authorization.isObject())response=authorization;else
                 {
+                r.dspApproved=dspWriteTool(r.name) && policy_.sessionGate;
+                r.projectDiscardApproved=clearsProject && policy_.sessionGate && policy_.allowDestructive && (t->access&destructive);
                 if(t->access)
                 {
                     if (!McpPermissions::onlyExactApproval(r))
@@ -1000,9 +1072,17 @@ void Bridge::pump(std::size_t maximum)
                         writerCredentialId_=credentialWriter;
                     }
                     consumed_.insert(key);
+                    inFlight_.emplace(key,fingerprint);
                 }
                 try{model::DirectoryAccess::Scope access(policy_.allowExternal && (r.name=="soundfont_file" || r.name=="open_style" || r.name=="save_style" || djTool(r.name))?directoryAccess_:nullptr);response=dispatch(r);}catch(const std::bad_alloc&){response=failure("allocation_failure","Command allocation failed");}catch(...){response=failure("internal_error","Command failed safely");}
-                if(t->access)remember(key,object({{"fingerprint",fingerprint},{"response",response}}));
+                if(t->access)
+                {
+                    if(r.epoch==epoch_)
+                    {
+                        inFlight_.erase(key);
+                        remember(key,object({{"fingerprint",fingerprint},{"response",response}}));
+                    }
+                }
                 }
             }
         }
@@ -1032,21 +1112,78 @@ void Bridge::pump(std::size_t maximum)
     pollKontakt8();pollJobs();if(auto* workspace=commands_.djWorkspaceIfCreated())workspace->tick();
 }
 Json Bridge::execute(const control::Command& c,const Request& r){return result(commands_.execute(c,r.revision));}
+bool Bridge::coordinatedProject() const
+{
+    return commands_.clusterProject()->identity.type==model::ProjectType::cluster
+        || (clusterSync_ && clusterSync_->status()["channels"].size()>0);
+}
+Json Bridge::startNewProject(const Request& r)
+{
+    // Both checks and install run within one message-thread dispatch. The
+    // recording/export services are started by that same owner.
+    if(const auto blocker=commands_.projectSwitchBlocker(true);!blocker.empty())
+        return failure("busy",juce::String::fromUTF8(blocker.c_str()));
+    if(std::any_of(jobs_.begin(),jobs_.end(),[](const auto& job){return !job.second->committed;}))
+        return failure("busy","A project file operation is active");
+    if(clusterJobs_ && clusterJobs_->hasActiveJobs())
+        return failure("busy","A cluster offline job is active");
+    if(commands_.snapshot().dirty && !r.projectDiscardApproved)
+        return failure("permission_denied","Save the project or approve this specific discard in OpenDAW");
+    return execute(control::NewProject{},r);
+}
 std::optional<control::TrackSummary> Bridge::track(std::uint64_t id)const{for(std::size_t at=0;;){const auto p=commands_.tracks(at,64);for(const auto& t:p.items)if(t.id==id)return t;if(!p.nextOffset)break;at=*p.nextOffset;}return {};}
 Json Bridge::transport()const
 {
     const auto e=commands_.engineTelemetry();const auto at=static_cast<model::Tick>(std::clamp(e.positionTicks,0.0,double(model::maxTimelineTicks)));
-    const auto meter=commands_.musicalMeter(at);return object({{"metronome",commands_.metronomeEnabled()},{"metronomeLocalOutput",commands_.metronomeLocalOutput()},{"playing",e.playing},{"prepared",e.prepared},{"tick",double(e.positionTicks)},{"tempo",commands_.musicalTempo(at)},{"position",position(commands_.musicalPosition(at))},{"timecode",juce::String(commands_.timecode(at))},{"seconds",commands_.songSeconds(at)},{"meter_numerator",meter.numerator},{"meter_denominator",meter.denominator}});
+    const auto meter=commands_.musicalMeter(at);
+    const auto region=commands_.loopRegion();
+    const bool explicitOut=commands_.sharedTimeline().region.out>0;
+    const bool recording=commands_.midiRecordingStatus().recording || commands_.audioRecordingStatus().busy || commands_.arrangerStatus().recording;
+    const char* stopReason="none";
+    switch(commands_.lastStopReason())
+    {
+        case engine::TransportStopReason::none:break;
+        case engine::TransportStopReason::requested:stopReason="requested";break;
+        case engine::TransportStopReason::outMarker:stopReason="out_marker";break;
+        case engine::TransportStopReason::timelineLimit:stopReason="timeline_limit";break;
+        case engine::TransportStopReason::engineFault:stopReason="engine_fault";break;
+    }
+    auto& audio=commands_.clusterAudioEngine();
+    const auto requested=audio.requestedStop(),applied=audio.completedStop();
+    const auto stream=audio.clusterStream().stats();
+    const auto stop=object({{"requested",id(requested)},{"host_applied",id(applied)},
+        {"status",requested==0?"idle":applied<requested?"pending":"applied"},
+        {"active_notes_at_stop",int(audio.stoppedNotes())},{"active_notes",double(e.activeVoices)},
+        {"host_pedals_reset",requested!=0 && applied==requested},
+        {"pending_live_midi",double(audio.pendingMidiInput())},
+        {"cluster_buffered_frames",double(stream.bufferedFrames)},{"cluster_discarded_blocks_total",id(stream.discardedOnReset)},
+        {"output_peak",double(std::max(e.peakLeft,e.peakRight))}});
+    return object({{"stop",stop},{"metronome",commands_.metronomeEnabled()},{"metronomeLocalOutput",commands_.metronomeLocalOutput()},
+        {"playing",e.playing},{"recording",recording},{"prepared",e.prepared},{"tick",e.positionTicks},
+        {"tempo",commands_.musicalTempo(at)},{"position",position(commands_.musicalPosition(at))},
+        {"timecode",juce::String(commands_.timecode(at))},{"seconds",commands_.songSeconds(at)},
+        {"meter_numerator",meter.numerator},{"meter_denominator",meter.denominator},
+        {"in_tick",double(region.in)},{"out_tick",double(region.out)},{"out_marker_set",explicitOut},
+        {"loop_enabled",region.loop},{"auto_stop_at_out",commands_.clusterAudioEngine().effectiveAutoStopAtOut()},
+        {"auto_stop_preference",commands_.autoStopAtOut()},{"last_stop_reason",stopReason}});
 }
 Json Bridge::dispatch(const Request& r)
 {
     using namespace control;const auto& a=r.arguments;const auto& n=r.name;const auto s=commands_.snapshot();
+    if(n=="song_new" && !coordinatedProject())return startNewProject(r);
+    if(n=="soundfont_import_samples" || n=="soundfont_editor_preview")
+        return dispatchPhase5(r);
+    if(n=="list_sample_libraries" || n=="get_sample_library_info" || n=="get_sample_index_status"
+        || n=="scan_sample_library" || n=="cancel_sample_scan" || n=="search_samples"
+        || n=="get_sample_info" || n=="analyze_sample")return dispatchSampleTools(r);
+    if(n.contains("_sampler_"))if(auto sampler=dispatchSamplerTools(r);!sampler.isVoid())return sampler;
+    if(dspTool(n))return dispatchDsp(r);
     if(n.startsWith("kontakt8_"))return dispatchKontakt8(r);
     if(n.contains("_vst3_"))return dispatchVst3Presets(r);
     if(auto reply=dispatchHotfix2(r);!reply.isVoid())return reply;
     if(auto reply=dispatchC310(r);!reply.isVoid())return reply;
     if(n.startsWith("cluster_") || n.startsWith("song_") || n.startsWith("host_") || n.startsWith("soundfont_") && n!="soundfont_file" || n.startsWith("plugin_"))return dispatchC39(r);
-    if(commands_.clusterProject()->identity.type==model::ProjectType::cluster || clusterSync_ && clusterSync_->status()["channels"].size()>0)
+    if(coordinatedProject())
     {
         Request alias=r;
         if(n=="new_project")alias.name="song_new";else if(n=="open_project")alias.name="song_open";else if(n=="save_project")alias.name="song_save";else if(n=="save_project_as")alias.name="song_save_as";
@@ -1125,6 +1262,33 @@ Json Bridge::dispatch(const Request& r)
     if(n=="get_metronome")return success(object({{"enabled",commands_.metronomeEnabled()},{"local_output",commands_.metronomeLocalOutput()},{"count_in_supported",false}}));
     if(n=="set_metronome")return execute(SetMetronome{bool(a["enabled"])},r);
     if(n=="set_metronome_output")return execute(SetMetronomeOutput{bool(a["local"])},r);
+    if(n=="set_auto_stop_at_out")return execute(SetAutoStopAtOut{bool(a["enabled"])},r);
+    if(n=="close_project")return coordinatedProject()?dispatchC39(r):startNewProject(r);
+    if(n=="save_project_copy")
+    {
+        if(coordinatedProject())return failure("cluster_song_rejected","Use the coordinated Save As command to save all song participants");
+        return beginFile(r);
+    }
+    if(n=="get_project_path")
+    {
+        if(s.filePath.empty())return success(object({{"path",Json()}}));
+        if(!policy_.allowExternal || (policy_.sessionGate && !(unsigned(int(mcpPermissions_->current(r,policy_.writeMode)["groups"]))&McpPermissions::files)))
+            return failure("permission_denied","Project paths require the file access grant");
+        if(!directoryAccess_->allows(s.filePath) || !mcpPermissions_->canReadKontaktContent(r,s.filePath))
+            return failure("path_denied","The project path is outside approved directories");
+        const auto path=s.filePath.u8string();
+        return success(object({{"path",juce::String::fromUTF8(reinterpret_cast<const char*>(path.c_str()))}}));
+    }
+    if(n=="stop_isolated_plugin")
+        return execute(PluginAction{PluginActionKind::stopIsolated,numberId(a,"slot_id")},r);
+    if(n=="retry_plugin_slot")
+    {
+        const auto slot=numberId(a,"slot_id");
+        const auto project=commands_.clusterProject();
+        const auto found=std::find_if(project->plugins.begin(),project->plugins.end(),[&](const auto& item){return item.id==slot;});
+        if(found==project->plugins.end())return failure("not_found","Plugin slot not found");
+        return execute(PluginTransaction{{RelinkPlugin{slot,found->description}}},r);
+    }
     for(std::size_t i=89;i<tools().size();++i)if(n==tools()[i].name)return dispatchStyle(r);
     if(n=="get_application_info"){const auto permission=policy_.sessionGate?mcpPermissions_->current(r,policy_.writeMode):object({});return success(object({{"name","OpenDAW"},{"version",build::productVersion},{"api_version",apiVersion},{"project_format",int(projectFormatVersion)},{"compatible_formats","1-"+juce::String(projectFormatVersion)},{"bridge_epoch",epoch_},{"client_id",r.clientId},{"write_owner",writer_},{"tool_count",int(tools().size())},{"active_tool_count",int(tools().size())-4},{"unsupported_tool_count",4},{"access",object({{"read",policy_.enabled},{"edit",policy_.allowEdit && (!policy_.sessionGate || bool(permission["write_authorized"]))},{"destructive",policy_.allowDestructive},{"external",policy_.allowExternal},{"directory_selected",!policy_.directories.empty()},{"directory_count",int(policy_.directories.size())}})},{"mcp_permissions",permission},{"cluster_mode",clusterStatus()["state"].toString().toLowerCase()},{"cluster_status",clusterStatus()},{"cluster_readiness",object({{"status","offline_c2_available"},{"local_node",cluster::serialize(cluster::localNode(nodeId_))},{"project_format",int(projectFormatVersion)},{"offline_rendering","soundfont_sampler_audio_complete_graph"},{"analysis_jobs","external_audio"},{"network_audio",false},{"automatic_services",false},{"plan","docs/OPENDAW_CLUSTER_C2_ARCHITECTURE.md"}})}}));}
     if(n=="get_project_info")return success(object({{"name",juce::String::fromUTF8(s.projectDisplayName().c_str())},{"modified",s.dirty},{"revision",id(s.revision)},{"track_count",int(s.trackCount)},{"clip_count",int(s.clipCount)},{"note_count",int(s.noteCount)},{"can_undo",s.canUndo},{"can_redo",s.canRedo},{"transport",transport()}}));
@@ -1216,6 +1380,7 @@ Json Bridge::dispatch(const Request& r)
     if(n=="export_audio" || n=="export_stems")
     {
         engine::AudioExportOptions options;options.path=std::filesystem::u8path(text(a,"path"));options.allowedDirectory=directoryAccess_->rootFor(options.path);options.directoryAccess=std::make_shared<model::DirectoryAccess>(directoryAccess_->roots());
+        options.sourceDirectoryAccess=sampleLibraryAccess();
         if(!djPathAllowed(options.path))return failure("path_denied","Export path outside user-approved local folder");
         const auto format=a.hasProperty("format")?juce::String(text(a,"format")).toLowerCase():juce::String("wav");
         if(format=="wav")options.format=engine::AudioExportFormat::wave;else if(format=="flac")options.format=engine::AudioExportFormat::flac;else if(format=="mp3")options.format=engine::AudioExportFormat::mp3;else return failure("invalid_arguments","Supported formats: wav/flac/mp3");
@@ -1252,7 +1417,7 @@ Json Bridge::dispatch(const Request& r)
                 juce::String(status.result.failure.empty()?"invalid_export_options":status.result.failure):juce::String{}}}));
     }
     if(n=="get_transport")return success(transport());
-    if(n=="new_project")return execute(NewProject{},r);
+    if(n=="new_project")return startNewProject(r);
     if(n=="open_project"||n=="save_project"||n=="save_project_as"||n=="import_midi_song")return beginFile(r);
     if(n=="play")return execute(Play{},r);if(n=="stop")return execute(Stop{},r);if(n=="set_song_position")return execute(Seek{tick(a,"tick")},r);if(n=="set_tempo")return execute(SetTempo{double(a["bpm"])},r);
     if(n=="get_tempo_map")return page(commands_.tempoMap(at,limit,rev),[](const auto& x){return object({{"tick",double(x.tick)},{"bpm",60000000.0/x.microseconds}});});
@@ -1262,7 +1427,22 @@ Json Bridge::dispatch(const Request& r)
     {
         const auto t=track(numberId(a,"track_id"));if(!t)return failure("not_found","Track not found");auto value=trackJson(*t);auto plugins=array();
         const auto statuses=commands_.pluginStatuses();
-        for(std::size_t offset=0;;){auto p=commands_.pluginSlots(offset,64);for(const auto& slot:p.items)if(slot.channel==t->id){auto info=object({{"id",id(slot.id)},{"name",juce::String::fromUTF8(slot.description.name.c_str())},{"instrument",slot.instrument},{"enabled",slot.enabled}});auto status=std::find_if(statuses.begin(),statuses.end(),[&](const auto& item){return item.slot==slot.id;});info.getDynamicObject()->setProperty("plugin_key",juce::String::fromUTF8(slot.description.key.c_str()));info.getDynamicObject()->setProperty("class_id",juce::String::fromUTF8(slot.classId.c_str()));info.getDynamicObject()->setProperty("runtime_known",status!=statuses.end());if(status!=statuses.end()){info.getDynamicObject()->setProperty("loaded",status->loaded);info.getDynamicObject()->setProperty("restore_message",juce::String::fromUTF8(status->message.c_str()));info.getDynamicObject()->setProperty("missing",status->missing);info.getDynamicObject()->setProperty("latency_samples",status->latency);}plugins.append(info);}if(!p.nextOffset)break;offset=*p.nextOffset;}
+        const auto progress=commands_.pluginLoadProgress();
+        for(std::size_t offset=0;;){auto p=commands_.pluginSlots(offset,64);for(const auto& slot:p.items)if(slot.channel==t->id){auto info=object({{"id",id(slot.id)},{"name",juce::String::fromUTF8(slot.description.name.c_str())},{"instrument",slot.instrument},{"enabled",slot.enabled}});auto status=std::find_if(statuses.begin(),statuses.end(),[&](const auto& item){return item.slot==slot.id;});info.getDynamicObject()->setProperty("plugin_key",juce::String::fromUTF8(slot.description.key.c_str()));info.getDynamicObject()->setProperty("class_id",juce::String::fromUTF8(slot.classId.c_str()));info.getDynamicObject()->setProperty("runtime_known",status!=statuses.end());if(status!=statuses.end()){info.getDynamicObject()->setProperty("loaded",status->loaded);info.getDynamicObject()->setProperty("restore_message",juce::String::fromUTF8(status->message.c_str()));info.getDynamicObject()->setProperty("missing",status->missing);info.getDynamicObject()->setProperty("latency_samples",status->latency);info.getDynamicObject()->setProperty("execution_mode",juce::String(status->mode));info.getDynamicObject()->setProperty("host_pid",double(status->processId));if(!status->hostState.empty())info.getDynamicObject()->setProperty("host_state",juce::String(status->hostState));info.getDynamicObject()->setProperty("dropped_blocks_or_events",double(status->skipped));}
+            if(progress)
+            {
+                const auto load=std::find_if(progress->begin(),progress->end(),[&](const auto& item){return item.slot==slot.id;});
+                if(load!=progress->end())
+                {
+                    constexpr const char* states[]{"idle","running","cancelling","completed","cancelled","failed"};
+                    const auto end=load->finishedMs?load->finishedMs:control::pluginProgressClock();
+                    info.getDynamicObject()->setProperty("load",object({
+                        {"operation_id",juce::String(load->operationId)},{"state",states[static_cast<std::size_t>(load->state)]},
+                        {"phase",juce::String(load->phase)},{"report_id",juce::String(load->reportId)},
+                        {"elapsed_ms",double(end>=load->startedMs?end-load->startedMs:0)},{"native_call_active",load->nativeCallActive}}));
+                }
+            }
+            plugins.append(info);}if(!p.nextOffset)break;offset=*p.nextOffset;}
         value.getDynamicObject()->setProperty("plugins",plugins);return success(value);
     }
     if(n=="create_midi_track"||n=="create_audio_track")return execute(AddTrack{n=="create_midi_track"?model::TrackKind::midi:model::TrackKind::audio,text(a,"name")},r);
@@ -1308,8 +1488,35 @@ Json Bridge::dispatch(const Request& r)
     if(n=="get_operation"||n=="cancel_operation")
     {
         const auto found=jobs_.find(a["operation_id"].toString());if(found==jobs_.end()||found->second->client!=r.clientId)return failure("not_found","Operation not found for this client");auto& j=*found->second;
-        if(n=="cancel_operation"){if(j.committed)return failure("already_completed","Operation already completed");if(j.saving&&j.writing)return failure("not_cancellable","File write has begun; poll the terminal result");j.cancelled=true;}
-        if(j.committed)return success(object({{"operation_id",j.id},{"status","completed"},{"result",j.outcome}}));return success(object({{"operation_id",j.id},{"status",j.cancelled?"cancelling":"running"}}));
+        if(n=="cancel_operation")
+        {
+            if(j.committed)return failure("already_completed","Operation already completed");
+            if(!j.cancel())return failure("not_cancellable","File publication has begun; poll the terminal result");
+        }
+        const auto now=std::chrono::steady_clock::now();
+        auto data=object({{"operation_id",j.id},{"kind",j.kind},
+            {"elapsed_ms",double(std::chrono::duration_cast<std::chrono::milliseconds>((j.committed?j.finished:now)-j.started).count())},
+            {"remaining_ms",double(std::max(std::int64_t{0},std::int64_t(std::chrono::duration_cast<std::chrono::milliseconds>(j.deadline-now).count())))}});
+        auto* fields=data.getDynamicObject();
+        if(j.kind=="sampler_load")
+        {
+            fields->setProperty("prepared_items",int(j.preparedSamples.load()));
+            fields->setProperty("total_items",int(j.samplerSamples.size()));
+        }
+        if(j.committed)
+        {
+            const auto code=j.outcome["code"].toString();
+            fields->setProperty("status","completed");
+            fields->setProperty("outcome",bool(j.outcome["ok"])?"succeeded":code=="cancelled"?"cancelled":code=="timeout"?"timed_out":"failed");
+            fields->setProperty("result",j.outcome);
+        }
+        else
+        {
+            const auto phase=j.phase.load();
+            fields->setProperty("status",phase==Publication::aborted?"cancelling":"running");
+            fields->setProperty("phase",phase==Publication::committing?"publishing":j.done.load(std::memory_order_acquire)?"awaiting_commit":"preparing");
+        }
+        return success(data);
     }
     return failure("not_implemented","Unknown command");
 }
@@ -1317,9 +1524,11 @@ Json Bridge::beginFile(const Request& r)
 {
     if(policy_.directories.empty())return failure("permission_denied","Select an allowed file directory in the DAW first");
     if(r.name=="open_project"&&commands_.snapshot().dirty&&!policy_.allowDestructive)return failure("permission_denied","Opening would discard unsaved edits; save first or grant discard permission");
-    std::size_t active{};for(const auto& [key,j]:jobs_)if(!j->committed)++active;if(active)return failure("busy","A file operation is already active; poll its result before starting another");
+    if(r.name=="open_project")if(const auto blocker=commands_.projectSwitchBlocker(true);!blocker.empty())
+        return failure("busy",juce::String::fromUTF8(blocker.c_str()));
+    std::size_t active{};for(const auto& [key,j]:jobs_)if(!j->committed || !j->done.load(std::memory_order_acquire))++active;if(active)return failure("busy","A file operation is already active; poll its result before starting another");
     if(jobs_.size()>=64){auto oldest=std::find_if(jobs_.begin(),jobs_.end(),[](const auto& pair){return pair.second->committed;});if(oldest!=jobs_.end())jobs_.erase(oldest);else return failure("busy","Operation table full");}
-    auto j=std::make_shared<Job>();j->id=juce::Uuid().toString();j->client=r.clientId;j->epoch=epoch_;j->revision=commands_.snapshot().revision;j->access=directoryAccess_;j->kind=r.name;j->overwrite=policy_.allowDestructive;j->saving=r.name=="save_project"||r.name=="save_project_as";j->deadline=std::chrono::steady_clock::now()+std::chrono::seconds(120);
+    auto j=std::make_shared<Job>();j->id=juce::Uuid().toString();j->client=r.clientId;j->epoch=epoch_;j->revision=commands_.snapshot().revision;j->access=directoryAccess_;j->kind=r.name;j->overwrite=policy_.allowDestructive && r.name!="save_project_copy";j->saving=McpProfile::saveTool(r.name);j->started=std::chrono::steady_clock::now();j->deadline=j->started+std::chrono::seconds(120);
     const auto credential = r.session[remoteMcp(r) ? "verifiedHttp" : "verifiedStdio"];
     if (credential["credentialState"].toString()=="active")
         j->overwrite = j->overwrite && bool(credential["destructive"])
@@ -1333,13 +1542,13 @@ Json Bridge::beginFile(const Request& r)
         try
         {
             model::DirectoryAccess::Scope access(j->access);
-            if(j->cancelled){j->code="cancelled";}
+            if(j->stop.stop_requested()){j->code="cancelled";}
             else if(!j->access->allows(j->path)){j->code="path_denied";j->message="Path is outside the user-approved local directory";}
             else if(j->saving)
             {
                 if(j->path.extension()!=".opendaw"){j->code="invalid_path";j->message="Projects require the .opendaw extension";}
                 else if(std::filesystem::exists(j->path)&&!j->overwrite){j->code="overwrite_denied";j->message="The target exists; grant overwrite permission in DAW";}
-                else {j->writing=true;if(j->cancelled){j->code="cancelled";}else j->result=writeSnapshot(j->path,j->save,j->overwrite,j->id,j->cancelled,j->access);}
+                else j->result=writeSnapshot(j->path,j->save,j->overwrite,j->id,j->phase,j->deadline,j->access);
             }
             else if(j->kind=="open_project"){const auto pin=model::DirectoryAccess::pinRead(j->path);j->loaded=std::make_shared<model::ProjectState>();j->result=control::readProjectFile(j->path,*j->loaded);}
             else{const auto pin=model::DirectoryAccess::pinRead(j->path);j->midi=std::make_shared<midi::ImportResult>(midi::readSmf(j->path,midi::TrackLayout::song));if(!j->midi->report.ok())j->result={control::Error::invalidMidiFile};}
@@ -1349,23 +1558,101 @@ Json Bridge::beginFile(const Request& r)
     }).detach();}catch(...){jobs_.erase(j->id);return failure("worker_unavailable","Cannot start the bounded file worker");}
     return success(object({{"operation_id",j->id},{"status","pending"}}));
 }
+Json Bridge::beginSamplerLoad(const Request& r,std::vector<std::pair<std::filesystem::path,model::SamplerZone>> samples)
+{
+    if(std::any_of(jobs_.begin(),jobs_.end(),[](const auto& job){return !job.second->committed || !job.second->done.load(std::memory_order_acquire);}))
+        return failure("busy","A file or sampler load operation is already active");
+    if(jobs_.size()>=64)jobs_.erase(jobs_.begin());
+    const auto access=sampleLibraryAccess();
+    const auto clientAccess=mcpPermissions_->clientContentScope(r);
+    for(const auto& [path,zone]:samples)
+        if(!access || !access->allows(path) || (clientAccess && !clientAccess->allows(path)))
+            return failure("path_denied","Sampler sources require user-approved local directories");
+    auto j=std::make_shared<Job>();j->id=juce::Uuid().toString();j->client=r.clientId;j->epoch=epoch_;
+    j->revision=commands_.snapshot().revision;j->access=access;j->kind="sampler_load";j->samplerTrack=numberId(r.arguments,"track_id");
+    j->samplerSamples=std::move(samples);j->started=std::chrono::steady_clock::now();j->deadline=j->started+std::chrono::seconds(120);
+    j->createdPump=pumpSerial_;jobs_[j->id]=j;
+    const auto cache=commands_.clusterAudioEngine().streamingCache();
+    try
+    {
+        std::thread([j,cache]
+        {
+            try
+            {
+                model::DirectoryAccess::Scope scope(j->access);
+                for(auto& [path,zone]:j->samplerSamples)
+                {
+                    if(j->stop.stop_requested() || !j->access->active()){j->code="cancelled";break;}
+                    const auto decoded=engine::readSamplerFile(path,cache,j->stop.get_token());
+                    if(!decoded.audio)
+                    {
+                        j->code=j->stop.stop_requested()?"cancelled":"invalid_audio";
+                        j->message=juce::String::fromUTF8(decoded.message.c_str());
+                        break;
+                    }
+                    const auto bytes=path.u8string();
+                    zone.path.assign(reinterpret_cast<const char*>(bytes.data()),bytes.size());
+                    zone.frames=decoded.audio->frames;zone.sampleRate=decoded.audio->sampleRate;zone.channels=decoded.audio->channels;
+                    if(zone.loopEnd>zone.frames || zone.loopEnd<zone.loopStart+2){zone.loop=false;zone.loopStart=0;zone.loopEnd=zone.frames;}
+                    ++j->preparedSamples;
+                }
+            }
+            catch(...){j->code="invalid_audio";j->message="Sampler import failed";}
+            j->done.store(true,std::memory_order_release);
+        }).detach();
+    }
+    catch(...){jobs_.erase(j->id);return failure("worker_unavailable","Cannot start the sampler preparation worker");}
+    return success(object({{"operation_id",j->id},{"status","pending"}}));
+}
 void Bridge::pollJobs()
 {
     for(auto& [key,ptr]:jobs_)
     {
-        auto& j=*ptr;if(j.committed||j.createdPump>=pumpSerial_||!j.done.load(std::memory_order_acquire))continue;control::Result r=j.result;
+        auto& j=*ptr;
+        if(j.committed || j.createdPump>=pumpSerial_)continue;
+        const bool expired=std::chrono::steady_clock::now()>=j.deadline;
+        const bool cancelled=j.stop.stop_requested() || j.epoch!=epoch_;
+        if((expired || cancelled) && j.cancel())
+        {
+            j.outcome=cancelled?failure("cancelled","Operation cancelled before publication"):
+                failure("timeout","Operation deadline exceeded before publication");
+            j.finished=std::chrono::steady_clock::now();
+            j.committed=true;
+            continue;
+        }
+        if(!j.done.load(std::memory_order_acquire))continue;
+        control::Result r=j.result;
         if(j.code.isNotEmpty())j.outcome=failure(j.code,j.message.isEmpty()?j.code:j.message);
         else if(!r.ok())j.outcome=result(r);
-        else if(j.cancelled||j.epoch!=epoch_||std::chrono::steady_clock::now()>j.deadline)j.outcome=failure("cancelled",j.saving?"File snapshot may have been written; project save marker was not changed":"Preparation cancelled before project commit");
         else if(j.kind=="open_project"&&commands_.snapshot().dirty&&!policy_.allowDestructive)
             j.outcome=failure("permission_denied","Project acquired unsaved changes during preparation; load was not committed");
         else
         {
-            if(j.saving)r=commands_.finishProjectSave(j.path,j.save);
-            else if(j.kind=="open_project")r=commands_.installLoadedProject(j.path,j.loaded,j.revision);
+            if(j.saving)
+            {
+                if(j.kind!="save_project_copy" && j.epoch==epoch_)r=commands_.finishProjectSave(j.path,j.save);
+            }
+            else if(j.kind=="open_project")
+            {
+                if(const auto blocker=commands_.projectSwitchBlocker(true);!blocker.empty())
+                    r={control::Error::busy,0,blocker};
+                else r=commands_.installLoadedProject(j.path,j.loaded,j.revision);
+            }
+            else if(j.kind=="sampler_load")
+            {
+                control::SessionTransaction transaction;
+                for(auto& [path,zone]:j.samplerSamples)
+                {
+                    if(!j.access->allows(path)){r={control::Error::ioFailure,0,"Sampler source grant expired"};break;}
+                    if(zone.id)transaction.edits.emplace_back(control::UpdateSamplerZone{j.samplerTrack,std::move(zone)});
+                    else transaction.edits.emplace_back(control::AddSamplerZone{j.samplerTrack,std::move(zone)});
+                }
+                if(r.ok())r=commands_.execute(transaction,j.revision);
+            }
             else r=commands_.execute(control::ImportPreparedMidi{j.import,j.midi},j.revision);
             j.outcome=result(r);
         }
+        j.finished=std::chrono::steady_clock::now();
         j.committed=true;
     }
 }

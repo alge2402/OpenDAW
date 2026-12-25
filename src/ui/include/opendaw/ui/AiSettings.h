@@ -52,6 +52,15 @@ private:
     l10n::ToggleButton enabled_{"AI Bridge aktiv (lokales Lesen)"},destructive_{l10n::tr("mcp.destructive")},external_{"Dateizugriffe in freigegebenen Ordnern erlauben"};
     l10n::TextButton directory_{l10n::tr("mcp.add_directory")},remove_{"Ordner entfernen"},clear_{"Alle Ordner widerrufen"},revoke_{"Schreib-Controller widerrufen"};
     l10n::Label heading_,folder_,cluster_;l10n::TextEditor status_;
+    class ToolListModel final : public juce::ListBoxModel
+    {
+        int getNumRows() override;
+        juce::String getNameForRow(int row) override;
+        void paintListBoxItem(int row, juce::Graphics&, int width, int height, bool selected) override;
+    };
+    ToolListModel toolListModel_;
+    juce::ListBox toolList_{"MCP", &toolListModel_};
+    l10n::ToggleButton showTools_{u8"Verfügbare Tools"};
     juce::String folderMessage_;std::vector<std::filesystem::path> roots_;juce::ListBox directories_{"Freigegebene Ordner",this};
     std::unique_ptr<juce::FileChooser> chooser_;
     int getNumRows()override{return int(roots_.size());}

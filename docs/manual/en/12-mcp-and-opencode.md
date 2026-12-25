@@ -8,7 +8,7 @@ MCP gives a client access to the running DAW. **stdio** starts the bundled MCP s
 
 For the graphical HTTP(S) listener controls, see [MCP Server – Setup and management](16-mcp-server.md).
 
-![RC6 AI / MCP and Cluster Preparation window in an isolated profile](../assets/mcp-settings.png)
+![MCP server settings in an isolated Windows profile](../assets/mcp-settings.png)
 
 1. Start OpenDAW. Open **Options → AI / MCP and Cluster Preparation…** and select **AI Bridge aktiv (lokales Lesen)** (enable the AI bridge for local reading).
 2. Start in **Read only** mode. The status shows the local named pipe on Windows or the Unix socket on Linux.
@@ -16,7 +16,7 @@ For the graphical HTTP(S) listener controls, see [MCP Server – Setup and manag
 
 ## 2. Local stdio
 
-- [OpenCode example for Windows](../reference/opencode-stdio-windows.json). Replace the example path `C:/OpenDAW/OpenDAW-MCP-Server.exe` with the server executable's absolute path. Setup defaults to `%LOCALAPPDATA%\Programs\OpenDAW`.
+- [OpenCode example for Windows](../reference/opencode-stdio-windows.json). Replace the example path `X:/OpenDAW-QA/OpenDAW-MCP-Server.exe` with the server executable's absolute path. Setup defaults to `%LOCALAPPDATA%\Programs\OpenDAW`.
 - [OpenCode example for Linux](../reference/opencode-stdio-linux.json). The path applies to the DEB package. Run the client in the same login session as OpenDAW so it uses the correct `XDG_RUNTIME_DIR`.
 
 If you test OpenDAW with a custom IPC suffix, set `OPENDAW_AI_PIPE_SUFFIX` to the same value in the client. The example uses `OPENDAW_MCP_READ_ONLY=1` to start the transport in read-only mode.
@@ -47,7 +47,7 @@ If you test OpenDAW with a custom IPC suffix, set `OPENDAW_AI_PIPE_SUFFIX` to th
 
 For **401**, check the process variable and the Bearer header. For **403**, check the gateway's Host and Origin requirements. For a TLS failure, check the hostname, SAN, and CA. For `approval_required` or a denied write, check the transport mode, target, revision, and local DAW authorization. If MCP replies with the DAW unavailable, first check the named pipe suffix or Unix socket.
 
-The [tool reference](../reference/README.md) links all 419 definitions including schemas and the status of the four unsupported commands retained for compatibility. [OpenCode documentation](https://opencode.ai/docs/mcp-servers/) · [MCP transport specification](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)
+The [tool reference](../reference/README.md) links all 461 definitions including schemas and the status of the four unsupported commands retained for compatibility. [OpenCode documentation](https://opencode.ai/docs/mcp-servers/) · [MCP transport specification](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)
 
 ## 5. Prepare and load Kontakt 8 through MCP
 
@@ -55,7 +55,7 @@ On Windows x64, this workflow uses the local Kontakt 8 VST3 editor. The AI selec
 
 To request access, ask the AI to call `mcp_access_ping`. OpenDAW opens the permissions dialog. [Access ping and session timeout](16-mcp-server.md#temporary-sessions-and-access-ping)
 
-In ChatGPT Desktop, use the local STDIO server `opendaw` with the worker beside the running OpenDAW application. After changing the path, open a new local session and verify registration by calling `kontakt8_search_instruments`. OpenDAW serves all 419 tools over multiple pages. [ChatGPT Desktop and tool discovery](16-mcp-server.md#persistent-grants-over-stdio)
+In ChatGPT Desktop, use the local STDIO server `opendaw` with the worker beside the running OpenDAW application. After changing the path, open a new local session and verify registration by calling `kontakt8_search_instruments`. OpenDAW serves all 461 tools over multiple pages. [ChatGPT Desktop and tool discovery](16-mcp-server.md#persistent-grants-over-stdio)
 
 1. List existing tracks with `list_tracks` and use the unique ID of a MIDI track. Confirm the ID if tracks share the same name. `kontakt8_find_plugin` looks for the Kontakt 8 class validated by the VST3 scanner. `kontakt8_attach` attaches it to an empty MIDI instrument slot or reuses the track's existing Kontakt 8 instance. Check actual instantiation with `kontakt8_get_status`. Any other instrument already assigned to the track is preserved.
 2. Under **Options → AI / MCP and Cluster Preparation**, approve the library folder for file access. `kontakt8_search_instruments` scans it for existing `.nki` files. Call the tool again after `scanning`. Filter by name, library or category. Categories are derived from library and path names. Use a narrower folder if the catalogue is truncated. `kontakt8_list_snapshots` lists `.nksn` files in matching snapshot subfolders.
@@ -76,7 +76,7 @@ Example prompt: “Use my existing Piano MIDI track and show its ID. Search the 
 | `kontakt_waiting_for_user` or `kontakt_receipt_incomplete` | Check developer options, the intended editor, and any Kontakt dialog about missing samples or licensing. |
 | `kontakt_target_unconfirmed` | Check the track and the editor in which you ran the script. |
 
-The catalogue describes accessible files. A `.nicnt` file registers a library. Use Kontakt's own browser for browser content without an accessible `.nki` file. A snapshot holds one instrument's settings. The VST3 state stored by OpenDAW can contain the entire rack. The Lua API reports completion of the snapshot call, and you can also check the snapshot name in the rack. Linux supports the file-based catalogue. The native Kontakt 8 load workflow requires Windows x64. [Kontakt Library Browser](https://support.native-instruments.com/support/solutions/articles/69000879713-kontakt-how-to-load-kontakt-libraries) · [Kontakt Lua API](https://docs.native-instruments.com/ni-tech-manuals/kontakt-api-reference-manual/en/introduction-and-setup) · [Kontakt system requirements](https://www.native-instruments.com/products/kontakt)
+The catalogue describes accessible files. A `.nicnt` file registers a library. Use Kontakt's own browser for browser content without an accessible `.nki` file. A snapshot holds one instrument's settings. The VST3 state stored by OpenDAW can contain the entire rack. The Lua API reports completion of the snapshot call, and you can also check the snapshot name in the rack. Linux supports the file-based catalogue. The native Kontakt 8 load workflow requires Windows x64. Kontakt Library Browser](https://support.native-instruments.com/support/solutions/articles/69000879713-kontakt-how-to-load-kontakt-libraries) · [Kontakt Lua API · [Kontakt system requirements](https://www.native-instruments.com/products/kontakt)
 
 ## 6. VST3 instruments and presets through MCP
 
@@ -117,3 +117,11 @@ Open the Kontakt 8 instance on a test track. Find and load **The Grandeur**. Sel
 [Permissions, image format and troubleshooting](16-mcp-server.md#graphical-vst3-control-and-troubleshooting)
 
 [Previous](11-cluster.md) · [Contents](README.md) · [Next](13-settings.md) · [Deutsch](../de/12-mcp-und-opencode.md)
+
+## OpenCode CLI and Desktop
+
+CLI connectivity to the local worker was checked on Windows and Ubuntu in a separate workspace. Copy the configuration snippet for your client version from **Options → MCP Server**. OpenCode 1.x and 2.x use different JSON structures. In the CLI, check the server with **/mcps** or `opencode mcp list`. `OPENDAW_MCP_READ_ONLY=1` makes the transport read-only. With `0`, local OpenDAW group grants and individual approvals determine write access.
+
+In OpenCode Desktop, open the same workspace, use the appropriate server configuration and check the connection from that client. If launched through the desktop, check that any required environment variables are available to that process. The separate OpenCode Desktop end-to-end check remains open. The CLI results and personal cluster acceptance are recorded in the release report.
+
+![MCP server settings on the Ubuntu QA VM](../assets/ubuntu-mcp.png)

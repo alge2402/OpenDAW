@@ -55,6 +55,10 @@ public:
     bool isTrivialToScan() const override           { return false; }
 
     void findAllTypesForFile (OwnedArray<PluginDescription>&, const String& fileOrIdentifier) override;
+
+    /** Reports discovered classes while their factory and module are still alive. */
+    void findAllTypesForFile (OwnedArray<PluginDescription>&, const String& fileOrIdentifier,
+                              const std::function<void (const OwnedArray<PluginDescription>&)>& discovered);
     bool fileMightContainThisPluginType (const String& fileOrIdentifier) override;
     String getNameOfPluginFromIdentifier (const String& fileOrIdentifier) override;
     bool pluginNeedsRescanning (const PluginDescription&) override;

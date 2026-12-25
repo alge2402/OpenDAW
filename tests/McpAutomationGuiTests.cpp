@@ -41,7 +41,7 @@ struct Fixture
         if(success && !bool(result["ok"]))throw std::runtime_error(encode(result).toStdString());return result;
     }
     ObjectId command(const Command& command){const auto r=api.execute(command);check(r.ok(),errorMessage(r.error));return r.id;}
-    void ready(){const auto revision=api.snapshot().revision;until([&]{auto s=audio->buildStatus();return s->revision==revision&&!s->building;},"QA graph deadline");check(audio->buildStatus()->error.empty(),"QA graph build error");audio->render(nullptr,nullptr,0);}
+    void ready(){const auto revision=api.snapshot().revision;until([&]{auto s=audio->buildStatus();return s->revision==revision && !s->building && !s->pluginsPending;},"QA graph and plugin readiness deadline");check(audio->buildStatus()->error.empty(),"QA graph build error");audio->render(nullptr,nullptr,0);}
     Json target(const char* kind,const char* name)
     {for(int at=0;;){auto r=call("list_automation_targets",object({{"track_id",id(kind==std::string("master")?0:track)},{"target_type",kind},{"offset",at}}));for(const auto& v:*r["data"]["items"].getArray())if(v["parameter_name"].toString()==name)return v;if(r["data"]["next_offset"].isVoid())break;at=int(r["data"]["next_offset"]);}throw std::runtime_error("Discovered automation target absent");}
     void batch(Json target,Json points,const char* strategy="insert",int end=0)

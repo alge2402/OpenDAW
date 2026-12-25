@@ -8,7 +8,7 @@ MCP gibt einem Client Zugriff auf die laufende DAW. **stdio** startet den mitgel
 
 Die grafische Verwaltung des HTTP(S)-Listeners ist in [MCP-Server – Einrichtung und Verwaltung](16-mcp-server.md) beschrieben.
 
-![RC6-Fenster KI / MCP und Cluster-Vorbereitung in einem isolierten Profil](../assets/mcp-settings.png)
+![MCP-Server-Einstellungen in einem isolierten Windows-Profil](../assets/mcp-settings.png)
 
 1. Starte OpenDAW. Öffne **Optionen → KI / MCP und Cluster-Vorbereitung...** und setze **AI Bridge aktiv (lokales Lesen)**.
 2. Beginne mit **Nur Lesen**. Der Status im Dialog zeigt unter Windows die lokale Named Pipe und unter Linux den Unix-Socket.
@@ -16,7 +16,7 @@ Die grafische Verwaltung des HTTP(S)-Listeners ist in [MCP-Server – Einrichtun
 
 ## 2. Lokales stdio
 
-- [OpenCode-Beispiel für Windows](../reference/opencode-stdio-windows.json). Ersetze den Beispielpfad `C:/OpenDAW/OpenDAW-MCP-Server.exe` durch den absoluten Pfad der Serverdatei. Beim Setup liegt sie standardmäßig unter `%LOCALAPPDATA%\Programs\OpenDAW`.
+- [OpenCode-Beispiel für Windows](../reference/opencode-stdio-windows.json). Ersetze den Beispielpfad `X:/OpenDAW-QA/OpenDAW-MCP-Server.exe` durch den absoluten Pfad der Serverdatei. Beim Setup liegt sie standardmäßig unter `%LOCALAPPDATA%\Programs\OpenDAW`.
 - [OpenCode-Beispiel für Linux](../reference/opencode-stdio-linux.json). Der Pfad gilt für das DEB-Paket. Starte den Client in derselben Benutzersitzung wie OpenDAW, damit er das korrekte `XDG_RUNTIME_DIR` verwendet.
 
 Wenn du OpenDAW mit einem eigenen IPC-Suffix testest, setze `OPENDAW_AI_PIPE_SUFFIX` im Client auf denselben Wert. Das Beispiel lässt den Transport mit `OPENDAW_MCP_READ_ONLY=1` lesend starten.
@@ -47,7 +47,7 @@ Wenn du OpenDAW mit einem eigenen IPC-Suffix testest, setze `OPENDAW_AI_PIPE_SUF
 
 Bei **401** prüfe die Prozessvariable und die Bearer-Übertragung. Prüfe bei **403** Host- und Origin-Anforderungen des Gateways, bei einem TLS-Fehler Hostname, SAN und CA. Bei `approval_required` oder verweigerter Schreibaktion prüfe Transportmodus, Zielhost, Revision und die lokale DAW-Freigabe. Prüfe zuerst Pipe/Suffix oder Socket, wenn der MCP-Server antwortet, aber keine laufende DAW erreicht.
 
-Die [Werkzeugreferenz](../reference/README.md) verlinkt alle 419 Definitionen einschließlich Schemas und Status der vier aus Kompatibilitätsgründen gelisteten, nicht unterstützten Befehle. [OpenCode-Dokumentation](https://opencode.ai/docs/mcp-servers/) · [MCP-Transportspezifikation](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)
+Die [Werkzeugreferenz](../reference/README.md) verlinkt alle 461 Definitionen einschließlich Schemas und Status der vier aus Kompatibilitätsgründen gelisteten, nicht unterstützten Befehle. [OpenCode-Dokumentation](https://opencode.ai/docs/mcp-servers/) · [MCP-Transportspezifikation](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)
 
 ## 5. Kontakt 8 mit MCP vorbereiten und laden
 
@@ -55,7 +55,7 @@ Unter Windows x64 verwendet der Ablauf den lokalen Kontakt-8-VST3-Editor. Die KI
 
 Wenn die KI Zugriff anfragen soll, lass sie `mcp_access_ping` ausführen. OpenDAW öffnet den Freigabedialog. [Zugriffsping und Sitzungsdauer](16-mcp-server.md#temporäre-sitzung-und-zugriffsping)
 
-Verwende in ChatGPT Desktop den lokalen STDIO-Server `opendaw` mit dem Worker neben der gestarteten OpenDAW-Anwendung. Öffne nach einer Pfadänderung eine neue lokale Sitzung und prüfe mit einem echten Aufruf von `kontakt8_search_instruments`, ob die Werkzeuge geladen wurden. OpenDAW liefert alle 419 Werkzeuge über mehrere Seiten. [ChatGPT Desktop und Werkzeugsuche](16-mcp-server.md#dauerhafte-freigabe-über-stdio)
+Verwende in ChatGPT Desktop den lokalen STDIO-Server `opendaw` mit dem Worker neben der gestarteten OpenDAW-Anwendung. Öffne nach einer Pfadänderung eine neue lokale Sitzung und prüfe mit einem echten Aufruf von `kontakt8_search_instruments`, ob die Werkzeuge geladen wurden. OpenDAW liefert alle 461 Werkzeuge über mehrere Seiten. [ChatGPT Desktop und Werkzeugsuche](16-mcp-server.md#dauerhafte-freigabe-über-stdio)
 
 1. Liste vorhandene Spuren mit `list_tracks` auf und verwende die eindeutige ID einer MIDI-Spur. Bei gleichem Namen bestätige die gewünschte ID. `kontakt8_find_plugin` sucht nach der durch den VST3-Scanner validierten Kontakt-8-Klasse. `kontakt8_attach` lädt sie auf eine freie MIDI-Spur oder verwendet die vorhandene Kontakt-8-Instanz. `kontakt8_get_status` zeigt die tatsächliche Instanziierung an. Ein bereits zugeordnetes anderes Instrument bleibt erhalten.
 2. Gib unter **Optionen → KI / MCP und Cluster-Vorbereitung** den Library-Ordner für Dateizugriffe frei. `kontakt8_search_instruments` durchsucht ihn lesend nach vorhandenen `.nki`-Dateien. Rufe das Werkzeug nach `scanning` erneut auf. Filtere nach Name, Library oder Kategorie. Die Kategorie ergibt sich aus dem Library- oder Pfadnamen. Bei einem gekürzten Katalog verwende einen engeren Library-Ordner. `kontakt8_list_snapshots` zeigt `.nksn`-Dateien in passend benannten Snapshot-Unterordnern an.
@@ -76,7 +76,7 @@ Beispielprompt: „Verwende die vorhandene MIDI-Spur Piano und zeige ihre ID. Su
 | `kontakt_waiting_for_user` oder `kontakt_receipt_incomplete` | Prüfe Entwickleroptionen, das richtige Editorfenster und einen eventuell offenen Kontakt-Dialog zu fehlenden Samples oder Lizenzen. |
 | `kontakt_target_unconfirmed` | Prüfe die Spur und das Editorfenster, in dem das Skript gelaufen ist. |
 
-Der Katalog beschreibt zugängliche Dateien. `.nicnt` registriert eine Library und ergibt keinen ladbaren Instrumenteneintrag. Browser-Inhalte ohne zugängliche `.nki`-Datei wählst du im Kontakt-Browser. Ein Snapshot ist eine Einstellung eines Instruments. Der in OpenDAW gespeicherte VST3-Gesamtzustand kann das gesamte Rack enthalten. Die Lua-API meldet den ausgeführten Snapshot-Aufruf, der Snapshotname lässt sich zusätzlich im Rack kontrollieren. Für Linux ist der dateibasierte Katalog verfügbar. Der native Kontakt-8-Ladeweg erfordert Windows x64. [Kontakt Library Browser](https://support.native-instruments.com/support/solutions/articles/69000879713-kontakt-how-to-load-kontakt-libraries) · [Kontakt Lua API](https://docs.native-instruments.com/ni-tech-manuals/kontakt-api-reference-manual/en/introduction-and-setup) · [Kontakt-Systemanforderungen](https://www.native-instruments.com/products/kontakt)
+Der Katalog beschreibt zugängliche Dateien. `.nicnt` registriert eine Library und ergibt keinen ladbaren Instrumenteneintrag. Browser-Inhalte ohne zugängliche `.nki`-Datei wählst du im Kontakt-Browser. Ein Snapshot ist eine Einstellung eines Instruments. Der in OpenDAW gespeicherte VST3-Gesamtzustand kann das gesamte Rack enthalten. Die Lua-API meldet den ausgeführten Snapshot-Aufruf, der Snapshotname lässt sich zusätzlich im Rack kontrollieren. Für Linux ist der dateibasierte Katalog verfügbar. Der native Kontakt-8-Ladeweg erfordert Windows x64. Kontakt Library Browser](https://support.native-instruments.com/support/solutions/articles/69000879713-kontakt-how-to-load-kontakt-libraries) · [Kontakt Lua API · [Kontakt-Systemanforderungen](https://www.native-instruments.com/products/kontakt)
 
 ## 6. VST3-Instrumente und Presets per MCP
 
@@ -117,3 +117,11 @@ Für The Grandeur und andere Kontakt-Libraries befolge den Kontakt-Ablauf in Abs
 [Freigaben, Bildformat und Fehlerbehebung](16-mcp-server.md#grafische-vst3-steuerung-und-fehlerbehebung)
 
 [Zurück](11-cluster.md) · [Inhaltsverzeichnis](README.md) · [Weiter](13-einstellungen.md) · [English](../en/12-mcp-and-opencode.md)
+
+## OpenCode CLI und Desktop
+
+Für die CLI wurde unter Windows und Ubuntu die Verbindung mit dem lokalen Worker in einem getrennten Arbeitsverzeichnis geprüft. Verwende den von **Optionen → MCP-Server** für deine Version erzeugten Konfigurationsausschnitt. OpenCode 1.x und 2.x erwarten unterschiedliche JSON-Strukturen. Prüfe in der CLI den Server unter **/mcps** beziehungsweise mit `opencode mcp list`. `OPENDAW_MCP_READ_ONLY=1` beschränkt den Transport auf Lesen. Der Wert `0` ermöglicht die Entscheidung über lokale Gruppen oder Einzelaktionen in OpenDAW.
+
+Öffne bei OpenCode Desktop denselben Arbeitsordner, verwende dieselbe gültige Serverkonfiguration und prüfe die MCP-Verbindung des tatsächlich gestarteten Clients. Achte beim Start über die Desktop-Oberfläche darauf, dass gegebenenfalls benötigte Umgebungsvariablen an diesen Prozess gelangen. Die separate OpenCode-Desktop-End-to-End-Prüfung ist offen. Der CLI-Nachweis und die persönliche Cluster-Anwenderabnahme sind im Releasebericht erfasst.
+
+![MCP-Server-Einstellungen auf der Ubuntu-QA-VM](../assets/ubuntu-mcp.png)

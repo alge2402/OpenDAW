@@ -344,7 +344,17 @@ int main(int argc,char** argv)
         {
             run(p.master,SetTrackMixerParameter{p.host,MixerParameter::pan,-.75});p.wait([&]{return p.wt().mixer.pan==-.75;},"Pan reaches actual worker submix");
             run(p.worker,SetTrackMixerParameter{p.bus,MixerParameter::mute,1});p.wait([&]{return p.mt().mixer.mute;},"Mute returns to proxy");
-            check(!p.master.execute(SetTrackMixerParameter{p.host,MixerParameter::solo,1}).ok(),"Undefined proxy Solo rejected");
+            run(p.master,SetTrackMixerParameter{p.host,MixerParameter::solo,1});
+            p.cycle();
+            check(p.mt().mixer.solo && p.mt().mixer.mute && p.wt().mixer.mute && !p.wt().mixer.solo,"Master return Solo is independent of coupled Mute");
+            run(p.worker,SetTrackMixerParameter{p.bus,MixerParameter::solo,1});
+            run(p.master,SetTrackMixerParameter{p.host,MixerParameter::solo,0});
+            p.cycle();
+            check(p.wt().mixer.solo && !p.mt().mixer.solo,"Worker bus Solo stays in its owner mix");
+            p.mw->disconnected(p.workerId);p.ww->disconnected(p.masterId);
+            p.mw->connected(p.workerId,p.ww->capabilities());p.ww->connected(p.masterId,p.mw->capabilities());
+            p.wait([&]{return p.ms.channelState(p.host)=="synchronized";},"Mixer reconnect reconfirms the channel");
+            check(p.wt().mixer.solo && !p.mt().mixer.solo,"Reconnect preserves both independent Solo choices");
         }
         else if(mode=="automation" || mode=="identities" || mode=="range")
         {

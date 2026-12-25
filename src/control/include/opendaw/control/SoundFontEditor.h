@@ -31,6 +31,7 @@ struct SoundFontEditorStatus
     std::string operation;
     instruments::Sf2Status lastError;
     std::filesystem::path file,inspectedFile;
+    std::uint64_t lastJob{},previewJob{};
 };
 // One control owner; disk/decoder/SF2 preparation runs on its cancellable worker.
 class SoundFontEditor final
@@ -49,6 +50,8 @@ public:
     bool setJobCommitGuard(std::uint64_t job,ProjectGuard);
     Result newProject(const std::string&,bool discard=false,std::optional<std::uint64_t> expected={});
     Result importSample(const std::filesystem::path&,model::ObjectId instrument=0,std::optional<std::uint64_t> expected={});
+    Result importSamples(std::vector<std::filesystem::path>,model::ObjectId instrument=0,
+        std::optional<std::uint64_t> expected={},std::optional<int> firstNote={});
     Result openProject(const std::filesystem::path&,bool discard=false,std::optional<std::uint64_t> expected={});
     Result saveProject(const std::filesystem::path&,bool replace=false,std::optional<std::uint64_t> expected={});
     Result exportSf2(const std::filesystem::path&,bool replace=false,std::optional<std::uint64_t> expected={});

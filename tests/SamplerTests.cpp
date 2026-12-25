@@ -109,6 +109,24 @@ void gates(const std::string& which)
 {auto a=tone();auto s=settings(*a,"gates.wav");if(which=="oneshot")s.mode=SamplerMode::oneShot;engine::SamplerSynth synth(a,s);synth.noteOn(1,1,60,100);for(int i=0;i<1000;++i)synth.render();if(which=="sustain")synth.midi(MidiEventKind::cc,1,64,127);synth.noteOff(1);for(int i=0;i<2000;++i)synth.render();check(synth.activeVoices()==(which=="gate"?0:1),"gate vs sustain vs one shot");if(which=="sustain"){synth.midi(MidiEventKind::cc,2,64,0);check(synth.activeVoices()==1,"sustain channel isolation");synth.midi(MidiEventKind::cc,1,64,0);}for(int i=0;i<100000;++i)synth.render();check(!synth.activeVoices(),"finite end/release");synth.noteOn(2,1,60,100);synth.midi(MidiEventKind::cc,1,120,0);check(!synth.activeVoices(),"all sound off");}
 void loops()
 {auto a=tone(48000,1,64);auto s=settings(*a,"loop.wav");s.loop=true;s.loopStart=8;s.loopEnd=24;check(validSampler(s),"valid half-open loop");engine::SamplerSynth synth(a,s);synth.noteOn(1,1,127,127);for(int i=0;i<10000;++i)check(std::isfinite(synth.render()[0]),"high-rate wrap bounded");check(synth.activeVoices()==1,"forward loop stays active");synth.noteOff(1);for(int i=0;i<2000;++i)synth.render();check(!synth.activeVoices(),"loop releases");for(auto pair:{std::pair{24ull,24ull},std::pair{63ull,65ull},std::pair{8ull,9ull}}){auto bad=s;bad.loopStart=pair.first;bad.loopEnd=pair.second;check(!validSampler(bad),"reject unsafe loop");}s.mode=SamplerMode::oneShot;check(!validSampler(s),"one shot loop cannot hang");}
+void stopSustainLoop(const std::filesystem::path& directory)
+{
+    Fixture f(directory);
+    auto loop=f.state;loop.loop=true;loop.loopStart=64;loop.loopEnd=1024;
+    f.assign(loop);
+    const auto clip=f.command(AddMidiClip{f.track,{1,1,0},3840});
+    f.command(CreateNotes{clip,{{60,0,96,110,1}}});
+    f.command(CreateMidiEvents{clip,{{MidiEventKind::cc,0,1,64,127}}});
+    f.ready();f.command(Play{});f.render(8192);
+    check(f.peak()>.01,"Sampler sustain loop still audible after the MIDI note end");
+    f.command(Stop{});f.render();
+    check(f.peak()==0 && f.audio->stoppedNotes()==1,"Stop ends the pedal-held sampler loop");
+    f.live(0x90,60,100);f.render(1024);
+    check(f.peak()>.01,"Fresh live sampler note after stop");
+    f.live(0x80,60,0);f.render(4096);
+    check(f.peak()==0,"Old sustain does not latch the next live note");
+    check(allocations==0 && frees==0,"Sampler stop remains heap-free");
+}
 void missing(const std::filesystem::path& d)
 {Fixture f(d);std::filesystem::remove(std::filesystem::u8path(f.state.path));++f.state.loadSerial;f.assign(f.state);auto b=f.audio->buildStatus();check(b->samplers.size()==1 && !b->samplers[0].error.empty(),"missing sample warning");f.live(0x90,60,100);f.render(2000);check(f.peak()==0 && f.audio->telemetry().fontFallbackStarts==0,"missing sampler silent without sine fallback");check(!engine::readWaveFile(d/"absent.wav").ok(),"missing WAV error");{std::ofstream o(d/"broken.wav");o<<"RIFF garbage";}check(!engine::readWaveFile(d/"broken.wav").ok(),"corrupt WAV error");auto a=tone();a->samples[1]=std::numeric_limits<float>::quiet_NaN();wave(d/"nan.wav",*a);check(!engine::readWaveFile(d/"nan.wav").ok(),"NaN WAV rejected");}
 void swap(const std::filesystem::path& d)
@@ -178,6 +196,6 @@ int main(int argc,char** argv)
         #if defined(_WIN32)
         if (c == "windows_long_paths") windowsLongPaths(d); else
         #endif
-        if(c.starts_with("ogg_"))oggqa::run(c.substr(4),d);else if(c.starts_with("mp3_"))mp3qa::run(c.substr(4),d);else if(c.starts_with("arranger_"))arrangerqa::run(c.substr(9),d);else if(c.starts_with("c_"))streamingqa::run(c.substr(2),d);else if(c.starts_with("preset_"))samplerpresetqa::run(c.substr(7),d);else if(c.starts_with("b_"))multisampleqa::run(c.substr(2),d);else if(c=="decode")decode(d);else if(c=="root"||c=="octaves"||c=="rates")pitches(c);else if(c=="polyphony")polyphony();else if(c=="interpolation")interpolation();else if(c=="memory")memory(d);else if(c=="velocity")velocity();else if(c=="gate"||c=="sustain"||c=="oneshot")gates(c);else if(c=="loops")loops();else if(c=="missing")missing(d);else if(c=="swap")swap(d);else if(c=="storage")storage(d);else if(c=="recording")recording(d);else if(c=="workflows")workflows(d);else if(c=="limits")limits(d);else if(c=="realtime")budget(d);else throw std::runtime_error("unknown case");std::cout<<"PASS sampler "<<c<<'\n';return 0;
+        if(c.starts_with("ogg_"))oggqa::run(c.substr(4),d);else if(c.starts_with("mp3_"))mp3qa::run(c.substr(4),d);else if(c.starts_with("arranger_"))arrangerqa::run(c.substr(9),d);else if(c.starts_with("c_"))streamingqa::run(c.substr(2),d);else if(c.starts_with("preset_"))samplerpresetqa::run(c.substr(7),d);else if(c.starts_with("b_"))multisampleqa::run(c.substr(2),d);else if(c=="decode")decode(d);else if(c=="root"||c=="octaves"||c=="rates")pitches(c);else if(c=="polyphony")polyphony();else if(c=="interpolation")interpolation();else if(c=="memory")memory(d);else if(c=="velocity")velocity();else if(c=="gate"||c=="sustain"||c=="oneshot")gates(c);else if(c=="loops"){loops();stopSustainLoop(d);}else if(c=="missing")missing(d);else if(c=="swap")swap(d);else if(c=="storage")storage(d);else if(c=="recording")recording(d);else if(c=="workflows")workflows(d);else if(c=="limits")limits(d);else if(c=="realtime")budget(d);else throw std::runtime_error("unknown case");std::cout<<"PASS sampler "<<c<<'\n';return 0;
     }catch(const std::exception& e){realtime=false;std::cerr<<e.what()<<'\n';return 1;}
 }

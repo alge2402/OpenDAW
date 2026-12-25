@@ -35,6 +35,8 @@
 #pragma once
 
 #include <juce_audio_processors_headless/utilities/juce_FlagCache.h>
+#include "opendaw_Vst3Block.h"
+#include <array>
 
 /** @cond */
 namespace juce
@@ -1140,6 +1142,74 @@ private:
 #if JUCE_PLUGINHOST_VST3
 extern "C" void opendawVst3HostEvent (int, int) noexcept;
 #endif
+// OPENDAW transport note tracking. JUCE routes host MIDI to input event bus zero.
+struct OpenDawVst3Notes
+{
+    using Event = Steinberg::Vst::Event;
+    struct Note
+    {
+        std::uint64_t key{}, order{};
+        Steinberg::int32 id{};
+        Steinberg::int16 channel{}, pitch{};
+    };
+
+    void identify (Event& event, std::uint64_t key) noexcept
+    {
+        if (event.type == Event::kNoteOnEvent)
+        {
+            for (auto& note : held)
+            {
+                if (note.id != 0)
+                    continue;
+
+                // Positive signed IDs, independent of the 64-bit render note key.
+                sequence = sequence == 0x7fffffff ? 1 : sequence + 1;
+                event.noteOn.noteId = sequence;
+                note = { key, ++order, sequence, event.noteOn.channel, event.noteOn.pitch };
+                break;
+            }
+        }
+        else if (event.type == Event::kNoteOffEvent)
+        {
+            Note* found = nullptr;
+            for (auto& note : held)
+            {
+                if (note.id != 0 && note.channel == event.noteOff.channel && note.pitch == event.noteOff.pitch
+                     && (key == 0 || note.key == key) && (found == nullptr || note.order < found->order))
+                    found = &note;
+            }
+
+            if (found != nullptr)
+            {
+                event.noteOff.noteId = found->id;
+                found->id = 0;
+            }
+        }
+    }
+
+    void release (Steinberg::Vst::IEventList& events, int channel, int sampleOffset) noexcept
+    {
+        for (auto& note : held)
+        {
+            if (note.id == 0 || (channel >= 0 && note.channel != channel))
+                continue;
+
+            Event off {};
+            off.type = Event::kNoteOffEvent;
+            off.sampleOffset = sampleOffset;
+            off.noteOff.channel = note.channel;
+            off.noteOff.pitch = note.pitch;
+            off.noteOff.noteId = note.id;
+            if (events.addEvent (off) == Steinberg::kResultTrue)
+                note.id = 0;
+        }
+    }
+
+    std::array<Note, 512> held {};
+    std::uint64_t order{};
+    Steinberg::int32 sequence{};
+};
+
 class MidiEventList  : public Steinberg::Vst::IEventList
 {
 public:
@@ -1207,9 +1277,9 @@ public:
     static void hostToPluginEventList (Steinberg::Vst::IEventList& result,
                                        MidiBuffer& midiBuffer,
                                        StoredMidiMapping& mapping,
-                                       Callback&& callback)
+                                       Callback&& callback, OpenDawVst3Notes& notes)
     {
-        toEventList (result, midiBuffer, &mapping, callback);
+        toEventList (result, midiBuffer, &mapping, callback, &notes);
     }
 
     static void pluginToHostEventList (Steinberg::Vst::IEventList& result, MidiBuffer& midiBuffer)
@@ -1259,7 +1329,7 @@ private:
     static void processMidiMessage (Steinberg::Vst::IEventList& result,
                                     const MidiMessageMetadata metadata,
                                     StoredMidiMapping* midiMapping,
-                                    Callback&& callback)
+                                    Callback&& callback, OpenDawVst3Notes* notes, std::uint64_t noteKey)
     {
         // OPENDAW: long SysEx borrows the already reserved MidiBuffer storage.
         if (metadata.numBytes > 3 && metadata.data[0] == 0xf0) {
@@ -1269,6 +1339,9 @@ private:
             event.data.type = Steinberg::Vst::DataEvent::kMidiSysEx; result.addEvent (event); return;
         }
         const auto msg = metadata.getMessage();
+
+        if (notes != nullptr && msg.isController() && (msg.getControllerNumber() == 120 || msg.getControllerNumber() == 123))
+            notes->release (result, msg.getChannel() - 1, metadata.samplePosition);
 
         if (sendMappedParameter (msg, midiMapping, std::forward<Callback> (callback)))
             return;
@@ -1283,6 +1356,9 @@ private:
 
         maybeEvent->busIndex = 0;
         maybeEvent->sampleOffset = metadata.samplePosition;
+        if (notes != nullptr && result.getEventCount() < 2048)
+            notes->identify (*maybeEvent, noteKey);
+
         result.addEvent (*maybeEvent);
     }
 
@@ -1293,17 +1369,28 @@ private:
     static void toEventList (Steinberg::Vst::IEventList& result,
                              MidiBuffer& midiBuffer,
                              StoredMidiMapping* midiMapping,
-                             Callback&& callback)
+                             Callback&& callback, OpenDawVst3Notes* notes = nullptr)
     {
         enum { maxNumEvents = 2048 }; // Steinberg's Host Checker states that no more than 2048 events are allowed at once
         int numEvents = 0;
+
+        if (notes != nullptr && opendaw::plugins::currentVst3Block != nullptr && opendaw::plugins::currentVst3Block->stop)
+        {
+            notes->release (result, -1, 0);
+            for (int channel = 1; channel <= 16; ++channel)
+                for (const auto cc : { 64, 66, 69, 123, 120 })
+                    sendMappedParameter (MidiMessage::controllerEvent (channel, cc, 0), midiMapping, callback);
+        }
 
         for (const auto metadata : midiBuffer)
         {
             if (++numEvents > maxNumEvents)
                 break;
 
-            processMidiMessage (result, metadata, midiMapping, std::forward<Callback> (callback));
+            const auto* block = notes != nullptr ? opendaw::plugins::currentVst3Block : nullptr;
+            const auto index = static_cast<std::size_t> (numEvents - 1);
+            const auto key = block != nullptr && index < block->noteKeys.size() ? block->noteKeys[index] : 0;
+            processMidiMessage (result, metadata, midiMapping, std::forward<Callback> (callback), notes, key);
         }
     }
 

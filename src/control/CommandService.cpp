@@ -141,7 +141,12 @@ Result apply(model::ProjectState& project, const Command& command,PluginControll
     if(const auto* region=std::get_if<SetLoopRegion>(&command))
     {const model::SongRegion value{region->in,region->out,project.songRegion.loop};if(!model::validSongRegion(value) || !value.out)return {Error::invalidPosition};project.songRegion=value;return {};}
     if(const auto* enabled=std::get_if<SetLoopEnabled>(&command))
-    {auto value=model::effectiveSongRegion(project);value.loop=enabled->enabled;if(!model::validSongRegion(value))return {Error::invalidPosition};project.songRegion=value;return {};}
+    {
+        if(!enabled->enabled && !project.songRegion.loop)return {};
+        auto value=model::effectiveSongRegion(project);value.loop=enabled->enabled;
+        if(!model::validSongRegion(value))return {Error::invalidPosition};
+        project.songRegion=value;return {};
+    }
     if(const auto* rate=std::get_if<SetTimecodeRate>(&command))
     {if(!model::validTimecodeRate(rate->fps))return {Error::invalidPosition};project.timecodeFps=rate->fps;return {};}
     if(std::holds_alternative<AddMarker>(command) || std::holds_alternative<UpdateMarker>(command) || std::holds_alternative<DeleteMarker>(command))
@@ -549,26 +554,32 @@ Result CommandService::acceptSharedTimeline(const SharedTimeline& value,bool for
 
 void CommandService::configureMetronomePreference(std::filesystem::path path)
 {
-    engine_.setMetronome(false);engine_.setMetronomeLocalOutput(false);
+    engine_.setMetronome(false);engine_.setMetronomeLocalOutput(false);engine_.setAutoStopAtOut(true);
     metronomePreference_=std::move(path);
     if(metronomePreference_.empty())return;
     const auto u=metronomePreference_.u8string();juce::File file(juce::String::fromUTF8(reinterpret_cast<const char*>(u.c_str())));
-    const auto value=file.loadFileAsString().trim();
-    if(value=="OPENDAW_METRONOME_1 0 0" || value=="OPENDAW_METRONOME_1 0 1" || value=="OPENDAW_METRONOME_1 1 0" || value=="OPENDAW_METRONOME_1 1 1")
-    {engine_.setMetronome(value[20]=='1');engine_.setMetronomeLocalOutput(value[22]=='1');}
+    const auto values=juce::StringArray::fromTokens(file.loadFileAsString().trim()," ","");
+    const bool version2=values.size()==4 && values[0]=="OPENDAW_METRONOME_2";
+    if(!version2 && (values.size()!=3 || values[0]!="OPENDAW_METRONOME_1"))return;
+    for(int i=1;i<values.size();++i)if(values[i]!="0" && values[i]!="1")return;
+    engine_.setMetronome(values[1]=="1");engine_.setMetronomeLocalOutput(values[2]=="1");
+    if(version2)engine_.setAutoStopAtOut(values[3]=="1");
 }
-bool CommandService::saveMetronomePreference(bool enabled,bool local)
+bool CommandService::saveTransportPreference(bool enabled,bool local,bool autoStop)
 {
     if(metronomePreference_.empty())return true;
     const auto u=metronomePreference_.u8string();juce::File file(juce::String::fromUTF8(reinterpret_cast<const char*>(u.c_str())));
-    return file.getParentDirectory().createDirectory().wasOk() && file.replaceWithText("OPENDAW_METRONOME_1 "+juce::String(int(enabled))+" "+juce::String(int(local))+"\n");
+    return file.getParentDirectory().createDirectory().wasOk()
+        && file.replaceWithText("OPENDAW_METRONOME_2 "+juce::String(int(enabled))+" "+juce::String(int(local))+" "+juce::String(int(autoStop))+"\n");
 }
 Result CommandService::executeImpl(const Command& command)
 {
     if(const auto* c=std::get_if<SetMetronome>(&command))
-    {if(!saveMetronomePreference(c->enabled,metronomeLocalOutput()))return {Error::ioFailure};engine_.setMetronome(c->enabled);return {};}
+    {if(!saveTransportPreference(c->enabled,metronomeLocalOutput(),autoStopAtOut()))return {Error::ioFailure};engine_.setMetronome(c->enabled);return {};}
     if(const auto* c=std::get_if<SetMetronomeOutput>(&command))
-    {if(!saveMetronomePreference(metronomeEnabled(),c->local))return {Error::ioFailure};engine_.setMetronomeLocalOutput(c->local);return {};}
+    {if(!saveTransportPreference(metronomeEnabled(),c->local,autoStopAtOut()))return {Error::ioFailure};engine_.setMetronomeLocalOutput(c->local);return {};}
+    if(const auto* c=std::get_if<SetAutoStopAtOut>(&command))
+    {if(!saveTransportPreference(metronomeEnabled(),metronomeLocalOutput(),c->enabled))return {Error::ioFailure};engine_.setAutoStopAtOut(c->enabled);return {};}
 
     if(auto* dj=djIfCreated();dj && dj->active())
     {
@@ -857,7 +868,10 @@ Result CommandService::executeImpl(const Command& command)
         {
             if(plugins_)for(const auto& slot:history_.current()->plugins)if(std::any_of(plugins->edits.begin(),plugins->edits.end(),[&](const auto& edit){const auto* relink=std::get_if<RelinkPlugin>(&edit);return relink && relink->slot==slot.id;}))plugins_->loadRequested(slot.id,slot.description.name,revision_);
             if(plugins_)plugins_->slotsChanged(*history_.current());
-            (void)engine_.submitProject(history_.current(),revision_);
+            engine::PreparedAsset retry;
+            for(const auto& edit:plugins->edits)
+                if(const auto* relink=std::get_if<RelinkPlugin>(&edit))retry.retryPlugins.push_back(relink->slot);
+            (void)engine_.submitProject(history_.current(),revision_,std::move(retry));
         }
         return result;
     }
@@ -1161,13 +1175,17 @@ Result CommandService::installLoadedProject(std::filesystem::path path,std::shar
     }
     const auto cancelled=controlGesture({ControlGestureAction::cancel});if(!cancelled.ok())return cancelled;controllerChannel_.reset();
     if(midiCapture_){const auto result=finishMidiRecording(true);if(!result.ok())return result;}
-    stylePreviewOwned_=false;engine_.panicLiveMidi();midiRecording_={};midiRoute_=0;midiRouteGeneration_.fetch_add(1);
+    stylePreviewOwned_=false;engine_.setPlaying(false);midiRecording_={};midiRoute_=0;midiRouteGeneration_.fetch_add(1);
     audioRecording_={};engine_.setAudioInputRoute(0,0,1,false);
+    const bool reopenCurrentFile=!path.empty() && path.lexically_normal()==filePath_.lexically_normal();
     clearSamplerPresetBindings();UndoHistory replacement(state);history_=std::move(replacement);saved_=history_.current();nextId_=state->nextId;filePath_.swap(path);
     clipSelection_.clear();for(auto& copy:clipClipboard_)copy.track=0;
-    engine_.resetPlaybackToArranger();engine_.setPlaying(false);(void)engine_.seek(0);++songGeneration_;++revision_;
-    if(plugins_){plugins_->closeProjectEditors();if(coordinatedProjectIo_)plugins_->slotsChanged(model::ProjectState{});plugins_->slotsChanged(*history_.current());for(const auto& slot:history_.current()->plugins)plugins_->loadRequested(slot.id,slot.description.name,revision_);}
-    engine::PreparedAsset assets;assets.resetProjectAssets=coordinatedProjectIo_;
+    engine_.resetPlaybackToArranger();(void)engine_.seek(0);++songGeneration_;++revision_;
+    if(plugins_){plugins_->closeProjectEditors();
+        if(!reopenCurrentFile)plugins_->resetProjectSlots();
+        plugins_->slotsChanged(*history_.current());
+        if(!reopenCurrentFile)for(const auto& slot:history_.current()->plugins)plugins_->loadRequested(slot.id,slot.description.name,revision_);}
+    engine::PreparedAsset assets;assets.resetProjectAssets=coordinatedProjectIo_;assets.newPluginSession=!reopenCurrentFile;
     (void)engine_.submitProject(history_.current(),revision_,std::move(assets));return {};
 }
 

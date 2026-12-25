@@ -245,6 +245,10 @@ def acceptance(args, root):
                 permission = tool(client, 'get_application_info')['data']['mcp_permissions']
                 assert permission['transport_read_only'] and not permission['write_authorized'], permission
                 assert permission['session_id'] == access['data']['session_id'] and permission['groups'] == 0
+                assert tool(client, 'get_cpu_topology')['ok']
+                denied = tool(client, 'reset_dsp_performance_counters', {
+                    'request_id': 'dsp-readonly', 'expected_revision': '0', 'bridge_epoch': '0'})
+                assert not denied['ok'] and denied['reason'] == 'transport_read_only', denied
                 control(project, 'idle_minutes', '5')
                 assert tool(client, 'create_midi_track', {'name': 'readonly', 'request_id': 'readonly',
                                                          'expected_revision': '0', 'bridge_epoch': '0'})[
@@ -285,7 +289,7 @@ def acceptance(args, root):
                                        'mcp-worker-permission-baseline-401.json').read_text(encoding='utf8'))
                 assert {row['name']: row['inputSchema'] for row in listing[:len(baseline)]} == {
                     row['name']: row['inputSchema'] for row in baseline}
-                assert len(baseline) == 401 and len(listing) == 419
+                assert len(baseline) == 401 and len(listing) >= 419
                 with ThreadPoolExecutor(max_workers=4) as pool:
                     assert list(pool.map(lambda _: client.call('ping')['result'], range(16))) == [{}] * 16
                 tls_versions = []
@@ -318,6 +322,13 @@ def acceptance(args, root):
                 created = tool(client, 'create_midi_track', create)
                 assert created['ok'], created
                 assert tool(client, 'get_project_info')['revision'] != initial['revision']
+                dsp = tool(client, 'get_dsp_settings')
+                assert dsp['ok'] and dsp['data']['realtime']['mode'] == 'SERIAL'
+                reset = edit_args('dsp-reset')
+                pending_reset = tool(client, 'reset_dsp_performance_counters', reset)
+                assert pending_reset['code'] == 'approval_required', pending_reset
+                control(project, 'approval', pending_reset['approval_id'])
+                assert tool(client, 'reset_dsp_performance_counters', reset)['ok']
 
                 file = project / 'approved' / 'HTTPS.opendaw'
                 save = edit_args('save', path=str(file))

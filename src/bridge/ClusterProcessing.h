@@ -22,8 +22,10 @@ public:
         std::function<void(const Meters&)> meterSink; // Optional display data, background DSP only.
         bool qaTrace{};
         std::uint64_t connection{}, channelSequence{};
+        engine::DspConfiguration localDsp;
     };
     bool configure(const std::string& token,Configuration);
+    void setLocalDspConfiguration(const engine::DspConfiguration&);
     bool updateMixer(const std::string& token,std::shared_ptr<const engine::AudioEngine::OfflineTrackMixer>,std::uint64_t change);
     bool render(const std::string& token,const juce::String& request);
     bool live(const std::string& token,const engine::ClusterAudioRequest&);
@@ -33,7 +35,14 @@ public:
     Json diagnostics() const;
     void drainQaTrace(std::ostream&);
     void revoke(const std::string&);void revoke();
-private:struct Session;struct Budget;std::shared_ptr<Budget> budget_;std::filesystem::path root_;mutable std::mutex sessionsMutex_;std::map<std::string,std::unique_ptr<Session>> sessions_;
+private:
+    struct Session;
+    struct Budget;
+    std::shared_ptr<Budget> budget_;
+    std::filesystem::path root_;
+    mutable std::mutex sessionsMutex_;
+    engine::DspConfiguration localDsp_;
+    std::map<std::string,std::unique_ptr<Session>> sessions_;
 };
 Json clockPayload(const model::ProjectState&);
 bool applyClock(model::ProjectState&,const Json&);

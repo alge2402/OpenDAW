@@ -254,7 +254,7 @@ bool runLocalizationTests(const juce::StringArray& args)
         auto& service=Localization::instance();
         if(mode=="language_search" || mode=="about_dialog" || mode=="unicode_rtl" || mode=="about_dpi")check(ui::runLanguages40Tests(mode,dir),"40-language/About acceptance");
         else if(mode=="mcp_permissions_gui")check(runMcpPermissionsGuiTests(dir),"MCP permissions dialog persistence");
-        else if(mode=="mcp_server_gui")managedMcpGui::run(dir);
+        else if(mode=="mcp_server_gui" || mode=="dsp_mcp_gui")managedMcpGui::run(dir,mode=="dsp_mcp_gui");
         else if(mode=="automation_layout")check(runAutomationLayoutTests(dir),"Hotfix4 automation layout acceptance");
         else if(mode=="hotfix1")check(runHotfix1UiTests(dir),"Hotfix A/D GUI acceptance");
         else if(mode=="german_utf8")germanUtf8(dir);

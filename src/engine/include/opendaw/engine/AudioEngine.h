@@ -9,17 +9,21 @@
 #include <opendaw/engine/KeyboardArranger.h>
 #include <opendaw/engine/Session.h>
 #include <opendaw/engine/ClusterStream.h>
+#include <opendaw/engine/DspMonitoring.h>
 #include <atomic>
 #include <chrono>
+#include <optional>
 #include <span>
 #include <thread>
 #include <mutex>
 
 namespace opendaw::engine
 {
+class PluginRuntime;
 class DjEngine;
 struct SignalProbe;
-enum class RenderFault {none,invalidBuffer,eventOverload,graphFailure};
+enum class RenderFault {none,invalidBuffer,eventOverload,graphFailure,dspDeadline};
+enum class TransportStopReason {none,requested,outMarker,timelineLimit,engineFault};
 struct EngineTelemetry
 {
     bool prepared{},playing{};
@@ -30,18 +34,19 @@ struct EngineTelemetry
     RenderFault fault{};
     std::uint64_t unhandledMidiEvents{},droppedEventRecords{},fontFallbackStarts{};
 };
-struct DeviceCallbackStats {std::uint64_t calls{},lastUs{},maxUs{},deadlineMisses{};unsigned frames{};};
+struct DeviceCallbackStats {std::uint64_t calls{},lastUs{},maxUs{},deadlineMisses{};unsigned frames{};std::uint64_t budgetUs{};};
 struct ScheduledTransport
 {
     std::uint64_t epoch{},sequence{},atMicroseconds{};
     double tick{};bool playing{},suspendLoop{};
+    TransportStopReason stopReason{TransportStopReason::requested};
 };
 struct TransportTiming
 {
     std::uint64_t appliedSequence{},lateActions{},cancelledActions{},positionMicroseconds{};
     double maxLatenessUs{},positionTicks{};
 };
-struct BuildStatus {std::uint64_t revision{},serial{};bool building{};std::string error;std::size_t midiWithoutSynthEffect{};std::vector<instruments::FontCatalog> fonts;std::vector<std::string> warnings;bool staged{};std::vector<SamplerInfo> samplers;std::vector<AudioClipInfo> audioClips;GraphReadiness readiness;};
+struct BuildStatus {std::uint64_t revision{},serial{};bool building{};std::string error;std::size_t midiWithoutSynthEffect{};std::vector<instruments::FontCatalog> fonts;std::vector<std::string> warnings;bool staged{};std::vector<SamplerInfo> samplers;std::vector<AudioClipInfo> audioClips;GraphReadiness readiness;bool pluginsPending{};DspPlanSummary dspPlan;std::shared_ptr<const DspGraphDetails> dspDetails;};
 struct MidiRecord
 {
     std::uint64_t sampleFrame{};model::ObjectId noteId{};
@@ -71,6 +76,33 @@ public:
     bool djActive() const noexcept;
     StreamingStats samplerStreamingStats() const noexcept{return streaming_->statistics();}
     ~AudioEngine();
+    // Control owner only. Workers are built here and handed to the render owner
+    // at a callback boundary. Call serviceDspConfiguration after graph/device changes.
+    void configureDsp(DspConfiguration, bool allowLiveChange = false);
+    void serviceDspConfiguration();
+    DspConfiguration dspConfiguration() const noexcept { return dspConfiguration_; }
+    DspStatus dspStatus() const noexcept;
+    bool allowsLiveDspChange() const noexcept { return dspLiveChange_; }
+    DspCapabilities dspCapabilities();
+    DspConfiguration validateDspConfiguration(DspConfiguration);
+    unsigned estimateOfflineDspWorkers(DspConfiguration, double rate);
+    DspMonitorSnapshot dspMonitorSnapshot() const noexcept; // Control owner only.
+    void monitorDeviceCallbacks(bool enabled) noexcept;
+    std::size_t drainDeviceCallbacks(std::span<DspCallbackSample>) noexcept;
+    // Detached offline consumer, after the graph has been installed.
+    bool configureOfflineDsp(DspModeConfig, DspCategories, unsigned blockFrames, std::stop_token = {});
+    // A detached cluster graph follows the master timeline and a real-time block budget.
+    bool configureClusterDsp(DspModeConfig, DspCategories, unsigned frames, std::stop_token = {});
+    // Detached test harness setup, before prepare() and graph installation.
+    enum class DspTestSources { residentAudio, sampler, soundFont, internal, vst3Instruments, vst3Effects };
+    bool configureDspTestWorkers(unsigned count, DspTestSources = DspTestSources::residentAudio);
+    struct DspTestStats
+    {
+        unsigned workers{}, peakParallelism{};
+        std::uint64_t quanta{}, misses{}, droppedFrames{}, blockedFrames{}, dispatchNanoseconds{};
+    };
+    DspTestStats dspTestStats() const noexcept;
+    std::array<std::uint64_t, 4> dspTestWorkerStats(unsigned worker) const noexcept;
     void shutdown(); // Detached, control thread. Idempotent; drains graphs before GUI teardown.
     std::shared_ptr<PluginFactory> offlinePluginFactory(bool realtimePacing=true){const auto factory=pluginFactory_.load();return factory?factory->offlineFactory(realtimePacing):nullptr;}
     // Detached, single-consumer offline engine only; same render() implementation.
@@ -85,9 +117,16 @@ public:
     void setPluginFactory(std::shared_ptr<PluginFactory>);
     AudioEngine(const AudioEngine&)=delete;
     AudioEngine& operator=(const AudioEngine&)=delete;
-    bool prepare(double sampleRate) noexcept;
+    bool prepare(double sampleRate, unsigned bufferFrames = 0) noexcept;
     void suspend() noexcept;
-    void setPlaying(bool) noexcept;
+    void setPlaying(bool, TransportStopReason = TransportStopReason::requested) noexcept;
+    void setAutoStopAtOut(bool enabled) noexcept{autoStopAtOut_.store(enabled,std::memory_order_relaxed);}
+    bool autoStopAtOut() const noexcept{return autoStopAtOut_.load(std::memory_order_relaxed);}
+    void setSynchronizedAutoStop(std::optional<bool> enabled) noexcept
+    {synchronizedAutoStop_.store(enabled?int(*enabled):-1,std::memory_order_relaxed);}
+    bool effectiveAutoStopAtOut() const noexcept
+    {const auto sync=synchronizedAutoStop_.load(std::memory_order_relaxed);return sync<0?autoStopAtOut():sync!=0;}
+    TransportStopReason lastStopReason() const noexcept{return static_cast<TransportStopReason>((transportState_.load(std::memory_order_relaxed)>>1)&7);}
     void setMetronome(bool value) noexcept{metronome_.store(value,std::memory_order_relaxed);}
     void setMetronomeLocalOutput(bool value) noexcept{metronomeOutput_.store(value,std::memory_order_relaxed);}
     bool metronomeEnabled() const noexcept{return metronome_.load(std::memory_order_relaxed);}
@@ -97,7 +136,7 @@ public:
     void setProjectBarrier(bool value) noexcept;
     bool projectBarrier() const noexcept{return projectBarrier_.load(std::memory_order_acquire);}
     void suspendLoopForCapture(bool value) noexcept{captureLoopSuspended_.store(value,std::memory_order_release);}
-    bool isPlaying() const noexcept{return playing_.load(std::memory_order_relaxed);}
+    bool isPlaying() const noexcept{return (transportState_.load(std::memory_order_relaxed)&1)!=0;}
     bool seek(model::Tick) noexcept;
     static std::uint64_t transportMicroseconds() noexcept;
     bool scheduleTransport(ScheduledTransport) noexcept; // One control producer.
@@ -107,8 +146,12 @@ public:
     void captureNotBefore(std::uint64_t at) noexcept{captureStartUs_.store(at,std::memory_order_release);}
     bool submitProject(std::shared_ptr<const model::ProjectState>,std::uint64_t,PreparedAsset={}) noexcept;
     EngineTelemetry telemetry() const noexcept;
-    void recordDeviceCallback(std::uint64_t elapsedUs,unsigned frames) noexcept;
+    void recordDeviceCallback(std::uint64_t elapsedUs,unsigned frames,std::uint64_t startedUs=0) noexcept;
     DeviceCallbackStats deviceCallbackStats() const noexcept;
+    std::uint64_t requestedStop() const noexcept{return transportState_.load(std::memory_order_acquire)>>4;}
+    std::uint64_t completedStop() const noexcept{return completedStop_.load(std::memory_order_acquire);}
+    unsigned stoppedNotes() const noexcept{return stoppedNotes_.load(std::memory_order_relaxed);}
+    std::size_t pendingMidiInput() const noexcept;
     std::shared_ptr<const BuildStatus> buildStatus() const {return buildStatus_.load();} // Non-RT only.
     // Presets prepare a separate graph; no model or render change until publication.
     bool stageSamplerPreset(std::shared_ptr<const model::ProjectState>,std::uint64_t,model::ObjectId track);
@@ -198,7 +241,8 @@ private:
     void receiveInstrumentPreview() noexcept;
     std::array<float,2> renderInstrumentPreview() noexcept;
     void renderInternal(float*,float*,int,const float* const*,int,DjEngine*,float*,float*) noexcept;
-    void renderSegment(float*,float*,int,const float* const*,int,DjEngine*,float*,float*) noexcept;
+    void renderSegment(float*,float*,int,const float* const*,int,DjEngine*,float*,float*,
+                       std::chrono::steady_clock::time_point, bool allowBlockRecovery = false) noexcept;
     SpscRing<ScheduledTransport,64> scheduledTransport_;
     std::atomic<std::uint64_t> transportEpoch_{1},transportApplied_{},transportLate_{},transportCancelled_{},transportPositionTime_{};
     std::atomic<double> transportMaxLateUs_{};
@@ -247,12 +291,35 @@ private:
     std::atomic<std::uint64_t> livePanic_{};
     std::uint64_t seenLivePanic_{},nextLiveId_{};
     void receiveLiveMidi() noexcept;
-    enum class ResetReason { transport, loopWrap };
+    enum class ResetReason { transport, loopWrap, stop };
     void flushLiveMidi(ResetReason=ResetReason::transport) noexcept;
     void receiveAudition() noexcept;
     void releaseAudition() noexcept;
     void renderStoppedVoices() noexcept;
     struct MixerRuntime;
+    struct DspAudioRuntime;
+    void publishDspWorkload() noexcept;
+    DspWorkload currentDspWorkload() const noexcept;
+    bool cacheCpuTopology() noexcept;
+    void adoptDspConfiguration() noexcept;
+    bool dspQuiescent() const noexcept;
+    std::unique_ptr<DspAudioRuntime> dspRuntime_; // Render owner while attached.
+    std::atomic<DspAudioRuntime*> pendingDsp_{}, retiredDsp_{}, publishedDsp_{};
+    std::atomic<bool> dspChangeQueued_{}, dspWorkerBusy_{}, dspDeadlineMiss_{}, dspPoolSuspended_{};
+    std::atomic<DspChangeState> dspChange_{DspChangeState::applied};
+    std::uint64_t dspSettingsRevision_{}, dspRealtimeRevision_{};
+    std::atomic<std::uint64_t> dspWorkload_{};
+    std::atomic<unsigned> dspBufferFrames_{};
+    DspConfiguration dspConfiguration_;
+    DspModeConfig submittedDspMode_;
+    DspCategories submittedDspCategories_;
+    unsigned submittedDspWorkers_{}, dspManualLimit_{};
+    bool dspLiveChange_{}, dspQa_{}, dspForceUpdate_{}, clusterDspRealtime_{};
+    bool configureDetachedDsp(DspModeConfig, DspCategories, unsigned frames, std::stop_token, bool realtime);
+    std::stop_token offlineDspStop_;
+    struct CpuTopologyCache;
+    std::unique_ptr<CpuTopologyCache> dspCpu_;
+    std::uint64_t nextDspMonitorId_{};
     SignalProbe* signalProbe_{};
     std::unique_ptr<MixerRuntime> mixer_;
     void prepareMixer() noexcept;
@@ -264,9 +331,10 @@ private:
     void writeRecord(WritePhase) noexcept;
     void beginMixerSample() noexcept;
     void routeMixerSample(model::ObjectId,std::size_t,double,double,double,double) noexcept;
-    std::array<float,2> finishMixerSample() noexcept;
+    PluginContext mixerPluginContext(double tick, std::uint64_t frame) const noexcept;
+    std::array<float,2> finishMixerSample(int dspFrame = -1) noexcept;
     void publishMixer() noexcept;
-    struct Request {std::shared_ptr<const model::ProjectState> project;std::uint64_t revision{},serial{};PreparedAsset asset;std::shared_ptr<std::stop_source> cancellation;model::ObjectId requiredPlugin{};std::string classId;std::shared_ptr<std::atomic<bool>> presetPending;bool staged{};~Request(){if(presetPending)presetPending->store(false);}};
+    struct Request {std::shared_ptr<const model::ProjectState> project;std::uint64_t revision{},serial{};PreparedAsset asset;std::shared_ptr<std::stop_source> cancellation;model::ObjectId requiredPlugin{};std::string classId;std::shared_ptr<std::atomic<bool>> presetPending;bool staged{};std::uint64_t pluginSession{};~Request(){if(presetPending)presetPending->store(false);}};
     struct Voice
     {
         bool active{},releasing{},sustained{},external{},live{},arranger{};
@@ -289,6 +357,10 @@ private:
     void worker(std::stop_token);
     void adoptGraph() noexcept;
     void resetEvents(bool resetAudio,bool preserveVoices=false,ResetReason=ResetReason::transport) noexcept;
+    bool outMarkerReached() const noexcept;
+    void stopAtOutMarker() noexcept;
+    void applyTransportStop(std::uint64_t serial) noexcept;
+    void stopGraphAudio(const RenderGraph&) noexcept;
     void wrapLoop() noexcept;
     void chase(std::size_t node,std::size_t first,std::size_t last,std::size_t& count) noexcept;
     bool noteOn(const RenderNote&,bool allowFallback=true) noexcept;
@@ -330,17 +402,28 @@ private:
     static_assert(std::atomic<double>::is_always_lock_free && std::atomic<float>::is_always_lock_free
                   && std::atomic<std::uint64_t>::is_always_lock_free && std::atomic<const RenderGraph*>::is_always_lock_free);
     std::atomic<bool> captureLoopSuspended_{};
-    std::atomic<bool> playing_{false},prepared_{false};
+    // Low bit: playing. Bits 1-3: last stop reason. Remaining bits: stop request serial.
+    std::atomic<std::uint64_t> transportState_{0},completedStop_{0};
+    std::atomic<unsigned> stoppedNotes_{0};
+    std::atomic<bool> prepared_{false};
+    std::atomic<bool> autoStopAtOut_{true};
+    std::atomic<int> synchronizedAutoStop_{-1};
     std::unique_ptr<ClusterStream> clusterStream_;
     std::atomic<double> sampleRate_{0},position_{0};
-    std::atomic<std::uint64_t> seekMailbox_{0},acknowledgedSeek_{0},panicSerial_{0},requestSerial_{0},latestRequestedRevision_{0},activeRevision_{0},voiceSteals_{0},droppedRecords_{0};
+    std::atomic<std::uint64_t> seekMailbox_{0},acknowledgedSeek_{0},requestSerial_{0},latestRequestedRevision_{0},activeRevision_{0},voiceSteals_{0},droppedRecords_{0};
     std::atomic<std::size_t> activeVoices_{0};
     std::atomic<float> peakL_{0},peakR_{0};
-    std::atomic<std::uint64_t> callbackCalls_{},callbackLastUs_{},callbackMaxUs_{},callbackMisses_{};std::atomic<unsigned> callbackFrames_{};
+    std::atomic<std::uint64_t> callbackCalls_{},callbackLastUs_{},callbackMaxUs_{},callbackMisses_{},callbackBudgetUs_{};
+    std::atomic<unsigned> callbackFrames_{};
+    std::unique_ptr<SpscRing<DspCallbackSample,4096>> callbackSamples_;
+    std::atomic<bool> captureCallbackSamples_{};
+    std::atomic<std::uint64_t> lostCallbackSamples_{};
     std::atomic<RenderFault> fault_{RenderFault::none};
     std::atomic<std::uint64_t> unhandledMidi_{0},droppedEventRecords_{0},fontFallbackStarts_{0};
     opendaw::AtomicSharedPtr<const model::ProjectState> latestPluginProject_;
+    std::mutex requestMutex_;
     std::atomic<Request*> request_{nullptr};
+    std::uint64_t pluginSession_{};
     opendaw::AtomicSharedPtr<std::stop_source> latestBuildCancellation_;
     opendaw::AtomicSharedPtr<PluginFactory> pluginFactory_;
     std::atomic<const RenderGraph*> pending_{nullptr};
@@ -370,7 +453,9 @@ private:
     std::size_t tempoIndex_{};
     double attackStep_{1};
     std::uint32_t releaseFrames_{1};
-    std::uint64_t segmentFrames_{},deviceFrame_{},seenSeek_{},seenPanic_{};
+    std::uint64_t segmentFrames_{},deviceFrame_{},seenSeek_{},seenStop_{};
+    std::array<float,2> lastOutput_{},stopFade_{};
+    unsigned stopFadeRemaining_{};
     std::size_t nextEvent_{};
     model::Tick offlineEnd_{};bool offlineEnded_{},offlineOutput_{};
     bool actualPlaying_{};
@@ -380,6 +465,7 @@ private:
     std::shared_ptr<const model::ProjectState> stagedProject_;
     std::uint64_t stagedSerial_{};
     std::shared_ptr<const BuildStatus> beforePresetBuild_;
+    std::unique_ptr<PluginRuntime> pluginRuntime_;
     std::jthread worker_;
 };
 }

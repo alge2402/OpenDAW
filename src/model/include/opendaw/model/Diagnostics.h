@@ -73,6 +73,8 @@ struct FailureReport
     std::string phase{"unavailable"},lastSuccessfulPhase{"unavailable"},proven,suspected,dumpStatus{"disabled"};
     std::uint32_t processId{},exitCode{};std::uint64_t durationMs{},cpu100ns{},peakMemoryBytes{};
     std::vector<std::uint32_t> threadIds;
+    std::string executionMode,timeoutKind,cleanupStatus;
+    std::uint64_t timeLimitMs{};
 };
 // Same bounded queue, writer, JSONL schema and operation context as event().
 // Returns a report ID. No filesystem operations on the calling thread.
